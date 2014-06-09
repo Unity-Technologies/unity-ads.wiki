@@ -1,4 +1,4 @@
-This section of the documentation describes how **Publishers** can integrate Unity Ads to  **monetize** their users - _start driving revenue now!_
+This section of the documentation describes how **Publishers** can integrate Unity Ads to **monetize** their users - _start driving revenue now!_
 
 **Publishers** will find all the necessary information to integrate the [Unity Ads SDK](https://github.com/Applifier/unity-ads/archive/master.zip "Download the latest Unity Ads SDK") within these helpful guides:
 
