@@ -1,6 +1,6 @@
 本セクションでは、Unity Adsの使用により**発行者**がどのようにクオリティの高いユーザーを**獲得**するかご説明します - _今すぐダウンロード数と収益を飛躍させましょう！_
 
-**発行者**は、[Unity Ads SDK](https://github.com/Applifier/unity-ads/archive/master.zip "Download the latest Unity Ads SDK")を組み込むために必要な情報をすべて知ることができます：
+**発行者**は、[Unity Ads SDK](https://github.com/Applifier/unity-ads-sdk/archive/master.zip "Download the latest Unity Ads SDK")を組み込むために必要な情報をすべて知ることができます：
 
 **ガイド**
 * [iOS用Unity Adsの統合ガイド](./Integration-Guide-for-iOS)
