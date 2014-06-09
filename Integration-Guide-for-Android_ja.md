@@ -11,8 +11,7 @@ Unity Adsの組み込み作業には以下の工程が含まれます：
 
 Android向けゲームにUnity Adsを組み込む手順は、とても簡単で難解なインテグレーションを必要としません。アプリにUnity Adsを使用する方法の概要は下記の通りです：
 
-- `unity-ads-android.jar`をプロジェクトに追加
-- `AndroidManifest.xml`を編集
+- `unity-ads.jar`をプロジェクトに追加
 - 取得したゲームIDでSDKを初期化
 - ユーザーが利用可能なキャンペーンがあるか確認
 - Unity Adsをユーザーに表示
@@ -24,28 +23,7 @@ Android向けゲームにUnity Adsを組み込む手順は、とても簡単で�
 #### Unity Ads SDKをプロジェクトに追加する
 プロジェクトにSDKを追加するためには、Eclipseのプロジェクトを右クリックし、`Project Properties`を選択して下さい。project propertiesのダイアログが開きますので、左側の`Java Build Path`を選択します。
 
-Java Build Path では、Librariesタブを選択し`Add External JAR`をクリックします。SDKのディストリビューションディレクトリ`android/sources/jar/`内で、`unity-ads-android.jar`を確認。`Click OK`で設定を閉じます。
-
-#### AndroidManifest.xmlファイルを編集する
-Unity Adsを正しく利用するために、お済みでない場合は`AndroidManifest.xml`ファイルに下記の必要なパーミッションを追加する必要があります：
-```xml
-<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
-<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-<uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
-<uses-permission android:name="android.permission.INTERNET" />
-```
-ぱーｍパーミッションを追加後、マニフェスト定義に必要なアクティビティ情報を追加して下さい：
-```xml
-<activity
-   android:name="com.unity3d.ads.android.view.UnityAdsFullscreenActivity"
-   android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
-   android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
-   android:hardwareAccelerated="true"
-/>
-```
-オプションは`targetSdkVersion`により異なり、上記は目にするする可能性のある全てのオプションを記したものです。
-
-> 注意：アクティビティパラメータの`hardwareAccelerated`プロパティに関するエラーが発生している場合、`targetSdk`を`level 11`に定義して下さい。Android SDKの最小要件に影響はございません。`targetSdk version`を変更できない場合は、hardwareAcceleratedのプロパティを削除することが可能ですがUnity AdsのUXに悪影響を及ぼします。
+Java Build Path では、Librariesタブを選択し`Add External JAR`をクリックします。SDKのディストリビューションディレクトリ`android/sources/jar/`内で、`unity-ads.jar`を確認。`Click OK`で設定を閉じます。
 
 #### CodebaseにUnity Adsを組み込む
 

@@ -11,8 +11,7 @@ Unity Ads 통합은 다음의 두 과정으로 구성됩니다.
 
 Android 게임에 Unity Ads를 통합하는 과정은 매우 간단하며 무거운 통합 작업을 요구하지 않습니다. 귀사의 응용 프로그램에서 Unity Ads를 사용하는 과정은 아래에 간단한 절차로 기술되어 있습니다.
 
-- `unity-ads-android.jar`를 프로젝트에 추가
-- `AndroidManifest.xml` 편집
+- `unity-ads.jar`를 프로젝트에 추가
 - SDK를 game ID로 초기화
 - 사용자에게 제공 가능한 캠페인 존재 여부 확인
 - 사용자에게 Unity Ads 출력
@@ -24,28 +23,7 @@ Android 게임에 Unity Ads를 통합하는 과정은 매우 간단하며 무거
 #### Unity Ads SDK를 프로젝트에 추가
 프로젝트에 SDK를 추가하려면 Eclipse에서 해당 프로젝트를 마우스 오른쪽 단추로 클릭한 다음 'Properties'(속성)를 선택합니다. 이렇게 하면 프로젝트 속성 대화 상자가 출력됩니다. 대화 상자 왼쪽에서 'Java Build Path'(Java 빌드 경로)를 선택할 수 있습니다.
 
-Java Build Path 섹션에서 Libraries(라이브러리) 탭을 선택한 다음 `Add External JARs…`(외부 JAR 파일 추가…)를 클릭합니다. SDK 배포 디렉터리 `android/sources/jar/`에서 `unity-ads-android.jar`를 찾습니다. `OK`(확인)를 클릭하여 설정을 닫습니다.
-
-#### AndroidManifest.xml 파일 편집
-Unity Ads를 올바르게 사용하려면 `AndroidManifest.xml` 파일에 다음 권한을 추가해야 합니다(아직 포함되지 않았을 경우).
-```xml
-<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
-<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-<uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
-<uses-permission android:name="android.permission.INTERNET" />
-```
-권한을 추가한 다음에는 매니페스트에 필수 액티비티 정보를 추가해야 합니다.
-```xml
-<activity
-   android:name="com.unity3d.ads.android.view.UnityAdsFullscreenActivity"
-   android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
-   android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
-   android:hardwareAccelerated="true"
-/>
-```
-상기 옵션은 `targetSdkVersion`에 따른 것이며, 실제 작업 중에 사용하게 될 수도 있는 옵션일 뿐입니다.
-
-> 참고: 액티비티 매개 변수의 `hardwareAccelerated` 속성과 관련하여 오류가 발생할 때는 `targetSdk`를 `level 11`로 정의해야 합니다. 이 작업은 Android SDK의 최소 요건에 영향을 미치지 않습니다. `targetSdk version`을 변경할 수 없다면 hardwareAccelerated 속성을 제거해도 되지만, 이렇게 하면 Unity Ads의 UX에 나쁜 영향을 줍니다.
+Java Build Path 섹션에서 Libraries(라이브러리) 탭을 선택한 다음 `Add External JARs…`(외부 JAR 파일 추가…)를 클릭합니다. SDK 배포 디렉터리 `android/sources/jar/`에서 `unity-ads.jar`를 찾습니다. `OK`(확인)를 클릭하여 설정을 닫습니다.
 
 #### 코드베이스에 Unity Ads 통합
 

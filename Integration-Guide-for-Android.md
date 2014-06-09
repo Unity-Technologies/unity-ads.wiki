@@ -11,8 +11,7 @@ Unity Ads Integration consists of the following parts:
 
 The process of integrating Unity Ads to your Android game is fairly straightforward and does not require heavy integration. The process of using Unity Ads in your applications is described below in outlined steps:
 
-- Add the `unity-ads-android.jar` to your project
-- Edit your `AndroidManifest.xml`
+- Add the `unity-ads.jar` to your project
 - Initialize the SDK with your game ID
 - Verify that there are campaigns available to the user
 - Show Unity Ads to user
@@ -24,27 +23,7 @@ The actual code-level integration is described in the sections below. Should you
 #### Add the Unity Ads SDK to Your Project
 To add the SDK to your project, right-click on your project in Eclipse, select `“Project Properties”`. This brings up the project properties dialog, from which you can select `“Java Build Path”` on the left-hand side.
 
-In the Java Build Path section, select the Libraries tab and click on `Add External JARs…`. Find the `unity-ads-android.jar` in the SDK distribution directory `android/sources/jar/`. `Click OK` to close the settings.
-
-#### Edit the AndroidManifest.xml File
-To properly use Unity Ads, you need to add the following permissions to your `AndroidManifest.xml` file, if they aren’t included already:
-```xml
-<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
-<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-<uses-permission android:name="android.permission.INTERNET" />
-```
-After you have added the permission, you need to add the required activity information to the manifest:
-```xml
-<activity
-   android:name="com.unity3d.ads.android.view.UnityAdsFullscreenActivity"
-   android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
-   android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
-   android:hardwareAccelerated="true"
-/>
-```
-The options above option depend on your `targetSdkVersion` and these are just ALL the possible options you might encounter.
-
-> Note: If you are getting errors regarding the `hardwareAccelerated` property in the activity parameters, you should define your `targetSdk` as `level 11`. This will not affect your minimum Android SDK requirement. If you cannot change the `targetSdk version`, you can remove the hardwareAccelerated property, but this will adversely affect the UX of the Unity Ads.
+In the Java Build Path section, select the Libraries tab and click on `Add External JARs…`. Find the `unity-ads.jar` in the SDK distribution directory `android/sources/jar/`. `Click OK` to close the settings.
 
 #### Integrate Unity Ads to Your Codebase
 
