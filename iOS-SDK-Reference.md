@@ -67,15 +67,6 @@ BOOL
 
 Hides Unity Ads. In normal circumstances, you do not need to call this as Unity Ads closes itself automatically.
 
-#### - (void)stopAll;
-##### Parameters
-None
-
-##### Return values
-None
-
-The Unity Ads SDK caches ad videos on the device for faster playback. If you want to cancel this cacheing, you can call stopAll to remove any pending downloads.
-
 #### - (void)trackInstall
 ##### Parameters
 None
