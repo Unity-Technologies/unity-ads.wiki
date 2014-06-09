@@ -3,13 +3,11 @@
 **発行者**は、[Unity Ads SDK](https://github.com/Applifier/unity-ads-sdk/archive/master.zip "Download the latest Unity Ads SDK")を組み込むために必要な情報をすべて知ることができます：
 
 **ガイド**
+* [用Unity のためのUnity Ads統合ガイド](./Integration-Guide-for-Unity)
 * [iOS用Unity Adsの統合ガイド](./Integration-Guide-for-iOS)
 * [Android用Unity Adsの統合ガイド](./Integration-Guide-for-Android)
-* [GamesAdsサーバー間のコールバッグ](./Server-to-server-Redeem-Callbacks)
+* [Unity Adsサーバー間のコールバッグ](./Server-to-server-Redeem-Callbacks)
 * [Unity Ads iOS SDK リファレンス](./iOS-SDK-Reference)
-
-**ゲームフレームワークとの組み込み**
-* [用Unity 3DのためのUnity Ads統合ガイド](./Integration-Guide-for-Unity)
 
 **他の広告ネットワークやメディエーターとUnity Adsの統合**
 
