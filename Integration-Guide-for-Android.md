@@ -46,14 +46,6 @@ The options above option depend on your `targetSdkVersion` and these are just AL
 
 > Note: If you are getting errors regarding the `hardwareAccelerated` property in the activity parameters, you should define your `targetSdk` as `level 11`. This will not affect your minimum Android SDK requirement. If you cannot change the `targetSdk version`, you can remove the hardwareAccelerated property, but this will adversely affect the UX of the Unity Ads.
 
-#### ProGuard compatibility
-There have been some reports on ProGuard obfuscating class names in a way which breaks the SDK. To prevent this from happening you should add the following lines to your `proguard.cfg` config file:
-```java
--keep public class com.unity3d.ads.android.webapp.UnityAdsWebBridge
--keepclassmembers class com.unity3d.ads.android.webapp.UnityAdsWebBridge {
-    public boolean handleWebEvent (java.lang.String, java.lang.String);
-}
-```
 #### Integrate Unity Ads to Your Codebase
 
 ##### Initialize UnityAds

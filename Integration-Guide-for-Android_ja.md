@@ -47,14 +47,6 @@ Unity Adsを正しく利用するために、お済みでない場合は`Android
 
 > 注意：アクティビティパラメータの`hardwareAccelerated`プロパティに関するエラーが発生している場合、`targetSdk`を`level 11`に定義して下さい。Android SDKの最小要件に影響はございません。`targetSdk version`を変更できない場合は、hardwareAcceleratedのプロパティを削除することが可能ですがUnity AdsのUXに悪影響を及ぼします。
 
-#### ProGuard互換性
-ProGuardがSDKを破壊する方法でクラス名を難読化させるとの報告がございます。その発生を防ぐためには、`proguard.cfg`コンフィグファイルに下記を追加して下さい：
-```java
--keep public class com.unity3d.ads.android.webapp.UnityAdsWebBridge
--keepclassmembers class com.unity3d.ads.android.webapp.UnityAdsWebBridge {
-    public boolean handleWebEvent (java.lang.String, java.lang.String);
-}
-```
 #### CodebaseにUnity Adsを組み込む
 
 ##### UnityAdsを初期化する
