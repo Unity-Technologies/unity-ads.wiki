@@ -62,9 +62,8 @@ Unity Ads의 기능은 `UnityAds` 클래스를 통해서 제공됩니다. `Unity
 ```java
 UnityAds.setDebugMode(true);
 UnityAds.setTestMode(true);
-UnityAds unityAds = new UnityAds((Activity)this, "11001", (UnityAdsListener)this);
+UnityAds.init((Activity)this, "11001", (UnityAdsListener)this);
 ```
-해당 클래스는 싱글톤 디자인 패턴을 구현하므로, Unity Ads의 초기화가 완료되면 `UnityAds.instance` 속성을 통해서 클래스 인스턴스에 액세스할 수 있습니다.
 
 ##### 액티비티 수명 주기로 통합
 Unity Ads SDK는 액티비티 수명 주기 내에 발생하는 변경을 통지받아야 하며, 이렇게 해야 현재 액티비티를 계속 추적할 수 있습니다. 이것은 `onResume 메서드`에서 `changeActivity(Activity)` 메서드를 호출하여 쉽게 처리할 수 있습니다.
@@ -74,7 +73,7 @@ Unity Ads SDK는 액티비티 수명 주기 내에 발생하는 변경을 통지
 @Override
 public void onResume() {
   super.onResume();
-  UnityAds.instance.changeActivity(this);
+  UnityAds.changeActivity(this);
 }
 ```
 대체로 이 정도로 충분하지만 Unity Ads를 시작할 때 응용 프로그램 내에서 산발적인 동작이 관찰된다면, 액티비티의 `onCreate()` 메서드에서 `changeActivity(this)`도 함께 호출할 것을 권장합니다.
@@ -94,7 +93,7 @@ Unity Ads SDK는 `UnityAdsListener` 인터페이스를 통해 중요한 이벤�
 ##### Unity Ads 출력
 현재 사용자를 위한 인벤토리가 있음이 확인(`onFetchCompleted`을 통해서)되면 사용자에게 Unity Ads를 출력해도 됩니다. 가장 간단한 방법은 사용자에게 제안 대화 상자를 열어주는 `show` 메서드를 호출하는 것입니다.
 ```java
-UnityAds.instance.show();
+UnityAds.show();
 ```
 하지만 `show` 메서드에 요청받은 매개 변수를 정의하는 `Map` 객체를 전달하여 Unity Ads가 출력되는 방법을 제어할 수 있습니다. 매개 변수는 다음과 같습니다.
 
@@ -108,7 +107,7 @@ UnityAds.instance.show();
 ```java
 HashMap<String,Object> properties = new HashMap<String,Object>();
 properties.put(UnityAds.UNITY_ADS_OPTION_NOOFFERSCREEN_KEY, true);
-UnityAds.instance.show(properties);
+UnityAds.show(properties);
 ```
 #### 사용자에게 보상
 비디오 시청을 완료한 사용자는 약속된 보상을 지급받아야 합니다. 보상 및 아이템 키는 https://my.applifier.com/ 의 Applifier 관리 패널에서 설정합니다.

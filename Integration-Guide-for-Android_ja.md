@@ -62,9 +62,8 @@ Unity Adsの機能性は`UnityAds class`から提供されます。`UnityAds-cla
 ```java
 UnityAds.setDebugMode(true);
 UnityAds.setTestMode(true);
-UnityAds unityAds = new UnityAds((Activity)this, "11001", (UnityAdsListener)this);
+UnityAds.init((Activity)this, "11001", (UnityAdsListener)this);
 ```
-Unity Adsが初期化されると、クラスがSingletonパターンを実行し、`UnityAds.instance`プロパティを通してクラスのインスタンスにアクセスが可能となります。
 
 ##### アクティビティのライフサイクルに組み込む
 アクティビティのライフサイクルにおける変更は、最新のアクティビティを追跡するためにUnity Ads SDKに通知される必要があります。これは`onResume method`内の`changeActivity(Activity) method`を呼び出すことで簡単に実現できます。
@@ -74,7 +73,7 @@ Unity Adsが初期化されると、クラスがSingletonパターンを実行�
 @Override
 public void onResume() {
   super.onResume();
-  UnityAds.instance.changeActivity(this);
+  UnityAds.changeActivity(this);
 }
 ```
 ほとんどのケースにおいてこれは有効ですが、ゲームでのUnity Adsの起動が散発的である場合は、Activityの`onCreate() method`内にある`changeActivity(this)`を呼び出すことをお勧めします。
@@ -94,7 +93,7 @@ Unity Ads SDKは`UnityAdsListener interface`を通して重要なイベントを
 ##### Unity Adsの表示
 （`onFetchCompleted`で）現在のユーザーに向けたインベントリが存在することが確認できたら、Unity Adsをユーザーに表示できます。その最も簡単な方法は、ユーザーへのオファーダイアログを開く`show method`の呼び出しです：
 ```java
-UnityAds.instance.show();
+UnityAds.show();
 ```
 しかしながら、リクエストされたプロパティを定義する`Map object`である`show method`を渡すことによって、Unity Adsの表示方法の制御が可能です。以下をご参照下さい：
 
@@ -108,7 +107,7 @@ UnityAds.instance.show();
 ```java
 HashMap<String,Object> properties = new HashMap<String,Object>();
 properties.put(UnityAds.UNITY_ADS_OPTION_NOOFFERSCREEN_KEY, true);
-UnityAds.instance.show(properties);
+UnityAds.show(properties);
 ```
 #### ユーザーへの報酬付与
 ユーザーが映像の視聴を完了したら、約束した報酬を提供しなければいけません。報酬やアイテムのキーの設定は、https://my.applifier.com/ の Applifier管理パネルで行われます。

@@ -61,9 +61,8 @@ The functionality of Unity Ads is offered through the `UnityAds class`. When ini
 ```java
 UnityAds.setDebugMode(true);
 UnityAds.setTestMode(true);
-UnityAds unityAds = new UnityAds((Activity)this, "11001", (UnityAdsListener)this);
+UnityAds.init((Activity)this, "11001", (UnityAdsListener)this);
 ```
-Once Unity Ads has been initialized, the class instance can be accessed through the `UnityAds.instance` property, as the class implements the singleton design pattern.
 
 ##### Integrate With the Activity Lifecycle
 The Unity Ads SDK needs to be notified of changes in the activity lifecycle so it can keep track of the current activity. This can be easily achieved by calling the `changeActivity(Activity) method` in your `onResume method`.
@@ -73,7 +72,7 @@ Example:
 @Override
 public void onResume() {
   super.onResume();
-  UnityAds.instance.changeActivity(this);
+  UnityAds.changeActivity(this);
 }
 ```
 In most cases, this is sufficient, but if you are seeing sporadic behaviour in your application when launching Unity Ads, we recommend that you call `changeActivity(this)` in the `onCreate() method` of the Activity as well.
@@ -93,8 +92,8 @@ The interface also provides information about user interaction with the Unity Ad
 ##### Showing Unity Ads
 Once Unity Ads SDK has been initialized, you can show Unity Ads ads to the user. You need to verify that there is  inventory for the current user with `onFetchCompleted` method. Afterwards you can simply call the `show method` that will open the offer dialog to the user:
 ```java
-if(UnityAds.instance.canShowAds()) {
-  UnityAds.instance.show();
+if(UnityAds.canShowAds()) {
+  UnityAds.show();
 }
 ```
 You can, however, control the way Unity Ads is shown by passing the `show method` a `Map object` that defines the requested properties. These are:
@@ -109,7 +108,7 @@ Example:
 ```java
 HashMap<String,Object> properties = new HashMap<String,Object>();
 properties.put(UnityAds.UNITY_ADS_OPTION_NOOFFERSCREEN_KEY, true);
-UnityAds.instance.show(properties);
+UnityAds.show(properties);
 ```
 #### Rewarding the User
 Once the user has completed watching the video, they should be provided with the promised reward. The configuration of the rewards and item keys is done on the Applifier Admin Panel at https://my.applifier.com/.
@@ -135,8 +134,8 @@ Two new methods have been added to the SDK to allow the game developer to have m
 
 You should call `setZone` just before calling `show`. Example:
 ```java
-UnityAds.instance.setZone("12540-1392899280");
-UnityAds.instance.show();
+UnityAds.setZone("12540-1392899280");
+UnityAds.show();
 ```
 
 The `zoneId` is defined in the [Unity Ads Admin Panel][1] when defining an Ad-placement.
