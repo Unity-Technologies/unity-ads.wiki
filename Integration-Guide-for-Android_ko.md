@@ -93,7 +93,9 @@ Unity Ads SDK는 `UnityAdsListener` 인터페이스를 통해 중요한 이벤�
 ##### Unity Ads 출력
 현재 사용자를 위한 인벤토리가 있음이 확인(`onFetchCompleted`을 통해서)되면 사용자에게 Unity Ads를 출력해도 됩니다. 가장 간단한 방법은 사용자에게 제안 대화 상자를 열어주는 `show` 메서드를 호출하는 것입니다.
 ```java
-UnityAds.show();
+if(UnityAds.canShowAds()) {
+  UnityAds.show();
+}
 ```
 하지만 `show` 메서드에 요청받은 매개 변수를 정의하는 `Map` 객체를 전달하여 Unity Ads가 출력되는 방법을 제어할 수 있습니다. 매개 변수는 다음과 같습니다.
 

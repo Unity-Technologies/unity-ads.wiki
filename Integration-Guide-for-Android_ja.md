@@ -93,7 +93,9 @@ Unity Ads SDKは`UnityAdsListener interface`を通して重要なイベントを
 ##### Unity Adsの表示
 （`onFetchCompleted`で）現在のユーザーに向けたインベントリが存在することが確認できたら、Unity Adsをユーザーに表示できます。その最も簡単な方法は、ユーザーへのオファーダイアログを開く`show method`の呼び出しです：
 ```java
-UnityAds.show();
+if(UnityAds.canShowAds()) {
+  UnityAds.show();
+}
 ```
 しかしながら、リクエストされたプロパティを定義する`Map object`である`show method`を渡すことによって、Unity Adsの表示方法の制御が可能です。以下をご参照下さい：
 
