@@ -116,9 +116,13 @@ if ([[UnityAds sharedInstance] canShowAds])
 You can, however (if you have a case where you need to override the zone options), control the way Unity Ads is shown by passing the show method a Dictionary that defines the requested properties. These are:
 
 `kUnityAdsOptionNoOfferscreenKey:@true` - If you set this to true, the offer screen that allows the user to see the rewarded item and pick a video will not be shown, but the first video in the available campaigns will automatically play. Defaults to true.
+
 `kUnityAdsOptionOpenAnimatedKey:@true` - If you set this to true, the offer screen will appear animated. Defaults to true.
+
 `kUnityAdsOptionVideoUsesDeviceOrientation:@false` – If you set this to true, Unity Ads video view will follow the orientation of the device. Defaults to false.
+
 `kUnityAdsOptionMuteVideoSounds:@false` – If you set this true, the trailer will be started with sounds muted. Defaults to false.
+
 `kUnityAdsOptionGamerSIDKey:@"playerName"` – You can give an offer or user ID to Unity Ads through this parameter.
 
 Example:
