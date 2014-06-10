@@ -93,6 +93,8 @@ A full list of delegate methods are available in the document [Unity Ads iOS SDK
 #### Showing Video Ads with Unity Ads
 When you have initialized the Unity Ads SDK, and have added your ViewController as the Unity Ads delegate, you can now show ads in your application. Prior to showing ads, however, you should always check if there is an ad available for the current user. You can do this using the `canShowAds` method of the `UnityAds class`. When you have checked that there is inventory for the user, you can show an ad to the user.
 
+##### Using Ad Placement (Zones)
+
 This functionality allows different configurations for different ads setup in the [Unity Ads Admin Panel][2]. Typical example would be a game that shows both: incentivized (watch video get 100 coins) and non-incentivized ads. Usually ad skipping is disabled for incentivized ads and enabled for non-incentivized ads.
 
 You should call `setZone` just before calling `show`.
