@@ -99,8 +99,7 @@ properties.put(UnityAds.UNITY_ADS_OPTION_NOOFFERSCREEN_KEY, true);
 UnityAds.show(properties);
 ```
 #### 사용자에게 보상
-비디오 시청을 완료한 사용자는 약속된 보상을 지급받아야 합니다. 보상 및 아이템 키는 https://my.applifier.com/ 의 Applifier 관리 패널에서 설정합니다.
-
+비디오 시청을 완료한 사용자는 약속된 보상을 지급받아야 합니다.
 비디오가 완료되면 `onVideoCompleted(String itemKey)` 리스너 메서드가 호출되고 현재 보상 아이템 키가 매개 변수로 전달됩니다.
 
 > 아이템 키에 대해서:
