@@ -99,7 +99,7 @@ properties.put(UnityAds.UNITY_ADS_OPTION_NOOFFERSCREEN_KEY, true);
 UnityAds.show(properties);
 ```
 #### ユーザーへの報酬付与
-ユーザーが映像の視聴を完了したら、約束した報酬を提供しなければいけません。報酬やアイテムのキーの設定は、https://my.applifier.com/ の Applifier管理パネルで行われます。
+ユーザーが映像の視聴を完了したら、約束した報酬を提供しなければいけません
 
 映像が終わると`onVideoCompleted(String itemKey) listener method`が呼び出され、報酬アイテムキーがパラメータとして渡されます。
 
