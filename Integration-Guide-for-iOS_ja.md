@@ -283,5 +283,5 @@ for (id itemKey in items) {
 
 上記の詳細を入力した後に、設定を保存するために`Save`をクリックしてください。
 
-[1]: https://github.com/Applifier/unity-ads
+[1]: https://github.com/Applifier/unity-ads-sdk
 [2]: https://my.applifier.com/

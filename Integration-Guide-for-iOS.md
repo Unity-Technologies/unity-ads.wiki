@@ -287,5 +287,5 @@ On the bottom of this page you can find the integration settings for the reward 
 
 When you have entered these details, click `Save` to save the settings.
 
-[1]: https://github.com/Applifier/unity-ads
+[1]: https://github.com/Applifier/unity-ads-sdk
 [2]: https://my.applifier.com/

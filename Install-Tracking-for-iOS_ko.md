@@ -40,5 +40,5 @@ Applifier에서는 서버 측 설치 추적도 제공합니다. 이에 관해서
 [1]: https://github.com/ylechelle/OpenUDID
 [2]: http://code.google.com/p/odinmobile/wiki/ODIN1
 [3]: http://my.applifier.com
-[4]: https://github.com/Applifier/unity-ads
+[4]: https://github.com/Applifier/unity-ads-sdk
 [5]: Server-to-Server-Install-Tracking-for-iOS

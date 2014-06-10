@@ -283,5 +283,5 @@ iTunes application ID는 다음과 같습니다.
 
 이러한 상세 사항을 기재한 다음 `Save`(저장)를 클릭하여 설정을 저장하십시오.
 
-[1]: https://github.com/Applifier/unity-ads
+[1]: https://github.com/Applifier/unity-ads-sdk
 [2]: https://my.applifier.com/

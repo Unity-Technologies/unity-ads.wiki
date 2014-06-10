@@ -112,4 +112,4 @@ UnityAds.show(properties);
 ### 의견
 
 [1]: http://my.applifier.com
-[2]: https://github.com/Applifier/unity-ads
+[2]: https://github.com/Applifier/unity-ads-sdk
