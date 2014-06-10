@@ -59,7 +59,7 @@ Example:
 Then you need to, before using Unity Ads, pass the view controller via the ``setViewController`` method:
 
 ```objective-c
-- (void)setViewController:(UIViewController *)viewController showImmediatelyInNewController:(BOOL)applyAds;
+- (void)setViewController:(UIViewController *)viewController;
 ```
 Example:
 
@@ -70,7 +70,7 @@ Example:
 // ...
 
 // Add the view controller
-[[UnityAds sharedInstance] setViewController:myViewController showImmediatelyInNewController:NO];
+[[UnityAds sharedInstance] setViewController:myViewController];
 ```
 
 #### Configuring your ViewController as a Delegate
@@ -83,7 +83,7 @@ Your ViewController needs to act as a delegate for UnityAds. First, you must reg
 The delegate must implement the following method at minimum:
 
 ```objective-c
-- (void)unityAdsVideoCompleted:(UnityAds *)unityAds rewardItemKey:(NSString *)rewardItemKey skipped:(BOOL)skipped
+- (void)unityAdsVideoCompleted:(NSString *)rewardItemKey skipped:(BOOL)skipped
 ```
 
 This delegate method is called when the user has completed watching a video with Unity Ads, and they should be granted the virtual item offered as a reward if `skipped` is `false`.
@@ -171,7 +171,7 @@ Example of multiple items
 
 ```objective-c
 
-- (void)unityAdsVideoCompleted:(UnityAds *)unityAds rewardItemKey:(NSString *)rewardItemKey skipped:(BOOL)skipped
+- (void)unityAdsVideoCompleted:(NSString *)rewardItemKey skipped:(BOOL)skipped
 {
    NSLog(@"unityAdsVideoCompleted:rewardItemKey:skipped: -- key: %@", rewardItemKey);
    if([rewardItemKey isEqualToString:@"item_armor"]) {
