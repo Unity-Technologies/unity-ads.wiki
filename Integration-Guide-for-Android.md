@@ -65,7 +65,7 @@ public void onResume() {
 ```
 In most cases, this is sufficient, but if you are seeing sporadic behaviour in your application when launching Unity Ads, we recommend that you call `changeActivity(this)` in the `onCreate() method` of the Activity as well.
 
-#### The UnityAdsListener Interface
+##### The UnityAdsListener Interface
 The Unity Ads SDK notifies your game of important events through the `UnityAdsListener interface`, which you must pass to `UnityAds` upon initialisation. You can also configure alternate listeners via the `setListener(UnityAdsListener) method`.The most important methods of the interface are `onFetchCompleted` and `onFetchFailed` which notify your game of the availability of ads for the current user.
 
 When you initialise `UnityAds` with call to `init` -method, it will automatically check for inventory asynchronously. When this check is complete, it will call either the `onFetchCompleted method` if there are campaigns available, or `onFetchFailed` if there was no inventory available (or inventory could not be retrieved for example due to limited connectivity). You should not promote any offers to the user prior to receiving the `onFetchCompleted` information.
@@ -81,8 +81,6 @@ The interface also provides information about user interaction with the Unity Ad
 Once Unity Ads SDK has been initialized, you can show Unity Ads ads to the user. You need to verify that there is  inventory for the current user with `onFetchCompleted` method. Afterwards you can simply call the `show method` that will open the offer dialog to the user:
 
 This functionality allows different configurations for different ads setup in the [Unity Ads Admin Panel][1]. Typical example would be a game that shows both: incentivized (watch video get 100 coins) and non-incentivized ads. Usually ad skipping is disabled for incentivized ads and enabled for non-incentivized ads.
-
-Two new methods have been added to the SDK to allow the game developer to have multiple different options for ads they show on their game.
 
 ```java
   public boolean setZone(String zoneId) 
