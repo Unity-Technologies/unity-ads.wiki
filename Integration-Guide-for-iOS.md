@@ -91,19 +91,24 @@ This delegate method is called when the user has completed watching a video with
 A full list of delegate methods are available in the document [Unity Ads iOS SDK Reference](./iOS-SDK-Reference).
 
 #### Showing Video Ads with Unity Ads
-When you have initialized the Unity Ads SDK, and have added your ViewController as the Unity Ads delegate, you can now show ads in your application. Prior to showing ads, however, you should always check if there is an ad available for the current user. You can do this using the `canShowAds` method of the `UnityAds class`.
+When you have initialized the Unity Ads SDK, and have added your ViewController as the Unity Ads delegate, you can now show ads in your application. Prior to showing ads, however, you should always check if there is an ad available for the current user. You can do this using the `canShowAds` method of the `UnityAds class`. When you have checked that there is inventory for the user, you can show an ad to the user.
+
+This functionality allows different configurations for different ads setup in the [Unity Ads Admin Panel][2]. Typical example would be a game that shows both: incentivized (watch video get 100 coins) and non-incentivized ads. Usually ad skipping is disabled for incentivized ads and enabled for non-incentivized ads.
+
+You should call `setZone` just before calling `show`.
+
+The `zoneId` is defined in the [Unity Ads Admin Panel][2] when defining an Ad-placement.
+The `rewardItemKey` is defined in the [Unity Ads Admin Panel][2] when defining a reward item.
+
+The method reference can also be found in the [Unity Ads iOS SDK reference](./iOS-SDK-Reference).
 
 ```objective-c
 if ([[UnityAds sharedInstance] canShowAds])
 {
     // Show an offer somewhere in the game UI
+    [[UnityAds sharedInstance] setZone:@"1104-987423907423"];
+    [[UnityAds sharedInstance] show];
 }
-```
-
-When you have checked that there is inventory for the user, you can show an offer to the user – for example show a button advertising free items. This part needs to be designed by you, to match the game user experience best. When the user interacts with your offer element, you can launch the Unity Ads offer screen by calling the `show method`:
-
-```objective-c
-[[UnityAds sharedInstance] show]
 ```
 
 When the ad view is closed, it will automatically remove itself from the ViewController. If you need to close the ad view from your code, you can call the `hide method`:
@@ -118,9 +123,7 @@ If you want Unity Ads to skip the offer screen and start showing the ad immediat
 ```objective-c
 [[UnityAds sharedInstance] show:@{kUnityAdsOptionNoOfferscreenKey:@true}];
 ```
-The default value for this is `false`, but in future `true`.
-
-> It is highly recommended to disable the offer screen, because it will increase earnings.
+The default value for this is `true`.
 
 #### Unlock Unity Ads Video Orientation
 If you want Unity Ads to rotate the video according to device’s current orientation you can give the following parameter to the `show method`.
@@ -234,25 +237,6 @@ for (id itemKey in items) {
 }
 ```
 The full reward item method reference can be found in the [Unity Ads iOS SDK reference](./iOS-SDK-Reference).
-
-#### Using Ad-placement
-> New Feature
-
-This functionality allows different configurations for different ads setup in the [Unity Ads Admin Panel][2]. Typical example would be a game that shows both: incentivized (watch video get 100 coins) and non-incentivized ads. Usually ad skipping is disabled for incentivized ads and enabled for non-incentivized ads.
-
-Two new methods have been added to the SDK to allow the game developer to have multiple different options for ads they show on their game.
-
-```objective-c
-- (BOOL)setZone:(NSString *)zoneId 
-- (BOOL)setZone:(NSString *)zoneId withRewardItem:(NSString *)rewardItemKey 
-```
-
-You should call `setZone` just before calling `show`.
-
-The `zoneId` is defined in the [Unity Ads Admin Panel][2] when defining an Ad-placement.
-The `rewardItemKey` is defined in the [Unity Ads Admin Panel][2] when defining a reward item.
-
-The method reference can also be found in the [Unity Ads iOS SDK reference](./iOS-SDK-Reference).
 
 #### Testing your Integration
 To test your integration, you can run Unity Ads in test mode. This can be achieved by calling the setTestMode:(BOOL)testModeEnabled method of the UnityAds class prior to calling `startWithGameId`. Example:
