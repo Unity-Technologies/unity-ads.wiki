@@ -80,6 +80,7 @@ The interface also provides information about user interaction with the Unity Ad
 ##### Showing Unity Ads
 Once Unity Ads SDK has been initialized, you can show Unity Ads ads to the user. You need to verify that there is  inventory for the current user with `onFetchCompleted` method. Afterwards you can simply call the `show method` that will open the offer dialog to the user:
 
+###### Using Ad Placement (Zones)
 This functionality allows different configurations for different ads setup in the [Unity Ads Admin Panel][1]. Typical example would be a game that shows both: incentivized (watch video get 100 coins) and non-incentivized ads. Usually ad skipping is disabled for incentivized ads and enabled for non-incentivized ads.
 
 ```java
