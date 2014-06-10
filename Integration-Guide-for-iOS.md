@@ -7,10 +7,11 @@ Unity Ads Integration consists of the following parts:
 ### Integrating Unity Ads to your iOS Game
 > Note: If you have not done so already, download the [Unity Ads SDK from GitHub][1].
 
-The process of integrating Unity Ads to your iOS game is fairly straightforward and does not require heavy integration. The process of using Unity Ads in your applications is described below in outlined steps:
+The process of integrating Unity Ads to your iOS game is fairly straightforward and does not require heavy integration.
+The process of using Unity Ads in your applications is described below in outlined steps:
 
-- Import (drag and drop) ``UnityAds.framework`` to your project, you can find the framework in `ios` 
-- `Import UnityAds.bundle` to your project, you can find the bundle in `ios`
+- Import (drag and drop) `UnityAds.framework` and `UnityAds.bundle` into your Xcode project
+  from the root directory of your SDK folder
 - Initialize the SDK with your Unity Ads gameId
 - Verify that there are campaigns available to the user
 - Show Unity Ads to user
