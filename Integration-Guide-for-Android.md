@@ -14,7 +14,7 @@ The process of integrating Unity Ads to your Android game is fairly straightforw
 - Verify that there are campaigns available to the user
 - Show Unity Ads to user
 - When the user interacts with the offer, Unity Ads shows an video to the user
-- Wait for the user to complete watching the video, and reward the item to the user
+- Wait for the user to complete watching the video (optionally reward an item to the user)
 
 The actual code-level integration is described in the sections below. Should you have any problems integrating the product, log a ticket with us by emailing support@applifier.zendesk.com.
 
