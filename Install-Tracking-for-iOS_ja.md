@@ -13,7 +13,7 @@ Unity AdsのSDKはインストールトラッキングに利用できる以下�
 
 インストールトラッキングの統合には、[こちら][4]をクリックしてUnity AdsのiOS SDKをダウンローして下さい。
 
-SDKをダウンロード後、`ios/build/Release-iphoneios`のディレクトリ内にiOSフレームワーク用のUnity Ads SDKが確認できます。あとは`UnityAds.framework` をXcodeプロジェクトにドラッグ＆ドロップするだけです。
+SDKをダウンロード後、`ios`のディレクトリ内にiOSフレームワーク用のUnity Ads SDKが確認できます。あとは`UnityAds.framework` をXcodeプロジェクトにドラッグ＆ドロップするだけです。
 
 > 注意：プロジェクトをコンパイルさせるには、`StoreKit.framework`も含める必要がございます。iOS 6を対象とする場合、`AdSupport.framework`も同様にドラッグ＆ドロップする必要があります。
 

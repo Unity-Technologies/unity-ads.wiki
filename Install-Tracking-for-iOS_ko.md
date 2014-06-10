@@ -13,7 +13,7 @@ Unity Ads SDK는 설치 추적에 사용될 수 있는 다음 매개 변수를 �
 
 설치 추적을 통합하려면 [여기][4]를 클릭하여 Unity Ads iOS SDK를 다운로드하십시오.
 
-SDK의 다운로드가 완료되면 `ios/build/Release-iphoneios` 디렉터리에서 Unity Ads SDK for iOS 프레임워크를 찾을 수 있습니다. `UnityAds.framework`를 Xcode 프로젝트로 끌어다 놓으십시오.
+SDK의 다운로드가 완료되면 `ios` 디렉터리에서 Unity Ads SDK for iOS 프레임워크를 찾을 수 있습니다. `UnityAds.framework`를 Xcode 프로젝트로 끌어다 놓으십시오.
 
 > 참고: 프로젝트를 컴파일하려면 해당 프로젝트에 `StoreKit.framework`를 포함해야 합니다. iOS 6가 대상일 때는 프로젝트에 `AdSupport.framework`도 함께 끌어다 놓아야 합니다.
 

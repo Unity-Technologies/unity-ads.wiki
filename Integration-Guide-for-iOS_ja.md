@@ -11,8 +11,8 @@ Unity Adsの組み込み作業には以下の手順が含まれます：
 
  iOS向けゲームにUnity Adsを組み込む手順は、とても簡単で難解なインテグレーションを必要としません。アプリにUnity Adsを使用する方法の概要は下記の通りです：
 
-- プロジェクトに対し``UnityAds.framework``を（ドラッグ及びドロップすること）が重要で、`ios/build/Release-iphoneos`でフレームワークを見つけることができます 
-- プロジェクトへの`Import UnityAds.bundle`で、`ios/build/Release-iphoneos`でバンドルを見つけることができます
+- プロジェクトに対し``UnityAds.framework``を（ドラッグ及びドロップすること）が重要で、`ios`でフレームワークを見つけることができます 
+- プロジェクトへの`Import UnityAds.bundle`で、`ios`でバンドルを見つけることができます
 - 取得したゲームIDでSDKを初期化
 - ユーザーが利用可能なキャンペーンがあるか確認
 - Unity Adsをユーザーに表示

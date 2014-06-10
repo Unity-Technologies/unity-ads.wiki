@@ -11,8 +11,8 @@ Unity Ads 통합은 다음의 두 과정으로 구성됩니다.
 
 iOS 게임에 Unity Ads를 통합하는 과정은 매우 간단하며 무거운 통합 작업을 요구하지 않습니다. 귀사의 응용 프로그램에서 Unity Ads를 사용하는 과정은 아래에 간단한 절차로 기술되어 있습니다.
 
-- ``UnityAds.framework``를 프로젝트로 가져오기(끌어다 놓기). `ios/build/Release-iphoneos`에서 해당 프레임워크를 찾을 수 있음 
-- `UnityAds.bundle`을 프로젝트로 가져오기. `ios/build/Release-iphoneos`에서 해당 번들을 찾을 수 있음
+- ``UnityAds.framework``를 프로젝트로 가져오기(끌어다 놓기). `ios`에서 해당 프레임워크를 찾을 수 있음 
+- `UnityAds.bundle`을 프로젝트로 가져오기. `ios`에서 해당 번들을 찾을 수 있음
 - SDK를 Unity Ads gameId로 초기화
 - 사용자에게 제공 가능한 캠페인 존재 여부 확인
 - 사용자에게 Unity Ads 출력

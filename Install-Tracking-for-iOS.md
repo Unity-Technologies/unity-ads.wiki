@@ -13,7 +13,7 @@ If you do not collect any tracking information server-side about your users, you
 
 To integrate the install tracking, download the Unity Ads iOS SDK by clicking [here][4].
 
-After you have downloaded the SDK, you can find the Unity Ads SDK for iOS framework in the directory `ios/build/Release-iphoneios`. Just drag and drop the `UnityAds.framework` to your Xcode project.
+After you have downloaded the SDK, you can find the Unity Ads SDK for iOS framework in the directory `ios`. Just drag and drop the `UnityAds.framework` to your Xcode project.
 
 > Note: You also need to include `StoreKit.framework` to your project to compile the project. If you are targeting iOS 6, you also need to drag and drop the `AdSupport.framework` to your project as well.
 
