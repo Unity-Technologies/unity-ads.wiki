@@ -28,7 +28,7 @@ To start running user acquisition campaigns, you need:
   * [Campaign Creatives for iOS](./Campaign-Creatives-for-iOS)
   * [Campaign Creatives for Android](./Campaign-Creatives-for-Android)
 
-2. **Setup your campaign in [Unity Ads Admin panel](http://my.applifier.com/)**
+2. **Setup your campaign in [Unity Ads Admin Panel](http://my.applifier.com/)**
 
 3. **Setup install tracking for your game**
   * [Server to Server Install Tracking for iOS](./Server-to-Server-Install-Tracking-for-iOS)

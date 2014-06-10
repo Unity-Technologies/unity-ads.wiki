@@ -21,7 +21,7 @@ This information must be sent to the URL:
 ```
 https://impact.applifier.com/games/[gameID]/install
 ```
-In the URL above, you must replace the [gameID] with your game’s ID. You can find this ID by logging into the [Applifier Admin Panel][3] and navigating to your application and then selecting Acquire Users. For example, if your game ID is 123, the URL should read:
+In the URL above, you must replace the [gameID] with your game’s ID. You can find this ID by logging into the [Unity Ads Admin Panel][3] and navigating to your application and then selecting Acquire Users. For example, if your game ID is 123, the URL should read:
 ```
 https://impact.applifier.com/games/123/install
 ```

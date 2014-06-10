@@ -2,7 +2,7 @@ Unity Ads is a monetization tool that allows you to display video trailers of ot
 
 Unity Ads Integration consists of the following parts:
 - Integrating Unity Ads to your Unity3D game
-- Configuring Unity Ads on the [Applifier Admin Panel][2]
+- Configuring Unity Ads on the [Unity Ads Admin Panel][2]
 
 ### Integrating Unity Ads to your Unity3D game
 > Note: If you have not done so already, download the [Unity Ads SDK from GitHub][1].
@@ -14,7 +14,7 @@ After you’ve imported the unitypackage, the `UnityAds.prefab` should show up i
 
 ![](http://docs-uploads.applifier.com/wp-content/uploads/2013/03/Screen-Shot-2013-03-01-at-2.08.20-PM.png)
 
-In the inspector, fill in your Game ID which is available on the Applifier Admin Panel at http://my.applifier.com. The other options in the inspector are:
+In the inspector, fill in your Game ID which is available on the Unity Ads Admin Panel at http://my.applifier.com. The other options in the inspector are:
 
 - Debug Mode Enabled – Turns the debug mode on in the Unity Ads SDK which makes it very verbose, and can help you in the case you run into issues integrating the SDK
 - Test Mode Enabled – Turns on the test mode which always returns campaigns for the current user. Note: Remember to disable this before sending your application to the Google Play store
@@ -29,7 +29,7 @@ Once the SDK is properly configured in your game, it will automatically check fo
 The two most important delegate functions are:
 
 - `UnityAdsCampaignsAvailable();` – This delegate is called when Unity Ads has succesfully loaded campaigns for the current user. Prior to receiving this call, it’s not advised to show the user anything pertaining to offers.
-- `UnityAdsVideoCompleted(string rewardItemKey);` – This delegate is called when the user has completed watching a video on Unity Ads, and should be rewarded an item. The `rewardItemKey` passed as a parameter is the key for the reward item that you should grant, that has been configured in the [Applifier Admin Panel][2].
+- `UnityAdsVideoCompleted(string rewardItemKey);` – This delegate is called when the user has completed watching a video on Unity Ads, and should be rewarded an item. The `rewardItemKey` passed as a parameter is the key for the reward item that you should grant, that has been configured in the [Unity Ads Admin Panel][2].
 
 The delegate methods can be registered via the `UnityAds.setVideoCompletedDelegate` and `UnityAds.setCampaignsAvailableDelegate methods`.
 
@@ -55,7 +55,7 @@ Setting of these delegates is via the `UnityAds class`.
 |`UnityAdsShow();`|`setShowDelegate`|Called when the Unity Ads offer screen is shown to the user.|
 |`UnityAdsHide();`|`setHideDelegate`|Called when the Unity Ads offer screen is closed by the user.|
 |`UnityAdsVideoStarted();`|`setVideoStartedDelegate`|Called when the user initiates video playback on the Unity Ads offer view.|
-|`UnityAdsVideoCompleted(string rewardKey);`|`setVideoCompletedDelegate`|Called when the user completes watching a video. At this point, the user should be reward with the item that was advertised to the user. The parameter denotes the item key that the user has been shown. This is configured on the [Applifier Admin Panel][2].|
+|`UnityAdsVideoCompleted(string rewardKey);`|`setVideoCompletedDelegate`|Called when the user completes watching a video. At this point, the user should be reward with the item that was advertised to the user. The parameter denotes the item key that the user has been shown. This is configured on the [Unity Ads Admin Panel][2].|
 
 [1]: https://github.com/Applifier/unity-ads-sdk
 [2]: https://my.applifier.com/

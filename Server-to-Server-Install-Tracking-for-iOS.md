@@ -21,7 +21,7 @@ A diagram showing the sequence of steps in Winner only Transmission
 As described above, there are two important configuration parameters in the Winners-only Transmission: the *Tracking URL* and the Postback URL.
 
 ### <a name="trackingurl"></a>Tracking URL
-The [Applifier Admin Panel][2] lets you define a Custom Tracking URL for your campaigns. This URL reports the user’s impressions (or clicks) of the campaign to your install tracking service. This information is then used by the service to attribute any subsequent installs to the correct ad network and make a callback to that network with the proper user details.
+The [Unity Ads Admin Panel][2] lets you define a Custom Tracking URL for your campaigns. This URL reports the user’s impressions (or clicks) of the campaign to your install tracking service. This information is then used by the service to attribute any subsequent installs to the correct ad network and make a callback to that network with the proper user details.
 
 #### Dynamic Custom Tracking URL Tokens
 The following dynamically replaced tokens are available in the Tracking URL:
@@ -66,7 +66,7 @@ Reporting the converted users, i.e. the new installs of the campaign is done via
 ```
 https://impact.applifier.com/games/GAME_ID/install
 ```
-where `GAME_ID` is your Unity Ads gameId. You can find this ID by logging into the [Applifier Admin Panel][2] and navigating to your application and then selecting Acquire Users. For example, if your game ID is 123, the URL should read:
+where `GAME_ID` is your Unity Ads gameId. You can find this ID by logging into the [Unity Ads Admin Panel][2] and navigating to your application and then selecting Acquire Users. For example, if your game ID is 123, the URL should read:
 
 ```
 https://impact.applifier.com/games/123/install
@@ -205,7 +205,7 @@ This information must be sent to the URL:
 https://impact.applifier.com/games/[gameID]/install
 ```
 
-In the URL above, you must replace the [gameID] with your game’s ID. You can find this ID by logging into the [Applifier Admin Panel][2] and navigating to your application and then selecting Acquire Users. For example, if your game ID is 123, the URL should read:
+In the URL above, you must replace the [gameID] with your game’s ID. You can find this ID by logging into the [Unity Ads Admin Panel][2] and navigating to your application and then selecting Acquire Users. For example, if your game ID is 123, the URL should read:
 ```
 https://impact.applifier.com/games/123/install
 ```

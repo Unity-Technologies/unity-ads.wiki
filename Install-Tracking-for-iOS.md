@@ -9,7 +9,7 @@ The Unity Ads SDK tracks the following parameters that can be used for install t
 - **MAC address** – We collect also the device’s MAC address, MD5 hashed (Note: after iOS7 mac addresses cannot be used to identify devices, only advertising tracking id can be used)
 
 ### Client-side Install Tracking
-If you do not collect any tracking information server-side about your users, you can integrate the install tracking directly to your game. Before you can accomplish this, you need a game ID for your game that you can get from the [Applifier Admin Panel][3]. The game ID’s are available in the “Advertisers” > “Campaigns” view.
+If you do not collect any tracking information server-side about your users, you can integrate the install tracking directly to your game. Before you can accomplish this, you need a game ID for your game that you can get from the [Unity Ads Admin Panel][3]. The game ID’s are available in the “Advertisers” > “Campaigns” view.
 
 To integrate the install tracking, download the Unity Ads iOS SDK by clicking [here][4].
 
@@ -28,7 +28,7 @@ Then, to your `-application:didFinishLaunchingWithOptions: -method`, add the ini
 [[UnityAds sharedInstance] startWithGameId:YOUR_GAME_ID_HERE andViewController:myViewController];
 ```
 
-> Note: Replace the YOUR_GAME_ID_HERE section above with your Unity Ads game ID. You can find this in the [Applifier Admin Panel][3] under the section “Advertisers > Campaigns”.
+> Note: Replace the YOUR_GAME_ID_HERE section above with your Unity Ads game ID. You can find this in the [Unity Ads Admin Panel][3] under the section “Advertisers > Campaigns”.
 
 That’s it, Unity Ads install tracking is now integrated to your game!
 

@@ -86,7 +86,7 @@ Finally, the icon used in the end screen is pulled automatically from the App St
 - Opacity: The image may not include any transparency, i.e. it must be completely opaque.
 
 ### Creating a Campaign
-Once you have these assets, you can create a campaign using the [Applifier Admin panel][2].
+Once you have these assets, you can create a campaign using the [Unity Ads Admin Panel][2].
 
 [1]: http://zencoder.com/en/formats
 [2]: http://my.applifier.com

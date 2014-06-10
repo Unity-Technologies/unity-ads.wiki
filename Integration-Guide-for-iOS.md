@@ -2,7 +2,7 @@ Unity Ads is a monetization tool that allows you to display video trailers of ot
 
 Unity Ads Integration consists of the following parts:
 - Integrating Unity Ads to your iOS game
-- Configuring Unity Ads on the [Unity Ads admin panel][2]
+- Configuring Unity Ads on the [Unity Ads Admin Panel][2]
 
 ### Integrating Unity Ads to your iOS Game
 > Note: If you have not done so already, download the [Unity Ads SDK from GitHub][1].
@@ -238,7 +238,7 @@ The full reward item method reference can be found in the [Unity Ads iOS SDK ref
 #### Using Ad-placement
 > New Feature
 
-This functionality allows different configurations for different ads setup in the [Unity Ads admin panel][2]. Typical example would be a game that shows both: incentivized (watch video get 100 coins) and non-incentivized ads. Usually ad skipping is disabled for incentivized ads and enabled for non-incentivized ads.
+This functionality allows different configurations for different ads setup in the [Unity Ads Admin Panel][2]. Typical example would be a game that shows both: incentivized (watch video get 100 coins) and non-incentivized ads. Usually ad skipping is disabled for incentivized ads and enabled for non-incentivized ads.
 
 Two new methods have been added to the SDK to allow the game developer to have multiple different options for ads they show on their game.
 
@@ -261,17 +261,17 @@ To test your integration, you can run Unity Ads in test mode. This can be achiev
 [[UnityAds sharedInstance] startWithGameId:"YOUR_GAME_ID_HERE" andWithViewController:myViewController];
 ```
 ### Configuring Unity Ads on the Unity Ads Admin Panel
-To configure Unity Ads for your iOS game, log into the [Unity Ads admin panel][2] at https://my.applifier.com/.
+To configure Unity Ads for your iOS game, log into the [Unity Ads Admin Panel][2] at https://my.applifier.com/.
 
 #### Adding Your Game
-First, you need to register your game in the [Unity Ads admin panel][2]. For this, you need the iTunes application ID for your application. This can be found, amongst other things, in the iTunes URL for your game. For example, if your game iTunes URL is:
+First, you need to register your game in the [Unity Ads Admin Panel][2]. For this, you need the iTunes application ID for your application. This can be found, amongst other things, in the iTunes URL for your game. For example, if your game iTunes URL is:
 
 > #### https://itunes.apple.com/us/app/fatcat-rush/id457251993?mt=8
 
 Your iTunes application ID is:
 > #### https://itunes.apple.com/us/app/fatcat-rush/id457251993?mt=8 -> 457251993
 
-To register the game, click on the `Games menu` item on the left hand side of the [Unity Ads admin panel][2], under the Publisher section.
+To register the game, click on the `Games menu` item on the left hand side of the [Unity Ads Admin Panel][2], under the Publisher section.
 
 In the `Games menu`, you can add a new application by clicking the `Add new application` button.
 

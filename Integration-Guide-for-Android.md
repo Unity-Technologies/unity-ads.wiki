@@ -2,7 +2,7 @@ Unity Ads is a monetization tool that allows you to display video trailers of ot
 
 Unity Ads Integration consists of the following parts:
 - Integrating Unity Ads to your Android game
-- Configuring Unity Ads on the [Applifier Admin Panel][1]
+- Configuring Unity Ads on the [Unity Ads Admin Panel][1]
 
 ### Integrating Unity Ads to your Android Game
 > Note: If you have not done so already, download the [Unity Ads SDK from GitHub][2].
@@ -80,19 +80,19 @@ properties.put(UnityAds.UNITY_ADS_OPTION_NOOFFERSCREEN_KEY, true);
 UnityAds.show(properties);
 ```
 #### Rewarding the User
-Once the user has completed watching the video, they should be provided with the promised reward. The configuration of the rewards and item keys is done on the Applifier Admin Panel at https://my.applifier.com/.
+Once the user has completed watching the video, they should be provided with the promised reward. The configuration of the rewards and item keys is done on the Unity Ads Admin Panel at https://my.applifier.com/.
 
 When the video is completed, the `onVideoCompleted(String itemKey) listener method` is called, and the current reward item key is passed as a parameter.
 
 > About Item Keys
-> Item keys are a way to differentiate between different rewards in your game. As the redeeming of the virtual items is done inside your game code, you need a way to change the reward item without updating your game. Therefore, the Unity Ads SDK allows you to configure an item key on the [Applifier Admin Panel][1] that will be passed to your code. It is recommended that you add as many reward items as possible to your code, and differentiate between them with different item keys. This allows you to change the item without changing your code.
+> Item keys are a way to differentiate between different rewards in your game. As the redeeming of the virtual items is done inside your game code, you need a way to change the reward item without updating your game. Therefore, the Unity Ads SDK allows you to configure an item key on the [Unity Ads Admin Panel][1] that will be passed to your code. It is recommended that you add as many reward items as possible to your code, and differentiate between them with different item keys. This allows you to change the item without changing your code.
 
 The currently configured default reward item is available via the `getCurrentRewardItemKey() method` that you can use to check which item should be rewarded to the user. If you want to, you can change the item before calling `show` by invoking the `setRewardItemKey(String) method`, which causes the Unity Ads offer screen to show this item to the user as a reward, instead of the default item. You can always retrieve the item key for the default item by calling `getDefaultRewardItemKey()`.
 
 #### Using Ad-placement
 > New Feature
 
-This functionality allows different configurations for different ads setup in the [Applifier Admin Panel][1]. Typical example would be a game that shows both: incentivized (watch video get 100 coins) and non-incentivized ads. Usually ad skipping is disabled for incentivized ads and enabled for non-incentivized ads.
+This functionality allows different configurations for different ads setup in the [Unity Ads Admin Panel][1]. Typical example would be a game that shows both: incentivized (watch video get 100 coins) and non-incentivized ads. Usually ad skipping is disabled for incentivized ads and enabled for non-incentivized ads.
 
 Two new methods have been added to the SDK to allow the game developer to have multiple different options for ads they show on their game.
 
