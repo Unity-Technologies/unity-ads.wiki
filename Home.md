@@ -10,6 +10,7 @@ This section describes how **Publishers** can integrate Unity Ads to **monetize*
 * [Unity Ads Integration Guide for Android](./Integration-Guide-for-Android)
 * [Server-to-server Redeem Callbacks](./Server-to-server-Redeem-Callbacks)
 * [Unity Ads iOS SDK Reference](./iOS-SDK-Reference)
+* [Transition from Applifier Impact and Everyplay GameAds]
 
 **Unity Ads integration with other ad networks and mediators**
 
