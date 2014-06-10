@@ -113,52 +113,29 @@ if ([[UnityAds sharedInstance] canShowAds])
 }
 ```
 
+You can, however (if you have a case where you need to override the zone options), control the way Unity Ads is shown by passing the show method a Dictionary that defines the requested properties. These are:
+
+`kUnityAdsOptionNoOfferscreenKey:@true` - If you set this to true, the offer screen that allows the user to see the rewarded item and pick a video will not be shown, but the first video in the available campaigns will automatically play. Defaults to true.
+`kUnityAdsOptionOpenAnimatedKey:@true` - If you set this to true, the offer screen will appear animated. Defaults to true.
+`kUnityAdsOptionVideoUsesDeviceOrientation:@false` – If you set this to true, Unity Ads video view will follow the orientation of the device. Defaults to false.
+`kUnityAdsOptionMuteVideoSounds:@false` – If you set this true, the trailer will be started with sounds muted. Defaults to false.
+`kUnityAdsOptionGamerSIDKey:@"playerName"` – You can give an offer or user ID to Unity Ads through this parameter.
+
+Example:
+```objective-c
+[[UnityAds sharedInstance] show:@{
+    kUnityAdsOptionNoOfferscreenKey:@true,
+    kUnityAdsOptionOpenAnimatedKey:@true,
+    kUnityAdsOptionGamerSIDKey:@"gom",
+    kUnityAdsOptionMuteVideoSounds:@false,
+    kUnityAdsOptionVideoUsesDeviceOrientation:@true}]
+```
+
 When the ad view is closed, it will automatically remove itself from the ViewController. If you need to close the ad view from your code, you can call the `hide method`:
 
 ```objective-c
 [[UnityAds sharedInstance] hide]
 ```
-
-#### Disabling Unity Ads Offer Screen
-If you want Unity Ads to skip the offer screen and start showing the ad immediately you can give the following parameter to the `show method`.
-
-```objective-c
-[[UnityAds sharedInstance] show:@{kUnityAdsOptionNoOfferscreenKey:@true}];
-```
-The default value for this is `true`.
-
-#### Unlock Unity Ads Video Orientation
-If you want Unity Ads to rotate the video according to device’s current orientation you can give the following parameter to the `show method`.
-
-```objective-c
-[[UnityAds sharedInstance] show:@{kUnityAdsOptionVideoUsesDeviceOrientation:@true}];
-```
-The default value for this is `false`.
-
-#### Muting trailer sounds by default
-If you want Unity Ads to mute the video sounds by default you can give the following parameter to the `show method`.
-
-```objective-c
-[[UnityAds sharedInstance] show:@{kUnityAdsOptionMuteVideoSounds:@true}];
-```
-The default value for this is `false`.
-
-
-#### Preventing Unity Ads using animations
-For integrations without the offer screen it is recommended to also disable the animations between different screens. This can be done by giving the following option to the `show method`.
-
-```objective-c
-[[UnityAds sharedInstance] show:@{kUnityAdsOptionOpenAnimatedKey:@false}];
-```
-The default value for this is `true`.
-
-#### Signaling player SID for Unity Ads
-The game can pass a offer or user ID (a string to uniquely identify the offer or the user) to Unity Ads which is later on returned with in the video complete callback. This is given as follows to the `show method`.
-
-```objective-c
-[[UnityAds sharedInstance] show:@{kUnityAdsOptionGamerSIDKey:@"offer_1234"}];
-```
-> This SID is also sent to Unity Ads servers.
 
 #### Rewarding the User
 Once the user has completed the video ad, the Unity Ads SDK will call the `-unityAdsVideoCompleted:rewardItemKey:skipped: delegate method`. At this point, you should reward the user with the virtual item that was promised to them. This delegate method passes you the item key of the reward item as a parameter. See section titled “About Item Keys” below to read more about item keys.
