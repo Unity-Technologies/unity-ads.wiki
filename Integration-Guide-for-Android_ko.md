@@ -9,7 +9,7 @@ Unity Ads 통합은 다음의 두 과정으로 구성됩니다.
 
 Android 게임에 Unity Ads를 통합하는 과정은 매우 간단하며 무거운 통합 작업을 요구하지 않습니다. 귀사의 응용 프로그램에서 Unity Ads를 사용하는 과정은 아래에 간단한 절차로 기술되어 있습니다.
 
-- `unity-ads.jar`를 프로젝트에 추가
+- `unity-ads`를 프로젝트에 추가
 - SDK를 game ID로 초기화
 - 사용자에게 제공 가능한 캠페인 존재 여부 확인
 - 사용자에게 Unity Ads 출력
@@ -19,9 +19,24 @@ Android 게임에 Unity Ads를 통합하는 과정은 매우 간단하며 무거
 실제 코드 수준의 통합 작업은 아래 섹션에 기술되어 있습니다. 제품 통합 중에 문제가 발생했을 때는 티켓을 기재하여 support@applifier.zendesk.com으로 보내 주십시오.
 
 #### Unity Ads SDK를 프로젝트에 추가
-프로젝트에 SDK를 추가하려면 Eclipse에서 해당 프로젝트를 마우스 오른쪽 단추로 클릭한 다음 'Properties'(속성)를 선택합니다. 이렇게 하면 프로젝트 속성 대화 상자가 출력됩니다. 대화 상자 왼쪽에서 'Java Build Path'(Java 빌드 경로)를 선택할 수 있습니다.
 
-Java Build Path 섹션에서 Libraries(라이브러리) 탭을 선택한 다음 `Add External JARs…`(외부 JAR 파일 추가…)를 클릭합니다. SDK 배포 디렉터리 `android/sources/jar/`에서 `unity-ads.jar`를 찾습니다. `OK`(확인)를 클릭하여 설정을 닫습니다.
+The SDK contains a directory called `unity-ads`, which is the SDK project itself.
+
+You can import the project into any workspace, but make sure there is no existing `unity-ads` project
+in your workspace. If one exists, it is possibly referencing an older Unity Ads SDK. You should either
+delete it or change your workspace.
+
+To import the SDK library project, go to Eclipse's 'File' > 'Import' menu, and select
+'General' / 'Existing Projects into Workspace'
+
+Browse to select the root of your SDK folder. The SDK should appear in the list as 'unity-ads'
+
+You should unselect the 'Copy projects into workspace', this is useful if you expect to update
+the SDK in-place in the future and have your workspace's library project update accordingly.
+
+After importing the library project, your application needs to be linked to the SDK library project.
+View the properties for the project, and navigate to the 'Android' tab. In the lower part of the
+dialog, click 'Add' and choose the 'unity-ads' project from the workspace
 
 #### 코드베이스에 Unity Ads 통합
 

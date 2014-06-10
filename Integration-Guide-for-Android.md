@@ -9,7 +9,7 @@ Unity Ads Integration consists of the following parts:
 
 The process of integrating Unity Ads to your Android game is fairly straightforward and does not require heavy integration. The process of using Unity Ads in your applications is described below in outlined steps:
 
-- Add the `unity-ads.jar` to your project
+- Import the `unity-ads` library project into your application
 - Initialize the SDK with your game ID
 - Verify that there are campaigns available to the user
 - Show Unity Ads to user
@@ -19,9 +19,24 @@ The process of integrating Unity Ads to your Android game is fairly straightforw
 The actual code-level integration is described in the sections below. Should you have any problems integrating the product, log a ticket with us by emailing support@applifier.zendesk.com.
 
 #### Add the Unity Ads SDK to Your Project
-To add the SDK to your project, right-click on your project in Eclipse, select `“Project Properties”`. This brings up the project properties dialog, from which you can select `“Java Build Path”` on the left-hand side.
 
-In the Java Build Path section, select the Libraries tab and click on `Add External JARs…`. Find the `unity-ads.jar` in the SDK distribution directory `android/sources/jar/`. `Click OK` to close the settings.
+The SDK contains a directory called `unity-ads`, which is the SDK project itself.
+
+You can import the project into any workspace, but make sure there is no existing `unity-ads` project
+in your workspace. If one exists, it is possibly referencing an older Unity Ads SDK. You should either
+delete it or change your workspace.
+
+To import the SDK library project, go to Eclipse's 'File' > 'Import' menu, and select
+'General' / 'Existing Projects into Workspace'
+
+Browse to select the root of your SDK folder. The SDK should appear in the list as 'unity-ads'
+
+You should unselect the 'Copy projects into workspace', this is useful if you expect to update
+the SDK in-place in the future and have your workspace's library project update accordingly.
+
+After importing the library project, your application needs to be linked to the SDK library project.
+View the properties for the project, and navigate to the 'Android' tab. In the lower part of the
+dialog, click 'Add' and choose the 'unity-ads' project from the workspace
 
 #### Integrate Unity Ads to Your Codebase
 
