@@ -5,9 +5,7 @@ Unity Adsの組み込み作業には以下の工程が含まれます：
 - [Applifier管理パネル][1]にUnity Adsを設定する
 
 ### Android向けゲームにUnity Adsを組み込む
-> 
 >注意：まだお済みでない場合は、[こちら][2]をクリックしてUnity Ads Android SDKをダウンロードします。
-> 
 
 Android向けゲームにUnity Adsを組み込む手順は、とても簡単で難解なインテグレーションを必要としません。アプリにUnity Adsを使用する方法の概要は下記の通りです：
 

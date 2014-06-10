@@ -5,9 +5,7 @@ Unity Ads 통합은 다음의 두 과정으로 구성됩니다.
 - [Applifier 관리 패널][1]에서 Unity Ads 설정하기
 
 ### Unity Ads를 Android Game에 통합하기
-> 
 > 참고: 아직 Unity Ads Android SDK가 없다면 [여기][2]를 클릭하여 다운로드하십시오.
-> 
 
 Android 게임에 Unity Ads를 통합하는 과정은 매우 간단하며 무거운 통합 작업을 요구하지 않습니다. 귀사의 응용 프로그램에서 Unity Ads를 사용하는 과정은 아래에 간단한 절차로 기술되어 있습니다.
 

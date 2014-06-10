@@ -5,9 +5,7 @@ Unity Ads Integration consists of the following parts:
 - Configuring Unity Ads on the [Applifier Admin Panel][1]
 
 ### Integrating Unity Ads to your Android Game
-> 
-> Note:If you haven’t done so already, download the Unity Ads Android SDK by clicking [here][2].
-> 
+> Note: If you have not done so already, download the [Unity Ads SDK from GitHub][2].
 
 The process of integrating Unity Ads to your Android game is fairly straightforward and does not require heavy integration. The process of using Unity Ads in your applications is described below in outlined steps:
 
