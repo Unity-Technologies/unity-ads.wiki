@@ -7,13 +7,13 @@ It is recommended to start using Unity Ads as an Android library project. It is 
 ## Importing as Android library project
 
 * Remove references to applifier-impact-android.jar from your project
-* Import “unity-ads” project to your IDE from “unity-ads/android”
+* Import “unity-ads” project to your IDE from “unity-ads”
 * Make sure your application project has “manifestmerger.enabled=true” in project.properties file
 
 ## Importing as JAR file
 
 * Remove references to applifier-impact-android.jar from your project
-* Import “unity-ads.jar” to your IDE from “unity-ads/android/libs”
+* Import “unity-ads.jar” to your IDE from “unity-ads/libs”
 * Add following lines to project AndroidManifest.xml
 
 `
