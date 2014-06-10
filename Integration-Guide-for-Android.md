@@ -99,7 +99,9 @@ properties.put(UnityAds.UNITY_ADS_OPTION_NOOFFERSCREEN_KEY, true);
 UnityAds.show(properties);
 ```
 #### Rewarding the User
-Once the user has completed watching the video, they should be provided with the promised reward. When the video is completed, the `onVideoCompleted(String itemKey) listener method` is called, and the current reward item key is passed as a parameter.
+Once the user has completed watching the video, they should be provided with the promised reward. 
+
+When the video is completed, the `onVideoCompleted(String itemKey) listener method` is called, and the current reward item key is passed as a parameter.
 
 > About Item Keys
 > Item keys are a way to differentiate between different rewards in your game. As the redeeming of the virtual items is done inside your game code, you need a way to change the reward item without updating your game. Therefore, the Unity Ads SDK allows you to configure an item key on the [Unity Ads Admin Panel][1] that will be passed to your code. It is recommended that you add as many reward items as possible to your code, and differentiate between them with different item keys. This allows you to change the item without changing your code.
