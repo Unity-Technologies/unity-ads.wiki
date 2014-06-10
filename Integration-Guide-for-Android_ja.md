@@ -38,6 +38,10 @@ After importing the library project, your application needs to be linked to the 
 View the properties for the project, and navigate to the 'Android' tab. In the lower part of the
 dialog, click 'Add' and choose the 'unity-ads' project from the workspace
 
+When using Unity Ads SDK as a library project, you shouldn't need to worry about merging `AndroidManifest.xml`
+changes or Proguard settings. If you run into problems, make sure `manifestmerger.enabled` is set to `true`
+in `project.properties`
+
 #### CodebaseにUnity Adsを組み込む
 
 ##### UnityAdsを初期化する
