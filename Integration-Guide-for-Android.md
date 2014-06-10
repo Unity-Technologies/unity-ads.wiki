@@ -114,6 +114,9 @@ properties.put(UnityAds.UNITY_ADS_OPTION_NOOFFERSCREEN_KEY, true);
 UnityAds.show(properties);
 ```
 #### Rewarding the User
+
+> If you are not rewarding your users for videos you can safely ignore this section.
+
 Once the user has completed watching the video, they should be provided with the promised reward. 
 
 When the video is completed, the `onVideoCompleted(String itemKey) listener method` is called, and the current reward item key is passed as a parameter.
