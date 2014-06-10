@@ -79,12 +79,28 @@ The interface also provides information about user interaction with the Unity Ad
 
 ##### Showing Unity Ads
 Once Unity Ads SDK has been initialized, you can show Unity Ads ads to the user. You need to verify that there is  inventory for the current user with `onFetchCompleted` method. Afterwards you can simply call the `show method` that will open the offer dialog to the user:
+
+This functionality allows different configurations for different ads setup in the [Unity Ads Admin Panel][1]. Typical example would be a game that shows both: incentivized (watch video get 100 coins) and non-incentivized ads. Usually ad skipping is disabled for incentivized ads and enabled for non-incentivized ads.
+
+Two new methods have been added to the SDK to allow the game developer to have multiple different options for ads they show on their game.
+
+```java
+  public boolean setZone(String zoneId) 
+  public boolean setZone(String zoneId, String rewardItemKey) 
+```
+
+You should call `setZone` just before calling `show`. Example:
 ```java
 if(UnityAds.canShowAds()) {
+  UnityAds.setZone("12540-1392899280");
   UnityAds.show();
 }
 ```
-You can, however, control the way Unity Ads is shown by passing the `show method` a `Map object` that defines the requested properties. These are:
+
+The `zoneId` is defined in the [Unity Ads Admin Panel][1] when defining an Ad-placement.
+The `rewardItemKey` is defined in the [Unity Ads Admin Panel][1] when defining a reward item.
+
+You can, however (if you have a case where you need to override the zone options), control the way Unity Ads is shown by passing the `show method` a `Map object` that defines the requested properties. These are:
 
 - `UnityAds.UNITY_ADS_OPTION_NOOFFERSCREEN_KEY` – If you set this to true, the offer screen that allows the user to see the rewarded item and pick a video will not be shown, but the first video in the available campaigns will automatically play. Defaults to false.
 - `UnityAds.UNITY_ADS_OPTION_OPENANIMATED_KEY` – If you set this to true, the offer screen will appear animated. Defaults to false.
@@ -107,27 +123,6 @@ When the video is completed, the `onVideoCompleted(String itemKey) listener meth
 > Item keys are a way to differentiate between different rewards in your game. As the redeeming of the virtual items is done inside your game code, you need a way to change the reward item without updating your game. Therefore, the Unity Ads SDK allows you to configure an item key on the [Unity Ads Admin Panel][1] that will be passed to your code. It is recommended that you add as many reward items as possible to your code, and differentiate between them with different item keys. This allows you to change the item without changing your code.
 
 The currently configured default reward item is available via the `getCurrentRewardItemKey() method` that you can use to check which item should be rewarded to the user. If you want to, you can change the item before calling `show` by invoking the `setRewardItemKey(String) method`, which causes the Unity Ads offer screen to show this item to the user as a reward, instead of the default item. You can always retrieve the item key for the default item by calling `getDefaultRewardItemKey()`.
-
-#### Using Ad-placement
-> New Feature
-
-This functionality allows different configurations for different ads setup in the [Unity Ads Admin Panel][1]. Typical example would be a game that shows both: incentivized (watch video get 100 coins) and non-incentivized ads. Usually ad skipping is disabled for incentivized ads and enabled for non-incentivized ads.
-
-Two new methods have been added to the SDK to allow the game developer to have multiple different options for ads they show on their game.
-
-```java
-  public boolean setZone(String zoneId) 
-  public boolean setZone(String zoneId, String rewardItemKey) 
-```
-
-You should call `setZone` just before calling `show`. Example:
-```java
-UnityAds.setZone("12540-1392899280");
-UnityAds.show();
-```
-
-The `zoneId` is defined in the [Unity Ads Admin Panel][1] when defining an Ad-placement.
-The `rewardItemKey` is defined in the [Unity Ads Admin Panel][1] when defining a reward item.
 
 #### Integration Support
 Should you have any problems integrating the product, log a ticket with us by emailing support@applifier.zendesk.com.
