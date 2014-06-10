@@ -68,7 +68,7 @@ In most cases, this is sufficient, but if you are seeing sporadic behaviour in y
 #### The UnityAdsListener Interface
 The Unity Ads SDK notifies your game of important events through the `UnityAdsListener interface`, which you must pass to `UnityAds` upon initialisation. You can also configure alternate listeners via the `setListener(UnityAdsListener) method`.The most important methods of the interface are `onFetchCompleted` and `onFetchFailed` which notify your game of the availability of ads for the current user.
 
-When you instantiate the `UnityAds class`, it will automatically check for inventory asynchronously. When this check is complete, it will call either the `onFetchCompleted method` if there are campaigns available, or `onFetchFailed` if there was no inventory available (or inventory could not be retrieved for example due to limited connectivity). You should not promote any offers to the user prior to receiving the `onFetchCompleted` information.
+When you initialise `UnityAds` with call to `init` -method, it will automatically check for inventory asynchronously. When this check is complete, it will call either the `onFetchCompleted method` if there are campaigns available, or `onFetchFailed` if there was no inventory available (or inventory could not be retrieved for example due to limited connectivity). You should not promote any offers to the user prior to receiving the `onFetchCompleted` information.
 
 The interface also provides information about user interaction with the Unity Ads offer view, via the following method:
 
