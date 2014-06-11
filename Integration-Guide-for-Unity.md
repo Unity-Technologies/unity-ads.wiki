@@ -12,7 +12,7 @@ The SDK download contains the `UnityAds.unitypackage` file that enables Unity Ad
 
 After you’ve imported the unitypackage, the `UnityAds.prefab` should show up in your assets folder. Drag this to your scene’s hierarchy, and click on the instance in the hierarchy to bring up the inspector for this object.
 
-![](http://docs-uploads.applifier.com/wp-content/uploads/2013/03/Screen-Shot-2013-03-01-at-2.08.20-PM.png)
+![](http://docs-uploads.applifier.com/wp-content/uploads/2014/06/UnityAds_prefab.png)
 
 In the inspector, fill in your Game ID which is available on the Unity Ads Admin Panel at http://my.applifier.com. The other options in the inspector are:
 
