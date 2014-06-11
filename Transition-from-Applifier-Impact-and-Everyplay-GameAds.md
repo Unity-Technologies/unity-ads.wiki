@@ -20,12 +20,12 @@ It is also possible to import a jar file in the old way.
 * Import `unity-ads/libs/unity-ads.jar` into your IDE from the SDK folder
 * Add following lines to project AndroidManifest.xml
 
-`
+```
 <activity
 android:name="com.unity3d.ads.android.view.UnityAdsFullscreenActivity" 	android:configChanges="fontScale|keyboard|keyboardHidden|locale|mnc|mcc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|uiMode|touchscreen"
 android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
 android:hardwareAccelerated="true" />
-`
+```
 
 # iOS
 
