@@ -2,9 +2,11 @@
 
 This section describes how **Publishers** can integrate Unity Ads to **monetize** their users - _start driving revenue now!_
 
-GameAds supports both non-incentivized and incentivized video views.
 
 **Publishers** will find all the necessary information to integrate the [Unity Ads SDK](https://github.com/Applifier/unity-ads-sdk/archive/master.zip "Download the latest Unity Ads SDK") within these helpful guides:
+
+UnityAds supports both non-incentivized and incentivized video views.
+
 
 **Guides**
 * [Unity Ads Integration Guide for Unity](./Integration-Guide-for-Unity)
