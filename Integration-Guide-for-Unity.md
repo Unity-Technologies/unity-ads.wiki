@@ -55,7 +55,7 @@ Setting of these delegates is via the `UnityAds class`.
 |`UnityAdsShow();`|`setShowDelegate`|Called when the Unity Ads offer screen is shown to the user.|
 |`UnityAdsHide();`|`setHideDelegate`|Called when the Unity Ads offer screen is closed by the user.|
 |`UnityAdsVideoStarted();`|`setVideoStartedDelegate`|Called when the user initiates video playback on the Unity Ads offer view.|
-|`UnityAdsVideoCompleted(string rewardKey);`|`setVideoCompletedDelegate`|Called when the user completes watching a video. At this point, the user should be reward with the item that was advertised to the user. The parameter denotes the item key that the user has been shown. This is configured on the [Unity Ads Admin Panel][2].|
+|`UnityAdsVideoCompleted(string rewardKey, bool skipped);`|`setVideoCompletedDelegate`|Called when the user completes watching a video. At this point, the user should be reward with the item that was advertised to the user. The parameter denotes the item key that the user has been shown. This is configured on the [Unity Ads Admin Panel][2].|
 
 [1]: https://github.com/Applifier/unity-ads-sdk
 [2]: https://my.applifier.com/
