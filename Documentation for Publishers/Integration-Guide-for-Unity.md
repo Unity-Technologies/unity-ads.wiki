@@ -17,7 +17,7 @@ After you’ve imported the unitypackage, the `UnityAds.prefab` should show up i
 In the inspector, fill in your Game ID which is available on the Unity Ads Admin Panel at http://my.applifier.com. The other options in the inspector are:
 
 - Debug Mode Enabled – Turns the debug mode on in the Unity Ads SDK which makes it very verbose, and can help you in the case you run into issues integrating the SDK
-- Test Mode Enabled – Turns on the test mode which always returns campaigns for the current user. Note: Remember to disable this before sending your application to the Google Play store
+- Test Mode Enabled – Turns on the test mode which always returns campaigns for the current user. Note: **Remember to turn test mode off before you release your game/app**
 - Open Animated – Brings up the Unity Ads offer screen in an animated fashion
 - No Offerscreen – Using this option causes Unity Ads to automatically start playing the first available ad when Unity Ads is requested to be shown, skipping the offer screen that displays the reward item to the user and allows them to pick the video they want to watch. Useful when you want to create the offer UX yourself.
 
