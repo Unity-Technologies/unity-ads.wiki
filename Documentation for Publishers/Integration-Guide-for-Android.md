@@ -48,8 +48,6 @@ in `project.properties`
 ##### Initialize UnityAds
 The functionality of Unity Ads is offered through the `UnityAds class`. When initialising the `UnityAds-class`, you need to pass it: the parent Activity (in most cases the current class), your game ID, and an `UnityAdsListener`. Note that the debug and test modes must be set on before the creating your instance of the Unity Ads. Remember to disable them before going to production.
 ```java
-UnityAds.setDebugMode(true);
-UnityAds.setTestMode(true);
 UnityAds.init((Activity)this, "11001", (UnityAdsListener)this);
 ```
 
