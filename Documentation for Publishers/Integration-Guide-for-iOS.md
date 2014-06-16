@@ -36,10 +36,6 @@ The first step is to add the UnityAds class to your app delegate. Firstly, you n
 Then, to your `-application:didFinishLaunchingWithOptions: -method`, add the initialization code for Unity Ads by passing your Unity Ads gameId, and your root view controller.
 
 ```objective-c
-// TEST MODE: Do not use in production apps
-[[UnityAds sharedInstance] setDebugMode:YES];
-[[UnityAds sharedInstance] setTestMode:YES];
-
 // Initialize Unity Ads
 [[UnityAds sharedInstance] startWithGameId:"YOUR_GAME_ID_HERE" andViewController:myViewController];
 ```
@@ -224,7 +220,10 @@ The full reward item method reference can be found in the [Unity Ads iOS SDK ref
 #### Testing your Integration
 To test your integration, you can run Unity Ads in test mode. This can be achieved by calling the setTestMode:(BOOL)testModeEnabled method of the UnityAds class prior to calling `startWithGameId`. Example:
 ```objective-c
-[[UnityAds sharedInstance] setTestMode:YES]
+// TEST MODE: Do not use in production apps
+[[UnityAds sharedInstance] setTestMode:YES];
+[[UnityAds sharedInstance] setDebugMode:YES];
+
 [[UnityAds sharedInstance] startWithGameId:"YOUR_GAME_ID_HERE" andWithViewController:myViewController];
 ```
 ### Configuring Unity Ads on the Unity Ads Admin Panel
