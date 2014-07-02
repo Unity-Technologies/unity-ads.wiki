@@ -1,3 +1,7 @@
+/*
+Title: Server to server Redeem Callbacks (Korean)
+*/
+
 ### 가상 아이템 수여 콜백
 기본적으로는 서버 간 교환 콜백을 사용할 수 없습니다. 귀사의 게임에 서버 간 콜백을 사용하려면 support@applifier.zendesk.com으로 이메일을 보내 Applifier에 연락해 주십시오.
 
