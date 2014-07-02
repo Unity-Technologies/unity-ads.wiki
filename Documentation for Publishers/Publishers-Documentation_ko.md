@@ -1,3 +1,7 @@
+/* 
+Title: Publishers documentation (Korean)
+*/
+
 이번 섹션에서는 **판매자**가 Unity Ads를 통합하여 사용자를 **수익화**하는 방법을 설명합니다.－_지금 바로 수익 향상을 이끌어내십시오!_
 
 **판매자**는 다음을 통해서 [Unity Ads SDK](https://github.com/Applifier/unity-ads-sdk/archive/master.zip "최신 Unity Ads SDK 다운로드") 통합에 관해 필요한 정보를 찾아볼 수 있습니다.
