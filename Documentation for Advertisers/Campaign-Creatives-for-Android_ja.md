@@ -1,3 +1,7 @@
+/*
+Title: Campaign Creatives for Android (Japanese)
+*/
+
 Unity Adsは、Google Playストアに公開されているあなたのAndroid向けゲームのユーザー獲得を可能にします。本ドキュメントでは 、Unity Adsでキャンペーンを作成するために必要なアセットやリソースの揃え方をご説明します。
 
 #### キャンペーンの作成には、下記の制作データが必要です：
