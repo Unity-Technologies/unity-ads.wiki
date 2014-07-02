@@ -82,7 +82,6 @@ Next, the user identification must be relayed in the Postback URL request. The s
 
 |Key|Description|
 |---|-----------|
-|`macAddress`|MAC address of the WiFi adapter in MD5 hashed from the UPPERCASE, colon separated hex format string: “AB:CD:EF:98:76:54″. (MD5 (“AB:CD:EF:98:76:54″) = c07d419d9b8cf4f6286a6271aeb1d963) This is the **preferred** method of identification. Compulsory for all iOS5 installs|
 |`advertisingTrackingId`|In iOS: Identifier for Advertising in the UPPERCASE form: “XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX”. Compulsory for all iOS6 and later installs. In Android, Google Advertising ID in the lower-case form. |
 |`advertisingTrackingIdMD5`|In iOS: Identifier for Advertising MD5 hashed from the ID in upper case form: “XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX”. Compulsory for all iOS6 and later installs. In Android, Google Advertising ID in the lower case form hashed with MD5 hash.|
 |`androidId`|. MD5 hash of Android ID (from its original lower case form). Compulsory for all Android installs.|
