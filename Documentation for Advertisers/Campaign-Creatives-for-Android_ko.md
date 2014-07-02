@@ -1,3 +1,7 @@
+/* 
+Title: Campaign Creatives for Android (Japanese) 
+*/
+
 Unity Ads는 Google Play 스토어에 출시한 귀사의 Android 게임에 사용자가 유입되도록 해 드립니다. 이 문서를 통해 Unity Ads에서 캠페인 생성에 필요한 필수 자산과 자원을 수집하는 데 도움을 받을 수 있습니다.
 
 #### 캠페인 생성에는 다음 창작물 자산이 필요합니다.
