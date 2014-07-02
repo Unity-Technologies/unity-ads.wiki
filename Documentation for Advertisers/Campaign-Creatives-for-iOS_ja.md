@@ -1,3 +1,7 @@
+/*
+Title: Campaign Creatives for iOS (Japanese)
+*/
+
 Unity Adsは、Google Playストアに公開されているあなたのiOS向けゲームのユーザー獲得を可能にします。本ドキュメントでは 、Unity Adsでキャンペーンを作成するために必要なアセットやリソースの揃え方をご説明します。
 
 ##### キャンペーンの完成には、下記の制作データが必要です：
