@@ -1,3 +1,6 @@
+/*
+Title: Install Tracking for iOS (Korean)
+*/
 Unity Ads for iOS 네트워크를 사용하는 CPI(Cost-Per-Install, 설치 당 광고 비용 지급) 캠페인을 실행하려면, Applifier로 귀사의 응용 프로그램에 설치를 등록하기 위한 설치 추적 메커니즘을 구현해야 합니다.
 
 Applifier는 클라이언트와 서버 양쪽 모두의 설치 추적을 위한 레디메이드 솔루션을 제공하므로 사용 목적에 가장 잘 맞는 쪽을 선택해야 합니다. 서버 측 설치 추적은 앱 업데이트를 App Store로 전송할 것을 요구하지 않으므로 주로 권장되는 방법입니다.
