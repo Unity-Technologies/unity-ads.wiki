@@ -1,3 +1,7 @@
+/* 
+Title: Campaign Creatives for iOS
+*/
+
 Unity Ads allows you to acquire users to your iOS-based game published in the AppStore. This document helps you gather the required assets and resources that you need to create a campaign on Unity Ads.
 
 ##### To complete a campaign, you need the following assets:
