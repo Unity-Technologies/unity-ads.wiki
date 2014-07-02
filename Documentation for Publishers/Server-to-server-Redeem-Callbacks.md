@@ -56,7 +56,7 @@ Duplicate order
 
 ####Callback Example in PHP
 The following example shows how to verify the signature in PHP.
-```php
+```
 <?php
 function generate_hash($params, $secret) {
    ksort($params); // All parameters are always checked in alphabetical order
