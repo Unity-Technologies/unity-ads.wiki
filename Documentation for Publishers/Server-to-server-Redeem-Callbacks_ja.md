@@ -1,3 +1,7 @@
+/*
+Title: Server to server Redeem Callbacks (Japanese)
+*/
+
 ### 仮想アイテム授与のコールバッグ
 注意 デフォルトではサーバー間でのコールバックは利用できません。あなたのゲームのサーバー間コールバッグを可能にするには、ApplifierにEメールsupport@applifier.zendesk.comを送って連絡してください。
 
