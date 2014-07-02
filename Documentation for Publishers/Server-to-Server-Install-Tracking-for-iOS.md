@@ -1,3 +1,7 @@
+/*
+Title: Server to Server Install Tracking (iOS)
+*/
+
 To help launch CPI campaigns in Unity Ads, Applifier allows developers to send install tracking information via a server-to-server integration, so the advertised applications do not need to be updated to include install tracking specifically for Unity Ads. This document instructs you to integrate a third party install tracking service or your own application servers to notify Applifier of new installs in your iOS games. For Android campaigns, refer to this documentation.
 
 > Note: To use server-to-server install tracking, please contact Applifier first by emailing us at support@applifier.zendesk.com.
@@ -28,7 +32,6 @@ The following dynamically replaced tokens are available in the Tracking URL:
 
 |Token|Description|
 |-----|-----------|
-|`{mac_address_md5}`|MAC address of the WiFi adapter MD5 hashed from the uppercase, colon separated hex format string: “XX:XX:XX:XX:XX:XX”. This is the primary identification currently on iOS. From iOS7 on, the primary identification will be Identifier for Advertising.|
 |`{android_id_md5}`|MD5 hashed Android ID of the Android devices. This is the primary identification currently on Android, but will be soon be replaced with Google Advertising ID as the primary identification method.|
 |`{ifa_md5}`|in iOS: iOS6 Identifier for Advertising MD5 hashed from the ID from its original (upper case) form: “XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX”. in Android: Google Advertising ID hashed from its original (lower case) form. |
 |`{ifa}`|in iOS: iOS6 Identifier for Advertising in plain text in upper case form: “XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX”. In Android Google Advertising ID in its original (lower case) form.|
