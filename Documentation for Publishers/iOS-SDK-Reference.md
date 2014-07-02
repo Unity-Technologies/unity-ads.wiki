@@ -1,3 +1,7 @@
+/*
+Title: iOS SDK Reference
+*/
+
 ### SDK Reference
 #### Unity Ads SDK Method Reference
 All the public methods of the UnityAds class are described below.
