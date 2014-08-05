@@ -9,7 +9,7 @@
 
 ## Sample code
 
-Creates a simple button to show advertisement when they become available.
+Creates a simple button to show an advertisement when they become available.
 
 ```
 using System;
