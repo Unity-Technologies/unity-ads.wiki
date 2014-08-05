@@ -9,6 +9,7 @@ Unity Ads supports both non-incentivized and incentivized video views.
 
 **Guides**
 * [Unity Ads Integration Guide for Unity](./Integration-Guide-for-Unity)
+* [Unity Ads Integration Guide for Unity Asset Store Package](./Integration-Guide-for-Unity-Asset-Store)
 * [Unity Ads Integration Guide for iOS](./Integration-Guide-for-iOS)
 * [Unity Ads Integration Guide for Android](./Integration-Guide-for-Android)
 * [Server-to-server Redeem Callbacks](./Server-to-server-Redeem-Callbacks)
