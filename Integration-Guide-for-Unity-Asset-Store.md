@@ -1,0 +1,80 @@
+# Integration Guide for Unity Asset Store Package
+
+## Quick Start Guide
+
+* Check that Advertisement.isSupported returns true
+* Call Advertisement.Initialize with app id
+* When advertisements have been initialized, Advertisement.isReady returns true
+* Call Advertisement.Show whenever you want to show advertisements
+
+## Sample code
+
+Creates a simple button to show advertisement when they become available.
+
+```
+using System;
+using UnityEngine;
+using UnityEngine.Advertisements;
+
+internal class AdvertisementTest : MonoBehaviour {
+	void Awake() {
+		if (Advertisement.isSupported) {
+			Advertisement.allowPrecache = true;
+			Advertisement.Initialize ("16");
+		} else {
+			Debug.Log("Platform not supported");
+		}
+	}
+
+	void OnGUI() {
+		if(GUI.Button(new Rect(10, 10, 150, 50), Advertisement.isReady() ? "Show Ad" : "Waiting...")) {
+			Advertisement.Show(null, new ShowOptions {
+				pause = true,
+				resultCallback = result => {
+					Debug.Log(result.ToString());
+				}
+			});
+		}
+	}
+}
+```
+
+## Unity Ads Asset Store Package API reference
+
+All advertisement APIs are available under UnityEngine.Advertisements namespace.
+
+### Advertisement class
+
+**static public bool isSupported**
+
+Returns true if platform supports ads, false otherwise.
+
+**static public void Initialize(string appId)**
+
+Initializes advertisement framework. 
+
+**static public bool allowPrecache**
+
+This property controls whether ads can be precached. Set true to allow precaching, false to disable.
+
+**static public bool isReady(string zoneId = null)**
+
+Returns true if advertisements are ready. If zoneId is given, then method call applies for that zone.
+
+**static public bool isShowing**
+
+Returns true if advertisement is currently showing, false otherwise.
+
+**static public void Show(string zoneId = null, ShowOptions options = null)**
+
+Shows advertisement. If zoneId is given, then method call applies for that zone.
+
+### ShowOptions class
+
+**public bool pause**
+
+If true, Unity engine will be paused when advertisement is shown. If false, Unity engine will continue running during advertisement.
+
+**public Action&lt;ShowResult&gt; resultCallback**
+
+Method to call after advertisement has been shown. ShowResult values are Failed, Skipped, Finished
