@@ -5,7 +5,7 @@
 * Check that Advertisement.isSupported returns true
 * Call Advertisement.Initialize with app id
 * When advertisements have been initialized, Advertisement.isReady returns true
-* Call Advertisement.Show whenever you want to show advertisements
+* Call Advertisement.Show whenever you want to show an advertisement
 
 ## Sample code
 
