@@ -20,9 +20,9 @@ The following dynamically replaced tokens are available in the Tracking URL:
 
 |Token|Description|
 |-----|-----------|
-|`{android_id_md5}`|MD5 hashed Android ID [8] of the Android devices. This is the primary identification currently on Android, but will be soon be replaced with Google Advertising ID as the primary identification method.|
-|`{ifa}` (in iOS)|iOS Identifier for Advertising (IDFA) [6] in plain text in upper case form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX".|
-|`{ifa}` (in Android)|Google Advertising ID [7] in its original (lower case) form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"|
+|`{android_id_md5}`|MD5 hashed [Android ID][8] of the Android devices. This is the primary identification currently on Android, but will be soon be replaced with Google Advertising ID as the primary identification method.|
+|`{ifa}` (in iOS)|iOS [Identifier for Advertising (IDFA)][6] in plain text in upper case form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX".|
+|`{ifa}` (in Android)|[Google Advertising ID][7] in its original (lower case) form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"|
 |`{ip}`|IP number of the user in the format “123.123.123.123″. This is provided as informational purposes only – not suitable for user identification in install tracking.|
 |`{country_code}`|User’s ISO 3166-1 alpha-2 country code in lower case (note: gb for the United Kingdom of Great Britain and Northern Ireland.)|
 |`{campaign_id}`|Unity Ads campaign ID, for example "516b9257365339e0031572bd"|
@@ -61,9 +61,9 @@ The following identification parameters must be relayed in the Postback URL requ
 
 |Key|Description|
 |---|-----------|
-|`advertisingTrackingId` (in iOS)|Identifier for Advertising (IDFA) [6] in the UPPERCASE form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX". Compulsory for all installs.|
-|`advertisingTrackingId` (in Android)|Google Advertising ID [7] in the lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs.|
-|`androidId`|. Android ID [8] (from its original lower case form or an MD5 hash from its original form). Compulsory for all Android installs which don't have Google Advertising ID|
+|`advertisingTrackingId` (in iOS)|[Identifier for Advertising (IDFA)][6] in the UPPERCASE form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX". Compulsory for all installs.|
+|`advertisingTrackingId` (in Android)|[Google Advertising ID][7] in the lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs.|
+|`androidId`|. [Android ID][8] (from its original lower case form or an MD5 hash from its original form). Compulsory for all Android installs which don't have Google Advertising ID|
 
 ### Postback URL Response Format
 Responses from Applifier’s install tracking server are output as JSON. If the message was received successfully, the server will respond with a *status* field, with the value of *ok*. The server also always outputs it’s HTTP response code.
@@ -137,11 +137,11 @@ Insert `https://impact.applifier.com/games/GAME_ID/install?advertisingTrackingId
 ### Blanket Transmission Install Tracking Explained
 If you do not use any third party install tracking services already, a good alternative for the Winner-only Transmission is the Blanket Transmission install tracking method. In this, you will report all of your new installs to the Unity Ads postback URL and let Unity Ads to determine which Install came through Unity Ads. Specifically, a user, who has never installed your application before, watched an Unity Ads campaign video and installed and started up your game within 72 hours from the video view, will be counted as a chargeable install for your campaign.
 
-To be able to use server-to-server install tracking, your game must already be sending the [iOS advertising ID][6] address to your own servers. Whenever your system gets a new user, that user’s advertising ID must be sent from your servers to Applifier servers. Applifier then compares these identifiers to those that have seen ads promoting your application. If a match is found, that user is counted as an install via Applifier.
+To be able to use server-to-server install tracking, your game must already be sending the [Indetifier for Advertising][6] address to your own servers. Whenever your system gets a new user, that user’s advertising ID must be sent from your servers to Applifier servers. Applifier then compares these identifiers to those that have seen ads promoting your application. If a match is found, that user is counted as an install via Applifier.
 
 ![](http://docs-uploads.applifier.com/wp-content/uploads/2012/11/ov.png)
 
-The install tracking is performed by sending the *Identifier for Advertising* [6] on iOS and *Google Advertising ID*  [7] and/or *Android ID* on Android [8].
+The install tracking is performed by sending the [Identifier for Advertising][6] on iOS and [Google Advertising ID][7] and/or [Android ID] on Android [8].
 
 > Note: Install tracking only works for iOS6 and onwards. iOS5 devices are no longer supported.
 
