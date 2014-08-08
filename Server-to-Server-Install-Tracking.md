@@ -12,7 +12,7 @@ There are two main ways to perform a external install tracking in Unity Ads:
 ### Winner-only Transmission Install Tracking
 If you already use an external mobile install tracking service, such as *Mobile App Tracking by Tune*, *Kochava*, *Ad-X* etc. the **Winner-only Transmission** is your choice of install tracking methodology. You can easily configure a Tracking URL in Unity Ads to notify your install tracking service the views (or clicks) and then configure an Unity Ads Postback URL in your install tracking service to notify Unity Ads about the install conversions.
 
-### <a name="trackingurl"></a>Tracking URL
+### <a id="trackingurl"></a>Tracking URL
 The [Unity Ads Admin Panel][2] lets you define a Custom Tracking URL for your campaigns. This URL reports the user’s impressions (or clicks) of the campaign to your install tracking service. This information is then used by the service to attribute any subsequent installs to the correct ad network and make a callback to that network with the proper user details.
 
 #### Dynamic Custom Tracking URL Tokens
@@ -45,7 +45,7 @@ http://hastrk1.com/serve?action=click&publisher_id=XYZ&site_id=XYZ&offer_id=XYZ&
 #### Responding to Impressions or Clicks
 The Tracking URL can be fired either from an impression (i.e. when the user watched the campaign) or a click (when the user clicks the download link at the end screen after the video has ended). In both cases the URL should not redirect to AppStore or Google play. It should return HTTP 200 OK.
 
-### Postback URL Request
+### <a id="postbackurl"></a>Postback URL Request
 Reporting the converted users, i.e. the new installs of the campaign is done via a Postback URL. The installs can be reported with HTTP GET requests. The URL iOS is:
 ```
 https://impact.applifier.com/games/GAME_ID/install?advertisingTrackingId=[YOUR_MACRO_FOR_IDFA]
@@ -145,7 +145,7 @@ The install tracking is performed by sending the [Identifier for Advertising][6]
 
 > Note: Install tracking only works for iOS6 and onwards. iOS5 devices are no longer supported.
 
-The installed users are reported identically than in the ***Winner-only transmission***. See the Postback URL Request section above for details.
+The installed users are reported identically than in the ***Winner-only transmission***. See the [Postback URL Request][#postbackurl] section above for details.
 
 [1]: http://zencoder.com/en/formats
 [2]: http://my.applifier.com
