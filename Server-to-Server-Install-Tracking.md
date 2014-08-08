@@ -1,7 +1,3 @@
-/*
-Title: Server to Server Install Tracking
-*/
-
 To help launch CPI campaigns in Unity Ads, Applifier allows developers to send install tracking information via a server-to-server integration, so the advertised applications do not need to be updated to include install tracking specifically for Unity Ads. This document instructs you to integrate a third party install tracking service or your own application servers to notify Applifier of new installs in your iOS and Android games.
 
 There are two main ways to perform a external install tracking in Unity Ads:
@@ -13,7 +9,7 @@ There are two main ways to perform a external install tracking in Unity Ads:
 If you already use an external mobile install tracking service, such as *Mobile App Tracking by Tune*, *Kochava*, *Ad-X* etc. the **Winner-only Transmission** is your choice of install tracking methodology. You can easily configure a Tracking URL in Unity Ads to notify your install tracking service the views (or clicks) and then configure an Unity Ads Postback URL in your install tracking service to notify Unity Ads about the install conversions.
 
 ### Tracking URL
-The [Unity Ads Admin Panel][2] lets you define a Custom Tracking URL for your campaigns. This URL reports the user’s impressions (or clicks) of the campaign to your install tracking service. This information is then used by the service to attribute any subsequent installs to the correct ad network and make a callback to that network with the proper user details.
+The [Unity Ads Admin Panel][2] lets you define a Custom Tracking URL for your campaigns. This URL reports the user’s identifation at impressions (or clicks) of the campaign to your install tracking service. This information is then used by the service to attribute any subsequent installs to the correct ad network and make a callback to that network with the proper user details.
 
 #### Dynamic Custom Tracking URL Tokens
 The following dynamically replaced tokens are available in the Tracking URL:
