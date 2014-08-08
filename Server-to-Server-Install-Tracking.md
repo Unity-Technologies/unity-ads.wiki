@@ -145,7 +145,7 @@ The install tracking is performed by sending the [Identifier for Advertising][6]
 
 > Note: Install tracking only works for iOS6 and onwards. iOS5 devices are no longer supported.
 
-The installed users are reported identically than in the ***Winner-only transmission***. See the [Postback URL Request][link:https://github.com/Applifier/unity-ads/wiki/Server-to-Server-Install-Tracking#postback-url-request] section above for details.
+The installed users are reported identically than in the ***Winner-only transmission***. See the [Postback URL Request][9] section above for details.
 
 [1]: http://zencoder.com/en/formats
 [2]: http://my.applifier.com
@@ -155,3 +155,4 @@ The installed users are reported identically than in the ***Winner-only transmis
 [6]: http://developer.apple.com/library/ios/#documentation/AdSupport/Reference/ASIdentifierManager_Ref/ASIdentifierManager.html
 [7]: https://developer.android.com/google/play-services/id.html
 [8]: https://developer.android.com/reference/android/provider/Settings.Secure.html#ANDROID_ID
+[9]: https://github.com/Applifier/unity-ads/wiki/Server-to-Server-Install-Tracking#postback-url-request
