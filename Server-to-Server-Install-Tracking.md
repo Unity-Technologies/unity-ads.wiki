@@ -10,7 +10,7 @@ There are two main ways to perform a external install tracking in Unity Ads:
 - **Blanket Transmission** – every new install is reported to Unity Ads and Unity Ads determines which installs are attributed to the Unity Ads campaigns based on if the user viewed or clicked the campaign within lookback window.
 
 ### Winner-only Transmission Install Tracking
-If you already use an external mobile install tracking service, such as *Mobile App Tracking by Tune*, *Kochava*, *Ad-X*, *MdotM*, etc. the **Winner-only Transmission** is your choice of install tracking methodology. You can easily configure a Tracking URL in Unity Ads to notify your install tracking service the views (or clicks) and then configure an Unity Ads Postback URL in your install tracking service to notify Unity Ads about the install conversions.
+If you already use an external mobile install tracking service, such as *Mobile App Tracking by Tune*, *Kochava*, *Ad-X* etc. the **Winner-only Transmission** is your choice of install tracking methodology. You can easily configure a Tracking URL in Unity Ads to notify your install tracking service the views (or clicks) and then configure an Unity Ads Postback URL in your install tracking service to notify Unity Ads about the install conversions.
 
 ### <a name="trackingurl"></a>Tracking URL
 The [Unity Ads Admin Panel][2] lets you define a Custom Tracking URL for your campaigns. This URL reports the user’s impressions (or clicks) of the campaign to your install tracking service. This information is then used by the service to attribute any subsequent installs to the correct ad network and make a callback to that network with the proper user details.
