@@ -56,14 +56,14 @@ https://impact.applifier.com/games/GAME_ID/install?advertisingTrackingId=[YOUR_M
 ```
 where `GAME_ID` is your Unity Ads Game ID. You can find this ID by logging into the [Unity Ads Admin Panel][2] and selecting Campaigns under ACQUIRE menu and looking at the Game list on the page. This ID is currently an integer between 1000 and 20000. Note that, the iTunes ID or Google Play ID of your game should not be used in the place of the Unity Ads Game ID currently.
 
-#### Identification Parameters
+#### Postback URL Parameters
 The following identification parameters must be relayed in the Postback URL request. The supported identification keys are:
 
 |Key|Description|
 |---|-----------|
 |`advertisingTrackingId` (in iOS)|[Identifier for Advertising (IDFA)][6] in the UPPERCASE form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX". Compulsory for all installs.|
 |`advertisingTrackingId` (in Android)|[Google Advertising ID][7] in the lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs.|
-|`androidId`|. [Android ID][8] (from its original lower case form or an MD5 hash from its original form). Compulsory for all Android installs which don't have Google Advertising ID|
+|`androidId`| [Android ID][8] (from its original lower case form or an MD5 hash from its original form). Compulsory for all Android installs which don't have Google Advertising ID|
 
 ### Postback URL Response Format
 Responses from Applifier’s install tracking server are output as JSON. If the message was received successfully, the server will respond with a *status* field, with the value of *ok*. The server also always outputs it’s HTTP response code.
