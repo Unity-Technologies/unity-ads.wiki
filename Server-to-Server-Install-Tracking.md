@@ -61,7 +61,6 @@ The following identification parameters must be relayed in the Postback URL requ
 |`advertisingTrackingId` (in Android)|[Google Advertising ID][7] in the lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs whenever available.|
 |`androidId`| [Android ID][8] (from its original lower case form or an MD5 hash from its original form). Compulsory for all Android installs which don't have Google Advertising ID|
 |`attributed`|Flag (1 or 0) denoting whether this install is attributed to UnityAds and can be charged. The default is attributed=1. With attributed=0, the install will only be marked to the player and will not be charged|
-|`force`|Boolean (true or false) denoting whether the lookback window should be ignored with this install. This should be used to deliver old installs where the postback was not sent immediately after user converted.|
 
 ### Postback URL Response Format
 Responses from Applifier’s install tracking server are output as JSON. If the message was received successfully, the server will respond with a *status* field, with the value of *ok*. The server also always outputs it’s HTTP response code.
