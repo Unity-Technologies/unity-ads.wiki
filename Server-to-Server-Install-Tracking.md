@@ -53,13 +53,15 @@ https://impact.applifier.com/games/GAME_ID/install?advertisingTrackingId=[YOUR_M
 where `GAME_ID` is your Unity Ads Game ID. You can find this ID by logging into the [Unity Ads Admin Panel][2] and selecting Campaigns under ACQUIRE menu and looking at the Game list on the page. This ID is currently an integer between 1000 and 20000. Note that, the iTunes ID or Google Play ID of your game should not be used in the place of the Unity Ads Game ID currently.
 
 #### Postback URL Parameters
-The following identification parameters must be relayed in the Postback URL request. The supported identification keys are:
+The following identification parameters must be relayed in the Postback URL request. The supported parameters are:
 
 |Key|Description|
 |---|-----------|
 |`advertisingTrackingId` (in iOS)|[Identifier for Advertising (IDFA)][6] in the UPPERCASE form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX". Compulsory for all installs.|
-|`advertisingTrackingId` (in Android)|[Google Advertising ID][7] in the lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs.|
+|`advertisingTrackingId` (in Android)|[Google Advertising ID][7] in the lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs whenever available.|
 |`androidId`| [Android ID][8] (from its original lower case form or an MD5 hash from its original form). Compulsory for all Android installs which don't have Google Advertising ID|
+|`attributed`|Flag (1 or 0) denoting whether this install is attributed to UnityAds and can be charged. The default is attributed=1. With attributed=0, the install will only be marked to the player and will not be charged|
+|`force`|Boolean (true or false) denoting whether the lookback window should be ignored with this install. This should be used to deliver old installs where the postback was not sent immediately after user converted.|
 
 ### Postback URL Response Format
 Responses from Applifier’s install tracking server are output as JSON. If the message was received successfully, the server will respond with a *status* field, with the value of *ok*. The server also always outputs it’s HTTP response code.
