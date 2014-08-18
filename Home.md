@@ -36,11 +36,8 @@ To start running user acquisition campaigns, you need:
 2. **Setup your campaign in [Unity Ads Admin Panel](http://my.applifier.com/)**
 
 3. **Setup install tracking for your game**
-  * [Server to Server Install Tracking for iOS](./Server-to-Server-Install-Tracking-for-iOS)
-  * [Server to Server Install Tracking for Android](./Server-to-Server-Install-Tracking-for-Android)
-  * [Install Tracking for iOS](./Install-Tracking-for-iOS)
+  * [Server to Server Install Tracking](./Server-to-Server-Install-Tracking)
 
 **Statistics**
 * [Unity Ads Statistics API](./Statistics-API)
 
-See also: [Unity Ads Publisher Documentation](./Publishers-Documentation)
