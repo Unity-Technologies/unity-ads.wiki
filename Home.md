@@ -21,8 +21,6 @@ Unity Ads supports both non-incentivized and incentivized video views.
 **Statistics**
 * [Unity Ads Statistics API for monetization reports](./Statistics-API)
 
-See also: [Unity Ads Advertiser Documentation](./Advertiser-Documentation)
-
 ### Unity Ads for Advertisers
 
 This section describes how **Advertisers** can use Unity Ads to **acquire** high quality users - _start driving downloads and revenue now!_
@@ -36,11 +34,8 @@ To start running user acquisition campaigns, you need:
 2. **Setup your campaign in [Unity Ads Admin Panel](http://my.applifier.com/)**
 
 3. **Setup install tracking for your game**
-  * [Server to Server Install Tracking for iOS](./Server-to-Server-Install-Tracking-for-iOS)
-  * [Server to Server Install Tracking for Android](./Server-to-Server-Install-Tracking-for-Android)
-  * [Install Tracking for iOS](./Install-Tracking-for-iOS)
+  * [Server to Server Install Tracking](./Server-to-Server-Install-Tracking)
 
 **Statistics**
 * [Unity Ads Statistics API](./Statistics-API)
 
-See also: [Unity Ads Publisher Documentation](./Publishers-Documentation)
