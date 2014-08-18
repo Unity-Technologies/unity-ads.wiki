@@ -21,8 +21,6 @@ Unity Ads supports both non-incentivized and incentivized video views.
 **Statistics**
 * [Unity Ads Statistics API for monetization reports](./Statistics-API)
 
-See also: [Unity Ads Advertiser Documentation](./Advertiser-Documentation)
-
 ### Unity Ads for Advertisers
 
 This section describes how **Advertisers** can use Unity Ads to **acquire** high quality users - _start driving downloads and revenue now!_
