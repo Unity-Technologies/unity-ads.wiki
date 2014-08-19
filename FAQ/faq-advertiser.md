@@ -3,8 +3,9 @@ Title: Advertising FAQ
 Sort: 3
 */
 
-Welcome to UnityAds Frequently asked questions list.
+##Welcome to UnityAds Frequently asked questions list.
 
+/*
 ### Q: I want to get reports on regular basis. How do I automate that?
 
 A:
@@ -51,6 +52,8 @@ A:
 ### Q: How can I target my ads to just certain categories of games?
 
 A:
+
+*/
 
 ### Q: Why did my install volume change?
 
