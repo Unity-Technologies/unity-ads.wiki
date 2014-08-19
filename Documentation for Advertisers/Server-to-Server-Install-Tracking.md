@@ -105,7 +105,15 @@ To configure Unity Ads campaign tracking via [Kochava][4], please repeat the fol
 
 Tracking URL:
 
-1. For iOS, insert `&device_id={ifa_md5}&site_id=1&device_hash_method=MD5&device_id_is_hashed=true&device_id_type=idfa` and for Android `&device_id={android_id_md5}&site_id=1&device_hash_method=md5&device_id_is_hashed=true&device_id_type=android_id&adid={ifa}&pbr=1` after your tracking URL without the device identification, for example: 			
+1. For iOS, insert 
+```
+&device_id={ifa_md5}&site_id=1&device_hash_method=MD5&device_id_is_hashed=true&device_id_type=idfa
+```
+and for Android 
+```
+&device_id={android_id_md5}&site_id=1&device_hash_method=md5&device_id_is_hashed=true&device_id_type=android_id&adid={ifa}&pbr=1
+```
+after your tracking URL without the device identification, for example: 			
 ```
 http://control.kochava.com/v1/cpi/click?campaign_id=YOUR_KOCHAVA_CAMPAIGN_ID&network_id=KOCHAVA_NETWORK_ID&creative_id=1&device_id={ifa_md5}&site_id=1&device_id_hash_method=MD5&device_id_is_hashed=true&device_id_type=idfa&mac_md5={mac_address_md5}
 ```
@@ -122,7 +130,11 @@ To configure your Unity Ads campaign tracking via [Ad-X][5], please repeat the f
 
 Tracking URL:
 
-1. Append the Ad-X Tracking URL after the “NET/” part with: `{ifa_md5}/Applifier?idfa={ifa_md5}&redirect=off` in iOS and `{ifa}{android_id_md5}/Applifier?idfa={ifa}&android_id={android_id_md5}&ipaddress={ip}&redirect=off`, for example:
+1. Append the Ad-X Tracking URL after the “NET/” part with: `{ifa_md5}/Applifier?idfa={ifa_md5}&redirect=off` in iOS and 
+```
+{ifa}{android_id_md5}/Applifier?idfa={ifa}&android_id={android_id_md5}&ipaddress={ip}&redirect=off
+```
+, for example:
 ```
 http://ad-x.co.uk/API/click/abc1234/abc9876/NET/{ifa_md5}/Applifier?idfa={ifa_md5}&redirect=off
 ```
@@ -130,7 +142,11 @@ and insert it to the Custom Tracking URL field.
 1. Uncheck the box: This URL redirects to AppStore / Google Play Store
 
 ##### Postback URL:
-Insert `https://impact.applifier.com/games/GAME_ID/install?advertisingTrackingId={idfa}&androidId={android_id}`, where GAME_ID is your Unity Ads gameId to the Postback URL in the Ad-X admin panel.
+Insert
+```
+https://impact.applifier.com/games/GAME_ID/install?advertisingTrackingId={idfa}&androidId={android_id}
+```
+where GAME_ID is your Unity Ads gameId to the Postback URL in the Ad-X admin panel.
 
 
 ### Blanket Transmission Install Tracking Explained
