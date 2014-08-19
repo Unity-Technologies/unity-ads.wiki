@@ -9,9 +9,10 @@ Signed and countersigned IO. IO should contain:
 -   CPI amount (per geo if applicable)
 -   Daily cap amount
 
-##  Campaign Information
 
-\
+***
+
+##  Campaign Information
 
 Game title:
 
@@ -37,6 +38,8 @@ Tracking URL:
 
 Campaign start and end date (if applicable):
 
+***
+
 ## Assets:
 
 -   15-20 second video trailer
@@ -48,7 +51,9 @@ Campaign start and end date (if applicable):
     pixels crop zone in top and bottom
 -   A 10 to 50 characters long tag line of the game
 
-\
+
+***
+
 
 ## Tracking
 
