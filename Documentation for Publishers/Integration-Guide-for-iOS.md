@@ -19,7 +19,6 @@ The process of using Unity Ads in your applications is described below in outlin
 - Initialize the SDK with your Unity Ads gameId
 - Verify that there are campaigns available to the user
 - Show Unity Ads to user
-- When the user interacts with the offer, Unity Ads shows an video to the user
 - Wait for the user to complete watching the video, and reward the item to the user
 
 > Note: 
@@ -49,7 +48,7 @@ Then, to your `-application:didFinishLaunchingWithOptions: -method`, add the ini
 > You can find this in the [Unity Ads Admin Panel][2] under the section ``“Publisher > Games”``.
 > 
 
-If for some reason you cannot pass the view controller to Unity Ads at the time whenit is initialised, you can init Unity Ads with just calling ``startWithGameId``, without the view controller. 
+If for some reason you cannot pass the view controller to Unity Ads at the time when it is initialised, you can init Unity Ads with just calling ``startWithGameId``, without the view controller. 
 
 Example:
 
@@ -114,22 +113,16 @@ if ([[UnityAds sharedInstance] canShowAds])
 }
 ```
 
-You can, however (if you have a case where you need to override the zone options), control the way Unity Ads is shown by passing the show method a Dictionary that defines the requested properties. These are:
+#### Passing user ID for server-side redeem callbacks
 
-- `kUnityAdsOptionNoOfferscreenKey:@true` - If you set this to true, the offer screen that allows the user to see the rewarded item and pick a video will not be shown, but the first video in the available campaigns will automatically play. Defaults to true.
-- `kUnityAdsOptionOpenAnimatedKey:@true` - If you set this to true, the offer screen will appear animated. Defaults to true.
-- `kUnityAdsOptionVideoUsesDeviceOrientation:@false` – If you set this to true, Unity Ads video view will follow the orientation of the device. Defaults to false.
-- `kUnityAdsOptionMuteVideoSounds:@false` – If you set this true, the trailer will be started with sounds muted. Defaults to false.
+You can pass an optional parameter for Unity Ads by passing the show method a dictionary that defines the requested properties.
+
 - `kUnityAdsOptionGamerSIDKey:@"playerName"` – You can give an offer or user ID to Unity Ads through this parameter.
 
 Example:
 ```objective-c
 [[UnityAds sharedInstance] show:@{
-    kUnityAdsOptionNoOfferscreenKey:@true,
-    kUnityAdsOptionOpenAnimatedKey:@true,
-    kUnityAdsOptionGamerSIDKey:@"gom",
-    kUnityAdsOptionMuteVideoSounds:@false,
-    kUnityAdsOptionVideoUsesDeviceOrientation:@true}]
+    kUnityAdsOptionGamerSIDKey:@"gamerSid"}]
 ```
 
 When the ad view is closed, it will automatically remove itself from the ViewController. If you need to close the ad view from your code, you can call the `hide method`:
