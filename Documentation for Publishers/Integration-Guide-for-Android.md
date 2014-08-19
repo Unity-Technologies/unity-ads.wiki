@@ -73,7 +73,7 @@ The interface also provides information about user interaction with the Unity Ad
 - `onShow()` – Called when the Unity Ads offer view is shown to the user
 - `onHide()` – Called when the Unity Ads offer view is closed by the user
 - `onVideoStarted()` – Called when video playback is initiated by the user
-- `onVideoCompleted(String itemKey)` – Called when the video playback is completed. This step also notifies you that the user should be rewarded.
+- `onVideoCompleted(String itemKey, boolean skipped)` – Called when the video playback is completed. This step also notifies you that the user should be rewarded.
 
 ##### Showing Unity Ads
 Once Unity Ads SDK has been initialized, you can show Unity Ads ads to the user. You need to verify that there is  inventory for the current user with `canShowAds method`. Afterwards you can simply call the `show method` that will open the offer dialog to the user:
