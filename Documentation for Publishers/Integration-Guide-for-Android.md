@@ -131,7 +131,5 @@ The currently configured default reward item is available via the `getCurrentRew
 #### Integration Support
 Should you have any problems integrating the product, log a ticket with us by emailing unityads-support@unity3d.com.
 
-### Feedback
-
 [1]: https://unityads.unity3d.com/admin
 [2]: https://github.com/Applifier/unity-ads-sdk
