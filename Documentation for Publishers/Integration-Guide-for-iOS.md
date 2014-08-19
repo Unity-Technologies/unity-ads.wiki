@@ -247,4 +247,4 @@ After the game has been successfully added, it will show up in the games listing
 Here you may also change the options of the Ad Placements you want to have in your game. You can create additional placement locations to have separate video and picture ad containers, incentivised ads, or simply to try out different combinations. Each placement's settings is individually adjustable.
 
 [1]: https://github.com/Applifier/unity-ads-sdk
-[2]: https://my.applifier.com/
+[2]: https://unityads.unity3d.com/admin/
