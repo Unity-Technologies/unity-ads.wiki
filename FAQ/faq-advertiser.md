@@ -1,5 +1,5 @@
 /*
-Title: Frequently asked questions about Advertising with UnityAds
+Title: Advertising FAQ
 */
 
 Welcome to UnityAds Frequently asked questions list.
