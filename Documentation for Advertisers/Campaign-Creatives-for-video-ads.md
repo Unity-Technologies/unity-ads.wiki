@@ -1,8 +1,8 @@
 /* 
-Title: Campaign Creatives for iOS
+Title: Campaign Creatives for Video Ads
 */
 
-Unity Ads allows you to acquire users to your iOS-based game published in the AppStore. This document helps you gather the required assets and resources that you need to create a campaign on Unity Ads.
+UnityAds allows you to acquire users to your games. This document helps you gather the required assets and resources that you need to create a campaign in UnityAds.
 
 ##### To complete a campaign, you need the following assets:
 
@@ -11,7 +11,7 @@ Unity Ads allows you to acquire users to your iOS-based game published in the Ap
 - One 600×800 promotional graphic: endscreen portrait image with 100 pixels crop zone in top and bottom
 
 ### Video Asset
-> Note: If you do not have a video ad for your game, you can get in touch with us and we can help you make one! Just send an email to support@applifier.zendesk.com
+> **Note:** If you do not have a video ad for your game, you can get in touch with us and we can help you make one! Just send an email to unityads-support@unity3d.com
 
 The video used to promote your game should be between 15 to 20 seconds with the resolution of 640×360 (16:9 widescreen aspect ratio). We support a very wide range of video formats, but to verify that your input video is accepted by us, you can check the supported list here.
 
@@ -23,7 +23,7 @@ The video used to promote your game should be between 15 to 20 seconds with the 
 - *File size*: Recommended size 10MB. Maximum size 30MB. We will re-encode the video suitable for various different bitrates. The final video shown to the user will be optimized for her then-current available network bandwidth & caching settings
 
 ### Graphic Assets
-An Unity Ads campaign requires two images used to promote your game in the network.
+An UnityAds campaign requires two images used to promote your game in the network.
 
 #### Promotional Graphics for the End Screen
 
@@ -34,6 +34,7 @@ An Unity Ads campaign requires two images used to promote your game in the netwo
 When the video ends, the user is presented with an end screen the shows a large graphic of your game, with an call-to-action button prompting the user to download the game. Two end screen images are needed: one 800×600 (landscape) for portrait screen orientation and one 600×800 (portrait) for landscape screen orientation.
 
 The image on the right shows the end screen landscape version like it appears to the end user. Note that a portrait end screen graphic is used and the image might be cut from top and bottom. This must be taken into consideration while creating the images. The image will be centered in the top-down direction, which will cause some cropping from both top and bottom parts of the image. 
+
 > Remember to make sure that no critical elements are near the top and bottom edges of the image.
 
 You are free to choose whether or not the end screen images of your campaign include the name of your game. Generally, we’ve seen that it is very useful to repeat the name of the game as much as possible. This is the last place for the reminder for the game name to the user.
