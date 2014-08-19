@@ -231,29 +231,20 @@ To test your integration, you can run Unity Ads in test mode. This can be achiev
 [[UnityAds sharedInstance] startWithGameId:"YOUR_GAME_ID_HERE" andWithViewController:myViewController];
 ```
 ### Configuring Unity Ads on the Unity Ads Admin Panel
-To configure Unity Ads for your iOS game, log into the [Unity Ads Admin Panel][2] at https://my.applifier.com/.
+To configure Unity Ads for your iOS game, log into the [Unity Ads Admin Panel][2] at https://unityads.unity3d.com/admin/.
 
 #### Adding Your Game
-First, you need to register your game in the [Unity Ads Admin Panel][2]. For this, you need the iTunes application ID for your application. This can be found, amongst other things, in the iTunes URL for your game. For example, if your game iTunes URL is:
+First, you need to register your game in the [Unity Ads Admin Panel][2]. For this, you need the iTunes application ID or the iTunes URL for your application. For example:
 
 > #### https://itunes.apple.com/us/app/fatcat-rush/id457251993?mt=8
+or
+> #### 457251993
 
-Your iTunes application ID is:
-> #### https://itunes.apple.com/us/app/fatcat-rush/id457251993?mt=8 -> 457251993
+To register the game, go to the `Games` page from menu of the [Unity Ads Admin Panel][2] and click Add New Game.
 
-To register the game, click on the `Games menu` item on the left hand side of the [Unity Ads Admin Panel][2], under the Publisher section.
+After the game has been successfully added, it will show up in the games listing. Click on the game to access further options. Click 'Monetizing Settings' to open up the game’s integration details. On this page, you will find the Unity Ads gameId that you need to use when calling `startWithGameId`.
 
-In the `Games menu`, you can add a new application by clicking the `Add new application` button.
-
-After the game has been successfully added, it will show up in the `“All Games – Overview”` list. Scroll down to the game and click the Edit button for this game. This will open up the game’s integration details. On this page, you will find the Unity Ads gameId that you need to use when calling `startWithGameId`.
-
-On the bottom of this page you can find the integration settings for the reward item that need to be filled out. These are:
-
-- Item name – The display name of this item, will be shown to the user
-- Item key – The key to identify this specific item, will not be shown anywhere, just used in code
-- Item picture – The picture of this reward item, a 62×62 image.
-
-When you have entered these details, click `Save` to save the settings.
+Here you may also change the options of the Ad Placements you want to have in your game. You can create additional placement locations to have separate video and picture ad containers, incentivised ads, or simply to try out different combinations. Each placement's settings is individually adjustable.
 
 [1]: https://github.com/Applifier/unity-ads-sdk
 [2]: https://my.applifier.com/
