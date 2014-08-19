@@ -37,6 +37,6 @@ Applifier provides server-side install tracking as well. This is described in [t
 
 If you use a third-party install attribution service (such as HasOffers), please get in touch with us to see if it is supported, by emailing support@applifier.zendesk.com.
 
-[3]: http://my.applifier.com
+[3]: https://unityads.unity3d.com/admin
 [4]: https://github.com/Applifier/unity-ads-sdk
 [5]: ./Server-to-Server-Install-Tracking-for-iOS
