@@ -85,7 +85,7 @@ URL
 
 No fingerprinting
 
-Detailed tracking document can be found here. (./Server-to-Server-Install-Tracking)
+Detailed tracking document can be found [here](./Server-to-Server-Install-Tracking).
 
 
 
