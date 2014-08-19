@@ -1,8 +1,8 @@
 /* Title: SDK Install Tracking for iOS */
 
-To run a cost-per-install (CPI) campaign using the Unity Ads for iOS network, you need to implement an install tracking mechanism to register installs to your application with Applifier.
+To run a cost-per-install (CPI) campaign using the Unity Ads for iOS network, you need to implement an install tracking mechanism to register installs to your application with Unity Ads.
 
-Applifier provides ready-made solutions for both client- and server-side install tracking and you should choose the one that suits you best. The recommended method is to use server-side install tracking, as it does not require an app update to be sent to the AppStore.
+Unity Ads provides ready-made solutions for both client- and server-side install tracking and you should choose the one that suits you best. The recommended method is to use server-side install tracking, as it does not require an app update to be sent to the AppStore.
 
 ### Available Tracking Parameters
 
@@ -33,7 +33,7 @@ Then, to your `-application:didFinishLaunchingWithOptions: -method`, add the ini
 That’s it, Unity Ads install tracking is now integrated to your game!
 
 ### Server-Side Install Tracking
-Applifier provides server-side install tracking as well. This is described in [this document][5].
+Unity Ads provides server-side install tracking as well. This is described in [this document][5].
 
 If you use a third-party install attribution service (such as HasOffers), please get in touch with us to see if it is supported, by emailing support@applifier.zendesk.com.
 
