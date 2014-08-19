@@ -97,27 +97,25 @@ if(UnityAds.canShow() && UnityAds.canShowAds()) {
 The `zoneId` is defined in the [Unity Ads Admin Panel][1] when defining an Ad-placement.
 The `rewardItemKey` is defined in the [Unity Ads Admin Panel][1] when defining a reward item.
 
-You can, however (if you have a case where you need to override the zone options), control the way Unity Ads is shown by passing the `show method` a `Map object` that defines the requested properties. These are:
+#### Passing user ID for server-side redeem callbacks
 
-- `UnityAds.UNITY_ADS_OPTION_NOOFFERSCREEN_KEY` – If you set this to true, the offer screen that allows the user to see the rewarded item and pick a video will not be shown, but the first video in the available campaigns will automatically play. Defaults to false.
-- `UnityAds.UNITY_ADS_OPTION_OPENANIMATED_KEY` – If you set this to true, the offer screen will appear animated. Defaults to false.
-- `UnityAds.UNITY_ADS_OPTION_VIDEO_USES_DEVICE_ORIENTATION` – If you set this to true, Unity Ads video view will follow the orientation of the device.
-- `UnityAds.UNITY_ADS_OPTION_MUTE_VIDEO_SOUNDS` – If you set this true, the trailer will be started with sounds muted.
-- `UnityAds.UNITY_ADS_OPTION_GAMERSID_KEY` – You can give an offer or user ID to Unity Ads through this parameter.
+You can pass an optional parameter for Unity Ads by passing the `show method` a `Map object` that defines the requested properties.
 
-Example:
+- `UnityAds.UNITY_ADS_OPTION_GAMERSID_KEY` – You can give an offer or user ID to Unity Ads through this parameter. Example:
+
 ```java
 HashMap<String,Object> properties = new HashMap<String,Object>();
-properties.put(UnityAds.UNITY_ADS_OPTION_NOOFFERSCREEN_KEY, true);
+properties.put(UnityAds.UNITY_ADS_OPTION_GAMERSID_KEY, "gamerSid");
 UnityAds.show(properties);
 ```
+
 #### Rewarding the User
 
 > If you are not rewarding your users for videos you can safely ignore this section.
 
-Once the user has completed watching the video, they should be provided with the promised reward. 
+Once the user has completed watching the video, they should be provided with the promised reward. We also provide a boolean flag that specifies if the user has skipped the advertisement.
 
-When the video is completed, the `onVideoCompleted(String itemKey) listener method` is called, and the current reward item key is passed as a parameter.
+When the video is completed, the `onVideoCompleted(String itemKey, boolean skipped) listener method` is called, and the current reward item key is passed as a parameter.
 
 > About Item Keys
 > Item keys are a way to differentiate between different rewards in your game. As the redeeming of the virtual items is done inside your game code, you need a way to change the reward item without updating your game. Therefore, the Unity Ads SDK allows you to configure an item key on the [Unity Ads Admin Panel][1] that will be passed to your code. It is recommended that you add as many reward items as possible to your code, and differentiate between them with different item keys. This allows you to change the item without changing your code.
