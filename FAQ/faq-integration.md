@@ -1,5 +1,5 @@
 /*
-Title: Frequently asked questions about integrating UnityAds
+Title: Integration FAQ
 */
 
 # Frequently asked questions about integrating UnityAds
