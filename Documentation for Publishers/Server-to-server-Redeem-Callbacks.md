@@ -17,7 +17,7 @@ where the parameters and the contents can be explained as follows.
 
 |Parameter|Content|
 |---------|-------|
-|CALLBACK_URL|The base URL specified in the Monetization settings of the game in the [Unity Ads Admin Panel][1], for example: `http://developer.example.com/award.php?productid=1234`|
+|CALLBACK_URL|The base URL of the callback URL, for example: `http://developer.example.com/award.php?productid=1234`. To configure this, contact unityads-support@unity3d.com |
 |SEPARATOR1|`&` or `?`: If `?` does not exist in the URL yet, `?` is used, otherwise `&` is used.|
 |SID|the User ID provided in the Unity Ads dialog initialization, for example `1234567890`|
 |SEPARATOR|`&`|
@@ -31,7 +31,7 @@ https://developer.example.com/award.php?productid=1234&sid=1234567890&oid=098765
 ### Signing the Callback URL
 The Callback URL request will have a signature attached to the URL parameters. The signature is a HDMAC-MD5 hash of a parameter string created by concatenating the all the URL parameters in key=value form except the hmac in alphabetical order separated by commas.
 
-For example, a Callback URL with SID and OID of `https://developer.example.com/award.php?productid=1234&sid=1234567890&oid=0987654321` will have a parameter string ‘`oid=0987654321,productid=1234,sid=1234567890`‘ which hashed with hash key ‘`xyzKEY`‘ gives a hash of ‘`106ed4300f91145aff6378a355fced73`‘. As the result, the award callback will be fired to an URL:
+For example, a callback URL with SID and OID of `https://developer.example.com/award.php?productid=1234&sid=1234567890&oid=0987654321` will have a parameter string ‘`oid=0987654321,productid=1234,sid=1234567890`‘ which hashed with hash key ‘`xyzKEY`‘ gives a hash of ‘`106ed4300f91145aff6378a355fced73`‘. As the result, the award callback will be fired to an URL:
 
 `https://developer.example.com/award.php?productid=1234&sid=1234567890&oid=0987654321&hmac=106ed4300f91145aff6378a355fced73`.
 
@@ -94,5 +94,3 @@ header('HTTP/1.1 200 OK');
 echo "1";
 ?>
 ```
-
-[1]: http://unityads.unity3d.com
