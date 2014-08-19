@@ -174,5 +174,5 @@ Date,Target campaign id,Target name,Country code,Country tier,clicks,installs,sp
 
 ```
 
-[1]: http://my.applifier.com
-[2]: https://my.applifier.com/#/account/settings
+[1]: https://unityads.unity3d.com/admin
+[2]: https://unityads.unity3d.com/admin/#/account/settings
