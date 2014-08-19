@@ -9,14 +9,14 @@ Welcome to UnityAds Frequently asked questions list.
 A:
 
 
-### Q: What kind of picture ads do you support
+### Q: What kind of picture ads do you support?
 
 A:
 
 
-### Q: Campaign creatives video ads (Size, length)
+### Q: What kind videos do you support?
 
-A:
+A:  (Size, length)
 
 
 ### Q: Campaign approval process
