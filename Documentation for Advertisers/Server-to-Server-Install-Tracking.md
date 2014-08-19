@@ -122,7 +122,11 @@ To configure your Unity Ads campaign tracking via [Ad-X][5], please repeat the f
 
 Tracking URL:
 
-1. Append the Ad-X Tracking URL after the “NET/” part with: `{ifa_md5}/Applifier?idfa={ifa_md5}&redirect=off` in iOS and `{ifa}{android_id_md5}/Applifier?idfa={ifa}&android_id={android_id_md5}&ipaddress={ip}&redirect=off`, for example:
+1. Append the Ad-X Tracking URL after the “NET/” part with: `{ifa_md5}/Applifier?idfa={ifa_md5}&redirect=off` in iOS and 
+```
+{ifa}{android_id_md5}/Applifier?idfa={ifa}&android_id={android_id_md5}&ipaddress={ip}&redirect=off
+```
+, for example:
 ```
 http://ad-x.co.uk/API/click/abc1234/abc9876/NET/{ifa_md5}/Applifier?idfa={ifa_md5}&redirect=off
 ```
@@ -130,7 +134,11 @@ and insert it to the Custom Tracking URL field.
 1. Uncheck the box: This URL redirects to AppStore / Google Play Store
 
 ##### Postback URL:
-Insert `https://impact.applifier.com/games/GAME_ID/install?advertisingTrackingId={idfa}&androidId={android_id}`, where GAME_ID is your Unity Ads gameId to the Postback URL in the Ad-X admin panel.
+Insert
+```
+https://impact.applifier.com/games/GAME_ID/install?advertisingTrackingId={idfa}&androidId={android_id}
+```
+where GAME_ID is your Unity Ads gameId to the Postback URL in the Ad-X admin panel.
 
 
 ### Blanket Transmission Install Tracking Explained
