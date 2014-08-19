@@ -33,7 +33,9 @@ The Callback URL request will have a signature attached to the URL parameters. T
 
 For example, a callback URL with SID and OID of `https://developer.example.com/award.php?productid=1234&sid=1234567890&oid=0987654321` will have a parameter string ‘`oid=0987654321,productid=1234,sid=1234567890`‘ which hashed with hash key ‘`xyzKEY`‘ gives a hash of ‘`106ed4300f91145aff6378a355fced73`‘. As the result, the award callback will be fired to an URL:
 
-`https://developer.example.com/award.php?productid=1234&sid=1234567890&oid=0987654321&hmac=106ed4300f91145aff6378a355fced73`.
+```
+https://developer.example.com/award.php?productid=1234&sid=1234567890&oid=0987654321&hmac=106ed4300f91145aff6378a355fced73
+```
 
 **Note:** All the parameters included in the callback url must be included in the signature calculation in alphabetical order. Otherwise the signatures will not match. 
 
