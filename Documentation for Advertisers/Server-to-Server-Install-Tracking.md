@@ -136,7 +136,7 @@ Insert `https://impact.applifier.com/games/GAME_ID/install?advertisingTrackingId
 ### Blanket Transmission Install Tracking Explained
 If you do not use any third party install tracking services already, a good alternative for the Winner-only Transmission is the Blanket Transmission install tracking method. In this, you will report all of your new installs to the Unity Ads postback URL and let Unity Ads to determine which Install came through Unity Ads. Specifically, a user, who has never installed your application before, watched an Unity Ads campaign video and installed and started up your game within 72 hours from the video view, will be counted as a chargeable install for your campaign.
 
-To be able to use server-to-server install tracking, your game must already be sending the [Indetifier for Advertising][6] address to your own servers. Whenever your system gets a new user, that user’s advertising ID must be sent from your servers to Unity Ads servers. Unity Ads then compares these identifiers to those that have seen ads promoting your application. If a match is found, that user is counted as an install via Unity Ads.
+To be able to use server-to-server install tracking, your game must already be sending the [Identifier for Advertising][6] address to your own servers. Whenever your system gets a new user, that user’s advertising ID must be sent from your servers to Unity Ads servers. Unity Ads then compares these identifiers to those that have seen ads promoting your application. If a match is found, that user is counted as an install via Unity Ads.
 
 The install tracking is performed by sending the [Identifier for Advertising][6] on iOS and [Google Advertising ID][7] and/or [Android ID] on Android [8].
 
