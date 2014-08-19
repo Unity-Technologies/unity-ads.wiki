@@ -25,7 +25,7 @@ It is also possible to import a jar file in the old way.
 * Remove ApplifierImpact.framework and ApplifierImpact.bundle from your project
 * Add UnityAds.framework and UnityAds.bundle to your project
 * Update your #import from `<ApplifierImpact/ApplifierImpact.h>` to `<UnityAds/UnityAds.h>`
-* [Unity Ads Integration Guide for iOS](./Integration-Guide-for-iOS)
+* [Unity Ads Integration Guide for iOS](./Documentation%20for%20Publishers/Integration-Guide-for-iOS)
 
 # Unity plugin
 
