@@ -1,12 +1,11 @@
 /*
 Title: Contact Us
-Description: Optional description for search engines
 */
 
-Sales: sales@applifier.com
+**Sales**: applifier-sales@unity3d.com
 
-Ad operations: adops@applifier.com
+**Ad operations**: adops@unity3d.com
 
-Tech support: support@applifier.com
+**Tech support**: unityads-support@unity3d.com
 
 We look forward in hearing from you!
