@@ -127,5 +127,5 @@ Should you have any problems integrating the product, log a ticket with us by em
 
 ### Feedback
 
-[1]: http://my.applifier.com
+[1]: https://unityads.unity3d.com/admin
 [2]: https://github.com/Applifier/unity-ads-sdk
