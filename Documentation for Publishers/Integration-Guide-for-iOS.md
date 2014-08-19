@@ -113,6 +113,12 @@ if ([[UnityAds sharedInstance] canShowAds])
 }
 ```
 
+When the ad view is closed, it will automatically remove itself from the ViewController. If you need to close the ad view from your code, you can call the `hide method`:
+
+```objective-c
+[[UnityAds sharedInstance] hide]
+```
+
 #### Passing user ID for server-side redeem callbacks
 
 You can pass an optional parameter for Unity Ads by passing the show method a dictionary that defines the requested properties.
@@ -123,12 +129,6 @@ Example:
 ```objective-c
 [[UnityAds sharedInstance] show:@{
     kUnityAdsOptionGamerSIDKey:@"gamerSid"}]
-```
-
-When the ad view is closed, it will automatically remove itself from the ViewController. If you need to close the ad view from your code, you can call the `hide method`:
-
-```objective-c
-[[UnityAds sharedInstance] hide]
 ```
 
 #### Rewarding the User
