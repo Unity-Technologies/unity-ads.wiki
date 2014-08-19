@@ -31,7 +31,7 @@ https://developer.example.com/award.php?productid=1234&sid=1234567890&oid=098765
 ### Signing the Callback URL
 The Callback URL request will have a signature attached to the URL parameters. The signature is a HDMAC-MD5 hash of a parameter string created by concatenating the all the URL parameters in key=value form except the hmac in alphabetical order separated by commas.
 
-For example, a callback URL with SID and OID of `https://developer.example.com/award.php?productid=1234&sid=1234567890&oid=0987654321` will have a parameter string ‘`oid=0987654321,productid=1234,sid=1234567890`‘ which hashed with hash key ‘`xyzKEY`‘ gives a hash of ‘`106ed4300f91145aff6378a355fced73`‘. As the result, the award callback will be fired to an URL:
+For example, a callback URL with SID and OID of `https://developer.example.com/award.php?productid=1234&sid=1234567890&oid=0987654321` will have a parameter string ‘`oid=0987654321,productid=1234,sid=1234567890`‘ which hashed with hash key ‘`xyzKEY`‘ (you can set the shared hash key in the Unity Ads admin panel) gives a hash of ‘`106ed4300f91145aff6378a355fced73`‘. As the result, the award callback will be fired to an URL:
 
 ```
 https://developer.example.com/award.php?productid=1234&sid=1234567890&oid=0987654321&hmac=106ed4300f91145aff6378a355fced73
@@ -75,7 +75,7 @@ function generate_hash($params, $secret) {
 
 $hash = $_GET['hmac'];
 unset($_GET['hmac']);
-$signature = generate_hash($_GET, 'xyzKEY'); // insert here the shared HASH key from the Unity Ads Admin Panel
+$signature = generate_hash($_GET, 'xyzKEY'); // insert here the shared hash key from the Unity Ads Admin Panel
 error_log("req hmac".$hash);
 error_log("sig hmac".$signature);
 
