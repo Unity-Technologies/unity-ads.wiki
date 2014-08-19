@@ -13,7 +13,9 @@ you have gathered all these requirements, you can follow these steps to
 get started:
 
 ​1. Click on “Campaigns” under the “Acquire” heading on the left side panel.
+
 ​2. Click the “Create New Campaign” button, followed by the “Add New Game” button.
+
 ​3. Enter in the iTunes AppStore or Google Play URL of your game. If your game is not live yet, you can set up a draft account in order to do testing and to receive the game’s Game ID. Please remember to add the game details back in once you are ready to go live.
 
 ​4. By entering in your game details, your game will be assigned a Game ID. You can find this under Acquire \> Campaigns in the Game Details section towards the bottom. You can now use this Game ID to configure
