@@ -20,7 +20,7 @@ internal class AdvertisementTest : MonoBehaviour {
 	void Awake() {
 		if (Advertisement.isSupported) {
 			Advertisement.allowPrecache = true;
-			Advertisement.Initialize ("16");
+			Advertisement.Initialize (<YOUR GAME ID HERE>);
 		} else {
 			Debug.Log("Platform not supported");
 		}
