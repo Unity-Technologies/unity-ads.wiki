@@ -28,6 +28,7 @@ internal class AdvertisementTest : MonoBehaviour {
 
 	void OnGUI() {
 		if(GUI.Button(new Rect(10, 10, 150, 50), Advertisement.isReady() ? "Show Ad" : "Waiting...")) {
+			// Show with default zone, pause engine and print result to debug log
 			Advertisement.Show(null, new ShowOptions {
 				pause = true,
 				resultCallback = result => {
