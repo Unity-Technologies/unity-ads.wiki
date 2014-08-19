@@ -49,9 +49,13 @@ All advertisement APIs are available under UnityEngine.Advertisements namespace.
 
 Returns true if platform supports ads, false otherwise.
 
+**static public bool isInitialized**
+
+Returns true if advertisement package has been successfully initialized, false otherwise.
+
 **static public void Initialize(string appId)**
 
-Initializes advertisement framework. 
+Initializes advertisement framework. Initialization may fail due to no network being available. If initialization has failed, you can retry later.
 
 **static public bool allowPrecache**
 
