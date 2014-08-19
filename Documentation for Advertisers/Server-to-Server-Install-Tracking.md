@@ -1,3 +1,5 @@
+# Server to Server Install Tracking
+
 To help launch CPI campaigns in Unity Ads, Applifier allows developers to send install tracking information via a server-to-server integration, so the advertised applications do not need to be updated to include install tracking specifically for Unity Ads. This document instructs you to integrate a third party install tracking service or your own application servers to notify Applifier of new installs in your iOS and Android games.
 
 There are two main ways to perform a external install tracking in Unity Ads:
