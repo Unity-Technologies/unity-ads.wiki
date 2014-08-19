@@ -59,7 +59,7 @@ Initializes advertisement framework. Initialization may fail due to no network b
 
 **static public bool allowPrecache**
 
-This property controls whether ads can be precached. Set true to allow precaching, false to disable.
+This property suggests whether advertisements should be precached before showing them. This property is a suggestion for the advertisement package and it might be ignored. Set true for precaching, false for not precaching.
 
 **static public bool isReady(string zoneId = null)**
 
@@ -71,13 +71,13 @@ Returns true if advertisement is currently showing, false otherwise.
 
 **static public void Show(string zoneId = null, ShowOptions options = null)**
 
-Shows advertisement. If zoneId is given, then method call applies for that zone.
+Shows advertisement. If zoneId is given, then method call applies for that zone. This requires that the advertisement package has been successfully initialized and the zone is ready.
 
 ### ShowOptions class
 
 **public bool pause**
 
-If true, Unity engine will be paused when advertisement is shown. If false, Unity engine will continue running during advertisement.
+If true, Unity engine will be paused and the audio will be muted when advertisement is shown. If false, Unity engine will continue running during advertisement.
 
 **public Action&lt;ShowResult&gt; resultCallback**
 
