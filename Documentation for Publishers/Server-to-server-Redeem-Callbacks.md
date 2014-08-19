@@ -1,6 +1,6 @@
-# Server to server Redeem Callbacks
+# Server to Server Redeem Callbacks
 
-Note By default the server-to-server redeem callbacks are not available. Please contact Applifier to enable the server-to-server callbacks for your game by emailing support@applifier.zendesk.com.
+Note: By default the server-to-server redeem callbacks are not available. Please contact Applifier to enable the server-to-server callbacks for your game by emailing support@everyplay.com.
 
 After the user has completed the video view, the Unity Ads server will perform a callback to the virtual item Callback URL specified by the publisher. This is done before the actual end of the video, so that the awarding cycle can be completed before user comes back to the game. Please note that the client should not show a notification to the user until the callback about the Unity Ads dialog closing has been received by the client. This is to avoid any distraction for the user until the video has actually ended.
 
@@ -28,13 +28,14 @@ where the parameters and the contents can be explained as follows.
 For example:
 https://developer.example.com/award.php?productid=1234&sid=1234567890&oid=0987654321&hmac=106ed4300f91145aff6378a355fced73.
 
-
-Signing the Callback URL
+### Signing the Callback URL
 The Callback URL request will have a signature attached to the URL parameters. The signature is a HDMAC-MD5 hash of a parameter string created by concatenating the all the URL parameters in key=value form except the hmac in alphabetical order separated by commas.
 
 For example, a Callback URL with SID and OID of `https://developer.example.com/award.php?productid=1234&sid=1234567890&oid=0987654321` will have a parameter string ‘`oid=0987654321,productid=1234,sid=1234567890`‘ which hashed with hash key ‘`xyzKEY`‘ gives a hash of ‘`106ed4300f91145aff6378a355fced73`‘. As the result, the award callback will be fired to an URL:
 
 `https://developer.example.com/award.php?productid=1234&sid=1234567890&oid=0987654321&hmac=106ed4300f91145aff6378a355fced73`.
+
+**Note:** All the parameters included in the callback url must be included in the signature calculation in alphabetical order. Otherwise the signatures will not match. 
 
 #### Response to the Callback
 If the request passes all the checks and user was awarded the item, the URL must reply with a HTTP/1.1 200 OK and include character “1″ in the body of the HTTP request, e.g.
@@ -94,4 +95,4 @@ echo "1";
 ?>
 ```
 
-[1]: http://my.applifier.com
+[1]: http://unityads.unity3d.com
