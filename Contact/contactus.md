@@ -2,7 +2,7 @@
 Title: Contact Us
 */
 
-**Sales**: applifier-sales@unity3d.com
+**Sales**: unityads-sales@unity3d.com
 
 **Ad operations**: adops@unity3d.com
 
