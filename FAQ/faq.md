@@ -1,5 +1,5 @@
 /*
-Title: Frequently asked questions for monetisation
+Title: Monetisation FAQ
 */
 
 # Frequently asked questions for monetisation
