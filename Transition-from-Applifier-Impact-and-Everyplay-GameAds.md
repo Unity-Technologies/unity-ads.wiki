@@ -6,7 +6,7 @@ with the old Applifier Impact interfaces. Therefore upgrade process should be ve
 It is recommended to start using Unity Ads as an Android library project.
 It is also possible to import a jar file in the old way.
 
-* [Unity Ads Integration Guide for Android](./Integration-Guide-for-Android)
+* [Unity Ads Integration Guide for Android](./Documentation%20for%20Publishers/Integration-Guide-for-Android)
 
 ## Importing as Android library project
 
@@ -36,4 +36,4 @@ Applifier Impact compatibility layer so you need to upgrade to new interfaces.
   Applifier Impact and Everyplay GameAds distributions.
 * It is recommended that you familiarize yourself with Unity integration instructions to verify all the details
   with new interfaces
-* [Unity Ads Integration Guide for Unity](./Integration-Guide-for-Unity)
+* [Unity Ads Integration Guide for Unity](./Documentation%20for%20Publishers/Integration-Guide-for-Unity)
