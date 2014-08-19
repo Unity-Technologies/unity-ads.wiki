@@ -15,8 +15,6 @@ Unity Ads supports both non-incentivized and incentivized video views.
 * [Server-to-server Redeem Callbacks](./Server-to-server-Redeem-Callbacks)
 * [Transition from Applifier Impact and Everyplay GameAds](./Transition-from-Applifier-Impact-and-Everyplay-GameAds)
 
-**Unity Ads integration with other ad networks and mediators**
-
 **Statistics**
 * [Unity Ads Statistics API for monetization reports](./Statistics-API)
 
