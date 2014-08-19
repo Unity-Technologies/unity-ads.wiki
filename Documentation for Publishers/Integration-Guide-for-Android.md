@@ -76,7 +76,7 @@ The interface also provides information about user interaction with the Unity Ad
 - `onVideoCompleted(String itemKey, boolean skipped)` – Called when the video playback is completed. This step also notifies you that the user should be rewarded.
 
 ##### Showing Unity Ads
-Once Unity Ads SDK has been initialized, you can show Unity Ads ads to the user. You need to verify that there is  inventory for the current user with `canShowAds method`. Afterwards you can simply call the `show method` that will open the offer dialog to the user:
+Once Unity Ads SDK has been initialized, you can show Unity Ads ads to the user. You need to verify both that  the ad unit is ready to show with `canShow method` and that there is inventory for the current user with `canShowAds method`. Afterwards you can simply call the `show method` that will open the offer dialog to the user:
 
 ###### Using Ad Placement (Zones)
 This functionality allows different configurations for different ads setup in the [Unity Ads Admin Panel][1]. Typical example would be a game that shows both: incentivized (watch video get 100 coins) and non-incentivized ads. Usually ad skipping is disabled for incentivized ads and enabled for non-incentivized ads.
