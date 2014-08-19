@@ -1,6 +1,6 @@
 # Server to Server Install Tracking
 
-To help launch CPI campaigns in Unity Ads, Applifier allows developers to send install tracking information via a server-to-server integration, so the advertised applications do not need to be updated to include install tracking specifically for Unity Ads. This document instructs you to integrate a third party install tracking service or your own application servers to notify Applifier of new installs in your iOS and Android games.
+To help launch CPI campaigns in Unity Ads, we allow developers to send install tracking information via a server-to-server integration, so the advertised applications do not need to be updated to include install tracking specifically for Unity Ads. This document instructs you to integrate a third party install tracking service or your own application servers to notify Unity Ads of new installs in your iOS and Android games.
 
 There are two main ways to perform a external install tracking in Unity Ads:
 
@@ -65,7 +65,7 @@ The following identification parameters must be relayed in the Postback URL requ
 |`attributed`|Flag (1 or 0) denoting whether this install is attributed to UnityAds and can be charged. The default is attributed=1. With attributed=0, the install will only be marked to the player and will not be charged. Note: this parameter should only used if using Blanket Transmission, i.e. all installs are sent instead of just attributed.|
 
 ### Postback URL Response Format
-Responses from Applifier’s install tracking server are output as JSON. If the message was received successfully, the server will respond with a *status* field, with the value of *ok*. The server also always outputs it’s HTTP response code.
+Responses from Unity Ads' install tracking server are output as JSON. If the message was received successfully, the server will respond with a *status* field, with the value of *ok*. The server also always outputs it’s HTTP response code.
 
 The response includes a parameter `"install":true` if the postback initiated a successful conversion, i.e. a chargeable install. If this was not a valid conversion, for instance, the user had already installed the game or the lookback window has passed, the response will read `"install":false`.
 
@@ -136,7 +136,7 @@ Insert `https://impact.applifier.com/games/GAME_ID/install?advertisingTrackingId
 ### Blanket Transmission Install Tracking Explained
 If you do not use any third party install tracking services already, a good alternative for the Winner-only Transmission is the Blanket Transmission install tracking method. In this, you will report all of your new installs to the Unity Ads postback URL and let Unity Ads to determine which Install came through Unity Ads. Specifically, a user, who has never installed your application before, watched an Unity Ads campaign video and installed and started up your game within 72 hours from the video view, will be counted as a chargeable install for your campaign.
 
-To be able to use server-to-server install tracking, your game must already be sending the [Indetifier for Advertising][6] address to your own servers. Whenever your system gets a new user, that user’s advertising ID must be sent from your servers to Applifier servers. Applifier then compares these identifiers to those that have seen ads promoting your application. If a match is found, that user is counted as an install via Applifier.
+To be able to use server-to-server install tracking, your game must already be sending the [Indetifier for Advertising][6] address to your own servers. Whenever your system gets a new user, that user’s advertising ID must be sent from your servers to Unity Ads servers. Unity Ads then compares these identifiers to those that have seen ads promoting your application. If a match is found, that user is counted as an install via Unity Ads.
 
 The install tracking is performed by sending the [Identifier for Advertising][6] on iOS and [Google Advertising ID][7] and/or [Android ID] on Android [8].
 
@@ -145,7 +145,7 @@ The install tracking is performed by sending the [Identifier for Advertising][6]
 The installed users are reported identically than in the ***Winner-only transmission***. See the [Postback URL Request][9] section above for details.
 
 [1]: http://zencoder.com/en/formats
-[2]: http://my.applifier.com
+[2]: https://unityads.unity3d.com/admin
 [3]: http://www.hasoffers.com/
 [4]: http://www.kochava.com/
 [5]: http://www.ad-x.co.uk/
