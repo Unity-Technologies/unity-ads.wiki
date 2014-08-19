@@ -8,10 +8,6 @@ Welcome to UnityAds Frequently asked questions list.
 
 A: 
 
-### Q: I am testing UnityAds and I can't get any ads
-
-A:
-
 ### Q: How often are the statistics updated?
 
 A:
