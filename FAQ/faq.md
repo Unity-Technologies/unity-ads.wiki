@@ -13,7 +13,10 @@ A: UnityAds is already integrated in many games, here are few examples that we t
 * Dumb Ways to Die
 
 ### Q: How much money can I make from my game?
-A: That depends on multiple factors, but most importantly the number of players you have. Typically the revenue delivered per 1000 unique active users is 3 .. 8 USD per day, depending on the country.
+A: 
+How much the revenue will be for your game, that naturally depends on many factors - which platform are you on (iOS or Android), from which country your players are from, what kind of placements you do, etc., but most important is the number of players you have. 
+
+Typically the revenue delivered per 1000 video starts is between 6 .. 12 USD, depending on the country.
 
 ###Q: Why I can see 0 adrequests but some impressions for some days
 A: Only every 13th adrequest is recorded due to sampling. If your have only a handful of adrequests per day, only every 13th of them is added to the statistics.
@@ -43,6 +46,8 @@ Our system always selects the best (ie. in terms of money) possible campaigns fo
 
 ### Q: How often are the statistics updated?
 A: Hourly statistics are updated a few minutes after the hour and daily statistics 15 minutes past UTC midnight.
+
+The report you can access on the admin panel is not realtime. Report is updated in hourly, but the revenue information from the ads can take up to seven days to be reported back to our system.
 
 ### Q: I want to get reports on regular basis. How do I automate that?
 A: You can get automated reports from the Publisher admin panel to be sent to your email. Go to Reports => Automated Reports, configure the report and select the frequency and the emails to send it to.
