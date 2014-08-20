@@ -4,4 +4,5 @@ https://github.com/Applifier/unity-ads-sdk/archive/master.zip
 
 ## Unity Package
 
-Asset store link (not released yet)
+You can get our ads as a package in Unity Asset store:
+http://u3d.as/content/unity-technologies/unity-ads
