@@ -42,4 +42,4 @@ If you use a third-party install attribution service (such as HasOffers), please
 
 [3]: https://unityads.unity3d.com/admin
 [4]: https://github.com/Applifier/unity-ads-sdk
-[5]: ./Server-to-Server-Install-Tracking-for-iOS
+[5]: ./Server-to-Server-Install-Tracking
