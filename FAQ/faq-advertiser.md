@@ -9,11 +9,11 @@ Sort: 3
 
 A: Go to Reports => Automated Reports, configure the report, its frequency to send and the email address to send it to.
 
-/*
+
 ### Q: What kind of picture ads do you support?
 
-A:
-*/
+A: [See article about Campaign creatives for picture ads) (./Documentation%20for%20Advertisers/Campaign-Creatives-for-picture-ads)
+
 ### Q: What kind videos do you support?
 
 A: The videos uploaded in the campaign configuration must be 640x360 in resolution and be 15-20 seconds in length. See http://zencoder.com/en/formats for more information about the formats.
