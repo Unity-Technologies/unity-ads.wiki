@@ -34,7 +34,12 @@ A: Yes of course. Some supported are MoPub, Fyber. We have adapters ready from t
 A: Typically it takes 5000 impressions or more to determine the quality of the users you are sending. You will be getting revenue based on the quality your users and the impressions you are showing.
 
 ### Q: Do I get paid on completed video views or based on installs I deliver?
-A: You will get paid based on completed video views. However, the quality of the users you are sending has an effect on the CPV you will get per each completed view.
+A: 
+UnityAds generates revenue through generating views and traffic from your game, and you get paid on that.
+
+There's no "one unified way" of pre-calculating the revenue generated to you as we run different types of campaigns (with different billing points, ie. completed views, clicks or installs).
+
+Our system always selects the best (ie. in terms of money) possible campaigns for your users.
 
 ### Q: How often are the statistics updated?
 A: Hourly statistics are updated a few minutes after the hour and daily statistics 15 minutes past UTC midnight.
