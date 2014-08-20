@@ -88,7 +88,6 @@ The delegate must implement the following method at minimum:
 
 This delegate method is called when the user has completed watching a video with Unity Ads, and they should be granted the virtual item offered as a reward if `skipped` is `false`.
 
-A full list of delegate methods are available in the document [Unity Ads iOS SDK Reference](./iOS-SDK-Reference).
 
 #### Showing Video Ads with Unity Ads
 When you have initialized the Unity Ads SDK, and have added your ViewController as the Unity Ads delegate, you can now show ads in your application. Prior to showing ads, however, you should always check if there is an ad available for the current user. You will do this using the `canShow method` that checks if the ad unit can be shown and the `canShowAds method` that checks if there is inventory available of the `UnityAds class`. When you have done these checks, you can show an ad to the user using the ``show method``.
@@ -102,7 +101,6 @@ You should call `setZone` just before calling `show`.
 The `zoneId` is defined in the [Unity Ads Admin Panel][2] when defining an Ad-placement.
 The `rewardItemKey` is defined in the [Unity Ads Admin Panel][2] when defining a reward item.
 
-The method reference can also be found in the [Unity Ads iOS SDK reference](./iOS-SDK-Reference).
 
 ```objective-c
 if ([[UnityAds sharedInstance] canShowAds])
@@ -212,7 +210,6 @@ for (id itemKey in items) {
          [itemDetails objectForKey:kUnityAdsRewardItemNameKey]);
 }
 ```
-The full reward item method reference can be found in the [Unity Ads iOS SDK reference](./iOS-SDK-Reference).
 
 #### Testing your Integration
 To test your integration, you can run Unity Ads in test mode. This can be achieved by calling the setTestMode:(BOOL)testModeEnabled method of the UnityAds class prior to calling `startWithGameId`. Example:
