@@ -1,6 +1,7 @@
-Native SDK
+## iOS Native SDK & Android Native SDK 
 
-Unity Package
+https://github.com/Applifier/unity-ads-sdk/archive/master.zip
 
-Unity Example Application
+## Unity Package
 
+Asset store link (not released yet)
