@@ -8,39 +8,40 @@ Sort: 1
 ### Q: Can I see UnityAds integrated in some game? (good examples)
 
 A: UnityAds is already integrated in many games, here are few examples that we think showcase good integration:
-* X
+* Sonic Dash
+* 4 Pics 1 Word
+* Dumb Ways to Die
 
 ### Q: How much money can I make from my game?
-A: 
+A: That depends on multiple factors, but most importantly the number of players you have. Typically the revenue delivered per 1000 unique active users is 3 .. 8 USD per day, depending on the country.
 
-###Q: Why I can see 0 adrequests but some impressions
-A: (adrequest sampling)
+###Q: Why I can see 0 adrequests but some impressions for some days
+A: Only every 13th adrequest is recorded due to sampling. If your have only a handful of adrequests per day, only every 13th of them is added to the statistics.
 
 ### Q: Can I filter out some types of ads (for example Gambling, violence)?
-A: 
-
+A: You can select to filter out genres in your monetization admin panel
 
 ### Q: Can I block ads from certain developers?
-A: 
+A: Yes you can. Contact unityads-support@unity3d.com and tell what do you want to block and we will block them for you.
 
 ### Q: Can I limit how many ads are given per day to users (for incentivized videos)?
-A: 
+A: Yes you can. Contact unityads-support@unity3d.com and we will configure this for you.
 
 ### Q: Does UnityAds work with mediation networks?
-A: 
+A: Yes of course. Some supported are MoPub, Fyber. We have adapters ready from them in our Github.
 
 ### Q: I have integrated UnityAds and have 100 impressions recorded. Why am I not seeing any revenue yet?
-A: 
+A: Typically it takes 5000 impressions or more to determine the quality of the users you are sending. You will be getting revenue based on the quality your users and the impressions you are showing.
 
-### Q: Do I get paid on completed videos or based on installs I deliver?
-A: 
+### Q: Do I get paid on completed video views or based on installs I deliver?
+A: You will get paid based on completed video views. However, the quality of the users you are sending has an effect on the CPV you will get per each completed view.
 
 ### Q: How often are the statistics updated?
-A:
+A: Hourly statistics are updated a few minutes after the hour and daily statistics 15 minutes past UTC midnight.
 
 ### Q: I want to get reports on regular basis. How do I automate that?
-A: 
+A: You can get automated reports from the Publisher admin panel to be sent to your email. Go to Reports => Automated Reports, configure the report and select the frequency and the emails to send it to.
 
 ### Q: What payment options do you offer? Can you send the money to my paypal account?
-A:
+A: We currently only do international wire transfers. You can find the instructions for the invoicing and payments in the Payments section of the Publisher admin panel 
 
