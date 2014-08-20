@@ -51,8 +51,6 @@ A: Contact adops@unity3d.com and let us know which source games you want to bid 
 
 A: Contact adops@unity3d.com and let us know which categories you want to target and we will do it for you.
 
-*/
-
 ### Q: Why did my install volume change?
 
 A: Possible Reasons for Changes in Campaign Performance
