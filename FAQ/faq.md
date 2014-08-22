@@ -11,7 +11,7 @@ A: Currently we support only iOS and Android games (downloaded from Google play 
 
 ### Q: Do you support Amazon marketplace downloadable Android Games?
 
-A: You can use UnityAds in Android games downloaded from Amazon marketplace. However as most of our campaigns are user acquisition campaigns targeting Google Play store, your game will generate significantly less money.
+A: You can use UnityAds in Android games downloaded from Amazon marketplace. However as most of our campaigns are targeting users who have Google Play store installed, your game will not perform optimaly.
 
 We are looking into expanding our campaigns to better cover amazon.
 
