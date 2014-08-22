@@ -5,12 +5,32 @@ Sort: 1
 
 # Frequently asked questions for monetisation
 
-### Q: Can I see UnityAds integrated in some game? (good examples)
+### Q: What platforms does UnityAds support?
+
+A: Currently we support only iOS and Android games (downloaded from Google play store)
+
+### Q: Do you support Amazon marketplace downloadable Android Games?
+
+A: You can use UnityAds in Android games downloaded from Amazon marketplace. However as most of our campaigns are user acquisition campaigns targeting Google Play store, your game will generate significantly less money.
+
+We are looking into expanding our campaigns to better cover amazon.
+
+### Are you planning on supporting Webplayer?
+
+A: We are looking into new features and platforms, but as of now we are fully focusing on native apps on iOS & Android.
+
+### What about Windows Phone support?
+
+A: Windows Phone is currently not supported by UnityAds. 
+
+We are actively investigating Windows phone market. If you are interested in running ads in your Windows phone game, we would like to hear from you. Just drop us a line at: unityads-support@unity3d.com
+
+### Q: Can I see UnityAds integrated in some games? 
 
 A: UnityAds is already integrated in many games, here are few examples that we think showcase good integration:
-* Sonic Dash
-* 4 Pics 1 Word
-* Dumb Ways to Die
+* Sonic Dash (Made with Unity. iOS: https://itunes.apple.com/us/app/sonic-dash/id582654048?mt=8, Android: https://play.google.com/store/apps/details?id=com.sega.sonicdash)
+* 4 Pics 1 Word (Native SDK integration. iOS:  https://itunes.apple.com/us/app/4-pics-1-word/id595558452?mt=8 Android: https://play.google.com/store/apps/details?id=de.lotum.whatsinthefoto.us )
+* Dumb Ways to Die (Native SDK integrated in Adobe Air game. iOS: https://itunes.apple.com/fi/app/dumb-ways-to-die/id639930688?mt=8 Android: https://play.google.com/store/apps/details?id=air.au.com.metro.DumbWaysToDie&hl=fi)
 
 ### Q: How much money can I make from my game?
 A: 
