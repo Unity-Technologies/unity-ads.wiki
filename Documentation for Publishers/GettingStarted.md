@@ -1,15 +1,28 @@
+## Thanks for downloading **Unity Ads!** ##
 
-1. Download our SDK (for native iOS or Android) or Unity package from the asset store 
+**Unity Ads** is an incredible mobile game ad network that allows you to easily monetize your existing user base.
 
-2. Go to unityads.unity3d.com and signup for account
+Getting started is very simple.
 
-3. Add your game profile and get your game id
+#### For iOS or Android:
 
-4. Integrate the SDK to your game
+1. [Download our SDK](http://unityads.unity3d.com/help/Documentation%20for%20Publishers/Downloads)
+2. Go to [UnityAds.unity3d.com] and Sign Up for an account
+3. Add your game to your profile and get your Game ID
+4. Integrate the SDK into your game
 
-Android: 
-iOS: 
-Unity
+#### For Unity:
 
-If you have any questions, do not hesitate to contact us at: unityads-support@unity3d.com
+1. [Download the package](https://www.assetstore.unity3d.com/en/#!/content/21027) from the Unity Asset Store and import into [Unity](www.unity3d.com)
+2. Go to http://UnityAds.unity3d.com and Sign Up for an account
+3. Add your game to your profile and get your Game ID
+4. Use this command when starting up your game:
+    ```Advertisement.Initialize (<YOUR GAME ID HERE>);```
+5. And use this code to actually show the ad:
+    ``` if(Advertisement.isReady()){ Advertisement.Show();
+}``` 
+
+That’s it!
+
+Still have questions? Don't hesitate to contact us at unityads-support@unity3d.com
 
