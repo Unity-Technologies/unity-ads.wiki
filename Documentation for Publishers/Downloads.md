@@ -15,3 +15,15 @@ For example application on ads integration clone the git source code repository 
 You can get our ads as a package in Unity Asset store:
 
 https://www.assetstore.unity3d.com/en/#!/content/21027
+
+
+### Unity Example game
+
+You can also checkout our example game that showcases different use-cases how you might use ads:
+* House ads immediatly in the game start
+* Incentivized ads (Watch video to get more coins)
+* Interstitial video ads (Showing ads between the levels)
+
+You can download and play around with the example game from github:
+https://github.com/Applifier/unity-ads-demo
+
