@@ -1,0 +1,26 @@
+## What are ad placements
+Ad placements allows you to have better control on where and how your ads are shown in the game. 
+
+With ad placements you can have different configuration for your ads depending on where in the game you are showing the ads.
+
+The default placements that are created for your game are:
+
+* default placement: Video ads, skipping enabled after 5 seconds
+* Rewarded placement: Only videos, no-skipping allowed
+* Picture only placement: For places where full video ad-experience would not fit.
+
+## When should I use the different placements?
+
+You can normally just simply show advertisements with just the default placements. And if you have no reason to do otherwise this is perfectly OK.
+
+However if you wish to for example show rewarded videos, where a user gets a coin/gem/extra life for watching a video you CAN disable skipping for them.
+
+
+## Code examples for UnityAds package
+
+## Code examples for native iOS
+
+## Code examples for Android
+
+
+
