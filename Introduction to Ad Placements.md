@@ -19,15 +19,33 @@ However if you wish to for example show rewarded videos, where a user gets a coi
 ## Code examples for UnityAds package
 
 Using different zones in UnityAds inside Unity C# code is simple. Just add the zoneId in the call parameter
-            Advertisement.Show("rewardedPlacement");
+```
+    Advertisement.Show("PLACEMENT ID");
+```
 
 If you want to use the default placement, you can omit (or pass null) the parameter
-            Advertisement.Show();
+```
+    Advertisement.Show();
+```
 
 
 ## Code examples for native iOS
+With native SDK integration you must either A) always use the default placement or B) remember to call setZone(""); before each show call
 
+```
+if ([[UnityAds sharedInstance] canShow]) {
+    [[UnityAds sharedInstance] setZone:@"PLACEMENT ID"];
+    [[UnityAds sharedInstance] show:....];
+}
+```
 ## Code examples for Android
+With native SDK integration you must either A) always use the default placement or B) remember to call setZone(""); before each show call
 
+```
+if(UnityAds.canShow()){
+    UnityAds.setZone("PLACEMENT ID");
+    UnityAds.show(options);
+}
+```
 
 
