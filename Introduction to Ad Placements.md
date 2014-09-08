@@ -13,7 +13,14 @@ The default placements that are created for your game are:
 
 You can normally just simply show advertisements with just the default placements. And if you have no reason to do otherwise this is perfectly OK.
 
-However if you wish to for example show rewarded videos, where a user gets a coin/gem/extra life for watching a video you CAN disable skipping for them.
+However if you wish to for example show rewarded videos, where a user gets a coin/gem/extra life for watching a video you can disable skipping for for this placement.
+
+
+## How to select which placement to show?
+
+You can use the placements that are created in the admin-interface inside your games code. The actual placements have to be designed by you, but to get an idea what possible placements to use, take a look at our example game (Space Ads):
+
+https://github.com/Applifier/unity-ads/wiki/Downloads
 
 
 ## Code examples for UnityAds package
