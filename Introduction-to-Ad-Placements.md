@@ -18,6 +18,13 @@ However if you wish to for example show rewarded videos, where a user gets a coi
 
 ## Code examples for UnityAds package
 
+Using different zones in UnityAds inside Unity C# code is simple. Just add the zoneId in the call parameter
+            Advertisement.Show("rewardedPlacement");
+
+If you want to use the default placement, you can omit (or pass null) the parameter
+            Advertisement.Show();
+
+
 ## Code examples for native iOS
 
 ## Code examples for Android
