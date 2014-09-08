@@ -4,6 +4,9 @@ Title: Integration Guide for iOS
 
 Unity Ads is a monetization tool that allows you to display video trailers of other games to your users, earn money with each view, and reward users with a virtual item. To monetize your users with Unity Ads, the product must be integrated into your game. This document will guide you through that process.
 
+> Note: These instructions are meant for non-unity integrations, if you are using Unity please refer to (Unity Specific instructions here)[Integration-Guide-for-Unity-Asset-Store]
+
+
 Unity Ads Integration consists of the following parts:
 - Integrating Unity Ads to your iOS game
 - Configuring Unity Ads on the [Unity Ads Admin Panel][2]
@@ -11,7 +14,6 @@ Unity Ads Integration consists of the following parts:
 ### Integrating Unity Ads to your iOS Game
 > Note: If you have not done so already, download the [Unity Ads SDK from GitHub][1].
 
-> Note: This instruction is meant for non-unity integrations, if you are using Unity please refer to (Unity Specific instructions here)[Integration-Guide-for-Unity-Asset-Store]
 The process of integrating Unity Ads to your iOS game is fairly straightforward and does not require heavy integration.
 The process of using Unity Ads in your applications is described below in outlined steps:
 
