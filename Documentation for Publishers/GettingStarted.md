@@ -16,6 +16,8 @@ Getting started is very simple.
 1. [Download the package](https://www.assetstore.unity3d.com/en/#!/content/21027) from the Unity Asset Store and import into [Unity](www.unity3d.com)
 2. Go to http://UnityAds.unity3d.com and Sign Up for an account
 3. Add your game to your profile and get your Game ID
+4. Add this line in top of your script:
+    ```using UnityEngine.Advertisements;```
 4. Use this command when starting up your game:
     ```Advertisement.Initialize (<YOUR GAME ID HERE>);```
 5. And use this code to actually show the ad:
