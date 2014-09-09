@@ -19,7 +19,7 @@ Getting started is very simple.
 4. Add this line in top of your script:
     ```using UnityEngine.Advertisements;```
 4. Use this command when starting up your game:
-    ```Advertisement.Initialize (<YOUR GAME ID HERE>);```
+    ```Advertisement.Initialize ("<YOUR GAME ID HERE>");```
 5. And use this code to actually show the ad:
     ``` if(Advertisement.isReady()){ Advertisement.Show();
 }``` 
