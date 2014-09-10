@@ -111,6 +111,8 @@ if(UnityAds.canShow() && UnityAds.canShowAds()) {
 The `zoneId` is defined in the [UnityAds Admin Panel][1] when defining an Ad-placement.
 The `rewardItemKey` is defined in the [UnityAds Admin Panel][1] when defining a reward item.
 
+**Note:** The way this API works is that you either don't call `setZone` at all and use the default ad placement settings everywhere, or you explicitly call `setZone` always before calling `show`.
+
 #### Passing user ID for server-side redeem callbacks
 
 You can pass an optional parameter for Unity Ads by passing the `show method` a `Map object` that defines the requested properties.
