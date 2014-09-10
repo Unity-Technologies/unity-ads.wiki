@@ -120,6 +120,8 @@ When the ad view is closed, it will automatically remove itself from the ViewCon
 [[UnityAds sharedInstance] hide]
 ```
 
+**Note:** The way this API works is that you either don't call `setZone` at all and use the default ad placement settings everywhere, or you explicitly call `setZone` always before calling `show`.
+
 #### Passing user ID for server-side redeem callbacks
 
 You can pass an optional parameter for Unity Ads by passing the show method a dictionary that defines the requested properties.
