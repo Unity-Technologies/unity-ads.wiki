@@ -56,7 +56,7 @@ All advertisement APIs are available under UnityEngine.Advertisements namespace.
   DEBUG = 8
 }`
 
-Controls the amount of logging Unity Ads does.
+Controls the amount of logging Unity Ads does. Defaults to ERROR and WARNING.
 
 **static public bool isSupported**
 
