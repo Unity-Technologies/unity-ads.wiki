@@ -5,6 +5,11 @@ Sort: 2
 
 # Frequently asked questions about integrating UnityAds
 
+### Q: Which version of Unity do I need? Does it work on free version also?
+
+A: UnityAds will work on unity version 4.3 onward. It works on all versions of Unity, including free.
+
+
 ### Q: I am testing UnityAds and I can't get any ads
 
 A: Especially if you are testing with "live-ads" you might exhaust your ad-plan. All ads that you view will enter a period of cooldown before they are shown again.
