@@ -46,6 +46,18 @@ All advertisement APIs are available under UnityEngine.Advertisements namespace.
 
 ### Advertisement class
 
+**static public DebugLevel debugLevel**
+
+`public enum DebugLevel {
+  NONE = 0,
+  ERROR = 1,
+  WARNING = 2,
+  INFO = 4,
+  DEBUG = 8
+}`
+
+Controls the amount of logging Unity Ads does.
+
 **static public bool isSupported**
 
 Returns true if platform supports ads, false otherwise.
