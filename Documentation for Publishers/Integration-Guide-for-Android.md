@@ -58,6 +58,13 @@ The functionality of UnityAds is offered through the `UnityAds class`. When init
 UnityAds.init((Activity)this, "11001", (UnityAdsListener)this);
 ```
 
+##### Turn on debug and test mode for testing UnityAds
+You can turn on **debug mode** on get a more verbose print of what happens in UnityAds while integration. You will need to recompile the SDK in order to get debug mode working properly as the production libs do not include debug print code at all. The **test mode** will ensure a limitless supply of test ads for integration test purposes. **NOTE: Remember to remove both debug and do a final smoke test before compilation & submitting to Store**
+```java
+UnityAds.setDebugMode(true);
+UnityAds.setTestMode(true);
+```
+
 ##### Integrate With the Activity Lifecycle
 The UnityAds SDK needs to be notified of changes in the activity lifecycle so it can keep track of the current activity. This can be easily achieved by calling the `changeActivity(Activity) method` in your `onResume method`.
 
