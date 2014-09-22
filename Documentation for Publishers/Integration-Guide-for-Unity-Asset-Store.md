@@ -44,7 +44,7 @@ internal class AdvertisementTest : MonoBehaviour {
 
 ### Note!
 
-This example code is using the default zone by calling `Advertisement.isReady()` and `Advertisement.Show(null...)`. If you are using a different ad placement, you **must** use the correct zoneId for both the `isReady` and the `Show` methods. For example:
+This example code is using the default zone by calling `Advertisement.isReady()` and `Advertisement.Show(null, ...)`. If you are using a different ad placement, you **must** use the correct zoneId for both the `isReady` and the `Show` methods. For example:
 
 ```
 if(Advertisement.isReady("pictureZone")) {
