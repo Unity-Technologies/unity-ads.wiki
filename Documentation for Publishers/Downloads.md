@@ -17,7 +17,7 @@ You can get our ads as a package in Unity Asset store:
 https://www.assetstore.unity3d.com/en/#!/content/21027
 
 
-### Unity Example game (Space Ads)
+## Unity Example game (Space Ads)
 
 You can also checkout our example game that showcases different use-cases how you might use ads:
 * House ads immediatly in the game start
