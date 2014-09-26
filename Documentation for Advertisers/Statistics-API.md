@@ -49,16 +49,14 @@ where:
   - offers – how many times the offer screen was opened
   - started – how many times the user started the video
   - views – how many times the user completed the video view
-  - closed_before_started – how many times the user closed the offer screen without starting a video – available only in Unity Ads for Facebook
   - revenue – how much money was earned – supported only in Unity Ads for Facebook
-  - callback_success – in Unity Ads for Facebook this contains the number of successful award callbacks performed by the Unity Ads server to the Publisher server. In Unity Ads for iOS and Android this contains the number of successful Server-to-Server install tracking requests
-  - callback_failed – in Unity Ads for Facebook this contains the number of failed award callbacks performed by the Unity Ads server to the Publisher server. In Unity Ads for iOS and Android this contains the number of failed Server-to-Server install tracking requests
-
+  
 The default format is `all`.
 
 - `<splitbyfields>` contains a comma-separated list of dimension in which to split the data:
- - `<source>` – the data is split by source game
- - `<country>` – the data is split by users’ country
+ - `source` – the data is split by source game
+ - `zone` – the data is split by source game's zones
+ - `country` – the data is split by users’ country
 
 The default split by is `country`. If you don’t want to split by country or source you can write `splitBy=none`. You can split the data in both dimensions.
 
@@ -87,7 +85,7 @@ The default start date is `-7` and end date is `0` to get the past week’s data
 Example:
 
 ```
-curl -L "http://gameads-admin.applifier.com/stats/acquisition-api?apikey=c4ca4238a0b923820dcc509a6f75849bc81e728d9d4c2f636f067f89cc14862c&splitBy=country&fields=adrequests,available,offers,views&start=2013-02-01T00:00:00.000Z&end=2013-03-01T00:00:00.000Z&scale=day&sourceIds=7162"
+curl -L "http://gameads-admin.applifier.com/stats/monetization-api?apikey=c4ca4238a0b923820dcc509a6f75849bc81e728d9d4c2f636f067f89cc14862c&splitBy=zone,country&fields=adrequests,available,offers,views&start=2013-02-01T00:00:00.000Z&end=2013-03-01T00:00:00.000Z&scale=day&sourceIds=7162"
 ```
 
 ### Acquisition
@@ -107,9 +105,9 @@ where:
 The default set of fields is all of the above: "`clicks`,`installs`,`spend`".
 
 - `<splitbyfields>` contains a comma-separated list of dimension in which to split the data:
- - `<target>` – the data is split by target games
- - `<campaign>` – the data is split by campaigns
- - `<country>` – the data is split by users’ country
+ - `target` – the data is split by target games
+ - `campaign` – the data is split by campaigns
+ - `country` – the data is split by users’ country
 
 The default split by is `country`. If you don’t want to split the data at all you can write `splitBy=none`. Either target or campaign split is allowed at the same time. Both can be used with or without country split.
 
