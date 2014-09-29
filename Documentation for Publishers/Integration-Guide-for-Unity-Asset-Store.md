@@ -42,7 +42,9 @@ internal class AdvertisementTest : MonoBehaviour {
 }
 ```
 
-### Note!
+### Notes
+
+#### Is ready and zones
 
 This example code is using the default zone by calling `Advertisement.isReady()` and `Advertisement.Show(null, ...)`. If you are using a different ad placement, you **must** use the correct zoneId for both the `isReady` and the `Show` methods. For example:
 
@@ -51,6 +53,10 @@ if(Advertisement.isReady("pictureZone")) {
 	Advertisement.Show("pictureZone", ...);
 }
 ```
+
+#### Do not use GameObject called "UnityAds"
+
+On android the communication between C# and native android happens via communication bridge, which is internally called "UnityAds". If one of your scenes includes a GameObject called "UnityAds" this will mess up the communication between your game and the advertisement.
 
 ## Unity Ads Asset Store Package API reference
 
