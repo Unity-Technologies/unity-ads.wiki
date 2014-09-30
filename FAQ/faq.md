@@ -73,5 +73,5 @@ The report you can access on the admin panel is not realtime. Report is updated 
 A: You can get automated reports from the Publisher admin panel to be sent to your email. Go to Reports => Automated Reports, configure the report and select the frequency and the emails to send it to.
 
 ### Q: What payment options do you offer? Can you send the money to my paypal account?
-A: We currently only do international wire transfers. You can find the instructions for the invoicing and payments in the Payments section of the Publisher admin panel 
+A: We currently only do international wire transfers. You can find the instructions for the invoicing and payments in the admin panel under: "Account" -> "Account balance"
 
