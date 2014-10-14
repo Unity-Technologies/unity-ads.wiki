@@ -113,3 +113,11 @@ If true, Unity engine will be paused and the audio will be muted when advertisem
 **public Action&lt;ShowResult&gt; resultCallback**
 
 Method to call after advertisement has been shown. ShowResult values are Failed, Skipped, Finished
+
+### ShowOptionsExtended class
+
+This class is available in the `UnityEngine.Advertisements.Optional` namespace, you can use it as a replacement for the `ShowOptions` class.
+
+**public string gamerSid**
+
+Using this property, you can pass an user identifier for server-to-server item redeem callbacks.
