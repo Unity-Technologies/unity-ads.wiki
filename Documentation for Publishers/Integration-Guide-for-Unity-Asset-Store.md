@@ -18,7 +18,7 @@ using System;
 using UnityEngine;
 using UnityEngine.Advertisements;
 
-internal class AdvertisementTest : MonoBehaviour {
+public class AdvertisementTest : MonoBehaviour {
 	void Awake() {
 		if (Advertisement.isSupported) {
 			Advertisement.allowPrecache = true;
