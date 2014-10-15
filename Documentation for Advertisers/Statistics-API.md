@@ -51,7 +51,7 @@ where:
   - offers – how many times the offer screen was opened
   - started – how many times the user started the video
   - views – how many times the user completed the video view
-  - revenue – how much money was earned – supported only in Unity Ads for Facebook
+  - revenue – how much money was earned
   
 The default format is `all`.
 
