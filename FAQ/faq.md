@@ -47,7 +47,7 @@ A: You can select to filter out genres in your monetization admin panel
 ### Q: Can I block ads from certain developers?
 A: Yes you can. Contact unityads-support@unity3d.com and tell what do you want to block and we will block them for you.
 
-### Q: Can I limit how many ads are given per day to users (for incentivized videos)?
+### Q: Can I limit how many ads are given per day to users (for rewarded videos)?
 A: Yes you can. Contact unityads-support@unity3d.com and we will configure this for you.
 
 ### Q: Does UnityAds work with mediation networks?
