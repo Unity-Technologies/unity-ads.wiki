@@ -32,9 +32,11 @@ The statistics server always requires signed URLs and will not work if accessed 
 {"error":"Authentication error","responseCode":500,"status":"error"}
 ```
 
+---
+
 ### Request Format
 
-#### Monetization
+#### Monetization statistics (Use this API to get statistics from your monetising games)
 The monetization statistics API supports the following request format:
 
 ```
@@ -88,7 +90,9 @@ Example:
 curl -L "http://gameads-admin.applifier.com/stats/monetization-api?apikey=c4ca4238a0b923820dcc509a6f75849bc81e728d9d4c2f636f067f89cc14862c&splitBy=zone,country&fields=adrequests,available,offers,views&start=2013-02-01T00:00:00.000Z&end=2013-03-01T00:00:00.000Z&scale=day&sourceIds=7162"
 ```
 
-### Acquisition
+---
+
+### Acquisition statistics (Use this API to get statistics from your advertising campaigns)
 The acquisition statistics API is similar to the monetization one and supports the following request format:
 
 ```
