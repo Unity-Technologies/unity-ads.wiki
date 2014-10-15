@@ -75,6 +75,6 @@ A: You can get automated reports from the Publisher admin panel to be sent to yo
 ### Q: What payment options do you offer? Can you send the money to my paypal account?
 A: We currently only do international wire transfers. You can find the instructions for the invoicing and payments in the admin panel under: "Account" -> "Account balance"
 
-### Q: I am a lone developer and I don't anywhere near the amount for the need to apply for a VAT id number. Is there anyway this service can be used without me providing a VAT id number??
+### Q: I do not have a VAT number. Is there anyway this service can be used without me providing a VAT id number??
 
 A: The VAT is not mandatory if you do not have it. Just put "No VAT" to the field in this case. VAT is required in our reporting to tax authorities if you have a VAT number.
