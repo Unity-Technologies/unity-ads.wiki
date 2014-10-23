@@ -1,9 +1,9 @@
 /*
-Title: Monetisation FAQ
+Title: General monetisation FAQ
 Sort: 1
 */
 
-# Frequently asked questions for monetisation
+# Frequently asked questions
 
 ### Q: What platforms does UnityAds support?
 
