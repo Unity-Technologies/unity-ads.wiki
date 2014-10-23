@@ -1,6 +1,6 @@
 /*
 Title: Advertising FAQ
-Sort: 3
+Sort: 4
 */
 
 ##Welcome to UnityAds Frequently asked questions list.
