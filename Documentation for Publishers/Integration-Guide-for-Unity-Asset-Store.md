@@ -56,7 +56,7 @@ if(Advertisement.isReady("pictureZone")) {
 
 #### Do not use GameObject called "UnityAds"
 
-On Android and iOS the communication between C# and native android happens via communication bridge, which is internally called "UnityAds". If one of your scenes includes a GameObject called "UnityAds" this will mess up the communication between your game and the advertisement.
+On Android and iOS the communication between C# and native Android/iOS happens via communication bridge, which is internally called "UnityAds". If one of your scenes includes a GameObject called "UnityAds" this will mess up the communication between your game and the advertisement.
 
 ## Unity Ads Asset Store Package API reference
 
