@@ -56,7 +56,7 @@ if(Advertisement.isReady("pictureZone")) {
 
 #### Do not use GameObject called "UnityAds"
 
-On android the communication between C# and native android happens via communication bridge, which is internally called "UnityAds". If one of your scenes includes a GameObject called "UnityAds" this will mess up the communication between your game and the advertisement.
+On Android and iOS the communication between C# and native android happens via communication bridge, which is internally called "UnityAds". If one of your scenes includes a GameObject called "UnityAds" this will mess up the communication between your game and the advertisement.
 
 ## Unity Ads Asset Store Package API reference
 
@@ -74,7 +74,7 @@ All advertisement APIs are available under UnityEngine.Advertisements namespace.
   DEBUG = 8
 }`
 
-Controls the amount of logging Unity Ads does. Defaults to ERROR, WARNING and INFO. For Debug builds the default is ERROR, WARNING, INFO and DEBUG.
+Controls the amount of logging Unity Ads does. Defaults to ERROR, WARNING and INFO. For debug builds the default is ERROR, WARNING, INFO and DEBUG.
 
 **static public bool isSupported**
 
