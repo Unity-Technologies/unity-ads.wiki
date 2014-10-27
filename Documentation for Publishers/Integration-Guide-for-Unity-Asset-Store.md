@@ -74,7 +74,7 @@ All advertisement APIs are available under UnityEngine.Advertisements namespace.
   DEBUG = 8
 }`
 
-Controls the amount of logging Unity Ads does. Defaults to ERROR and WARNING.
+Controls the amount of logging Unity Ads does. Defaults to ERROR, WARNING and INFO. For Debug builds the default is ERROR, WARNING, INFO and DEBUG.
 
 **static public bool isSupported**
 
@@ -86,7 +86,7 @@ Returns true if advertisement package has been successfully initialized, false o
 
 **static public void Initialize(string appId, bool testMode = false)**
 
-Initializes advertisement framework. Initialization may fail due to no network being available. If initialization has failed, you can retry later. You can use the `testMode` parameter to enable the test mode, which allows you to receive test advertisements regardless of server side filtering.
+Initializes advertisement framework. Initialization may fail due to no network being available. You can initialize the framework only once and currently there is no support for reinitialization after failed initialization. You can use the `testMode` parameter to enable the test mode, which allows you to receive test advertisements regardless of server side filtering.
 
 **static public bool allowPrecache**
 
@@ -108,7 +108,7 @@ Shows advertisement. If zoneId is given, then method call applies for that zone.
 
 **public bool pause**
 
-If true, Unity engine will be paused and the audio will be muted when advertisement is shown. If false, Unity engine will continue running during advertisement.
+This option suggests whether Unity engine should be paused and the audio muted when advertisement is shown. Some forms of advertisements require that engine is paused so those ads will pause engine regardless of this option. Set true to suggest that Unity engine should be paused during advertisement. Set false to suggest that Unity engine should continue running during advertisement.
 
 **public Action&lt;ShowResult&gt; resultCallback**
 
