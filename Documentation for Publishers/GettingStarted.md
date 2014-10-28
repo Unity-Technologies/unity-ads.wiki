@@ -7,7 +7,7 @@ Getting started is very simple.
 #### For iOS or Android:
 
 1. [Download our SDK](http://unityads.unity3d.com/help/Documentation%20for%20Publishers/Downloads)
-2. Go to [UnityAds.unity3d.com] and Sign Up for an account
+2. Go to http://unityAds.unity3d.com and Sign Up for an account
 3. Add your game to your profile and get your Game ID
 4. Integrate the SDK into your game
 
