@@ -8,24 +8,6 @@ If you want to keep usage stats generated while testing separate from production
 
 We still recommend that you first check that ads are ready and available, so best to place UnityAdsHelper.ShowAd() within a conditional statement that calls UnityAdsHelper.isReady(). If you're referencing this script from a UnityScript, first move the UnityAdsHelper script to the Standard Assets directory.
 
-For example:
-`using UnityEngine;
-
-public class UnityAdsButton : MonoBehaviour
-{
-	public string zone = string.Empty;
-
-	void Update ()
-	{
-		collider.enabled = UnityAdsHelper.isReady(zone);
-	}
-
-	void OnMouseUpAsButton ()
-	{
-		UnityAdsHelper.ShowAd(zone);
-	}
-}`
-
 The following demo scripts are just a few examples of how to integrate Unity Ads into your project. Each demo is fully commented to help get you up to speed quickly:
 * [Basic Unity Ads Demo](https://gist.github.com/wcoastsands/3d003528a76f94fa2ede)
 * [Robust Unity Ads Demo](https://gist.github.com/wcoastsands/ddca26812e5e31bc81e3)
