@@ -22,7 +22,7 @@ A few of the benefits of using the UnityAdsHelper script:
 
 These settings are automatically handled by the UnityAdsHelper script based on whether Development Build is enabled or disabled in Build Settings. This gives you the flexibility to test without the hassle of having to make changes to your code, or risk submitting a production build with test mode still enabled. Use this script to customize and create new ShowAd and HandleShowResult methods. Then call your ShowAd methods from any script in your project.
 
-If you want to keep usage stats generated while testing separate from production stats, create a secondary game profile for each platform in the [Unity Ads Admin](http://unityads.unity3d.com/admin/), then enter the new game IDs into the Test Game ID fields. Test profiles can also be useful if you have a development server for testing [S2S redeem callbacks](https://github.com/Applifier/unity-ads/wiki/Server-to-server-Redeem-Callbacks).
+If you want to keep statistics generated while testing separate from production stats, create a secondary game profile for each platform in the [Unity Ads Admin](http://unityads.unity3d.com/admin/). Then enter the new game IDs for these profiles into the Test Game ID fields in the inspector. Test profiles can also be useful if you have a development server for testing [S2S redeem callbacks](https://github.com/Applifier/unity-ads/wiki/Server-to-server-Redeem-Callbacks).
 
 ## Unity Ads Demo Scripts
 
