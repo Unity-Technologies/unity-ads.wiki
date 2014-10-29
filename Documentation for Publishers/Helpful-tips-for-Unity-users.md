@@ -15,10 +15,10 @@ And finally, enable Development Mode in Build Settings to enable test mode and S
 
 ### Features and Benefits
 
-A few of the benefits of using the UnityAdsHelper script are:
-* it manages your game IDs by platform 
-* it manages your test mode settings 
-* it manages SDK debug output levels
+A few of the benefits of using the UnityAdsHelper script:
+* Manage game IDs by platform 
+* Manage test mode settings 
+* Manage SDK debug output levels
 
 This gives you the flexibility to test without the hassle of having to make changes to your code, or risk submitting a production build with test mode still enabled. Use this script to customize and create new ShowAd and HandleShowResult methods. Then call your ShowAd methods from any script in your project.
 
