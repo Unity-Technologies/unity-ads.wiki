@@ -1,4 +1,6 @@
-As a quick drag-n-drop solution we are providing this [Unity Ads Helper script](https://gist.github.com/wcoastsands/9c1682579412efd49e32). Simply add it to a new game object in your scene, enter the game IDs specific to each platform in the fields provided, and then call UnityAdsHelper.ShowAd() from anywhere in your game code to show an ad.
+As a quick drag-n-drop solution we are providing this [Unity Ads Helper script](https://gist.github.com/wcoastsands/9c1682579412efd49e32). 
+
+Simply add it to a new game object in your scene, enter the game IDs specific to each platform in the fields provided, and then call UnityAdsHelper.ShowAd() from anywhere in your game code to show an ad.
 
 A few of the benefits of using this script is that it manages your game IDs, test mode, and SDK debug output levels for you depending on whether Build Settings has Development Build enabled. This gives you the flexibility to test without the hassle of having to make changes to your code, or risk submitting a production build with test mode still enabled. Use this script to customize and create new ShowAd and HandleShowResult methods. Then call them from any script in your project.
 
