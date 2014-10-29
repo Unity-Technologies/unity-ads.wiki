@@ -1,3 +1,5 @@
+/* Title: Helpful tips for Unity users */
+
 As a quick drag-n-drop solution we are providing this [Unity Ads Helper script](https://gist.github.com/wcoastsands/9c1682579412efd49e32). 
 
 Simply add it to a new game object in your scene, enter the game IDs specific to each platform in the fields provided, and then call UnityAdsHelper.ShowAd() from anywhere in your game code to show an ad.
