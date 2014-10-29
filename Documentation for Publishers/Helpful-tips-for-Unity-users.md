@@ -26,7 +26,7 @@ If you want to keep usage stats generated while testing separate from production
 
 ## Unity Ads Demo Scripts
 
-The following demo scripts are just a few examples of how to integrate Unity Ads into your project. Each demo is fully commented to help get you up to speed quickly:
+The following demo scripts are just a few examples of how to integrate Unity Ads into your Unity project. Each demo is fully commented to help you quickly get up to speed:
 * [Basic Unity Ads Demo](https://gist.github.com/wcoastsands/3d003528a76f94fa2ede)
 * [Robust Unity Ads Demo](https://gist.github.com/wcoastsands/ddca26812e5e31bc81e3)
 * [Super Simple Unity Ads Demo](https://gist.github.com/wcoastsands/b2b8b018a0ffe07e3aee)
