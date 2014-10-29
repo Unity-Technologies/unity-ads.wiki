@@ -3,7 +3,7 @@
 ## Unity Ads Helper Script
 
 As a quick drag-n-drop solution to integrating Unity Ads, try using this:
-* [Unity Ads Helper script](https://gist.github.com/wcoastsands/9c1682579412efd49e32) 
+* [Unity Ads Helper Script](https://gist.github.com/wcoastsands/9c1682579412efd49e32) 
 
 ### How to Use It
 
@@ -26,7 +26,7 @@ If you want to keep usage stats generated while testing separate from production
 
 ## Unity Ads Demo Scripts
 
-The following demo scripts are just a few examples of how to integrate Unity Ads into your Unity project. Each demo is fully commented to help you quickly get up to speed:
+The following demo scripts are just a few examples of how to integrate Unity Ads into your Unity project. Each demo is fully commented to help quickly get you up to speed with Unity Ads:
 * [Basic Unity Ads Demo](https://gist.github.com/wcoastsands/3d003528a76f94fa2ede)
 * [Robust Unity Ads Demo](https://gist.github.com/wcoastsands/ddca26812e5e31bc81e3)
 * [Super Simple Unity Ads Demo](https://gist.github.com/wcoastsands/b2b8b018a0ffe07e3aee)
