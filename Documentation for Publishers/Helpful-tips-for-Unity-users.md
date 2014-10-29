@@ -2,7 +2,7 @@ As a quick drag-n-drop solution we are providing this [Unity Ads Helper script](
 
 Simply add it to a new game object in your scene, enter the game IDs specific to each platform in the fields provided, and then call UnityAdsHelper.ShowAd() from anywhere in your game code to show an ad.
 
-A few of the benefits of using this script is that it manages your game IDs, test mode, and SDK debug output levels for you depending on whether Build Settings in Unity has Development Build enabled. This gives you the flexibility to test without the hassle of having to make changes to your code, or risk submitting a production build with test mode still enabled. Use this script to customize and create new ShowAd and HandleShowResult methods. Then call them from any script in your project.
+A few of the benefits of using this script is that it manages your game IDs, test mode, and SDK debug output levels for you depending on whether Build Settings in Unity has Development Build enabled. This gives you the flexibility to test without the hassle of having to make changes to your code, or risk submitting a production build with test mode still enabled. Use this script to customize and create new ShowAd and HandleShowResult methods. Then call your ShowAd methods from any script in your project.
 
 If you want to keep usage stats generated while testing separate from production stats, create a secondary game profile for each platform in the [Unity Ads Admin](http://unityads.unity3d.com/admin/), then enter the new game IDs into the Test Game ID fields. Test profiles can also be useful if you have a development server for testing [S2S redeem callbacks](https://github.com/Applifier/unity-ads/wiki/Server-to-server-Redeem-Callbacks).
 
