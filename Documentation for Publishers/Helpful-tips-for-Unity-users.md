@@ -1,4 +1,4 @@
-/* Title: Helpful tips for Unity users */
+# Helpful tips for Unity users
 
 As a quick drag-n-drop solution we are providing this [Unity Ads Helper script](https://gist.github.com/wcoastsands/9c1682579412efd49e32). 
 
