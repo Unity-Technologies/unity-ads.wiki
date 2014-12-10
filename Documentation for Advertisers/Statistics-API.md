@@ -1,5 +1,5 @@
 /*
-Title: Statistics API
+Title: Statistics API for advertisers
 Sort: 8
 */
 
