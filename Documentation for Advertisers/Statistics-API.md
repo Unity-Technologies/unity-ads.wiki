@@ -38,7 +38,9 @@ The statistics server always requires signed URLs and will not work if accessed 
 
 ### Monetization statistics (Use this API to get statistics from your monetising games)
 
-See separate document about monetisation stats API here: (./Documentation for Publishers/Statistics-API-for-monetisation)
+See separate document about monetisation stats API here:  [Unity Ads statistics API for monetisation](./Documentation for Publishers/Statistics-API-for-monetisation)
+
+
 
 ### Acquisition statistics (Use this API to get statistics from your advertising campaigns)
 The acquisition statistics API is similar to the monetization one and supports the following request format:
