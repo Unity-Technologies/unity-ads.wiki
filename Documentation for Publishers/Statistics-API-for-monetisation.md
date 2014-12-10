@@ -1,5 +1,5 @@
 /*
-Title: Statistics API for monetising
+Title: Statistics API for monetisation
 Sort: 8
 */
 
