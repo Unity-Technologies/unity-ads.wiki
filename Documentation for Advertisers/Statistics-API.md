@@ -36,61 +36,9 @@ The statistics server always requires signed URLs and will not work if accessed 
 
 ### Request Format
 
-#### Monetization statistics (Use this API to get statistics from your monetising games)
-The monetization statistics API supports the following request format:
+### Monetization statistics (Use this API to get statistics from your monetising games)
 
-```
-http://gameads-admin.applifier.com/stats/monetization-api?apikey=<apikey>&fields=<fields>[&splitBy=<splitbyfields>][&scale=<scale>][&start=<startDate>][&end=<endDate>][&sourceIds=<sourceIds>]
-```
-where:
-
-- `<apikey>` is the api authentication key retrieved from the [Unity Ads Admin Panel][1]
-- `<fields>` contains a comma separated list of available fields:
-  - adrequests – number of campaign queries to the server
-  - available – how many times there were inventory
-  - offers – how many times the offer screen was opened
-  - started – how many times the user started the video
-  - views – how many times the user completed the video view
-  - revenue – how much money was earned
-  
-The default format is `all`.
-
-- `<splitbyfields>` contains a comma-separated list of dimension in which to split the data:
- - `source` – the data is split by source game
- - `zone` – the data is split by source game's zones
- - `country` – the data is split by users’ country
-
-The default split by is `country`. If you don’t want to split by country or source you can write `splitBy=none`. You can split the data in both dimensions.
-
-> Note: Splitting the statistics data across multiple dimensions at the same time grows the data size exponentially. The processing time might end up being too long and cause the request to fail. All the requests taking more than a minute to generate the data will be terminated at 60 seconds.
-
-- `<scale>` – contains the time resolution of the data. Each day is split at 00:00 UTC. The available values for scale are:
- - `all` – removes time resolution completely and provides the total sum of values within the defined period
- - `hour` –
- - `day` –
- - `week` –
- - `month` –
- - `quarter` –
- - `year` –
- 
-The default is `day`.
-
-- `<startDate>` & `<endDate>` – contains the start and end times for the data. The dates are accepted in following formats:
- - negative numbers are treated as days relative to the current date. For example: `-7` is a week ago.
- - Date string in ISO format `YYYY-MM-DDTHH:mm:SS:hhhZ`, for example: `2013-02-01T14:00:00.000Z`
-The default start date is `-7` and end date is `0` to get the past week’s data.
-
-> Note: The start and end dates will be rounded to the previous equivalent time according to the current resolution. For example, if the resolution is day, the above `14:00:00.000Z` will be rounded to `00:00:00.000Z`.
-
-`<sourceIds>` – comma separated list of game ids to filter the results. By default, all the games of the developer will be included.
-
-Example:
-
-```
-curl -L "http://gameads-admin.applifier.com/stats/monetization-api?apikey=c4ca4238a0b923820dcc509a6f75849bc81e728d9d4c2f636f067f89cc14862c&splitBy=zone,country&fields=adrequests,available,offers,views&start=2013-02-01T00:00:00.000Z&end=2013-03-01T00:00:00.000Z&scale=day&sourceIds=7162"
-```
-
----
+See separate document about monetisation stats API here: (./Documentation for Publishers/Statistics-API-for-monetisation)
 
 ### Acquisition statistics (Use this API to get statistics from your advertising campaigns)
 The acquisition statistics API is similar to the monetization one and supports the following request format:
