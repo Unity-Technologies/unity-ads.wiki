@@ -109,8 +109,9 @@ This functionality allows different configurations for different ads setup in th
 
 You should call `setZone` just before calling `show`. Example:
 ```java
+UnityAds.setZone("12540-1392899280");
+
 if(UnityAds.canShow() && UnityAds.canShowAds()) {
-  UnityAds.setZone("12540-1392899280");
   UnityAds.show();
 }
 ```
