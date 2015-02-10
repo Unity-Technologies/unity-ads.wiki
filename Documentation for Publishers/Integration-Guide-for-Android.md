@@ -107,7 +107,7 @@ This functionality allows different configurations for different ads setup in th
   public boolean setZone(String zoneId, String rewardItemKey) 
 ```
 
-You should call `setZone` just before calling `show`. Example:
+You should call `setZone` just before attempting to show an ad using that specific zone. Example:
 ```java
 UnityAds.setZone("12540-1392899280");
 
