@@ -14,7 +14,9 @@ A: The basic things we require are listed on UnityAds payment request instructio
 
 ### Q: I do not have a VAT number, can I get paid?
 
-A: VAT (Value Added Tax) number is required in European Union. The local legislation in each country specifies when you need to apply for a VAT number. If you do not have it, just state ”No VAT” to the field. If you have one, please state it to the corresponding field and also to each invoice in EU format.
+A: VAT (Value Added Tax) number is required in European Union. The local legislation in each country specifies when you need to apply for a VAT number. 
+
+If you do not have it, just state ”No VAT” to the field. If you have one, please state it to the corresponding field and also to each invoice in EU format.
 
 
 ### Q: I am a private person, can I get paid?
@@ -29,7 +31,7 @@ These agreements are in place to reduce any possible double taxation and sets gu
 
 You should consult your own tax office for further guidance or ask our support for specific tax percentages.
 
-*We will deduct the taxes that are specified in the tax agreements*, any possible tax refunds or additional taxes need to be sorted by yourself.
+**We will deduct the taxes that are specified in the tax agreements**, any possible tax refunds or additional taxes need to be sorted by yourself.
 
 ### Q: When do I get paid?
 
@@ -38,4 +40,6 @@ A: Once you have invoiced your earnings from us, it will take 30 days for us to 
 
 ### Q: I noticed that my earnings account balance was deducted, does that mean the funds have been transferred?
 
-A: When you see the funds deducted from your account, you can be sure the payment has been checked, processed and moved to payment. It does not mean the funds have been paid, it means they have been cleared. The payment date is net 30 days upon receipt of the invoice. The balance won’t necessarily change immediately after you have sent the invoice to us.
+A: When you see the funds deducted from your account, you can be sure the payment has been checked, processed and moved to payment. 
+
+It does not mean the funds have been paid, it means they have been cleared. The payment date is net 30 days upon receipt of the invoice. The balance won’t necessarily change immediately after you have sent the invoice to us.
