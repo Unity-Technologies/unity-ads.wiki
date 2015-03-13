@@ -27,7 +27,9 @@ A: In general, there are no taxes to be deducted from payments to companies or s
 
 These agreements are in place to reduce any possible double taxation and sets guidelines for personal taxation rules. In general, the taxes for ad income are usually between 0 and 15%, but can also go higher for certain countries. 
 
-You should consult your own tax office for further guidance or ask our support for specific tax percentages. We will deduct the taxes that are specified in the tax agreements, any possible tax refunds or additional taxes need to be sorted by yourself.
+You should consult your own tax office for further guidance or ask our support for specific tax percentages.
+
+*We will deduct the taxes that are specified in the tax agreements*, any possible tax refunds or additional taxes need to be sorted by yourself.
 
 ### Q: When do I get paid?
 
