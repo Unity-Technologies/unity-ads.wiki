@@ -31,7 +31,7 @@ These agreements are in place to reduce any possible double taxation and sets gu
 
 You should consult your own tax office for further guidance or ask our support for specific tax percentages.
 
-**We will deduct the taxes that are specified in the tax agreements**, any possible tax refunds or additional taxes need to be sorted by yourself.
+**We will deduct from your payment the taxes that are specified in the tax agreements**, any possible tax refunds or additional taxes need to be sorted by yourself.
 
 ### Q: When do I get paid?
 
