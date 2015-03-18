@@ -43,7 +43,7 @@ Then, to your `-application:didFinishLaunchingWithOptions: -method`, add the ini
 
 ```objective-c
 // Initialize Unity Ads
-[[UnityAds sharedInstance] startWithGameId:"YOUR_GAME_ID_HERE" andViewController:myViewController];
+[[UnityAds sharedInstance] startWithGameId:@"YOUR_GAME_ID_HERE" andViewController:myViewController];
 ```
 
 > 
@@ -51,12 +51,12 @@ Then, to your `-application:didFinishLaunchingWithOptions: -method`, add the ini
 > You can find this in the [Unity Ads Admin Panel][2] under the section ``“Publisher > Games”``.
 > 
 
-If for some reason you cannot pass the view controller to Unity Ads at the time when it is initialised, you can init Unity Ads with just calling ``startWithGameId``, without the view controller. 
+If for some reason you cannot pass the view controller to Unity Ads at the time when it is initialized, you can init Unity Ads with just calling ``startWithGameId``, without the view controller. 
 
 Example:
 
 ```objective-c
-[[UnityAds sharedInstance] startWithGameId:"YOUR_GAME_ID_HERE"];
+[[UnityAds sharedInstance] startWithGameId:@"YOUR_GAME_ID_HERE"];
 ```
 
 Then you need to, before using Unity Ads, pass the view controller via the ``setViewController`` method:
@@ -106,10 +106,14 @@ The `rewardItemKey` is defined in the [Unity Ads Admin Panel][2] when defining a
 
 
 ```objective-c
-if ([[UnityAds sharedInstance] canShowAds])
+// Set the zone before checking readiness or attempting to show.
+[[UnityAds sharedInstance] setZone:@"rewardedVideoZone"];
+ 
+// Use the canShow method to check for zone readiness,
+//  then use the canShowAds method to check for ad readiness.
+if ([[UnityAds sharedInstance] canShow] && [[UnityAds sharedInstance] canShowAds])
 {
-    // Show an offer somewhere in the game UI
-    [[UnityAds sharedInstance] setZone:@"1104-987423907423"];
+    // If both are ready, show the ad.
     [[UnityAds sharedInstance] show];
 }
 ```
@@ -223,7 +227,7 @@ To test your integration, you can run Unity Ads in test mode. This can be achiev
 [[UnityAds sharedInstance] setTestMode:YES];
 [[UnityAds sharedInstance] setDebugMode:YES];
 
-[[UnityAds sharedInstance] startWithGameId:"YOUR_GAME_ID_HERE" andWithViewController:myViewController];
+[[UnityAds sharedInstance] startWithGameId:@"YOUR_GAME_ID_HERE" andWithViewController:myViewController];
 ```
 ### Configuring Unity Ads on the Unity Ads Admin Panel
 To configure Unity Ads for your iOS game, log into the [Unity Ads Admin Panel][2] at https://unityads.unity3d.com/admin/.
