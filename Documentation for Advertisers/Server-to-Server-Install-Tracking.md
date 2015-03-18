@@ -71,7 +71,7 @@ The following identification parameters must be relayed in the Postback URL requ
 |`advertisingTrackingId` (in Android)|[Google Advertising ID][7] in the lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs whenever available  (either raw form or md5 must be used).|
 |`advertisingTrackingIdMD5` (in Android)|[Google Advertising ID][7] in md5 hashed form, hashed from lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs whenever available  (either raw form or md5 must be used).|
 |`androidId`| [Android ID][8] (from its original lower case form or an MD5 hash from its original form). Compulsory for all Android installs which don't have Google Advertising ID|
-|`attributed`|Flag (1 or 0) denoting whether this install is attributed to UnityAds and can be charged. The default is attributed=1. With attributed=0, the install will only be marked to the player and will not be charged. Note: this parameter should only used if using Blanket Transmission, i.e. all installs are sent instead of just attributed.|
+|`attributed`|Flag (1 or 0) denoting whether this install is attributed to Unity Ads and can be charged. The default is attributed=1. With attributed=0, the install will only be marked to the player and will not be charged. Note: this parameter should only used if using Blanket Transmission, i.e. all installs are sent instead of just attributed.|
 
 ### Postback URL Response Format
 Responses from Unity Ads' install tracking server are output as JSON. If the message was received successfully, the server will respond with a *status* field, with the value of *ok*. The server also always outputs it’s HTTP response code.
@@ -93,12 +93,12 @@ If the *status* field is not present, any available errors are available in the 
 #### MobileAppTracking by Tune (previously HasOffers)
 To configure your Unity Ads campaign tracking via [MobileAppTracking by Tune][3]:
 
-1. Select UnityAds from the available Ad Networks list from the HasOffers panel
+1. Select Unity Ads from the available Ad Networks list from the HasOffers panel
 1. Select the offer from your offer’s list. Leave the destination at Default
 1. Hit Generate Link button
 1. Hit the Copy button to copy the link to your clipboard
 1. Paste the link to the Unity Ads Tracking URL field
-1. Enable sending the postback call to UnityAds’s Postback URL
+1. Enable sending the postback call to Unity Ads’s Postback URL
 
 The MobileAppTracking postback URL will be configured automatically and your game ID is sent with the link automatically to MobileAppTracking. You just need to enable sending the postback call.
 
