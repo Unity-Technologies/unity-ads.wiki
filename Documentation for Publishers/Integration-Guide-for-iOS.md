@@ -32,7 +32,7 @@ The process of using Unity Ads in your applications is described below in outlin
 The actual code-level integration is described in the sections below. Should you have any problems integrating the product, log a ticket with us by emailing support@applifier.zendesk.com.
 
 
-#### Initializing UnityAds in your App Delegate
+#### Initializing Unity Ads in your App Delegate
 The first step is to add the UnityAds class to your app delegate. Firstly, you need to include the necessary headers:
 
 ```objective-c
@@ -77,7 +77,7 @@ Example:
 ```
 
 #### Configuring your ViewController as a Delegate
-Your ViewController needs to act as a delegate for UnityAds. First, you must register your ViewController as the delegate with:
+Your ViewController needs to act as a delegate for Unity Ads. First, you must register your ViewController as the delegate with:
 
 ```objective-c
 [[UnityAds sharedInstance] setDelegate:self];
@@ -177,7 +177,7 @@ To create a more flexible incentivization for the users, the Unity Ads SDK allow
 
 Each integration needs to define a default reward item in the Admin Panel, which will be used if you do not explicitly choose a reward item in your client-side code.
 
-You can change the reward item to be shown to the user by calling the - `(BOOL)setRewardItemKey:(NSString *)rewardItemKey; method` of the UnityAds instance.
+You can change the reward item to be shown to the user by calling the - `(BOOL)setRewardItemKey:(NSString *)rewardItemKey; method` of the Unity Ads instance.
 
 Example:
 ```objective-c
