@@ -61,7 +61,7 @@ On Android and iOS the communication between C# and native Android/iOS happens v
 
 #### More information in Unity forums
 
-You can probably find a lot of answers and questions in Unity forums dedicated to UnityAds. We also try to answer questions in forums.
+You can probably find a lot of answers and questions in Unity forums dedicated to Unity Ads. We also try to answer questions in forums.
 
 http://forum.unity3d.com/forums/unity-ads.67/
 
