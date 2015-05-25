@@ -78,7 +78,7 @@ The default split by is `country`. If you don’t want to split the data at all 
 
 The default is `day`.
 
-- `<startDate>` & `<endDate>` – contains the start and end times for the data. The dates are accepted in following formats:
+- `<startDate>` & `<endDate>` – contains the start (inclusive) and end (exclusive) times for the data. The dates are accepted in following formats:
  - negative numbers are treated as days relative to the current date. For example: `-7` is a week ago.
  - Date string in ISO format `YYYY-MM-DDTHH:mm:SS:hhhZ`, for example: `2013-02-01T14:00:00.000Z`
 
