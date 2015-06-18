@@ -25,11 +25,9 @@ The process of using Unity Ads in your applications is described below in outlin
 - Wait for the user to complete watching the video, and reward the item to the user
 
 > Note: 
-> You also need to include ``StoreKit.framework`` to your project to compile the project. 
-> If you are targeting iOS 6, you also need to drag and drop the `AdSupport.framework` to your project as well.
->
+> You also need to include ``StoreKit.framework``, ``AdSupport.framework`` and ``CoreTelephony.framework`` to your project to compile the project.
 
-The actual code-level integration is described in the sections below. Should you have any problems integrating the product, log a ticket with us by emailing support@applifier.zendesk.com.
+The actual code-level integration is described in the sections below. Should you have any problems integrating the product, log a ticket with us by emailing unityads-support@unity3d.com.
 
 
 #### Initializing Unity Ads in your App Delegate
@@ -93,7 +91,7 @@ This delegate method is called when the user has completed watching a video with
 
 
 #### Showing Video Ads with Unity Ads
-When you have initialized the Unity Ads SDK, and have added your ViewController as the Unity Ads delegate, you can now show ads in your application. Prior to showing ads, however, you should always check if there is an ad available for the current user. You will do this using the `canShow method` that checks if the ad unit can be shown and the `canShowAds method` that checks if there is inventory available of the `UnityAds class`. When you have done these checks, you can show an ad to the user using the ``show method``.
+When you have initialized the Unity Ads SDK, and have added your ViewController as the Unity Ads delegate, you can now show ads in your application. Prior to showing ads, however, you should always check if there is an ad available for the current user. You will do this using the `canShow method` that checks if the ad unit can be shown and checks if there is inventory available. When you have done these checks, you can show an ad to the user using the ``show method``.
 
 ##### Using Ad Placement (Zones)
 
@@ -111,7 +109,7 @@ The `rewardItemKey` is defined in the [Unity Ads Admin Panel][2] when defining a
  
 // Use the canShow method to check for zone readiness,
 //  then use the canShowAds method to check for ad readiness.
-if ([[UnityAds sharedInstance] canShow] && [[UnityAds sharedInstance] canShowAds])
+if ([[UnityAds sharedInstance] canShow])
 {
     // If both are ready, show the ad.
     [[UnityAds sharedInstance] show];
