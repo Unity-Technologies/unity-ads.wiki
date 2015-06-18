@@ -24,7 +24,7 @@ The process of using Unity Ads in your applications is described below in outlin
 - Show Unity Ads to user
 - Wait for the user to complete watching the video and (optionally) reward an item to the user
 
-The actual code-level integration is described in the sections below. Should you have any problems integrating the product, log a ticket with us by emailing support@applifier.zendesk.com.
+The actual code-level integration is described in the sections below. Should you have any problems integrating the product, log a ticket with us by emailing unityads-support@unity3d.com.
 
 #### Add the Unity Ads SDK to Your Project
 
@@ -91,10 +91,10 @@ The interface also provides information about user interaction with the Unity Ad
 - `onVideoCompleted(String itemKey, boolean skipped)` – Called when the video playback is completed. This step also notifies you that the user should be rewarded.
 
 ##### Showing Unity Ads
-Once Unity Ads SDK has been initialized, you can show Unity Ads ads to the user. You need to verify both that the ad unit is ready to show with the `canShow method` and that there is inventory for the current user with the `canShowAds method`. Afterwards you can simply call the `show method` that will show the ad to the user. By default the default zone configuration is used.
+Once Unity Ads SDK has been initialized, you can show Unity Ads ads to the user. You need to verify that the ad unit is ready and there is inventory for the current user with the `canShow method`. Afterwards you can simply call the `show method` that will show the ad to the user. By default the default zone configuration is used.
 
 ```java
-if(UnityAds.canShow() && UnityAds.canShowAds()) {
+if(UnityAds.canShow()) {
   UnityAds.show();
 }
 ```
@@ -113,13 +113,15 @@ Example:
 ```java
 UnityAds.setZone("12540-1392899280");
 
-if(UnityAds.canShow() && UnityAds.canShowAds()) {
+if(UnityAds.canShow()) {
   UnityAds.show();
 }
 ```
 
 The `zoneId` is defined in the [Unity Ads Admin Panel][1] when defining an Ad-placement.
 The `rewardItemKey` is defined in the [Unity Ads Admin Panel][1] when defining a reward item.
+
+You can get the currently active zone with `getZone` method that returns the currently active zoneId as a String.
 
 **Note:** The way this API works is that you either don't call `setZone` at all and use the default ad placement settings everywhere, or you explicitly call `setZone` always before calling `show`.
 
