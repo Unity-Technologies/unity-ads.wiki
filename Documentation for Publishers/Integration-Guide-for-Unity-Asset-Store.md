@@ -6,7 +6,7 @@
 
 * Check that Advertisement.isSupported returns true
 * Call Advertisement.Initialize with app id
-* When advertisements have been initialized, Advertisement.isReady returns true
+* When advertisements have been initialized, Advertisement.IsReady returns true
 * Call Advertisement.Show whenever you want to show an advertisement
 
 ## Sample code
@@ -21,7 +21,6 @@ using UnityEngine.Advertisements;
 public class AdvertisementTest : MonoBehaviour {
 	void Awake() {
 		if (Advertisement.isSupported) {
-			Advertisement.allowPrecache = true;
 			Advertisement.Initialize (<YOUR GAME ID HERE>);
 		} else {
 			Debug.Log("Platform not supported");
@@ -29,10 +28,9 @@ public class AdvertisementTest : MonoBehaviour {
 	}
 
 	void OnGUI() {
-		if(GUI.Button(new Rect(10, 10, 150, 50), Advertisement.isReady() ? "Show Ad" : "Waiting...")) {
+		if(GUI.Button(new Rect(10, 10, 150, 50), Advertisement.IsReady() ? "Show Ad" : "Waiting...")) {
 			// Show with default zone, pause engine and print result to debug log
 			Advertisement.Show(null, new ShowOptions {
-				pause = true,
 				resultCallback = result => {
 					Debug.Log(result.ToString());
 				}
@@ -46,10 +44,10 @@ public class AdvertisementTest : MonoBehaviour {
 
 #### Is ready and zones
 
-This example code is using the default zone by calling `Advertisement.isReady()` and `Advertisement.Show(null, ...)`. If you are using a different ad placement, you **must** use the correct zoneId for both the `isReady` and the `Show` methods. For example:
+This example code is using the default zone by calling `Advertisement.IsReady()` and `Advertisement.Show(null, ...)`. If you are using a different ad placement, you **must** use the correct zoneId for both the `IsReady` and the `Show` methods. For example:
 
 ```
-if(Advertisement.isReady("pictureZone")) {
+if(Advertisement.IsReady("pictureZone")) {
 	Advertisement.Show("pictureZone", ...);
 }
 ```
@@ -75,14 +73,14 @@ All advertisement APIs are available under UnityEngine.Advertisements namespace.
 **static public DebugLevel debugLevel**
 
 `public enum DebugLevel {
-  NONE = 0,
-  ERROR = 1,
-  WARNING = 2,
-  INFO = 4,
-  DEBUG = 8
+  None = 0,
+  Error = 1,
+  Warning = 2,
+  Info = 4,
+  Debug = 8
 }`
 
-Controls the amount of logging Unity Ads does. Defaults to ERROR, WARNING and INFO. For debug builds the default is ERROR, WARNING, INFO and DEBUG.
+Controls the amount of logging Unity Ads does. Defaults to Error, Warning and Info. For debug builds the default is Error, Warning, Info and Debug.
 
 **static public bool isSupported**
 
@@ -96,11 +94,7 @@ Returns true if advertisement package has been successfully initialized, false o
 
 Initializes advertisement framework. Initialization may fail due to no network being available. You can initialize the framework only once and currently there is no support for reinitialization after failed initialization. You can use the `testMode` parameter to enable the test mode, which allows you to receive test advertisements regardless of server side filtering.
 
-**static public bool allowPrecache**
-
-This property suggests whether advertisements should be precached before showing them. This property is a suggestion for the advertisement package and it might be ignored. Set true for precaching, false for not precaching.
-
-**static public bool isReady(string zoneId = null)**
+**static public bool IsReady(string zoneId = null)**
 
 Returns true if advertisements are ready. If zoneId is given, then method call applies for that zone.
 
@@ -114,17 +108,9 @@ Shows advertisement. If zoneId is given, then method call applies for that zone.
 
 ### ShowOptions class
 
-**public bool pause**
-
-This option suggests whether Unity engine should be paused and the audio muted when advertisement is shown. Some forms of advertisements require that engine is paused so those ads will pause engine regardless of this option. Set true to suggest that Unity engine should be paused during advertisement. Set false to suggest that Unity engine should continue running during advertisement.
-
 **public Action&lt;ShowResult&gt; resultCallback**
 
 Method to call after advertisement has been shown. ShowResult values are Failed, Skipped, Finished
-
-### ShowOptionsExtended class
-
-This class is available in the `UnityEngine.Advertisements.Optional` namespace, you can use it as a replacement for the `ShowOptions` class.
 
 **public string gamerSid**
 
