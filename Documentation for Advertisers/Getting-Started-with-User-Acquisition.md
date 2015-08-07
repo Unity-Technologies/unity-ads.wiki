@@ -19,9 +19,10 @@ The first step in getting started with Unity Ads is to create an account. You ca
 
 **Step 2:** Verify your UDN account via email
 
-**Step 3:** [Sign in to the UDN] (https://accounts.unity3d.com/sign-in)
+**Step 3:** [Sign in to the UDN](https://accounts.unity3d.com/sign-in)
 
-**Step 4:** Head over to the [Unity Ads signup page] (https://unityads.unity3d.com/admin/#signup) and register for the Unity Ads service
+**Step 4:** Head over to the [Unity Ads signup page](https://unityads.unity3d.com/admin/#signup) and register for the Unity Ads service
+
 
 [⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)
 
