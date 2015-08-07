@@ -6,11 +6,11 @@ Sort: 1
 This document serves to help marketers quickly get started with user acquisition campaigns through Unity Ads
 
 ## Outline
-* [Sign Up and Verify Account] (#sign-up-and-verify-account)
-* [Add a Game] (#add-a-game)
-* [Add Video Creatives] (#add-video-creatives)
-* [Set Up a Campaign] (#set-up-a-campaign)
-* [Submit For Moderation] (#submit-for-moderation)
+* [Sign Up and Verify Account](#sign-up-and-verify-account)
+* [Add a Game](#add-a-game)
+* [Add Video Creatives](#add-video-creatives)
+* [Set Up a Campaign](#set-up-a-campaign)
+* [Submit for Moderation](#submit-for-moderation)
 
 ## Sign Up and Verify Account
 The first step in getting started with Unity Ads is to create an account. You can do this by following the steps below:
