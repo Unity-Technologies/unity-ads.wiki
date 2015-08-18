@@ -1,5 +1,5 @@
 /*
-Title: Terms of service
+Title: Terms of service - Ads publishers
 */
 
 ## APPLIFIER ADS PUBLISHER AGREEMENT
