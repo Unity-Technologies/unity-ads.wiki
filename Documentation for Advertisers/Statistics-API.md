@@ -78,13 +78,13 @@ The default split by is `country`. If you don’t want to split the data at all 
 
 The default is `day`.
 
-- `<startDate>` & `<endDate>` – contains the start and end times for the data. The dates are accepted in following formats:
+- `<startDate>` & `<endDate>` – contains the start (inclusive) and end (exclusive) times for the data. The dates are accepted in following formats:
  - negative numbers are treated as days relative to the current date. For example: `-7` is a week ago.
  - Date string in ISO format `YYYY-MM-DDTHH:mm:SS:hhhZ`, for example: `2013-02-01T14:00:00.000Z`
 
 The default start date is `-7` and end date is `0` to get the past week’s data.
 
-> Note: The start and end dates will be rounded to the previous equivalent time according to the current resolution. For example, if the resolution is day, the above `14:00:00.000Z` will be rounded to `00:00:00.000Z`.
+> Note: The start and end dates will be rounded upwards to next full hour. For example, the `14:00:05.000Z` will be rounded to `15:00:00.000Z`. Also note that if using scale `day`, using non-midnight `<startDate>` & `<endDate>` will still select the range per hour and not the whole day.
 
 - `<targetIds>` – comma separated list of target game ids to filter the results. By default, all the games of the advertiser will be included.
 - `<campaigns>` – comma separated list of campaign ids to filter the results. By default, all the campaigns of the advertiser will be included.

@@ -2,77 +2,99 @@
 Sort: 1
 */
 
-# Getting Started with UnityAds – User Acquisition with videos
+# Getting Started with Unity Ads: Self-Service User Acquisition
+This document serves to help marketers quickly get started with user acquisition campaigns through Unity Ads
 
-## Setting Up A Video Campaign
+## Outline
+* [Sign Up and Verify Account](#sign-up-and-verify-account)
+* [Add a Game](#add-a-game)
+* [Add Video Creatives](#add-video-creatives)
+* [Set Up a Campaign](#set-up-a-campaign)
+* [Submit for Moderation](#submit-for-moderation)
 
-Welcome to Unity Ads! By setting up your first campaign, you will be
-ready to leverage our 100% game-only video ad network to acquire the
-most high quality users out there.
+## Sign Up and Verify Account
+The first step in getting started with Unity Ads is to create an account. You can do this by following the steps below:
 
-Once you have created a user account at my.applifier.com, you are ready
-to create your first campaign! Make sure you have all the information
-and assets you need for launch by following the Campaign Checklist. Once
-you have gathered all these requirements, you can follow these steps to
-get started:
+**Step 1:** [Create a Unity Developer Network account](https://accounts.unity3d.com/sign-up)
 
-​1. Click on “Campaigns” under the “Acquire” heading on the left side panel.
+**Step 2:** Verify your UDN account via email
 
-​2. Click the “Create New Campaign” button, followed by the “Add New Game” button.
+**Step 3:** [Sign in to the UDN](https://accounts.unity3d.com/sign-in)
 
-​3. Enter in the iTunes AppStore or Google Play URL of your game. If your game is not live yet, you can set up a draft account in order to do testing and to receive the game’s Game ID. Please remember to add the game details back in once you are ready to go live.
-
-​4. By entering in your game details, your game will be assigned a Game ID. You can find this under Acquire \> Campaigns in the Game Details section towards the bottom. You can now use this Game ID to configure
-the postback URL for install tracking. You can find more information on install tracking [here](./Server-to-Server-Install-Tracking).
-
-​5. Now that you have added your game, you can create a video ad campaign around it. Go to “Create New Campaign” and select the game for which you would like to create the campaign.
-
-​6. Follow the campaign creation wizard as it guides you through the setup. 
-
-a.) Section 1 -- Campaign info: You will enter general information like
-campaign name, type, start/end date, total campaign budget and daily
-cap, and the tracking URL. Please be sure the URL has all the required
-parameters and does not redirect to the AppStore or Google Play. For
-more information on tracking setup, please click here.
-
-b.) Section 2 -- Assets: Upload your video ad trailer and static image
-endscreens. The asset requirements are:
-
--   A 15 to 20-second video advertisement your game
--   One 640×360 promotional graphic: the video thumbnail for the offer
-    screen
--   One 800×600 promotional graphic: endscreen landscape image with 100
-    pixels crop zone in both sides
--   One 600×800 promotional graphic: endscreen portrait image with 100
-    pixels crop zone in top and bottom
--   A 10 to 50 characters long tag line of the game
-
-Please see more detail about the creative requirements [here](./Campaign-Creatives-for-video-ads).
-
-c.) Section 3 – Targeting: Here you can enter your geo targets and
-device targeting. To set bids, please contact Client Services.
-
-d.) Section 4 – Review: Review your setup and ensure there are no
-missing assets or other required items. After you hit Save, you have
-just created your first campaign!
+**Step 4:** Head over to the [Unity Ads signup page](https://unityads.unity3d.com/admin/#signup) and register for the Unity Ads service
 
 
-7.) Now that you have created your campaign, please contact Client Services (adops@unity3d.com) so they can review and moderate it. At this time, they will also perform a tracking test to ensure all install information is being passed back and forth properly. Once your campaigns have met these criteria, they will go live and you can begin acquiring users.
+[⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)
+
+## Add a Game
+The next step after creating and verifying your account is to add a game. All campaigns and creatives will be stored at the game level in the Unity Ads dashboard. 
+
+**Step 1:** Select "Games" from the left-hand side of the dashboard
+
+**Step 2:** Hit "Add New Game" to begin the process of adding your game
+
+**Step 3:** Select which platform your game is live on and input your game's store URL. Then, scrape the app store using the "Look Up Application" button
+
+**Step 4:** Review your game's information, then select the appropriate COPPA targeting for your game and hit "Continue"
+
+[⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)
+
+## Add Video Creatives
+After you've added your game, the next step in starting a UA campaign will be to add the creative assets. These are the videos and end cards that will be shown when the campaigns have begun. 
+
+**Step 1:** Head into the game you just added. To do this, select "Games" from the left-hand side of the dashboard, select the game by clicking on the game name, and then head over to the "Ad Creatives"  
+
+**Step 2:** By default, we create an empty creative pack for you. Select this creative pack by clicking on "Video Creative Packs"
+
+**Step 3:** Once you're inside of the default creative pack, you can drag and drop your video and end cards into their respective field. For more information on our creative specs, check out the [Video Creative Documentation](https://github.com/Applifier/unity-ads/wiki/Campaign-Creatives-for-video-ads). Make sure to save your creative pack after everything has uploaded properly (you'll see "Asset uploaded successfully")
 
 
-## Monitoring Your Campaign
 
-Now that you have set up your first campaign, you can use the tools in the dashboard to maintain and update your campaign as well. Similar to flow the campaign creation process, you can make the following edits to
-your campaign once it is live:
+[⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)
 
--   Duplicating a campaign
--   Setting a future end date on which the campaign will be paused
--   Modifying campaign-level budgets and daily caps
--   Updating video and static image assets
--   Updating tracking links
--   Adding new geo targets
--   Tweaking device/OS targeting
+## Set Up a Campaign
+Now that you've added your game to the dashboard and creatives to your game, its time to set up a new campaign. 
 
-You can also use the dashboard to generate reports, which can be found under Acquire \> Reports. You can run ad-hoc reports on specific campaigns, all campaigns per game, and all campaigns per account. You
-are also able to leverage our reporting API to automate report delivery.
-Instructions on using the API can be found [here](./Statistics-API). 
+**Step 1:** Head back into your game, but this time select "Ad Campaigns", then select "+ Create a Campaign Now" and go through the campaign set up process:
+
+**Campaign Name:** The name of your campaign (required)
+
+**Ad Type:** The type of ad you'd like to run on our network (required - only video ads available at this time)
+
+**Campaign Type:** The payment method you'd like to use for this campaign
+
+* CPI - Cost per Install. You will only be charged when a user installs your app (recommended)
+
+* CPV - Cost per Completed View. You will be charged every time a user completely watches one of your video ads
+
+**Budget Type:** The type of budget you'd like to use for this campaign
+
+* Single budget - this budget input will only be used for this campaign
+
+* Shared budget - you can use this option if you wanted more than one campaign to share a single budget
+
+**Scheduling:** The start and end date that you want to run your campaign for. By default, there won't be an end date
+
+**Creatives Pack:** This is the video that will run on this specific campaign. You can select "Change" to change to a different creative pack. Keep in mind that you'll only see one creative pack by default, unless you've added more than one creative pack.
+
+**Countries and Prices:** In this section, you can change the countries that you want this campaign to target, as well as set the prices for each of those countries. First, click on "Change", which will open up the expanded targeting window. 
+
+Search the country you want to target by using the "Type country to search" box and hit enter to add that country to the targeting list. You can then change the bid by clicking on the country code box. This will bring up a pop-up window where you can change the bid. Hit "OK" to save the bid for that country. 
+
+**Targeting:** 
+
+* Operating System Targeting: The minimum and maximum Operating System targeting parameter allows you to target a specific range of operating systems
+
+* Device Targeting: The device targeting section allows you to target a series of devices (iPad, iPhone, iPad) or a specific device (iPhone 6, iPad Mini 3). This granular targeting is only available on iOS, but will be coming to Android in the near future. Android targeting is broken down by screen size. 
+
+* Connection Targeting: This allows you to target users that are connected to WiFi or a cellular connection. If your game is above the download limits (iOS - 100mb/ Google Play - 50mb), then we suggest targeting WiFi only, as users on cellular wouldn't be able to download your game (which lowers conversion rates and makes you less competitive in our network).
+
+**Third Party Tracking Url:** This is where you will input your tracking URL. This is required for all campaigns that do not have the Unity Ads SDK integrated. For more information on how to set up tracking links, please check out our [S2S Install Tracking](http://unityads.unity3d.com/help/Documentation%20for%20Advertisers/Server-to-Server-Install-Tracking).
+
+[⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)
+## Submit For Moderation
+
+Once your campaign has been completely set up, you'll be able to submit it for moderation. Save your campaign, then head to the top of the campaign's page. There you will see a "Submit for Moderation" button. Someone from the Unity Ads team will moderate your campaign within 24-48 hours. 
+
+
+[⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)

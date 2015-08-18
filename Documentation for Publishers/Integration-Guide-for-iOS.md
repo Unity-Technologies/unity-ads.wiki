@@ -25,14 +25,12 @@ The process of using Unity Ads in your applications is described below in outlin
 - Wait for the user to complete watching the video, and reward the item to the user
 
 > Note: 
-> You also need to include ``StoreKit.framework`` to your project to compile the project. 
-> If you are targeting iOS 6, you also need to drag and drop the `AdSupport.framework` to your project as well.
->
+> You also need to include ``StoreKit.framework``, ``AdSupport.framework`` and ``CoreTelephony.framework`` to your project to compile the project.
 
-The actual code-level integration is described in the sections below. Should you have any problems integrating the product, log a ticket with us by emailing support@applifier.zendesk.com.
+The actual code-level integration is described in the sections below. Should you have any problems integrating the product, log a ticket with us by emailing unityads-support@unity3d.com.
 
 
-#### Initializing UnityAds in your App Delegate
+#### Initializing Unity Ads in your App Delegate
 The first step is to add the UnityAds class to your app delegate. Firstly, you need to include the necessary headers:
 
 ```objective-c
@@ -43,7 +41,7 @@ Then, to your `-application:didFinishLaunchingWithOptions: -method`, add the ini
 
 ```objective-c
 // Initialize Unity Ads
-[[UnityAds sharedInstance] startWithGameId:"YOUR_GAME_ID_HERE" andViewController:myViewController];
+[[UnityAds sharedInstance] startWithGameId:@"YOUR_GAME_ID_HERE" andViewController:myViewController];
 ```
 
 > 
@@ -51,12 +49,12 @@ Then, to your `-application:didFinishLaunchingWithOptions: -method`, add the ini
 > You can find this in the [Unity Ads Admin Panel][2] under the section ``“Publisher > Games”``.
 > 
 
-If for some reason you cannot pass the view controller to Unity Ads at the time when it is initialised, you can init Unity Ads with just calling ``startWithGameId``, without the view controller. 
+If for some reason you cannot pass the view controller to Unity Ads at the time when it is initialized, you can init Unity Ads with just calling ``startWithGameId``, without the view controller. 
 
 Example:
 
 ```objective-c
-[[UnityAds sharedInstance] startWithGameId:"YOUR_GAME_ID_HERE"];
+[[UnityAds sharedInstance] startWithGameId:@"YOUR_GAME_ID_HERE"];
 ```
 
 Then you need to, before using Unity Ads, pass the view controller via the ``setViewController`` method:
@@ -77,7 +75,7 @@ Example:
 ```
 
 #### Configuring your ViewController as a Delegate
-Your ViewController needs to act as a delegate for UnityAds. First, you must register your ViewController as the delegate with:
+Your ViewController needs to act as a delegate for Unity Ads. First, you must register your ViewController as the delegate with:
 
 ```objective-c
 [[UnityAds sharedInstance] setDelegate:self];
@@ -93,7 +91,7 @@ This delegate method is called when the user has completed watching a video with
 
 
 #### Showing Video Ads with Unity Ads
-When you have initialized the Unity Ads SDK, and have added your ViewController as the Unity Ads delegate, you can now show ads in your application. Prior to showing ads, however, you should always check if there is an ad available for the current user. You will do this using the `canShow method` that checks if the ad unit can be shown and the `canShowAds method` that checks if there is inventory available of the `UnityAds class`. When you have done these checks, you can show an ad to the user using the ``show method``.
+When you have initialized the Unity Ads SDK, and have added your ViewController as the Unity Ads delegate, you can now show ads in your application. Prior to showing ads, however, you should always check if there is an ad available for the current user. You will do this using the `canShow method` that checks if the ad unit can be shown and checks if there is inventory available. When you have done these checks, you can show an ad to the user using the ``show method``.
 
 ##### Using Ad Placement (Zones)
 
@@ -106,10 +104,14 @@ The `rewardItemKey` is defined in the [Unity Ads Admin Panel][2] when defining a
 
 
 ```objective-c
-if ([[UnityAds sharedInstance] canShowAds])
+// Set the zone before checking readiness or attempting to show.
+[[UnityAds sharedInstance] setZone:@"rewardedVideoZone"];
+ 
+// Use the canShow method to check for zone readiness,
+//  then use the canShowAds method to check for ad readiness.
+if ([[UnityAds sharedInstance] canShow])
 {
-    // Show an offer somewhere in the game UI
-    [[UnityAds sharedInstance] setZone:@"1104-987423907423"];
+    // If both are ready, show the ad.
     [[UnityAds sharedInstance] show];
 }
 ```
@@ -173,7 +175,7 @@ To create a more flexible incentivization for the users, the Unity Ads SDK allow
 
 Each integration needs to define a default reward item in the Admin Panel, which will be used if you do not explicitly choose a reward item in your client-side code.
 
-You can change the reward item to be shown to the user by calling the - `(BOOL)setRewardItemKey:(NSString *)rewardItemKey; method` of the UnityAds instance.
+You can change the reward item to be shown to the user by calling the - `(BOOL)setRewardItemKey:(NSString *)rewardItemKey; method` of the Unity Ads instance.
 
 Example:
 ```objective-c
@@ -223,7 +225,7 @@ To test your integration, you can run Unity Ads in test mode. This can be achiev
 [[UnityAds sharedInstance] setTestMode:YES];
 [[UnityAds sharedInstance] setDebugMode:YES];
 
-[[UnityAds sharedInstance] startWithGameId:"YOUR_GAME_ID_HERE" andWithViewController:myViewController];
+[[UnityAds sharedInstance] startWithGameId:@"YOUR_GAME_ID_HERE" andWithViewController:myViewController];
 ```
 ### Configuring Unity Ads on the Unity Ads Admin Panel
 To configure Unity Ads for your iOS game, log into the [Unity Ads Admin Panel][2] at https://unityads.unity3d.com/admin/.

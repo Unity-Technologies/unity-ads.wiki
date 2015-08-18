@@ -80,7 +80,7 @@ The default is `day`.
  - Date string in ISO format `YYYY-MM-DDTHH:mm:SS:hhhZ`, for example: `2013-02-01T14:00:00.000Z`
 The default start date is `-7` and end date is `0` to get the past week’s data.
 
-> Note: The start and end dates will be rounded to the previous equivalent time according to the current resolution. For example, if the resolution is day, the above `14:00:00.000Z` will be rounded to `00:00:00.000Z`.
+> Note: The start and end dates will be rounded upwards to next full hour. For example, the `14:00:05.000Z` will be rounded to `15:00:00.000Z`. Also note that if using scale `day`, using non-midnight `<startDate>` & `<endDate>` will still select the range per hour and not the whole day.
 
 `<sourceIds>` – comma separated list of game ids to filter the results. By default, all the games of the developer will be included.
 

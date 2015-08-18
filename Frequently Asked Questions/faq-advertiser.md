@@ -3,7 +3,7 @@ Title: Advertising FAQ
 Sort: 4
 */
 
-##Welcome to UnityAds Frequently asked questions list.
+##Welcome to the Unity Ads Frequently asked questions list.
 
 ### Q: I want to get reports on regular basis. How do I automate that?
 

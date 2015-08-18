@@ -3,7 +3,7 @@ Title: Campaign Creatives for Video Ads
 Sort: 2
 */
 
-UnityAds allows you to acquire users to your games. This document helps you gather the required assets and resources that you need to create a campaign in UnityAds.
+Unity Ads allows you to acquire users to your games. This document helps you gather the required assets and resources that you need to create a campaign in Unity Ads.
 
 ##### To complete a campaign, you need the following assets:
 
@@ -24,7 +24,7 @@ The video used to promote your game should be between 15 to 20 seconds with the 
 - *File size*: Recommended size 10MB. Maximum size 30MB. We will re-encode the video suitable for various different bitrates. The final video shown to the user will be optimized for her then-current available network bandwidth & caching settings
 
 ### Graphic Assets
-An UnityAds campaign requires two images used to promote your game in the network.
+An Unity Ads campaign requires two images used to promote your game in the network.
 
 #### Promotional Graphics for the End Screen
 

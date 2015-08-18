@@ -5,13 +5,13 @@ Sort: 1
 
 # Frequently asked questions
 
-### Q: What platforms does UnityAds support?
+### Q: What platforms does Unity Ads support?
 
 A: Currently we support only iOS and Android games (downloaded from Google play store)
 
 ### Q: Do you support Amazon marketplace downloadable Android Games?
 
-A: You can use UnityAds in Android games downloaded from Amazon marketplace. However as most of our campaigns are targeting users who have Google Play store installed, ads in your game will not generate optimal income.
+A: You can use Unity Ads in Android games downloaded from Amazon marketplace. However as most of our campaigns are targeting users who have Google Play store installed, ads in your game will not generate optimal income.
 
 We are looking into expanding our campaigns to better cover amazon.
 
@@ -21,13 +21,13 @@ A: We are looking into new features and platforms, but as of now we are fully fo
 
 ### What about Windows Phone support?
 
-A: Windows Phone is currently not supported by UnityAds. 
+A: Windows Phone is currently not supported by Unity Ads. 
 
 We are actively investigating Windows phone market. If you are interested in running ads in your Windows phone game, we would like to hear from you. Just drop us a line at: unityads-support@unity3d.com
 
-### Q: Can I see UnityAds integrated in some games? 
+### Q: Can I see Unity Ads integrated in some games? 
 
-A: UnityAds is already integrated in many games, here are few examples that we think showcase good integration:
+A: Unity Ads is already integrated in many games, here are few examples that we think showcase good integration:
 * Sonic Dash (Made with Unity. iOS: https://itunes.apple.com/us/app/sonic-dash/id582654048?mt=8, Android: https://play.google.com/store/apps/details?id=com.sega.sonicdash)
 * 4 Pics 1 Word (Native SDK integration. iOS:  https://itunes.apple.com/us/app/4-pics-1-word/id595558452?mt=8 Android: https://play.google.com/store/apps/details?id=de.lotum.whatsinthefoto.us )
 * Dumb Ways to Die (Native SDK integrated in Adobe Air game. iOS: https://itunes.apple.com/fi/app/dumb-ways-to-die/id639930688?mt=8 Android: https://play.google.com/store/apps/details?id=air.au.com.metro.DumbWaysToDie&hl=fi)
@@ -50,15 +50,15 @@ A: Yes you can. Contact unityads-support@unity3d.com and tell what do you want t
 ### Q: Can I limit how many ads are given per day to users (for rewarded videos)?
 A: Yes you can. Contact unityads-support@unity3d.com and we will configure this for you.
 
-### Q: Does UnityAds work with mediation networks?
+### Q: Does Unity Ads work with mediation networks?
 A: Yes of course. Some supported are MoPub, Fyber. We have adapters ready from them in our Github.
 
-### Q: I have integrated UnityAds and have 100 impressions recorded. Why am I not seeing any revenue yet?
+### Q: I have integrated Unity Ads and have 100 impressions recorded. Why am I not seeing any revenue yet?
 A: Typically it takes 5000 impressions or more to determine the quality of the users you are sending. You will be getting revenue based on the quality your users and the impressions you are showing.
 
 ### Q: Do I get paid on completed video views or based on installs I deliver?
 A: 
-UnityAds generates revenue through generating views and traffic from your game, and you get paid on that.
+Unity Ads generates revenue through generating views and traffic from your game, and you get paid on that.
 
 There's no "one unified way" of pre-calculating the revenue generated to you as we run different types of campaigns (with different billing points, ie. completed views, clicks or installs).
 
