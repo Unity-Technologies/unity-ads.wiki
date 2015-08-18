@@ -5,13 +5,11 @@ Title: Terms of service - Advertisers
 
 **STANDARD TERMS AND CONDITIONS**
 
-\
 
-\
 
 **UPDATED: April 29, 2015**
 
-\
+
 
 These Unity Ads Standard Terms and Conditions (***“Standard Terms”***)
 are part of the Insertion Order ***(“IO”)*** between Unity Technologies
