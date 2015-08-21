@@ -42,8 +42,6 @@ advertisements in the Applications to end users of the Application
 (</span>***<span style="background: #ffffff">“End Users”</span>***<span
 style="background: #ffffff">).</span>
 
-\
-\
 
 These Terms governs the Publisher's use of all aspects of the Service.
 In case of any conflicts between these Terms and other terms, the
