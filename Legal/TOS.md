@@ -50,7 +50,7 @@ provided.
 
 **1. UNITY ADS SERVICE**
 
-1.1 Access. Unity Ads provides Publisher with access to the Service
+1.1 *Access.* Unity Ads provides Publisher with access to the Service
 subject to the terms and conditions of these Terms. Continued access is
 subject to the ongoing approval by Unity Ads. Unity Ads reserves the
 right to terminate these Terms and to refuse access and any service
@@ -61,7 +61,7 @@ the Publisher, or any Application, for any reason, or for no reason,
 from the Service or any other service associated therewith, regardless
 of whether the Publisher or the Application was previously accepted.
 
-1.2 Publisher License Grant. By using the Service in connection with
+1.2 *Publisher License Grant.* By using the Service in connection with
 Applications, the Publisher hereby grants Unity Ads and its partners a
 limited, world-wide, non-exclusive right to (i) sell and have sold
 advertisement inventory on the Publisher's Application during the term
@@ -80,7 +80,7 @@ Ads reserves the right at all times, at its discretion, and without
 notice, to remove or refuse to distribute any advertisements through the
 Service.
 
-1.3 Integration. The Publisher acknowledges that certain aspects of
+1.3 *Integration.* The Publisher acknowledges that certain aspects of
 access require integration of the Service to the Publisher's
 Application. Publisher agrees to comply with any and all technical
 specifications provided or posted by Unity Ads or displayed on the
@@ -96,7 +96,7 @@ determined by Unity Ads in its sole discretion, Unity Ads may prohibit
 the publisher from using the Service until such time that the
 integration is deemed complete by Unity Ads.
 
-1.4 Admin Panel. The Unity Ads admin panel (currently located on the
+1.4 *Admin Panel.* The Unity Ads admin panel (currently located on the
 Unity Ads website) provides the Publisher full control to enable and
 disable the Service and its aspects per the Publisher's Application and
 additional information about the statistics and integration of the
@@ -105,13 +105,13 @@ convenience and does not affect or reduce the Publisher's obligations
 and restrictions to implement the integration as set forth in these
 Terms.
 
-1.5 Market Conditions. The Publisher acknowledges and agrees that Unity
+1.5 *Market Conditions.* The Publisher acknowledges and agrees that Unity
 Ads does not make any guarantees regarding the ability of Service to
 deliver any ads to the Publisher's Application, as the delivery of ads
 is dependent on a variety of conditions, such as market conditions and
 on the acceptability of the ads and their content.
 
-1.6 Availability of Services. The Publisher understands and agrees that
+1.6 *Availability of Services.* The Publisher understands and agrees that
 from time to time the Service may be inaccessible, unavailable or
 inoperable for any reason, including, without limitation: (i) equipment
 malfunctions; (ii) periodic maintenance procedures or repairs which
@@ -132,7 +132,7 @@ these Terms. The Publisher shall follow any further guidelines as they
 may be posted on the Unity Ads web site that govern how the Service may
 be used.
 
-1.7 Electronic Approval of Terms. To use the Service the Publisher
+1.7 *Electronic Approval of Terms.* To use the Service the Publisher
 agrees that: (a) the Publisher will communicate with Unity Ads
 electronically to enter into these Terms by submitting Unity Ads
 relevant information as requested by Unity Ads from time to time. The
@@ -145,7 +145,7 @@ breach of security. Any notices to be given under these Terms may be
 given by Unity Ads to the Publisher to the email or other addresses in
 the Publisher's account information.
 
-1.8 Suspension & Modification. The Service and the specific features and
+1.8 *Suspension & Modification.* The Service and the specific features and
 functionality thereof are subject to modification, suspension or
 termination at any time without notice. Unity Ads will endeavor to
 notify the Publisher in advance about such changes, but delivery of such
@@ -154,7 +154,7 @@ foregoing, Unity Ads may suspend the Publisher's use of the Service at
 any time, including in the event that the Publisher is in breach of any
 of the terms and conditions of these Terms.
 
-1.9 Representations. By accessing or using the Service in any manner the
+1.9 *Representations.* By accessing or using the Service in any manner the
 Publisher represents and warrants that:
 
 i\) the Publisher has (a) the legal capacity in the jurisdiction where
@@ -175,7 +175,7 @@ in accordance with Section 11.3 below), for any COPPA violations that
 may occur due to any failure of Publisher to properly notify Unity Ads
 if an Application is directed to children.
 
-1.10 Publisher Obligations.
+1.10 *Publisher Obligations.*
 
 i\) the Publisher will be solely responsible for all costs, expenses,
 losses and liabilities that may incur to the Publisher in relation to
@@ -196,7 +196,7 @@ restriction, or modify any part of the Service or software underlying
 the Service, or transfer, rent, lease or loan, or provide application
 service access to the Service.
 
-1.11 Third Party Sites, Materials and Ads.
+1.11 *Third Party Sites, Materials and Ads.*
 
 Publisher understands and agrees that:
 
@@ -220,14 +220,14 @@ laws, rules or regulations relating to such ads.
 
 **2. USE OF UNITY ADS SDK**
 
-2.1 Unity Ads SDK. ***"Unity Ads SDK"*** shall mean the Unity Ads'
+2.1 *Unity Ads SDK.* ***"Unity Ads SDK"*** shall mean the Unity Ads'
 software development kit (including but not limited to libraries, APIs,
 plug-ins, source code, and extensions) that allows publishers to use the
 Service in connection with their Application(s). The Publisher agrees to
 implement the version of the Unity Ads SDK applicable to the Publisher's
 use within the Application(s) according to Unity Ads' specifications.
 
-2.2 Limited License. Unity Ads hereby grants to the Publisher a
+2.2 *Limited License.* Unity Ads hereby grants to the Publisher a
 non-exclusive, non-transferable license (without the right to
 sublicense) to download, install and use the Unity Ads SDK internally
 for the sole purpose of using the Service in connection with the
@@ -245,7 +245,7 @@ defined under COPPA unless Publisher has identified the Application as
 such in accordance with Section 3.2 below prior to any use of the
 Service in such Application.
 
-2.3 Ownership. As between the Parties, the Unity Ads SDK provided
+2.3 *Ownership.* As between the Parties, the Unity Ads SDK provided
 hereunder is the property of Unity Ads or its third party licensors.
 Unity Ads shall retain all right, title and ownership interest and all
 intellectual property rights in and to the Unity Ads SDK and any copies,
@@ -257,7 +257,7 @@ exist. THE PUBLISHER SHALL HAVE NO RIGHT TO CREATE OR DISTRIBUTE, IN ANY
 MANNER, ANY DERIVATIVE WORK, UPGRADE, UPDATE, IMPROVEMENT OR
 MODIFICATION OF THE UNITY ADS SDK.
 
-2.4 No Other Rights. No other rights or licenses are granted to the
+2.4 *No Other Rights.* No other rights or licenses are granted to the
 Unity Ads SDK in these Terms expressly, by implication, estoppel or
 otherwise. These Terms is not for a sale of any interest in the
 intellectual property rights or other proprietary interests embodied in
@@ -266,7 +266,7 @@ improvement or modification thereof.
 
 **3. PUBLISHER APPLICATIONS AND CONTENT**
 
-3.1 Responsibility for Applications. The Publisher shall be solely
+3.1 *Responsibility for Applications.* The Publisher shall be solely
 responsible for Applications and any content on the same, and the
 Publisher acknowledges and agrees that Unity Ads has no control over, or
 duty, ability or obligation to monitor, the Publisher's Applications or
@@ -283,7 +283,7 @@ Publisher of any of these responsibilities. It is also the Publisher's
 sole responsibility to obtain the approval from End Users for any
 necessary purpose.
 
-3.2 Applications Directed to Children. Publisher agrees to notify Unity
+3.2 *Applications Directed to Children.* Publisher agrees to notify Unity
 Ads prior to any use of the Service in connection with a particular
 Application, if such Application is “directed to children” as defined by
 COPPA. This notification must be made by configuring the Application as
@@ -296,7 +296,7 @@ Publisher incorrectly identifies the Application as not directed to
 children. Publisher should consult with its legal counsel to determine
 whether its Applications are “directed to children” under COPPA.
 
-3.3 Prohibited Applications and Content. The Publisher represents and
+3.3 *Prohibited Applications and Content.* The Publisher represents and
 warrants that it shall not use the Service in connection with any
 Applications or any content that (i) are unlawful, misleading,
 fraudulent, deceptive, defamatory, slanderous, libelous, threatening,
@@ -322,7 +322,7 @@ quality or design. Unity Ads may at any time in its sole discretion
 prohibit the use of the Service with any Application without any
 liability to Publisher.
 
-3.4. Application Information. Publisher shall provide Unity Ads with
+3.4. *Application Information.* Publisher shall provide Unity Ads with
 information about its Applications to better market the Service. Such
 information includes, without limitation, total downloads, monthly and
 daily active users, geographical distribution of users and other
@@ -332,13 +332,13 @@ with data from other Applications using the Service.
 
 **4. PROHIBITED USES**
 
-4.1 Compliance with Laws. As a condition of the Publisher's use of the
+4.1 *Compliance with Laws.* As a condition of the Publisher's use of the
 Service, the Publisher shall not use the Service for any purpose, or in
 connection with any Application, that is unlawful or prohibited by these
 Terms. The Publisher is responsible for complying with all applicable
 rules, laws, and regulations.
 
-4.2 Click Fraud. The Publisher may not, and may not authorize or
+4.2 *Click Fraud.* The Publisher may not, and may not authorize or
 encourage or allow any third party to: (i) generate fraudulent
 impressions of or fraudulent clicks on any advertisements, including
 through repeated manual clicks, the use of robots or other automated
@@ -360,7 +360,7 @@ or to monitor or copy the Service or the content contained therein; or
 Publisher or any of its personnel may not click on advertisements served
 by Unity Ads on any web sites in order to purchase products or services.
 
-4.3 Prohibited Uses. Under no circumstances shall the Publisher be
+4.3 *Prohibited Uses.* Under no circumstances shall the Publisher be
 permitted to run video advertisements in placements that i) are
 below-the-fold and autostart; or ii) by default (i.e., without user
 interaction) do not play the sound track of the video advertisement; or
@@ -386,7 +386,7 @@ such to Unity Ads as set forth in Section 3.2.
 
 **5. PAYMENT**
 
-5.1 Payment Amounts. Upon the Publisher fulfilling its obligations under
+5.1 *Payment Amounts.* Upon the Publisher fulfilling its obligations under
 these Terms the Publisher shall receive payment based on video views of
 Ads served through the Service by the End Users. Unity Ads reserves the
 right to determine the amount to be paid to Publisher for each video
@@ -413,7 +413,7 @@ hereunder are based on advertisement events actually served by the
 Service, and not on requests for advertisements made by any Application
 or web site.
 
-5.2 Payment Terms. Amounts earned for a video view shall be calculated
+5.2 *Payment Terms.* Amounts earned for a video view shall be calculated
 to their final value seven (7) days after a video view in the
 Publisher’s Application has been completed and will be reflected to
 Publisher’s account. Publisher may request payment from Publisher’s
@@ -429,12 +429,12 @@ However, Unity Ads may initiate payments to Publisher at any time in its
 sole discretion, and such payment may be in whatever amounts and by
 whatever payment methods are determined by Unity Ads.
 
-5.3 Taxes etc. Each Party is responsible for paying any taxes, duties or
+5.3 *Taxes etc.* Each Party is responsible for paying any taxes, duties or
 fees for which it is liable.
 
 **6. SERVICE DATA AND PRIVACY**
 
-6.1 Service Data. The Publisher agrees and acknowledges that Unity Ads
+6.1 *Service Data.* The Publisher agrees and acknowledges that Unity Ads
 may collect, retain and use data and information from Publisher and
 End-Users in connection with the use of the Service, including but not
 limited to information provided by the Publisher (such as site
@@ -465,7 +465,7 @@ regarding how Unity Ads collects, users and shares Service Data and
 other information in connection with the Service, please see the Unity
 Ads Privacy Policy at <http://unity3d.com/legal/privacy-policy>.
 
-6.2 Publisher Privacy Disclosures and Privacy Policy. The Publisher
+6.2 *Publisher Privacy Disclosures and Privacy Policy.* The Publisher
 agrees to (i) provide all necessary notices and disclosures and obtain
 all necessary consents from End Users regarding their interaction with
 the Service and the collection and use of information from End Users by
@@ -565,7 +565,7 @@ of these Terms.
 
 **8. TERM AND TERMINATION**
 
-8.1 Termination by Unity Ads. Unity Ads reserves the right, in its sole
+8.1 *Termination by Unity Ads.* Unity Ads reserves the right, in its sole
 discretion and without liability, to terminate these Terms and the
 Publisher's access to the Service at any time, with or without cause.
 Notwithstanding the previous sentence, Unity Ads reserves the right to
@@ -575,11 +575,11 @@ determines that the Publisher is breaching these Terms. Unity Ads also
 has the right to terminate use of the Service with any particular
 Application at any time immediately upon notice, with or without cause.
 
-8.2 Termination by Publisher. The Publisher shall have the right to
+8.2 *Termination by Publisher.* The Publisher shall have the right to
 terminate these Terms immediately upon written notice to Unity Ads at
 any time, with or without cause.
 
-8.3 Post-termination. Upon termination, the Publisher agrees to remove
+8.3 *Post-termination.* Upon termination, the Publisher agrees to remove
 from its Applications any and all Unity Ads' advertising serving code
 supplied to the Publisher by Unity Ads and stop all use of the Service.
 The Publisher will be paid, in the next scheduled payment cycle
@@ -616,7 +616,7 @@ same and transfer any rights to the same to any third party.
 
 **11. DISCLAIMER OF WARRANTY; LIMITATION OF LIABILITY; INDEMNITY**
 
-11.1 DISCLAIMER OF WARRANTY. UNITY ADS PROVIDES THE SERVICE ON AN "AS
+11.1 *DISCLAIMER OF WARRANTY.* UNITY ADS PROVIDES THE SERVICE ON AN "AS
 IS" AND "AS AVAILABLE" BASIS. UNITY ADS AND ITS SUPPLIERS HEREBY
 DISCLAIM ALL EXPRESS AND IMPLIED WARRANTIES, INCLUDING WITHOUT
 LIMITATION, WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
@@ -631,7 +631,7 @@ INTERRUPTION, BE FREE FROM VIRUSES OR OTHER HARMFUL COMPONENTS, OR THAT
 THE PUBLISHER WILL ACHIEVE ANY PARTICULAR RESULTS ARISING OUT OF THE
 PUBLISHER'S USE OF THE SERVICE.
 
-11.2 LIMITATION OF LIABILITY. TO THE FULLEST EXTENT PERMITTED BY
+11.2 *LIMITATION OF LIABILITY.* TO THE FULLEST EXTENT PERMITTED BY
 APPLICABLE LAW: (A) IN NO EVENT SHALL UNITY ADS OR ITS DIRECTORS,
 MEMBERS, EMPLOYEES, SUPPLIERS, OR AGENTS BE LIABLE FOR ANY SPECIAL,
 INDIRECT OR CONSEQUENTIAL DAMAGES, INCLUDING BUT NOT LIMITED TO LOSS OF
@@ -646,7 +646,7 @@ MEMBERS, EMPLOYEES, SUPPLIERS, OR AGENTS, ARISING OUT OF OR RELATING TO
 THE USE OF OR INABILITY TO USE THE SERVICES OR TO THESE TERMS TERMS
 EXCEED \$100
 
-11.3 Indemnity. The Publisher agrees to defend, indemnify and hold
+11.3 *Indemnity.* The Publisher agrees to defend, indemnify and hold
 harmless Unity Ads and its distribution partners, subsidiaries,
 affiliates, and their directors, officers, agents, members,
 shareholders, co-branders or other partners, employees, and advertising
@@ -665,24 +665,24 @@ damage to or violates the rights of a third party.
 
 **12. MISCELLANEOUS**
 
-12.1 Entire Terms. These Terms represents the complete Terms concerning
+12.1 *Entire Terms.* These Terms represents the complete Terms concerning
 the subject matter hereof between the Parties and supersedes all prior
 Terms and representations between them. If any provision of these Terms
 is held to be unenforceable for any reason, such provision shall be
 reformed only to the extent necessary to make it enforceable.
 
-12.2 No Waiver. The failure of Unity Ads to act with respect to a breach
+12.2 *No Waiver.* The failure of Unity Ads to act with respect to a breach
 of these Terms by the Publisher or by others does not constitute a
 waiver and shall not limit Unity Ads' rights with respect to such breach
 or any subsequent breaches.
 
-12.3 Transfer. These Terms are specifically only for the Publisher and
+12.3 *Transfer.* These Terms are specifically only for the Publisher and
 may not be assigned or transferred for any reason whatsoever without our
 consent and any action or conduct in violation of the foregoing shall be
 void and without effect. Unity Ads expressly reserves the right to
 assign these Terms and to delegate any of its obligations hereunder.
 
-12.4 Use of Publisher Names and Content. The Publisher agrees that Unity
+12.4 *Use of Publisher Names and Content.* The Publisher agrees that Unity
 Ads may use the Publisher's and the Publisher’s Application(s) name and
 logo and any Content of Publisher’s Application(s) in presentations,
 marketing materials, customer lists, financial reports and listings of
@@ -690,14 +690,14 @@ customers. If the Publisher wishes to use Unity Ads' trade names,
 trademarks, logos, domain names, and other materials, the Publisher may
 do so, so long as such use is in compliance with these Terms.
 
-12.5 Notices. Any notices required under these Terms shall be made by
+12.5 *Notices.* Any notices required under these Terms shall be made by
 Unity Ads to the e-mail address the Publisher has used to register for
 the Service, and shall be made by the Publisher to the e-mail address
 publishers@applifier.com each of which shall constitute written notice.
 Unity Ads may post and update these information and policies relating to
 the Service.
 
-12.6 Disputes. In the event of any dispute arising under these Terms,
+12.6 *Disputes.* In the event of any dispute arising under these Terms,
 the Publisher agrees to submit to Unity Ads’ internal dispute resolution
 process. In the event a mutually agreeable solution is not reached
 through the internal dispute resolution process, and without limiting
@@ -708,5 +708,5 @@ settled by arbitration in accordance with the Rules of the Arbitration
 Institute of the Finland Chamber of Commerce in Helsinki in English
 language.
 
-12.7 Applicable Law. These Terms shall be governed by, and construed in
+12.7 *Applicable Law.* These Terms shall be governed by, and construed in
 accordance with, the laws Finland, excluding any conflicts of law rules.
