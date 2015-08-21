@@ -2,9 +2,7 @@
 Title: Terms of service - Ads publishers
 */
 
-# UNITY ADS
-
-## PUBLISHER TERMS of SERVICE
+# UNITY ADS - PUBLISHER TERMS of SERVICE
 
 
 **Last Revised: \_\_\_ August, 2015**
