@@ -48,7 +48,7 @@ In case of any conflicts between these Terms and other terms, the
 stipulations of these Terms shall prevail unless otherwise expressly
 provided.
 
-\1.  **UNITY ADS SERVICE**
+**1. UNITY ADS SERVICE**
 
 1.1 Access. Unity Ads provides Publisher with access to the Service
 subject to the terms and conditions of these Terms. Continued access is
@@ -218,7 +218,7 @@ in any manner for any ads provided through the Service, including for
 their content or functionality or for compliance with any applicable
 laws, rules or regulations relating to such ads.
 
-\2.  **USE OF UNITY ADS SDK**
+**2. USE OF UNITY ADS SDK**
 
 2.1 Unity Ads SDK. ***"Unity Ads SDK"*** shall mean the Unity Ads'
 software development kit (including but not limited to libraries, APIs,
@@ -264,7 +264,7 @@ intellectual property rights or other proprietary interests embodied in
 the Unity Ads SDK or any copy, derivative work, upgrade, update,
 improvement or modification thereof.
 
-\3.  **PUBLISHER APPLICATIONS AND CONTENT**
+**3. PUBLISHER APPLICATIONS AND CONTENT**
 
 3.1 Responsibility for Applications. The Publisher shall be solely
 responsible for Applications and any content on the same, and the
@@ -330,7 +330,7 @@ information deemed relevant by Unity Ads. Such information may only be
 disclosed by Unity Ads to third parties in anonymized form aggregated
 with data from other Applications using the Service.
 
-\4.  **PROHIBITED USES**
+**4. PROHIBITED USES**
 
 4.1 Compliance with Laws. As a condition of the Publisher's use of the
 Service, the Publisher shall not use the Service for any purpose, or in
@@ -384,7 +384,7 @@ Service on any Applications that are “directed to children,” as defined
 under COPPA, unless Publisher has first identified the Application as
 such to Unity Ads as set forth in Section 3.2.
 
-\5.  **PAYMENT**
+**5. PAYMENT**
 
 5.1 Payment Amounts. Upon the Publisher fulfilling its obligations under
 these Terms the Publisher shall receive payment based on video views of
