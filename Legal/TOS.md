@@ -432,7 +432,7 @@ whatever payment methods are determined by Unity Ads.
 5.3 Taxes etc. Each Party is responsible for paying any taxes, duties or
 fees for which it is liable.
 
-\6.  **SERVICE DATA AND PRIVACY**
+**6. SERVICE DATA AND PRIVACY**
 
 6.1 Service Data. The Publisher agrees and acknowledges that Unity Ads
 may collect, retain and use data and information from Publisher and
@@ -524,7 +524,7 @@ construed as a grant or assignment to the Publisher or any third party
 of any right, title or interest in any Service Data owned by Unity Ads,
 including, without limitation, any of its trademarks or service marks.
 
-\7.  **CONFIDENTIALITY**
+**7. CONFIDENTIALITY**
 
 7.1 For the purposes of these Terms, ***"Confidential Information"***
 shall mean any non-public information relating to Service or to the
@@ -563,7 +563,7 @@ order.
 7.4 The obligations under this Section 7 shall survive any termination
 of these Terms.
 
-**\8. TERM AND TERMINATION**
+**8. TERM AND TERMINATION**
 
 8.1 Termination by Unity Ads. Unity Ads reserves the right, in its sole
 discretion and without liability, to terminate these Terms and the
@@ -597,7 +597,7 @@ suspend, or discontinue the Service or any part of it at any time, (v)
 impose limits on certain features and services or restrict the
 Publisher's access to parts or all of the Service.
 
-10. **INTELLECTUAL PROPERTY RIGHTS**
+**10. INTELLECTUAL PROPERTY RIGHTS**
 
 10.1 The Publisher hereby acknowledges and agrees that Unity Ads or its
 licensors shall have the exclusive right, title and interest in and to
@@ -614,7 +614,7 @@ intellectual property rights (by whomever made) relating to them. Unity
 Ads shall also have the exclusive right to amend and further develop the
 same and transfer any rights to the same to any third party.
 
-10. **DISCLAIMER OF WARRANTY; LIMITATION OF LIABILITY; INDEMNITY**
+**11. DISCLAIMER OF WARRANTY; LIMITATION OF LIABILITY; INDEMNITY**
 
 11.1 DISCLAIMER OF WARRANTY. UNITY ADS PROVIDES THE SERVICE ON AN "AS
 IS" AND "AS AVAILABLE" BASIS. UNITY ADS AND ITS SUPPLIERS HEREBY
@@ -663,7 +663,7 @@ the requirements of COPPA, and (iii) any claim relating to the
 Application, including without limitation that the Application caused
 damage to or violates the rights of a third party.
 
-10. **MISCELLANEOUS**
+**12. MISCELLANEOUS**
 
 12.1 Entire Terms. These Terms represents the complete Terms concerning
 the subject matter hereof between the Parties and supersedes all prior
