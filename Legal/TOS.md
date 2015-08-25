@@ -5,7 +5,7 @@ Title: Terms of service - Ads publishers
 # UNITY ADS - PUBLISHER TERMS of SERVICE
 
 
-**Last Revised: \_\_\_ August, 2015**
+**Last Revised: 25th of August, 2015**
 
 IMPORTANT: PLEASE READ THESE UNITY ADS PUBLISHER TERMS OF SERVICE (THESE
 ***"TERMS"***) CAREFULLY. BY CLICKING ON THE "I AGREE" BUTTON, (1) YOU
@@ -421,7 +421,7 @@ account by issuing an invoice for the requested payment amount to Unity
 Ads by email to <accountspayable-fi@unity3d.com>, provided that invoices
 may be issued to Unity Ads no more than once every thirty (30) days..
 Unity Ads shall wire payments to the bank account indicated by the
-Publisher within forty five (45) calendar days after receiving a valid
+Publisher within thirty (30) calendar days after receiving a valid
 invoice. Payment may not be requested for any amount less than one
 hundred (100) US dollars except for the final payment of remaining funds
 on Publisher’s account when the Publisher is terminating these Terms.
