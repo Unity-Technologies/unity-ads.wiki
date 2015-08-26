@@ -29,3 +29,4 @@ When the video ends, the user is presented with an end screen that shows a large
  * 800×600px: This is the landscape version of the end card. Please include a 100px crop zone on the left and right margins (no important information on left or right side, 100px deep)
  * 600×800px: This is the portrait version of the end card. Please include a 100px crop zone on the top and bottom margins (no important information on top or bottom, 100px deep)
 - *File format*: JPG or PNG
+- *For iOS Only*: End cards that are to be run on iOS can *not* have a Google Play badge. They must only have an Apple App Store badge, or none at all
