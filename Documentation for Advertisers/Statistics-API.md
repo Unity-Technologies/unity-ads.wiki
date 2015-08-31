@@ -38,7 +38,7 @@ The statistics server always requires signed URLs and will not work if accessed 
 
 ### Monetization statistics (Use this API to get statistics from your monetising games)
 
-See separate document about monetisation stats API here:  [Unity Ads statistics API for monetisation](./Documentation for Publishers/Statistics-API-for-monetisation)
+See separate document about monetisation stats API here:  [Unity Ads statistics API for monetisation](../Documentation for Publishers/Statistics-API-for-monetisation)
 
 
 
