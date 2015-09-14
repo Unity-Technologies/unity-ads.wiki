@@ -2,7 +2,7 @@
 
 **Unity Ads** is an incredible mobile game ad network that allows you to easily monetize your existing user base.
 
-Getting started is very simple.
+Getting started is very simple. Be sure to review our (Best Practices Guide)http://unityads.unity3d.com/help/Documentation%20for%20Publishers/Design-Best-Practices to find the best integration method for your game.
 
 #### For iOS or Android:
 
