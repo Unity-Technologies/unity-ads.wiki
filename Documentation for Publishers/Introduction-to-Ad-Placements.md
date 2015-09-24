@@ -23,9 +23,9 @@ You can use the placements that are created in the admin-interface inside your g
 https://github.com/Applifier/unity-ads/wiki/Downloads
 
 
-## Code examples for UnityAds package
+## Code examples for Unity Ads package
 
-Using different zones in UnityAds inside Unity C# code is simple. Just add the zoneId in the call parameter
+Using different zones in Unity Ads inside Unity C# code is simple. Just add the zoneId in the call parameter
 ```
     Advertisement.Show("PLACEMENT ID");
 ```

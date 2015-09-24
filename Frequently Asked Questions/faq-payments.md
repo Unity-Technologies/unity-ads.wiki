@@ -9,7 +9,7 @@ A: We currently only do international wire transfers. You can find the payment r
 
 ### Q: What kind of invoice is required and do you have a template for that?
 
-A: The basic things we require are listed on UnityAds payment request instructions (see above). For payment your banking details are needed, including a proper SWIFT code. Our financial system cannot process payments to bank accounts without SWIFT code. The items you have to present in your invoice are dependent of you country’s finance laws, so we can’t provide a general template. You can find many templates with search engines.
+A: The basic things we require are listed on Unity Ads payment request instructions (see above). For payment your banking details are needed, including a proper SWIFT code. Our financial system cannot process payments to bank accounts without SWIFT code. The items you have to present in your invoice are dependent of you country’s finance laws, so we can’t provide a general template. You can find many templates with search engines.
 
 
 ### Q: I do not have a VAT number, can I get paid?
