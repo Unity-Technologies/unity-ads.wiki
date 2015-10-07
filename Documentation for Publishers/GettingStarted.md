@@ -25,6 +25,7 @@ Getting started is very simple. Don’t forget to review our [Best Practices Gui
 5. And use this code to actually show the ad:
     ``` if(Advertisement.isReady()){ Advertisement.Show();
 }``` 
+6. For more information read the [Asset store integration guide](http://unityads.unity3d.com/help/Documentation%20for%20Publishers/Integration-Guide-for-Unity-Asset-Store)
 
 That’s it!
 
