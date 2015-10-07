@@ -13,6 +13,10 @@ Getting started is very simple. Don’t forget to review our [Best Practices Gui
   * [Integration guide for iOS](http://unityads.unity3d.com/help/Documentation%20for%20Publishers/Integration-Guide-for-iOS)
   * [Integration guide for Android](http://unityads.unity3d.com/help/Documentation%20for%20Publishers/Integration-Guide-for-Android)
 
+
+#### Manual For Unity 5.2 and later versions:
+Read [Unity Manual for Unity Ads](http://docs.unity3d.com/Manual/UnityAdsHowTo.html) to start using Unity Ads in the simplest way!
+
 #### For Unity 5.1 and earlier:
 
 1. [Download the package](https://www.assetstore.unity3d.com/en/#!/content/21027) from the Unity Asset Store and import into [Unity](www.unity3d.com)
@@ -28,8 +32,5 @@ Getting started is very simple. Don’t forget to review our [Best Practices Gui
 6. For more information read the [Asset store integration guide](http://unityads.unity3d.com/help/Documentation%20for%20Publishers/Integration-Guide-for-Unity-Asset-Store)
 
 That’s it!
-
-#### Manual For Unity 5.2 and later versions:
-[Unity Manual for Unity Ads](http://docs.unity3d.com/Manual/UnityAdsHowTo.html)
 
 Still have questions? Don't hesitate to contact us at unityads-support@unity3d.com
