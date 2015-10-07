@@ -29,18 +29,7 @@ Getting started is very simple. Don’t forget to review our [Best Practices Gui
 
 That’s it!
 
-#### For Unity 5.2 and later versions:
-1. Open your project in Unity Editor
-2. Go to "Services" window: Menu -> Window -> Unity Services
-3. Enable Services for your project
-4. Enable Ads to your service (This will link your account you used to login to editor to Unity Ads)
-5. Add this line in top of your script:
-    ```using UnityEngine.Advertisements;```
-6. And use this code to actually show the ad:
-    ``` if(Advertisement.isReady()){ Advertisement.Show();
-}``` 
-
-(You don't have to initialize, that happens automatically in the background when your game startsup)
-
+#### Manual For Unity 5.2 and later versions:
+[Unity Manual for Unity Ads](http://docs.unity3d.com/Manual/UnityAdsHowTo.html)
 
 Still have questions? Don't hesitate to contact us at unityads-support@unity3d.com
