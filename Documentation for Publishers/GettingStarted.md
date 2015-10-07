@@ -10,8 +10,8 @@ Getting started is very simple. Don’t forget to review our [Best Practices Gui
 2. Go to http://unityads.unity3d.com and Sign Up for an account
 3. Add your game to your profile and get your Game ID
 4. Integrate the SDK into your game.
-..* [Integration guide for iOS](http://unityads.unity3d.com/help/Documentation%20for%20Publishers/Integration-Guide-for-iOS)
-..* [Integration guide for Android](http://unityads.unity3d.com/help/Documentation%20for%20Publishers/Integration-Guide-for-Android)
+  * [Integration guide for iOS](http://unityads.unity3d.com/help/Documentation%20for%20Publishers/Integration-Guide-for-iOS)
+  * [Integration guide for Android](http://unityads.unity3d.com/help/Documentation%20for%20Publishers/Integration-Guide-for-Android)
 
 #### For Unity:
 
