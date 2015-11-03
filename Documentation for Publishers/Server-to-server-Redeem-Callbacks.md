@@ -5,7 +5,7 @@ Note: By default the server-to-server redeem callbacks are not available. Please
 After the user has completed the video view, the Unity Ads server will perform a callback to the virtual item Callback URL specified by the publisher. This is done before the actual end of the video, so that the awarding cycle can be completed before user comes back to the game. Please note that the client should not show a notification to the user until the callback about the Unity Ads dialog closing has been received by the client. This is to avoid any distraction for the user until the video has actually ended.
 
 #### Callback Origin
-The callback will come from the IP addresses/networks listed in `http://static.applifier.com/public_ips.json` - the list will be updated on the first of each month. Publisher can safely ignore or block callbacks from everywhere else.
+The callback will come from the IP addresses/networks listed in [http://static.applifier.com/public_ips.json](http://static.applifier.com/public_ips.json) - the list will be updated on the first of each month. Publisher can safely ignore or block callbacks from everywhere else.
 
 #### Callback URL Format
 The request is a HTTP/1.1 GET request to an URL of the following format:
