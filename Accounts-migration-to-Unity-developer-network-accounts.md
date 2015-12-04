@@ -1,4 +1,4 @@
-As of January 14th 2015 you will need a Unity Developer Network (UDN) account
+As of January 14th 2016 you will need a Unity Developer Network (UDN) account
 to sign in to UnityAds.
 
 ### If you already have a Unity account with the same email you used for UnityAds
