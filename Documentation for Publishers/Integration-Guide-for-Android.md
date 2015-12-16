@@ -2,8 +2,6 @@
 Title: Integration Guide for Android
 */
 
-# Integration Guide for Android
-
 Unity Ads is a monetization tool that allows you to display video trailers of other games to your users, earn money with each view, and reward users with a virtual item. To monetize your users with Unity Ads, the product must be integrated into your game. This document will guide you through that process.
 
 > Note: These instructions are meant for non-unity integrations, if you are using Unity please refer to [Unity Specific instructions here](./Integration-Guide-for-Unity-Asset-Store)
@@ -111,11 +109,11 @@ if(UnityAds.canShow()) {
 This functionality allows different configurations for different ads setup in the [Unity Ads Admin Panel][1]. Typical example would be a game that shows both: incentivized (watch video get 100 coins) and interstitial ads. Usually ad skipping is disabled for incentivized ads and enabled for interstitial ads.
 
 ```java
-  public boolean setZone(String zoneId) 
-  public boolean setZone(String zoneId, String rewardItemKey) 
+  public boolean setZone(String zoneId)
+  public boolean setZone(String zoneId, String rewardItemKey)
 ```
 
-You should call `setZone` just before attempting to show an ad using a specific zone. 
+You should call `setZone` just before attempting to show an ad using a specific zone.
 
 Example:
 ```java
