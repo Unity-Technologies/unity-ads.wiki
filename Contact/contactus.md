@@ -4,7 +4,7 @@ Title: Contact Us
 
 For *AdOps* or *Support* related questions, please contact us using the Contact forum in the [Unity Ads dashboard](http://dashboard.unityads.unity3d.com). This form provides us with additional information about your account that can help us expedite a response.
 
-If you are unable to use the Contact form, please email us directly using the either of the following addresses with additional details, including:
+If you are unable to use the Contact form, please email us directly using the respective address with additional details, including:
 
 * Game ID
 * Developer ID
