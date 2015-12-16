@@ -1,12 +1,14 @@
 /*
 Title: Design Best Practices
-Description: Design best practices for integrating Unity Ads
-Sort: 9
-*/
+Description: Design Best Practices for Unity Ads Integrations
+Sort: 30
+*/  
+# Design Best Practices
 
-It’s important to learn which type of ad integration best fits with your game - interstitial, rewarded ad, earning coins… Each has their own benefit and can influence your game’s design in different ways.
+It's important to know what type of ad integrations are available to you through Unity Ads, and which work best at generating revenue for your game. Unity Ads offers video ad placements that can be shown as either rewarded or non-rewarded (skippable or non-skippable). Rewarded ads typically yield higher eCPMs (effective Cost Per 1000 Impressions), since they offer more engagement from users by allowing them to opt-in before watching an ad in exchange for some in-game reward. There are a number of ways you can do this, though.
 
-To learn more about different types of ad integrations (with examples) check out our blog post: http://blogs.unity3d.com/2015/04/15/a-designers-guide-to-using-video-ads/
+The following article by Unity Ads evangelist Oscar Clark explores several integration examples from successful games, as well as what not to do.
 
-And if you have any questions, feel free to contact us at: ads@unity3d.com
+> http://blogs.unity3d.com/2015/04/15/a-designers-guide-to-using-video-ads/
 
+Please [contact us](../contactus) with any questions or comments you may have about designing your game with Unity Ads.
