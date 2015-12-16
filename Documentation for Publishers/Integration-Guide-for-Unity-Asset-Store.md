@@ -1,6 +1,6 @@
-/* Title: Integration Guide for Unity Asset Store */
-
-# Integration Guide for Unity Asset Store Package
+/*
+Title: Integration Guide for Unity Ads Asset Package
+*/
 
 ## Quick Start Guide
 
