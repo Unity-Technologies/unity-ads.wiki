@@ -47,8 +47,8 @@ public class AdvertisementTest : MonoBehaviour {
 This example code is using the default zone by calling `Advertisement.IsReady()` and `Advertisement.Show(null, ...)`. If you are using a different ad placement, you **must** use the correct zoneId for both the `IsReady` and the `Show` methods. For example:
 
 ```
-if(Advertisement.IsReady("rewardedZone")) {
-	Advertisement.Show("rewardedZone", ...);
+if(Advertisement.IsReady("rewardedVideo")) {
+	Advertisement.Show("rewardedVideo", ...);
 }
 ```
 

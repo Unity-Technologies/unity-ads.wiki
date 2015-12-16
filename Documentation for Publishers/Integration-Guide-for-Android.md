@@ -26,11 +26,19 @@ The process of using Unity Ads in your applications is described below in outlin
 
 The actual code-level integration is described in the sections below. Should you have any problems integrating the product, log a ticket with us by emailing unityads-support@unity3d.com.
 
-#### Add the Unity Ads SDK to Your Project
+#### Add the Unity Ads SDK to Your Project (Android Studio)
 
-The SDK contains a directory called `unity-ads`, which is the SDK project itself.
+Download `unity-ads.aar` from SDK repository. This package contains all binaries and configuration files for Unity Ads SDK.
 
-You can import the project into any workspace, but make sure there is no existing `unity-ads` project
+You start importing Unity Ads by selecting 'File' > 'New' > 'New Module' and choosing 'Import .JAR/.AAR Package'. Select the downloaded aar file from your computer and import the file.
+
+Now you need to add the imported Unity Ads module as a dependency to your own module. Right click your app module, select 'Open Module Settings' and open 'Dependencies' tab. Add a new dependency as 'Module Dependency' and select Unity Ads module.
+
+#### Add the Unity Ads SDK to Your Project (Eclipse)
+
+The SDK contains a directory called `unity-ads`, which is the SDK Eclipse project itself.
+
+You can import the project into any Eclipse workspace, but make sure there is no existing `unity-ads` project
 in your workspace. If one exists, it is possibly referencing an older Unity Ads SDK. You should either
 delete it or change your workspace.
 

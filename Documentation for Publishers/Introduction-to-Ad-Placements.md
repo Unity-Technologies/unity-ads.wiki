@@ -1,38 +1,39 @@
 ## What are ad placements
-Ad placements allows you to have better control on where and how your ads are shown in the game. 
+Ad placements allow you to have better control on where and how your ads are shown in the game. 
 
-With ad placements you can have different configuration for your ads depending on where in the game you are showing the ads.
+The default placements for your game are:
 
-The default placements that are created for your game are:
-
-* default placement: Video ads, skipping enabled after 5 seconds
-* Rewarded placement: Only videos, no-skipping allowed
-* Picture only placement: For places where full video ad-experience would not fit.
+* default placement: Skipping enabled after 5 seconds
+* Rewarded placement: No skipping allowed
 
 ## When should I use the different placements?
 
-You can normally just simply show advertisements with just the default placements. And if you have no reason to do otherwise this is perfectly OK.
+You can show (typically skippable) advertisement videos using the default placement. This is a common practice for interstitials.
 
-However if you wish to for example show rewarded videos, where a user gets a coin/gem/extra life for watching a video you can disable skipping for for this placement.
+If you wish to show rewarded ads - where a user gets a coin/gem/extra life for watching a video, you can use a placement with skipping disabled.
 
 
 ## How to select which placement to show?
 
-You can use the placements that are created in the admin-interface inside your games code. The actual placements have to be designed by you, but to get an idea what possible placements to use, take a look at our example game (Space Ads):
+You can use the placements found in the Ads dashboard by calling them from your game's code. It's up to you when to actually show the ads, but to get an idea about using different placements, take a look at our example game (Space Ads):
 
 https://github.com/Applifier/unity-ads/wiki/Downloads
 
 
-## Code examples for Unity Ads package
+## Code examples for Unity Ads package and the Unity Services window -based integration
 
-Using different zones in Unity Ads inside Unity C# code is simple. Just add the zoneId in the call parameter
+Using different placements in Unity Ads inside Unity C# code is simple. Just add the placement ID in the call parameter
 ```
-    Advertisement.Show("PLACEMENT ID");
+    if(Advertisement.IsReady("PLACEMENT ID")) {
+        Advertisement.Show("PLACEMENT ID");
+    }
 ```
 
 If you want to use the default placement, you can omit (or pass null) the parameter
 ```
-    Advertisement.Show();
+    if(Advertisement.IsReady()) {
+        Advertisement.Show();
+    }
 ```
 
 
@@ -54,5 +55,4 @@ if(UnityAds.canShow()){
     UnityAds.show(options);
 }
 ```
-
 
