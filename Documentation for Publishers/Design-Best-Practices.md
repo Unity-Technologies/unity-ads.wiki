@@ -2,7 +2,8 @@
 Title: Design Best Practices
 Description: Design Best Practices for Unity Ads Integrations
 Sort: 30
-*/
+*/  
+# Design Best Practices
 
 It's important to know what type of ad integrations are available to you through Unity Ads, and which work best at generating revenue for your game. Unity Ads offers video ad placements that can be shown as either rewarded or non-rewarded (skippable or non-skippable). Rewarded ads typically yield higher eCPMs (effective Cost Per 1000 Impressions), since they offer more engagement from users by allowing them to opt-in before watching an ad in exchange for some in-game reward. There are a number of ways you can do this, though.
 
