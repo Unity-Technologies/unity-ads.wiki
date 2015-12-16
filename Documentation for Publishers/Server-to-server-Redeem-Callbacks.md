@@ -1,4 +1,7 @@
-# Server to Server Redeem Callbacks
+/*
+Title: Server-to-Server (S2S) Redeem Callbacks  
+Sort: 20
+*/
 
 Note: By default the server-to-server redeem callbacks are not available. Please contact our support to enable the server-to-server callbacks for your game by emailing unityads-support@unity3d.com.
 
@@ -9,9 +12,9 @@ The callback will come from the IP addresses/networks listed in [http://static.a
 
 #### Callback URL Format
 The request is a HTTP/1.1 GET request to an URL of the following format:
-> 
+>
 > [CALLBACK_URL][SEPARATOR1]sid=[SID][SEPARATOR]oid=[OID][SEPARATOR]hmac=[SIGNATURE]
-> 
+>
 
 where the parameters and the contents can be explained as follows.
 
@@ -37,7 +40,7 @@ For example, a callback URL with SID and OID of `https://developer.example.com/a
 https://developer.example.com/award.php?productid=1234&sid=1234567890&oid=0987654321&hmac=106ed4300f91145aff6378a355fced73
 ```
 
-**Note:** All the parameters included in the callback url must be included in the signature calculation in alphabetical order. Otherwise the signatures will not match. 
+**Note:** All the parameters included in the callback url must be included in the signature calculation in alphabetical order. Otherwise the signatures will not match.
 
 #### Response to the Callback
 If the request passes all the checks and user was awarded the item, the URL must reply with a HTTP/1.1 200 OK and include character “1″ in the body of the HTTP request, e.g.

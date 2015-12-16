@@ -1,6 +1,6 @@
 /*
-Title: Statistics API for monetisation
-Sort: 8
+Title: Monetization Stats API  
+Sort: 21
 */
 
 Unity Ads provides an API for Publishers and Advertisers to retrieve monetization and aqcuisition statistics data directly in CSV format. The Unity Ads Statistics API can used to retrieve the game and campaign data for loading them up to partners own reporting system periodically. In practice, the statistics API is a machine-to-machine interface for fetching the same statistics files that have been available in the [Unity Ads Admin Panel][1] automatically.
@@ -52,7 +52,7 @@ where:
   - started – how many times the user started the video
   - views – how many times the user completed the video view
   - revenue – how much money was earned
-  
+
 The default format is `all`.
 
 - `<splitbyfields>` contains a comma-separated list of dimension in which to split the data:
@@ -72,7 +72,7 @@ The default split by is `country`. If you don’t want to split by country or so
  - `month` –
  - `quarter` –
  - `year` –
- 
+
 The default is `day`.
 
 - `<startDate>` & `<endDate>` – contains the start and end times for the data. The dates are accepted in following formats:

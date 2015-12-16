@@ -1,5 +1,10 @@
+/*
+Title: Introduction to Ad Placements  
+Sort: 5
+*/
+
 ## What are ad placements
-Ad placements allow you to have better control on where and how your ads are shown in the game. 
+Ad placements allow you to have better control on where and how your ads are shown in the game.
 
 The default placements for your game are:
 
@@ -55,4 +60,3 @@ if(UnityAds.canShow()){
     UnityAds.show(options);
 }
 ```
-

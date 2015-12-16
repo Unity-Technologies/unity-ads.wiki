@@ -1,4 +1,10 @@
-## iOS Native SDK & Android Native SDK 
+/*
+Title: Downloads
+Description: Download links for Unity Ads SDKs and Demos
+Sort: 2
+*/
+
+## iOS Native SDK & Android Native SDK
 
 For prebuilt iOS bundles & Android library: https://github.com/Applifier/unity-ads-sdk/archive/master.zip
 
@@ -20,10 +26,8 @@ https://www.assetstore.unity3d.com/en/#!/content/21027
 ## Unity Example game (Space Ads)
 
 You can also checkout our example game that showcases different use-cases how you might use ads:
-* House ads immediatly in the game start
 * Incentivized ads (Watch video to get more coins)
 * Interstitial video ads (Showing ads between the levels)
 
 You can download and play around with the example game from github:
 https://github.com/Applifier/unity-ads-demo
-
