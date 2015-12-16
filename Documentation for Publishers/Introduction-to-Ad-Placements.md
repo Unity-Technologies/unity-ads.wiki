@@ -1,5 +1,5 @@
 /*
-Title: Introduction to Ad Placements  
+Title: Intro to Ad Placements  
 Sort: 5
 */
 
