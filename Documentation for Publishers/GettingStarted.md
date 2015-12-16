@@ -1,3 +1,8 @@
+/*
+Title: Getting Started with Unity Ads
+Sort: 1
+*/
+
 ## Thanks for downloading **Unity Ads!** ##
 
 **Unity Ads** is an incredible mobile game ad network that allows you to easily monetize your existing user base.
@@ -18,7 +23,7 @@ Read [Unity Manual for Unity Ads](http://docs.unity3d.com/Manual/UnityAdsHowTo.h
     ```Advertisement.Initialize ("<YOUR GAME ID HERE>");```
 5. And use this code to actually show the ad:
     ``` if(Advertisement.isReady()){ Advertisement.Show();
-}``` 
+}```
 6. For more information read the [Asset store integration guide](http://unityads.unity3d.com/help/Documentation%20for%20Publishers/Integration-Guide-for-Unity-Asset-Store)
 
 #### For iOS or Android (native):

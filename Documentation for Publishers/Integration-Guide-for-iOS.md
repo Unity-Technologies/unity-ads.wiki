@@ -1,5 +1,6 @@
 /*
-Title: Integration Guide for iOS
+Title: Integration Guide for iOS  
+Sort: 10
 */
 
 Unity Ads is a monetization tool that allows you to display video trailers of other games to your users, earn money with each view, and reward users with a virtual item. To monetize your users with Unity Ads, the product must be integrated into your game. This document will guide you through that process.
@@ -24,7 +25,7 @@ The process of using Unity Ads in your applications is described below in outlin
 - Show Unity Ads to user
 - Wait for the user to complete watching the video, and reward the item to the user
 
-> Note: 
+> Note:
 > You also need to include ``StoreKit.framework``, ``AdSupport.framework`` and ``CoreTelephony.framework`` to your project to compile the project.
 
 The actual code-level integration is described in the sections below. Should you have any problems integrating the product, log a ticket with us by emailing unityads-support@unity3d.com.
@@ -44,12 +45,12 @@ Then, to your `-application:didFinishLaunchingWithOptions: -method`, add the ini
 [[UnityAds sharedInstance] startWithGameId:@"YOUR_GAME_ID_HERE" andViewController:myViewController];
 ```
 
-> 
-> Note: Replace the YOUR_GAME_ID_HERE section above with your Unity Ads gameId. 
+>
+> Note: Replace the YOUR_GAME_ID_HERE section above with your Unity Ads gameId.
 > You can find this in the [Unity Ads Admin Panel][2] under the section ``“Publisher > Games”``.
-> 
+>
 
-If for some reason you cannot pass the view controller to Unity Ads at the time when it is initialized, you can init Unity Ads with just calling ``startWithGameId``, without the view controller. 
+If for some reason you cannot pass the view controller to Unity Ads at the time when it is initialized, you can init Unity Ads with just calling ``startWithGameId``, without the view controller.
 
 Example:
 
@@ -106,7 +107,7 @@ The `rewardItemKey` is defined in the [Unity Ads Admin Panel][2] when defining a
 ```objective-c
 // Set the zone before checking readiness or attempting to show.
 [[UnityAds sharedInstance] setZone:@"rewardedVideoZone"];
- 
+
 // Use the canShow method to check for zone readiness,
 //  then use the canShowAds method to check for ad readiness.
 if ([[UnityAds sharedInstance] canShow])
@@ -144,7 +145,7 @@ Once the user has completed the video ad, the Unity Ads SDK will call the `-unit
 
 > `unityAdsVideoCompleted:rewardItemKey:skipped:` now has a boolean indicating whether user skipped the video or not. If user skips the video he/she _shouldn't_ get the reward, but that is up to developer.
 
-> Also note: that the call to the `-unityAdsVideoCompleted:rewardItemKey:skipped: method` 
+> Also note: that the call to the `-unityAdsVideoCompleted:rewardItemKey:skipped: method`
 > is not a guarantee of the Unity Ads adView being closed, for that, please use the
 >  `-unityAdsWillHide: delegate method`.
 
