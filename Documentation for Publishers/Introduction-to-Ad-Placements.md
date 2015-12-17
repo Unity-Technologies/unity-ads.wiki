@@ -17,10 +17,13 @@ You can show (typically skippable) advertisement videos using the default placem
 
 If you wish to show rewarded ads - where a user gets a coin/gem/extra life for watching a video, you can use a placement with skipping disabled.
 
+If you need more than the two default placements (for e.g. tracking), you can create new placements in the [Ads dashboard](https://dashboard.unityads.unity3d.com/).
 
 ## How to select which placement to show?
 
-You can use the placements found in the Ads dashboard by calling them from your game's code. It's up to you when to actually show the ads, but to get an idea about using different placements, take a look at our example game (Space Ads):
+You can use the placements by calling them from your game's code. You can also edit or create new placements.
+
+It's up to you when to actually show the ads, but to get an idea about using different placements, take a look at our example game (Space Ads):
 
 https://github.com/Applifier/unity-ads/wiki/Downloads
 
