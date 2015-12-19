@@ -1,5 +1,5 @@
 /*
-Title: Terms of service - Ads publishers
+Title: Publisher Terms of Service
 */
 
 # UNITY ADS - PUBLISHER TERMS of SERVICE
