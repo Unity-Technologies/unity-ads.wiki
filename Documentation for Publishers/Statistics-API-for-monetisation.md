@@ -24,7 +24,7 @@ In order to use the Unity Ads Statistics API, you need to get the API key from t
 
 The API key needs to be placed in the authentication request to the `apikey` HTTP GET parameter.
 
-After a successfull authentication the server will respond with a 302 HTTP-redirect message with the data URL to the statistics server located in the `Location` HTTP-header. The real data is fetched from this given redirect URL. This is a standard HTTP behavior and is supported by all HTTP clients. For example `curl -L "http://gameads-admin.applifier.com/stats/acquisition-api?apikey=APIKEY"` will directly output the file to the console.
+After a successfull authentication the server will respond with a 302 HTTP-redirect message with the data URL to the statistics server located in the `Location` HTTP-header. The real data is fetched from this given redirect URL. This is a standard HTTP behavior and is supported by all HTTP clients. For example `curl -L "http://gameads-admin.applifier.com/stats/monetization-api?apikey=APIKEY"` will directly output the file to the console.
 
 The statistics server always requires signed URLs and will not work if accessed without a valid signature. If the authentication fails, the authentication server will respond with an HTTP/1.1 200 OK header with an error message in the body:
 
@@ -85,6 +85,8 @@ The default start date is `-7` and end date is `0` to get the past week’s data
 `<sourceIds>` – comma separated list of game ids to filter the results. By default, all the games of the developer will be included.
 
 Example:
+
+> NOTE: replace sourceIds parameter with your game ID(s) or remove the parameter from the URL altogether to get statistics for all of your games.
 
 ```
 curl -L "http://gameads-admin.applifier.com/stats/monetization-api?apikey=c4ca4238a0b923820dcc509a6f75849bc81e728d9d4c2f636f067f89cc14862c&splitBy=zone,country&fields=adrequests,available,offers,views&start=2013-02-01T00:00:00.000Z&end=2013-03-01T00:00:00.000Z&scale=day&sourceIds=7162"
