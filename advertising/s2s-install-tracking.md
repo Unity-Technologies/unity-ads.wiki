@@ -1,9 +1,7 @@
-/*
-Title: Server to Server Install Tracking
-Sort: 6
+/*  
+Title: Server-to-Server Install Tracking  
+Sort: 10  
 */
-
-# Server to Server Install Tracking
 
 To help launch CPI campaigns in Unity Ads, we allow developers to send install tracking information via a server-to-server integration, so the advertised applications do not need to be updated to include install tracking specifically for Unity Ads. This document instructs you to integrate a third party install tracking service or your own application servers to notify Unity Ads of new installs in your iOS and Android games.
 
@@ -114,11 +112,11 @@ To configure Unity Ads campaign tracking via [Kochava][4], please repeat the fol
 
 Tracking URL:
 
-1. For iOS, insert 
+1. For iOS, insert
 ```
 &device_id={ifa_md5}&site_id=1&device_hash_method=MD5&device_id_is_hashed=true&device_id_type=idfa
 ```
-and for Android 
+and for Android
 ```
 &device_id={android_id_md5}&site_id=1&device_hash_method=md5&device_id_is_hashed=true&device_id_type=android_id&adid={ifa}&pbr=1
 ```
@@ -139,7 +137,7 @@ To configure your Unity Ads campaign tracking via [Ad-X][5], please repeat the f
 
 Tracking URL:
 
-1. Append the Ad-X Tracking URL after the “NET/” part with: `{ifa_md5}/Applifier?idfa={ifa_md5}&redirect=off` in iOS and 
+1. Append the Ad-X Tracking URL after the “NET/” part with: `{ifa_md5}/Applifier?idfa={ifa_md5}&redirect=off` in iOS and
 ```
 {ifa}{android_id_md5}/Applifier?idfa={ifa}&android_id={android_id_md5}&ipaddress={ip}&redirect=off
 ```
