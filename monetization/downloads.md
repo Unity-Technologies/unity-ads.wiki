@@ -1,5 +1,5 @@
 /*
-Title: Unity Ads Downloads
+Title: Downloads
 Description: Download links for Unity Ads SDKs and Demos
 Sort: 2
 */

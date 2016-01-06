@@ -1,5 +1,6 @@
 /*
-Title: Terms of service - Advertisers
+Title: Advertiser Terms of Service
+Sort: 2
 */
 
 **UNITY ADS**
@@ -301,4 +302,3 @@ Agreement may not be amended except by a writing signed by both parties.
 \
 
 **\*\*\*\*\*\*\*\*\*\*\*\*\*\*\***
-
