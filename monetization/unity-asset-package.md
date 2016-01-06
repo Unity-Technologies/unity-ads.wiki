@@ -1,5 +1,5 @@
 /*
-Title: Integration Guide for Unity Ads Asset Package  
+Title: Integration Guide for Unity 5.1 or Earlier  
 Sort: 12
 */
 

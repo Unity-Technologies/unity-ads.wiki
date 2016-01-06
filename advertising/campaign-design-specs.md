@@ -1,6 +1,6 @@
-/* 
-Title: Campaign Creatives for Video Ads
-Sort: 2
+/*  
+Title: Designing Campaigns  
+Sort: 5  
 */
 
 This document helps you gather the required assets and resources that you need to create a campaign in Unity Ads.
@@ -14,7 +14,7 @@ This document helps you gather the required assets and resources that you need t
 ## Video Asset
 The video used to promote your game should be between 15 and 30 seconds with the resolution of 640×360 (16:9 widescreen aspect ratio). We support a very wide range of video formats, but to verify that your input video is accepted by us, you can check the supported list here.
 
-###### Video Required Specifications 
+###### Video Required Specifications
 - *Resolution*: 640×360 pixels
 - *Length*: 15 to 30 seconds
 - *Input format*: Wide variety of formats accepted, H.264-encoded MOV, MP4 or AVI file recommended
@@ -22,7 +22,7 @@ The video used to promote your game should be between 15 and 30 seconds with the
 - *For iOS Only*: Videos that are to be run on iOS can *not* have a Google Play badge. They must only have an Apple App Store badge, or none at all
 
 ## Graphic Assets (End Cards)
-When the video ends, the user is presented with an end screen that shows a large graphic of your game, with an call-to-action button prompting the user to download the game. 
+When the video ends, the user is presented with an end screen that shows a large graphic of your game, with an call-to-action button prompting the user to download the game.
 
 ###### End Card Required Specifications
 - *Resolution*: There are two required end cards. A portrait and landscape version:

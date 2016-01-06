@@ -1,8 +1,10 @@
-/*
-Sort: 1
+/*  
+Title: Getting Started  
+Sort: 1  
 */
 
-# Getting Started with Unity Ads: Self-Service User Acquisition
+# _Self-Service User Acquisition_
+
 This document serves to help marketers quickly get started with user acquisition campaigns through Unity Ads
 
 ## Outline
@@ -27,7 +29,7 @@ The first step in getting started with Unity Ads is to create an account. You ca
 [⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)
 
 ## Add a Game
-The next step after creating and verifying your account is to add a game. All campaigns and creatives will be stored at the game level in the Unity Ads dashboard. 
+The next step after creating and verifying your account is to add a game. All campaigns and creatives will be stored at the game level in the Unity Ads dashboard.
 
 ![](http://cdn.applifier.com/files/add_game.png)
 
@@ -44,7 +46,7 @@ The next step after creating and verifying your account is to add a game. All ca
 [⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)
 
 ## Add Video Creatives
-After you've added your game, the next step in starting a UA campaign will be to add the creative assets. These are the videos and end cards that will be shown when the campaigns have begun. 
+After you've added your game, the next step in starting a UA campaign will be to add the creative assets. These are the videos and end cards that will be shown when the campaigns have begun.
 
 **Step 1:** Head into the game you just added. To do this, select "Games" from the left-hand side of the dashboard, select the game by clicking on the game name, and then head over to the "Ad Creatives"  
 
@@ -59,7 +61,7 @@ After you've added your game, the next step in starting a UA campaign will be to
 [⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)
 
 ## Set Up a Campaign
-Now that you've added your game to the dashboard and creatives to your game, its time to set up a new campaign. 
+Now that you've added your game to the dashboard and creatives to your game, its time to set up a new campaign.
 
 ![](http://cdn.applifier.com/files/add_campaign.png)
 
@@ -85,17 +87,17 @@ Now that you've added your game to the dashboard and creatives to your game, its
 
 **Creatives Pack:** This is the video that will run on this specific campaign. You can select "Change" to change to a different creative pack. Keep in mind that you'll only see one creative pack by default, unless you've added more than one creative pack.
 
-**Countries and Prices:** In this section, you can change the countries that you want this campaign to target, as well as set the prices for each of those countries. First, click on "Change", which will open up the expanded targeting window. 
+**Countries and Prices:** In this section, you can change the countries that you want this campaign to target, as well as set the prices for each of those countries. First, click on "Change", which will open up the expanded targeting window.
 ![](http://cdn.applifier.com/files/countries_and_prices.png)
 
-Search the country you want to target by using the "Type country to search" box and hit enter to add that country to the targeting list. You can then change the bid by clicking on the country code box. This will bring up a pop-up window where you can change the bid. Hit "OK" to save the bid for that country. 
+Search the country you want to target by using the "Type country to search" box and hit enter to add that country to the targeting list. You can then change the bid by clicking on the country code box. This will bring up a pop-up window where you can change the bid. Hit "OK" to save the bid for that country.
 
-**Targeting:** 
+**Targeting:**
 ![](http://cdn.applifier.com/files/targeting.png)
 
 * Operating System Targeting: The minimum and maximum Operating System targeting parameter allows you to target a specific range of operating systems
 
-* Device Targeting: The device targeting section allows you to target a series of devices (iPad, iPhone, iPad) or a specific device (iPhone 6, iPad Mini 3). This granular targeting is only available on iOS, but will be coming to Android in the near future. Android targeting is broken down by screen size. 
+* Device Targeting: The device targeting section allows you to target a series of devices (iPad, iPhone, iPad) or a specific device (iPhone 6, iPad Mini 3). This granular targeting is only available on iOS, but will be coming to Android in the near future. Android targeting is broken down by screen size.
 
 * Connection Targeting: This allows you to target users that are connected to WiFi or a cellular connection. If your game is above the download limits (iOS - 100mb/ Google Play - 50mb), then we suggest targeting WiFi only, as users on cellular wouldn't be able to download your game (which lowers conversion rates and makes you less competitive in our network).
 
@@ -104,7 +106,7 @@ Search the country you want to target by using the "Type country to search" box 
 [⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)
 ## Submit For Moderation
 
-Once your campaign has been completely set up, you'll be able to submit it for moderation. Save your campaign, then head to the top of the campaign's page. There you will see a "Submit for Moderation" button. Someone from the Unity Ads team will moderate your campaign within 24-48 hours. 
+Once your campaign has been completely set up, you'll be able to submit it for moderation. Save your campaign, then head to the top of the campaign's page. There you will see a "Submit for Moderation" button. Someone from the Unity Ads team will moderate your campaign within 24-48 hours.
 ![](http://cdn.applifier.com/files/moderation.png)
 
 [⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)

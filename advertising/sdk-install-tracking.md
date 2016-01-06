@@ -1,6 +1,6 @@
-/*
-Title: SDK Install Tracking
-Sort: 7
+/*  
+Title: SDK Install Tracking  
+Sort: 11  
 */
 
 To run a cost-per-install (CPI) campaign using the Unity Ads for iOS network, you need to implement an install tracking mechanism to register installs to your application with Unity Ads.
