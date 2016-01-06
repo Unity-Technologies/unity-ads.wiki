@@ -1,10 +1,10 @@
 /*
 Title: Account Migration Notice  
 Description: Unity Ads is currently migrating its existing users to UDN  
-Sort: 2
+Sort: 2  
 */
 
-> _**As of January 14th 2016, you will be required to use your Unity Developer Network (UDN) account to sign into the Unity Ads admin.**_
+> _**As of January 15th 2016, you will be required to use your Unity Developer Network (UDN) account to sign into the Unity Ads admin.**_
 
 ### New to Unity Ads?
 
