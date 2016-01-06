@@ -1,5 +1,5 @@
 /*
-Title: Integration Guide for Android (Using Android Studio)  
+Title: Integration Guide for Android  
 Sort: 11
 */
 

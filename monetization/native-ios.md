@@ -1,5 +1,5 @@
 /*
-Title: Integration Guide for iOS (Using Obj-C in Xcode)  
+Title: Integration Guide for iOS  
 Sort: 10
 */
 
