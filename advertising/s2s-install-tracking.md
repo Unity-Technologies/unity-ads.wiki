@@ -55,7 +55,7 @@ https://impact.applifier.com/games/GAME_ID/install?advertisingTrackingId=[YOUR_M
 ```
 and in Android:
 ```
-https://impact.applifier.com/games/GAME_ID/install?advertisingTrackingId=[YOUR_MACRO_FOR_GOOGLE_AD_ID]&androidId=[YOUR_MACRO_FOR_ANDROID_ID_MD5_HASH]
+https://impact.applifier.com/games/GAME_ID/install?advertisingTrackingId=[YOUR_MACRO_FOR_GOOGLE_AD_ID]
 ```
 where `GAME_ID` is your Unity Ads Game ID. You can find this ID by logging into the [Unity Ads Admin Panel][2] and selecting Campaigns under ACQUIRE menu and looking at the Game list on the page. This ID is currently an integer between 1000 and 20000. Note that, the iTunes ID or Google Play ID of your game should not be used in the place of the Unity Ads Game ID currently.
 
@@ -68,7 +68,7 @@ The following identification parameters must be relayed in the Postback URL requ
 |`advertisingTrackingIdMD5` (in iOS)|[Identifier for Advertising (IDFA)][6] in md5 hashed form, hashed from UPPERCASE form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX". Compulsory for all installs  (either raw form or md5 must be used).|
 |`advertisingTrackingId` (in Android)|[Google Advertising ID][7] in the lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs whenever available  (either raw form or md5 must be used).|
 |`advertisingTrackingIdMD5` (in Android)|[Google Advertising ID][7] in md5 hashed form, hashed from lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs whenever available  (either raw form or md5 must be used).|
-|`androidId`| [Android ID][8] (from its original lower case form or an MD5 hash from its original form). Compulsory for all Android installs which don't have Google Advertising ID|
+|`androidId`| [Android ID][8] (from its original lower case form or an MD5 hash from its original form). **Not recommended**. This parameter is not needed if the Android device has correctly integrated Google Play Services and have Google Play installed. It is compulsory for all Android installs which don't have Google Advertising ID (Devices that doesn't have Google Play Services and related integrated)|
 |`attributed`|Flag (1 or 0) denoting whether this install is attributed to Unity Ads and can be charged. The default is attributed=1. With attributed=0, the install will only be marked to the player and will not be charged. Note: this parameter should only used if using Blanket Transmission, i.e. all installs are sent instead of just attributed.|
 
 ### Postback URL Response Format
@@ -151,7 +151,7 @@ and insert it to the Custom Tracking URL field.
 ##### Postback URL:
 Insert
 ```
-https://impact.applifier.com/games/GAME_ID/install?advertisingTrackingId={idfa}&androidId={android_id}
+https://impact.applifier.com/games/GAME_ID/install?advertisingTrackingId={idfa}
 ```
 where GAME_ID is your Unity Ads gameId to the Postback URL in the Ad-X admin panel.
 
