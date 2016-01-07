@@ -3,18 +3,26 @@ Title: General FAQs
 Sort: 1  
 */
 
-Account FAQs
+#### Account FAQs
 
-* [How do I create a Unity Ads account?]()
-* [How do I know what my UDN account is?]()
-* [How do I reset my account password?]()
+* [How do I create a Unity Ads account?](#how-do-i-create-a-unity-ads-account-)
+* [How do I know what my UDN account is?](#how-do-i-know-what-my-udn-account-login-is-)
+* [How do I reset my account password?](#how-do-i-reset-my-account-password-)
 
-Platform FAQs
+#### Platform FAQs
 
-* [What platforms are supported with Unity Ads?]()
-* [Does Unity Ads support the Amazon Appstore or Amazon Marketplace?]()
-* [Does Unity Ads support the Unity WebPlayer or WebGL?]()
-* [Does Unity Ads support Windows Phone?]()
+* [What platforms are supported with Unity Ads?](#what-platforms-are-supported-with-unity-ads-)
+* [Does Unity Ads support the Amazon Appstore or Amazon Marketplace?](#does-unity-ads-support-the-amazon-appstore-or-amazon-marketplace-)
+* [Does Unity Ads support the Unity WebPlayer or WebGL?](#does-unity-ads-support-the-unity-webplayer-or-webgl-)
+* [Does Unity Ads support Windows Phone?](#does-unity-ads-support-windows-phone-)
+
+----
+
+#### How do I create a Unity Ads account?
+
+----
+
+#### How do I know what my UDN account login is?
 
 ----
 
@@ -22,7 +30,7 @@ Platform FAQs
 
 Unity Ads now uses the Unity Developer Network (UDN) login system to provide access to the Unity Ads dashboards. You can use the [UDN password tool](https://accounts.unity3d.com/password/new) to reset your account password.
 
-[⇧ Back to top](#general-faqs)
+[⇧ Back to top](#account-faqs)
 
 ----
 
@@ -35,7 +43,7 @@ Unity Ads currently only supports iOS and Android:
 
 And currently only support the Google Play store on Android.
 
-[⇧ Back to top](#general-faqs)
+[⇧ Back to top](#account-faqs)
 
 ----
 
@@ -47,7 +55,7 @@ You can implement Unity Ads in Android games downloaded through Amazon. However,
 
 We are exploring the possibility of expanding our network to include Amazon.
 
-[⇧ Back to top](#general-faqs)
+[⇧ Back to top](#account-faqs)
 
 ----
 
@@ -57,7 +65,7 @@ No, Unity Ads does not currently support web platforms.
 
 We are always exploring the option of adding new platforms and features. For the moment though, we only support native apps on iOS and Android.
 
-[⇧ Back to top](#general-faqs)
+[⇧ Back to top](#account-faqs)
 
 ----
 
@@ -67,4 +75,4 @@ No, Unity Ads does not currently support Windows Phone.
 
 However, we are actively investigating the Windows Phone market. If you are interested in running Unity Ads in your Windows Phone game, please [contact us](../help/contact) and include a link to your game.
 
-[⇧ Back to top](#general-faqs)
+[⇧ Back to top](#account-faqs)
