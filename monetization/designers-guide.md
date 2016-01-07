@@ -12,4 +12,4 @@ The following article by Unity Ads evangelist Oscar Clark explores several integ
 
 > http://blogs.unity3d.com/2015/04/15/a-designers-guide-to-using-video-ads/
 
-Please [contact us](../Contact/contactus) with any questions or comments you may have about designing your game with Unity Ads.
+Please [contact us](../help/contact) with any questions or comments you may have about designing your game with Unity Ads.
