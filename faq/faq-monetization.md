@@ -3,40 +3,40 @@ Title: Monetization FAQs
 Sort: 2  
 */
 
-Integration FAQs
+#### Integration FAQs
 
-* [Which version of Unity should I be using?]()
-* [Why am I not able to see any ads in game?]()
-* [Why am I only seeing 2 or 3 ads at a time?]()
-* [What are some games that use Unity Ads for monetization?]()
-* [Is it possible to block certain types of ads from my game?]()
-* [Is it possible to block ads from certain developers?]()
-* [Can the daily number of available ads be limited?]()
-* [Can Unity Ads be implemented through mediation?]()
+* [Which version of Unity should I be using?](#which-version-of-unity-should-i-be-using-)
+* [Why am I not able to see any ads in game?](#why-am-i-not-able-to-see-any-ads-in-game-)
+* [Why am I only seeing 2 or 3 ads at a time?](#why-am-i-only-seeing-2-or-3-ads-at-a-time-)
+* [What are some games that use Unity Ads for monetization?](#what-are-some-games-that-use-unity-ads-for-monetization-)
+* [Is it possible to block certain types of ads from my game?](#is-it-possible-to-block-certain-types-of-ads-from-my-game-)
+* [Is it possible to block ads from certain developers?](#is-it-possible-to-block-ads-from-certain-developers-)
+* [Can the daily number of available ads be limited?](#can-the-daily-number-of-available-ads-be-limited-)
+* [Can Unity Ads be implemented through mediation?](#can-unity-ads-be-implemented-through-mediation-)
 
-Stats FAQs
+#### Stats FAQs
 
-* [What do the fields in the monetization stat reports mean?]()
-* [Is it possible to have impressions, but have 0 _ad requests_?]()
-* [Is it possible to automatically generate stat reports?]()
-* [How often are monetization stats updated?]()
+* [What do the fields in the monetization stat reports mean?](#what-do-the-fields-in-the-monetization-stat-reports-mean-)
+* [Is it possible to have impressions, but have 0 _ad requests_?](#is-it-possible-to-have-impressions-but-have-0-_ad-requests_-)
+* [Is it possible to automatically generate stat reports?](#is-it-possible-to-automatically-generate-stat-reports-)
+* [How often are monetization stats updated?](#how-often-are-monetization-stats-updated-)
 
-Revenue FAQs
+#### Revenue FAQs
 
-* [Why am I not seeing any revenue, even with 100 impressions?]()
-* [Is revenue earned by completed views, or based on installs?]()
-* [How much money can I expect to make with my game?]()
+* [Why am I not seeing any revenue, even with 100 impressions?](#why-am-i-not-seeing-any-revenue-even-with-100-impressions-)
+* [Is revenue earned by completed views, or based on installs?](#is-revenue-earned-by-completed-views-or-based-on-installs-)
+* [How much money can I expect to make with my game?](#how-much-money-can-i-expect-to-make-with-my-game-)
 
-Payment FAQs
+#### Payment FAQs
 
-* [How does the payment process work?]()
-* [Can you send payments to my PayPal account?]()
-* [What information is required in the invoice?]()
-* [Can I be paid as an individual instead of as a comnpany?]()
-* [Do I need to pay taxes on payments as an individual?]()
-* [Do I need to provide a VAT number?]()
-* [When can I expect to be paid?]()
-* [My earnings balance was deducted by the amount invoiced, but I have yet to receive payment. What is the reason for this?]()
+* [How does the payment process work?](#how-does-the-payment-process-work-)
+* [Can you send payments to my PayPal account?](#can-you-send-payments-to-my-paypal-account-)
+* [What information is required in the invoice?](#what-information-is-required-in-the-invoice-)
+* [Can I be paid as an individual instead of as a comnpany?](#can-i-be-paid-as-an-individual-instead-of-as-a-comnpany-)
+* [Do I need to pay taxes on payments as an individual?](#do-i-need-to-pay-taxes-on-payments-as-an-individual-)
+* [Do I need to provide a VAT number?](#do-i-need-to-provide-a-vat-number-)
+* [When can I expect to be paid?](#when-can-i-expect-to-be-paid-)
+* [My earnings balance was deducted by the amount invoiced, but I have yet to receive payment. What is the reason for this?](#my-earnings-balance-was-deducted-by-the-amount-invoiced-but-i-have-yet-to-receive-payment-what-is-the-reason-for-this-)
 
 ----
 
@@ -52,7 +52,7 @@ In any case, it's always recommend to use the latest version of Unity Ads.
 
 > _**Note:** Unity isn't a requirement for using Unity Ads. If you're using a different engine or framework, you can still use the Unity Ads SDK._
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -72,7 +72,7 @@ For most of Europe and North America, this typically is not an issue. In countri
 
 In any case, if the user exhausts their daily limit of 25 ads, they won't see any more ads until the next day. During development, it's recommended that you enable test mode to ensure you will always have test ads available.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -85,7 +85,7 @@ There are many games successfully monetizing with Unity Ads. These are just a fe
 * _**4 Pics 1 Word**_ ([iOS](https://itunes.apple.com/us/app/4-pics-1-word/id595558452?mt=8), [Android](https://play.google.com/store/apps/details?id=de.lotum.whatsinthefoto.us)) -- Native SDK integration.
 * _**Dumb Ways to Die**_ ([iOS](https://itunes.apple.com/fi/app/dumb-ways-to-die/id639930688?mt=8), [Android](https://play.google.com/store/apps/details?id=air.au.com.metro.DumbWaysToDie&hl=fi)) -- Native SDK integration with Adobe AIR.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -95,7 +95,7 @@ You can select to filter out genres in your Unity Ads dashboard.
 
 Please [contact us](../help/contact) if this feature is not available at the moment.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -103,7 +103,7 @@ Please [contact us](../help/contact) if this feature is not available at the mom
 
 Yes you can. Contact unityads-support@unity3d.com and tell what you want to block and we will block them for you.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -111,7 +111,7 @@ Yes you can. Contact unityads-support@unity3d.com and tell what you want to bloc
 
 Yes you can. Contact unityads-support@unity3d.com and we will configure this for you.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -119,7 +119,7 @@ Yes you can. Contact unityads-support@unity3d.com and we will configure this for
 
 Yes of course. Some supported are MoPub, Fyber. We have adapters ready from them in our Github.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -139,7 +139,7 @@ There are a few things to be aware of:
 
 Lastly, impressions relate to **started** while completions relate to **views**. The values for **started** and **views** are actual values; they are not sampled values like those for **ad requests** and **available**.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -149,7 +149,7 @@ Yes, and the reason for this is because **ad requests** are a sampled value.
 
 Impressions are counted each time a video is **started**. Only every 23rd **ad request** is recorded due to sampling. If your have only a handful of ad requests per day, only every 13th of them is added to the statistics.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -157,7 +157,7 @@ Impressions are counted each time a video is **started**. Only every 23rd **ad r
 
 You can get automated reports from the Publisher admin panel to be sent to your email. Go to Reports => Automated Reports, configure the report and select the frequency and the emails to send it to.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -167,7 +167,7 @@ Hourly statistics are updated a few minutes after the hour and daily statistics 
 
 The report you can access on the admin panel is not realtime. Report is updated in hourly, but the revenue information from the ads can take up to seven days to be reported back to our system.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -175,7 +175,7 @@ The report you can access on the admin panel is not realtime. Report is updated 
 
 Typically it takes 5000 impressions or more to determine the quality of the users you are sending. You will be getting revenue based on the quality your users and the impressions you are showing.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -187,7 +187,7 @@ There's no "one unified way" of pre-calculating the revenue generated to you as 
 
 Our system always selects the best (ie. in terms of money) possible campaigns for your users.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 
 ----
@@ -198,7 +198,7 @@ The revenue for your game depends on many factors - which platform are you on (i
 
 Typically the revenue delivered per 1000 video starts is between 6 .. 12 USD, depending on the country.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -210,7 +210,7 @@ When you submit an invoice for the first time, you need to include your bank acc
 
 Please see the [Payment Request Documentation](https://secure.applifier.com/unityads/files/PaymentRequest-UnityAds.pdf) for more details.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -218,7 +218,7 @@ Please see the [Payment Request Documentation](https://secure.applifier.com/unit
 
 No, unfortunately Unity Ads does not use PayPal for earnings payments at this time. However, we are working to provide additional methods of payment.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -226,7 +226,7 @@ No, unfortunately Unity Ads does not use PayPal for earnings payments at this ti
 
 The basic things we require are listed on Unity Ads payment request instructions (see above). For payment your banking details are needed, including a proper SWIFT code. Our financial system cannot process payments to bank accounts without SWIFT code. The items you have to present in your invoice are dependent of you country’s finance laws, so we can’t provide a general template. You can find many templates with search engines.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -234,7 +234,7 @@ The basic things we require are listed on Unity Ads payment request instructions
 
 Yes we can pay you. However we handle private persons a bit differently and there might be some taxes that needs to be deducted from your earnings as a private person. For companies or commercial entities, no taxes are withheld.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -248,7 +248,7 @@ You should consult your own tax office for further guidance or ask our support f
 
 **We will deduct from your payment the taxes that are specified in the tax agreements**, any possible tax refunds or additional taxes need to be sorted by yourself.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -258,7 +258,7 @@ VAT (Value Added Tax) number is required in European Union. The local legislatio
 
 If you do not have it, just state ”No VAT” to the field. If you have one, please state it to the corresponding field and also to each invoice in EU format.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -266,7 +266,7 @@ If you do not have it, just state ”No VAT” to the field. If you have one, pl
 
 Once you have invoiced your earnings from us, it will take 30 days for us to release the funds (upon the receipt of the invoice). Please add few business days for the wire to come through. Please send the invoices to the email address specified in this document, not to any personal email accounts. The invoices are thus recorded correctly and properly processed in our system.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
 
 ----
 
@@ -276,4 +276,4 @@ When you see the funds deducted from your account, you can be sure the payment h
 
 It does not mean the funds have been paid, it means they have been cleared. The payment date is net 30 days upon receipt of the invoice. The balance won’t necessarily change immediately after you have sent the invoice to us.
 
-[⇧ Back to top](#monetization-faqs)
+[⇧ Back to top](#integration-faqs)
