@@ -1,7 +1,7 @@
 /*  
 Title: Monetization FAQs  
 Sort: 2  
-*/*
+*/
 
 Integration FAQs
 
