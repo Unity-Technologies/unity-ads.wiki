@@ -6,13 +6,14 @@ Sort: 1
 Unity Ads Resources:
 
 * [Unity Ads Forum](http://forum.unity3d.com/forums/unity-ads.67/)
-* [Unity Ads Asset Package](https://www.assetstore.unity3d.com/en/#!/content/21027)
-* [Unity Ads SDK](https://github.com/Applifier/unity-ads-sdk)
-* [Unity Ads SDK Source](https://github.com/Applifier/unity-ads)
+* [Unity Ads Feedback & Feature Requests](https://feedback.unity3d.com/forums/unity/suggestions?utf8=%E2%9C%93&status=0&category=ads&view=hottest)
 * [Unity Manual: Unity Ads](http://docs.unity3d.com/Manual/UnityAds.html)
 * [Unity Scripting API: _UnityEngine.Advertisements.Advertisement_](http://docs.unity3d.com/ScriptReference/Advertisements.Advertisement.html)
 * [Unity Scripting API: _UnityEngine.Advertisements.ShowOptions_](http://docs.unity3d.com/ScriptReference/Advertisements.ShowOptions.html)
 * [Unity Scripting API: _UnityEditor.Advertisements.AdvertisementSettings_](http://docs.unity3d.com/ScriptReference/Advertisements.AdvertisementSettings.html)
+* [Unity Ads Asset Package](https://www.assetstore.unity3d.com/en/#!/content/21027)
+* [Unity Ads SDK](https://github.com/Applifier/unity-ads-sdk)
+* [Unity Ads SDK Source](https://github.com/Applifier/unity-ads)
 
 Unity Ads Demos:
 
