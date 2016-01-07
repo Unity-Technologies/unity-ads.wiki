@@ -1,5 +1,5 @@
 /*
-Title: Integration Guide for Unity 5.1 or Earlier  
+Title: Integration Guide for Unity 4.3+  
 Sort: 12
 */
 
