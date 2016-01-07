@@ -1,5 +1,5 @@
 /*
-Title: Designers Guide to Video Ads  
+Title: Designing with Video Ads  
 Description: Design Best Practices for Unity Ads Integrations  
 Sort: 9  
 */  
