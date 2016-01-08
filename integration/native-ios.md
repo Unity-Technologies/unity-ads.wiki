@@ -1,5 +1,5 @@
 /*
-Title: Integration Guide for iOS  
+Title: Guide for Native iOS Apps  
 Sort: 10
 */
 
