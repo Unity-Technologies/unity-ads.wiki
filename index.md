@@ -5,11 +5,7 @@ Sort: 1
 
 Unity Ads is a games-only video ad network for iOS and Android that can easily be used to monetize your existing player base, or effectively acquire new players through highly relevant ad campaigns.
 
-<<<<<<< HEAD
 > _**NOTICE:** We are currently migrating all Unity Ads user accounts to the Unity Developer Network (UDN). To continue using the [old Unity Ads admin][2] after **January 18th 2016**, you will need login using your UDN account instead of the old Unity Ads login._
-=======
-> _**NOTICE: We are currently migrating all Unity Ads user accounts to the Unity Developer Network (UDN). To continue using the [old Unity Ads admin](http://unityads.unity3d.com/admin) after January 18th 2016, you will need login using your UDN account instead of the old Unity Ads login.**_
->>>>>>> master
 >
 > _**Please see the [Account Migration Notice][1] for further details, and instructions on how to login with your UDN account.**_
 
