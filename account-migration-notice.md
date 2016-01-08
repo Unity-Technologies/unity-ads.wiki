@@ -4,7 +4,7 @@ Description: Unity Ads is currently migrating its existing users to UDN
 Sort: 2  
 */
 
-> _As of **January 15th 2016**, you will be required to use your Unity Developer Network (UDN) account to sign into the Unity Ads admin._
+> _As of **January 18th 2016**, you will be required to use your Unity Developer Network (UDN) account to sign into the Unity Ads admin._
 
 ## Existing User Accounts
 
