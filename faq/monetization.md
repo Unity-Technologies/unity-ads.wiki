@@ -6,9 +6,11 @@ Sort: 2
 #### Integration FAQs
 
 * [Which version of Unity should I be using?](#which-version-of-unity-should-i-be-using-)
+* [Which game engines or frameworks are supported?](#which-game-engines-or-frameworks-are-supported-)
+* [Which platforms are supported by Unity Ads?](general#which-platforms-are-supported-with-unity-ads-)
 * [Why am I not able to see any ads in game?](#why-am-i-not-able-to-see-any-ads-in-game-)
 * [Why am I only seeing 2 or 3 ads at a time?](#why-am-i-only-seeing-2-or-3-ads-at-a-time-)
-* [What are some games that use Unity Ads for monetization?](#what-are-some-games-that-use-unity-ads-for-monetization-)
+* [What are some games that currently use Unity Ads?](#what-are-some-games-that-currently-use-unity-ads-)
 * [Is it possible to block certain types of ads from my game?](#is-it-possible-to-block-certain-types-of-ads-from-my-game-)
 * [Is it possible to block ads from certain developers?](#is-it-possible-to-block-ads-from-certain-developers-)
 * [Can the daily number of available ads be limited?](#can-the-daily-number-of-available-ads-be-limited-)
@@ -42,11 +44,11 @@ Sort: 2
 
 #### Which version of Unity should I be using?
 
-Unity Ads supports all licensed versions of Unity alike. We always recommend using the [latest release](http://unity3d.com/get-unity/download/archive) or [patch release](http://unity3d.com/unity/qa/patch-releases) version of Unity. However, we advise against using Unity Ads with beta releases of Unity since they can be unstable.
+Unity Ads supports all licensed versions of Unity alike. We always recommend using the [latest release][1] or [patch release][2] version of Unity. However, we advise against using Unity Ads with beta releases of Unity since they can be unstable.
 
-If you're using Unity 5.2 or later, it's strongly recommend that you use the in-engine version of Unity Ads through the [Services window in Unity](http://docs.unity3d.com/Manual/UnityAdsHowTo.html).
+If you're using Unity 5.2 or later, it's strongly recommend that you use the in-engine version of Unity Ads through the [Services window in Unity][3].
 
-If for whatever reason you prefer not to use the Services window, you can still use the latest [Unity Ads asset package](https://www.assetstore.unity3d.com/en/#!/content/21027) instead, available for free through the Unity Asset Store. The Unity Ads asset package supports Unity 4.3 and later.
+If for whatever reason you prefer not to use the Services window, you can still use the latest [Unity Ads asset package][4] instead, available for free through the Unity Asset Store. The Unity Ads asset package supports Unity 4.3 and later.
 
 In any case, it's always recommend to use the latest version of Unity Ads.
 
@@ -76,14 +78,14 @@ In any case, if the user exhausts their daily limit of 25 ads, they won't see an
 
 ----
 
-#### What are some games that use Unity Ads for monetization?
+#### What are some games that currently use Unity Ads?
 
 There are many games successfully monetizing with Unity Ads. These are just a few good examples:
-* _**Crossy Road**_ ([iOS](https://itunes.apple.com/en/app/crossy-road-endless-arcade/id924373886?mt=8), [Android](https://play.google.com/store/apps/details?id=com.yodo1.crossyroad&hl=en)) -- [Made with Unity](http://madewith.unity.com/games/crossy-road).
-* _**Temple Run 2**_ ([iOS](https://itunes.apple.com/us/app/temple-run-2/id572395608?mt=8), [Android](https://play.google.com/store/apps/details?id=com.imangi.templerun2)) -- [Made with Unity](http://madewith.unity.com/games/temple-run-2).
-* _**Sonic Dash**_ ([iOS](https://itunes.apple.com/us/app/sonic-dash/id582654048?mt=8), [Android](https://play.google.com/store/apps/details?id=com.sega.sonicdash)) -- Made with Unity.
-* _**4 Pics 1 Word**_ ([iOS](https://itunes.apple.com/us/app/4-pics-1-word/id595558452?mt=8), [Android](https://play.google.com/store/apps/details?id=de.lotum.whatsinthefoto.us)) -- Native SDK integration.
-* _**Dumb Ways to Die**_ ([iOS](https://itunes.apple.com/fi/app/dumb-ways-to-die/id639930688?mt=8), [Android](https://play.google.com/store/apps/details?id=air.au.com.metro.DumbWaysToDie&hl=fi)) -- Native SDK integration with Adobe AIR.
+* _**Crossy Road**_ ([iOS][5], [Android][6]) -- [Made with Unity][7].
+* _**Temple Run 2**_ ([iOS][8], [Android][9]) -- [Made with Unity][10].
+* _**Sonic Dash**_ ([iOS][11], [Android][12]) -- Made with Unity.
+* _**4 Pics 1 Word**_ ([iOS][13], [Android][14]) -- Native SDK integration.
+* _**Dumb Ways to Die**_ ([iOS][15], [Android][16] -- Native SDK integration with Adobe AIR.
 
 [⇧ Back to top](#integration-faqs)
 
@@ -93,7 +95,7 @@ There are many games successfully monetizing with Unity Ads. These are just a fe
 
 You can select to filter out genres in your Unity Ads dashboard.
 
-Please [contact us](../help/contact) if this feature is not available at the moment.
+Please [contact us][100] if this feature is not available at the moment.
 
 [⇧ Back to top](#integration-faqs)
 
@@ -139,7 +141,7 @@ There are a few things to be aware of:
 
 Lastly, impressions relate to **started** while completions relate to **views**. The values for **started** and **views** are actual values; they are not sampled values like those for **ad requests** and **available**.
 
-[⇧ Back to top](#integration-faqs)
+[⇧ Back to top](#stats-faqs)
 
 ----
 
@@ -149,7 +151,7 @@ Yes, and the reason for this is because **ad requests** are a sampled value.
 
 Impressions are counted each time a video is **started**. Only every 23rd **ad request** is recorded due to sampling. If your have only a handful of ad requests per day, only every 13th of them is added to the statistics.
 
-[⇧ Back to top](#integration-faqs)
+[⇧ Back to top](#stats-faqs)
 
 ----
 
@@ -157,7 +159,7 @@ Impressions are counted each time a video is **started**. Only every 23rd **ad r
 
 You can get automated reports from the Publisher admin panel to be sent to your email. Go to Reports => Automated Reports, configure the report and select the frequency and the emails to send it to.
 
-[⇧ Back to top](#integration-faqs)
+[⇧ Back to top](#stats-faqs)
 
 ----
 
@@ -167,7 +169,7 @@ Hourly statistics are updated a few minutes after the hour and daily statistics 
 
 The report you can access on the admin panel is not realtime. Report is updated in hourly, but the revenue information from the ads can take up to seven days to be reported back to our system.
 
-[⇧ Back to top](#integration-faqs)
+[⇧ Back to top](#stats-faqs)
 
 ----
 
@@ -175,7 +177,7 @@ The report you can access on the admin panel is not realtime. Report is updated 
 
 Typically it takes 5000 impressions or more to determine the quality of the users you are sending. You will be getting revenue based on the quality your users and the impressions you are showing.
 
-[⇧ Back to top](#integration-faqs)
+[⇧ Back to top](#revenue-faqs)
 
 ----
 
@@ -187,7 +189,7 @@ There's no "one unified way" of pre-calculating the revenue generated to you as 
 
 Our system always selects the best (ie. in terms of money) possible campaigns for your users.
 
-[⇧ Back to top](#integration-faqs)
+[⇧ Back to top](#revenue-faqs)
 
 
 ----
@@ -198,19 +200,19 @@ The revenue for your game depends on many factors - which platform are you on (i
 
 Typically the revenue delivered per 1000 video starts is between 6 .. 12 USD, depending on the country.
 
-[⇧ Back to top](#integration-faqs)
+[⇧ Back to top](#revenue-faqs)
 
 ----
 
 #### How does the payment process work?
 
-Unity Ads currently only offers payments by wire transfer. To request payment, you must submit an [invoice](https://secure.applifier.com/unityads/files/Invoice_example-UnityAds.xlsx) to [accountspayable-fi@unity3d.com](mailto:accountspayable-fi@unity3d.com). The minimum earnings balance required to submit an invoice is $100 USD.
+Unity Ads currently only offers payments by wire transfer. To request payment, you must submit an [invoice][17] to [accountspayable-fi@unity3d.com][200]. The minimum earnings balance required to submit an invoice is $100 USD.
 
-When you submit an invoice for the first time, you need to include your bank account information using the [Bank Info Form](https://secure.applifier.com/unityads/files/WireTransferForm-UnityAds.pdf).
+When you submit an invoice for the first time, you need to include your bank account information using the [Bank Info Form][18].
 
-Please see the [Payment Request Documentation](https://secure.applifier.com/unityads/files/PaymentRequest-UnityAds.pdf) for more details.
+Please see the [Payment Request Documentation][19] for more details.
 
-[⇧ Back to top](#integration-faqs)
+[⇧ Back to top](#payment-faqs)
 
 ----
 
@@ -218,7 +220,7 @@ Please see the [Payment Request Documentation](https://secure.applifier.com/unit
 
 No, unfortunately Unity Ads does not use PayPal for earnings payments at this time. However, we are working to provide additional methods of payment.
 
-[⇧ Back to top](#integration-faqs)
+[⇧ Back to top](#payment-faqs)
 
 ----
 
@@ -226,7 +228,7 @@ No, unfortunately Unity Ads does not use PayPal for earnings payments at this ti
 
 The basic things we require are listed on Unity Ads payment request instructions (see above). For payment your banking details are needed, including a proper SWIFT code. Our financial system cannot process payments to bank accounts without SWIFT code. The items you have to present in your invoice are dependent of you country’s finance laws, so we can’t provide a general template. You can find many templates with search engines.
 
-[⇧ Back to top](#integration-faqs)
+[⇧ Back to top](#payment-faqs)
 
 ----
 
@@ -234,7 +236,7 @@ The basic things we require are listed on Unity Ads payment request instructions
 
 Yes we can pay you. However we handle private persons a bit differently and there might be some taxes that needs to be deducted from your earnings as a private person. For companies or commercial entities, no taxes are withheld.
 
-[⇧ Back to top](#integration-faqs)
+[⇧ Back to top](#payment-faqs)
 
 ----
 
@@ -248,7 +250,7 @@ You should consult your own tax office for further guidance or ask our support f
 
 **We will deduct from your payment the taxes that are specified in the tax agreements**, any possible tax refunds or additional taxes need to be sorted by yourself.
 
-[⇧ Back to top](#integration-faqs)
+[⇧ Back to top](#payment-faqs)
 
 ----
 
@@ -258,7 +260,7 @@ VAT (Value Added Tax) number is required in European Union. The local legislatio
 
 If you do not have it, just state ”No VAT” to the field. If you have one, please state it to the corresponding field and also to each invoice in EU format.
 
-[⇧ Back to top](#integration-faqs)
+[⇧ Back to top](#payment-faqs)
 
 ----
 
@@ -266,7 +268,7 @@ If you do not have it, just state ”No VAT” to the field. If you have one, pl
 
 Once you have invoiced your earnings from us, it will take 30 days for us to release the funds (upon the receipt of the invoice). Please add few business days for the wire to come through. Please send the invoices to the email address specified in this document, not to any personal email accounts. The invoices are thus recorded correctly and properly processed in our system.
 
-[⇧ Back to top](#integration-faqs)
+[⇧ Back to top](#payment-faqs)
 
 ----
 
@@ -276,4 +278,27 @@ When you see the funds deducted from your account, you can be sure the payment h
 
 It does not mean the funds have been paid, it means they have been cleared. The payment date is net 30 days upon receipt of the invoice. The balance won’t necessarily change immediately after you have sent the invoice to us.
 
-[⇧ Back to top](#integration-faqs)
+[⇧ Back to top](#payment-faqs)
+
+
+[1]: http://unity3d.com/get-unity/download/archive
+[2]: http://unity3d.com/unity/qa/patch-releases
+[3]: http://docs.unity3d.com/Manual/UnityAdsHowTo.html
+[4]: https://www.assetstore.unity3d.com/en/#!/content/21027
+[5]: https://itunes.apple.com/en/app/crossy-road-endless-arcade/id924373886?mt=8
+[6]: https://play.google.com/store/apps/details?id=com.yodo1.crossyroad
+[7]: http://madewith.unity.com/games/crossy-road
+[8]: https://itunes.apple.com/us/app/temple-run-2/id572395608?mt=8
+[9]: https://play.google.com/store/apps/details?id=com.imangi.templerun2
+[10]: http://madewith.unity.com/games/temple-run-2
+[11]: https://itunes.apple.com/us/app/sonic-dash/id582654048?mt=8
+[12]: https://play.google.com/store/apps/details?id=com.sega.sonicdash
+[13]: https://itunes.apple.com/us/app/4-pics-1-word/id595558452?mt=8
+[14]: https://play.google.com/store/apps/details?id=de.lotum.whatsinthefoto.us
+[15]: https://itunes.apple.com/fi/app/dumb-ways-to-die/id639930688?mt=8
+[16]: https://play.google.com/store/apps/details?id=air.au.com.metro.DumbWaysToDie
+[17]: https://secure.applifier.com/unityads/files/Invoice_example-UnityAds.xlsx
+[18]: https://secure.applifier.com/unityads/files/WireTransferForm-UnityAds.pdf
+[19]: https://secure.applifier.com/unityads/files/PaymentRequest-UnityAds.pdf
+[100]: ../help/contact
+[200]: mailto:accountspayable-fi@unity3d.com
