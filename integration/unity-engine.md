@@ -1,7 +1,7 @@
 /*  
 Title: Integration Guide for Unity  
 Sort: 30  
-*/*
+*/
 
 ## Outline
 
@@ -23,11 +23,11 @@ There are two paths available for integrating Unity Ads in Unity:
 
 With the release of Unity 5.2, the Unity Ads API is now included as part of the Unity Engine. One of the benefits of having Unity Ads in-engine is that it significantly simplifies the setup and initialization process, getting you up and running faster.
 
-However, if decide not to use the Services window, you do still have the option of using the Unity Ads asset package in Unity 5.2 and later. The Unity Ads asset package is compatible with Unity 4.3 and later.
+However, if you decide not to use the Services window, you do still have the option of using the Unity Ads asset package in Unity 5.2 and later. The Unity Ads asset package is compatible with Unity 4.3 and later.
 
 ### Using the Services Window
 
-This section covers how to setup and enable Unity Ads using the Services window in Unity 5.2 or later.
+This section covers how to setup and enable Unity Ads using the Services window in Unity 5.2 and later.
 
 > _**Note:** When enabled through the Services window, the in-engine version of Unity Ads will conflict with any assets that have been imported from the Unity Ads asset package._
 >
@@ -77,7 +77,7 @@ See the [Unity Ads section of the Unity Manual][5] for more details. To continue
 
 ### Using the Asset Package
 
-This section covers how to setup and initialize Unity Ads using the Unity Ads asset package in Unity 4.3 or later.
+This section covers how to setup and initialize Unity Ads using the Unity Ads asset package in Unity 4.3 and later.
 
 > _**Note:** If you are using Unity 5.2 or later, you can still use the Unity Ads asset package for Unity Ads integrations. However, we do strongly recommend using the in-engine version of Unity Ads by enabling Unity Ads through the Services window instead._
 >
@@ -118,20 +118,24 @@ public class UnityAdsExample : MonoBehaviour
 	public string androidGameID;
 	public bool enableTestMode;
 
+#if !UNITY_ADS // If not enabled in Services window.
 	void Start ()
 	{
 		string gameID = null;
 
-	#if UNITY_IOS
+	#if UNITY_IOS // If build platform is iOS.
 		gameID = iosGameID;
-	#elif UNITY_ANDROID
+	#elif UNITY_ANDROID // Else if build platform is Android.
 		gameID = androidGameID;
 	#endif
 
-		if (Advertisement.isSupported && !string.IsNullOrEmpty(gameID)) {
+        if (string.IsNullOrEmpty(gameID)) {
+            Debug.LogError("Game ID is null or empty.");
+        } else if (Advertisement.isSupported) {
 			Advertisement.Initialize(gameID, enableTestMode);
 		}
 	}
+#endif
 }
 ```
 
@@ -140,7 +144,7 @@ public class UnityAdsExample : MonoBehaviour
 1. Select the _UnityAdsExample_ GameObject in the Hierarchy window.
 1. Select **Component > Scripts > Unity Ads Example** from the Unity menu.
 
-**Step 6:** Enter your game IDs in the respective fields in the Inspector.
+**Step 6:** Enter your game IDs into the respective fields of the script.
 
 > _If you don't know what your game IDs are, you can find them in the list of platforms for your project in the [Unity Ads dashboard][3]._
 >
