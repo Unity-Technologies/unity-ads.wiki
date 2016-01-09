@@ -26,14 +26,15 @@ Sort: 3
 
 #### How does the campaign approval process work?
 
-We will review your campaign before it can be turned on. As part of the process, we need to verify the following conditions:
+We need to review your campaign before it can be turned on. As part of the review process, we need to verify the following conditions:
 
 * Campaign creatives are in the correct format.
 * Campaign content is not overly graphic or sexually explicit.
 * Campaign budget and bids meet the minimum requirements.
-* If [Server-to-Server Install Tracking][101] is being used, the tracking link will need to be validated (not required with [SDK Install Tracking][102]).
+* Store badges for Google Play do not appear in iOS campaign creatives (and vice-versa for Android campaign creatives).
+* If [Server-to-Server Install Tracking][101] is being used, the tracking link will need to be validated (not required when using [SDK Install Tracking][102]).
 
-To expedite the review process, please be sure to follow the guidelines laid out in the [campaign design guide][1].
+To expedite the review process, please be sure to follow the requirements laid out in the [Campaign Design Guide][1].
 
 If your campaign has been awaiting moderation for more than 48 business-hours, please [contact the AdOps team][100] to followup on the status of your campaign.
 
