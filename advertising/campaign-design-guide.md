@@ -3,30 +3,36 @@ Title: Designing Campaigns
 Sort: 5  
 */
 
-This document helps you gather the required assets and resources that you need to create a campaign in Unity Ads.
+This design guide outlines the requirements for creating a Unity Ads campaign.
 
-##### To complete a campaign, you need the following assets:
-
-- A 15 to 30-second video advertisement your game
-- One 800×600 promotional graphic: endscreen landscape image with 100 pixels crop zone in both sides
-- One 600×800 promotional graphic: endscreen portrait image with 100 pixels crop zone in top and bottom
+> The following assets must be included with each campaign:
+>
+> * A video adverting your game (length: min. 15s, max. 30s).
+> * One landscape (800×600 pixels) promotional graphic with 100-pixel crop zones on left and right sides.
+> * One portrait (600×800 pixels) promotional graphic with 100-pixel crop zones at the top and bottom.
 
 ## Video Asset
-The video used to promote your game should be between 15 and 30 seconds with the resolution of 640×360 (16:9 widescreen aspect ratio). We support a very wide range of video formats, but to verify that your input video is accepted by us, you can check the supported list here.
 
-###### Video Required Specifications
-- *Resolution*: 640×360 pixels
-- *Length*: 15 to 30 seconds
-- *Input format*: Wide variety of formats accepted, H.264-encoded MOV, MP4 or AVI file recommended
-- *File size*: Recommended size 10MB. Maximum size 30MB. We will re-encode the video suitable for various different bitrates. The final video shown to the user will be optimized for her then-current available network bandwidth & caching settings
-- *For iOS Only*: Videos that are to be run on iOS can *not* have a Google Play badge. They must only have an Apple App Store badge, or none at all
+The video used to promote your game should be between 15 and 30 seconds in length, with a widescreen resolution of 640×360 pixels (16:9 aspect ratio).
 
-## Graphic Assets (End Cards)
+We do support a wide range of video formats. However, to help ensure that your video upload is accepted by us, please use one of the recommended formats listed below.
+
+#### Required Video Specifications
+
+* _**Resolution:**_ 640×360 pixels (16:9).
+* _**Length:**_ 15 to 30 seconds.
+* _**File Format:**_ H.264-encoded MOV, MP4, or AVI file formats.
+* _**File Size:**_ Recommended size is 10MB. Maximum size is 30MB. Videos will be re-encode to be suitable for various bitrates. The final video shown will be optimized for the user's available network speed and cache settings.
+* _**For iOS Only:**_ Videos for iOS campaigns _**must not**_ display the Google Play badge. They can only display the iTunes App Store badge, or none at all.
+
+## End Card Asset
+
 When the video ends, the user is presented with an end screen that shows a large graphic of your game, with an call-to-action button prompting the user to download the game.
 
-###### End Card Required Specifications
-- *Resolution*: There are two required end cards. A portrait and landscape version:
- * 800×600px: This is the landscape version of the end card. Please include a 100px crop zone on the left and right margins (no important information on left or right side, 100px deep)
- * 600×800px: This is the portrait version of the end card. Please include a 100px crop zone on the top and bottom margins (no important information on top or bottom, 100px deep)
-- *File format*: JPG or PNG
-- *For iOS Only*: End cards that are to be run on iOS can *not* have a Google Play badge. They must only have an Apple App Store badge, or none at all
+#### Required End Card Specifications
+
+* _**Resolution:**_ There are two required end cards. A portrait and landscape version:
+  * _**800×600px:**_ The landscape version of the end card. Please include a 100px crop zone on the left and right margins (no important information on left or right side, 100px deep).
+  * _**600×800px:**_ The portrait version of the end card. Please include a 100px crop zone on the top and bottom margins (no important information on top or bottom, 100px deep).
+* _**File Format:**_ JPG or PNG.
+* _**For iOS Only:**_ End cards for iOS campaigns _**must not**_ display the Google Play badge. They can only display the iTunes App Store badge, or none at all.
