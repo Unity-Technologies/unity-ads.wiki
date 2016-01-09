@@ -26,7 +26,14 @@ Sort: 3
 
 #### How does the campaign approval process work?
 
-We will review your campaign before it can be turned on. To expedite the review process, please be sure to follow the guidelines laid out in the [campaign design guide][1].
+We will review your campaign before it can be turned on. As part of the process, we need to verify the following conditions:
+
+* Campaign creatives are in the correct format.
+* Campaign content is not overly graphic or sexually explicit.
+* Campaign budget and bids meet the minimum requirements.
+* If [Server-to-Server Install Tracking][101] is being used, the tracking link will need to be validated (not required with [SDK Install Tracking][102]).
+
+To expedite the review process, please be sure to follow the guidelines laid out in the [campaign design guide][1].
 
 If your campaign has been awaiting moderation for more than 48 business-hours, please [contact the AdOps team][100] to followup on the status of your campaign.
 
@@ -129,3 +136,5 @@ On the other side of the coin, increases in volume can be attributed to the inve
 
 [1]: http://unityads.unity3d.com/help/advertising/campaign-design-specs
 [100]: ../help/contact
+[101]: ../advertising/s2s-install-tracking
+[102]: ../advertising/sdk-install-tracking
