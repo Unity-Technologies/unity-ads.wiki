@@ -31,7 +31,7 @@ We need to review your campaign before it can be turned on. As part of the revie
 * Campaign creatives are in the correct format.
 * Campaign content is not overly graphic or sexually explicit.
 * Campaign budget and bids meet the minimum requirements.
-* Store badges for Google Play do not appear in iOS campaign creatives (and vice-versa for Android campaign creatives).
+* Store badges for Google Play do not appear in iOS campaign creatives.
 * If [Server-to-Server Install Tracking][101] is being used, the tracking link will need to be validated (not required when using [SDK Install Tracking][102]).
 
 To expedite the review process, please be sure to follow the requirements laid out in the [Campaign Design Guide][1].
