@@ -25,7 +25,6 @@ With the release of Unity 5.2, the Unity Ads API is now included as part of the 
 
 However, if decide not to use the Services window, you do still have the option of using the Unity Ads asset package in Unity 5.2 and later. The Unity Ads asset package is compatible with Unity 4.3 and later.
 
-
 ### Using the Services Window
 
 This section covers how to setup and enable Unity Ads using the Services window in Unity 5.2 or later.
@@ -74,9 +73,7 @@ When you get ready to publish your game, Test Ads should be disabled. You can ei
 
 > _If you're still using the [old Unity Ads admin][4], the Test Mode settings can be found under the Monetization Settings tab of your game profile._
 
-See the [Unity Ads section of the Unity Manual][5] for more details.
-
-To continue, skip ahead to [Showing an Ad Placement](#showing-an-ad-placement).
+See the [Unity Ads section of the Unity Manual][5] for more details. To continue with the integration, skip ahead to [Showing an Ad Placement](#showing-an-ad-placement).
 
 ### Using the Asset Package
 
@@ -143,24 +140,32 @@ public class UnityAdsExample : MonoBehaviour
 1. Select the _UnityAdsExample_ GameObject in the Hierarchy window.
 1. Select **Component > Scripts > Unity Ads Example** from the Unity menu.
 
-**Step 6:** Enter your game IDs in the respective fields.
+**Step 6:** Enter your game IDs in the respective fields in the Inspector.
 
-> _If you don't know what your game IDs are, you can find them in the list of platforms for your project in the [Unity Ads dashboard][3]. Use the game ID associated with the build platform you have selected in Unity._
+> _If you don't know what your game IDs are, you can find them in the list of platforms for your project in the [Unity Ads dashboard][3]._
 >
 > _If you are still using the [old Unity Ads admin][4], you can find your game IDs listed under the [Games section][11] of the admin._
 
+
+[⇧ Back to top](#outline)
 
 ## Showing an Ad Placement
 
 This section covers how to simply show an ad placement.
 
+[⇧ Back to top](#outline)
+
 ## Showing a Rewarded Ad Placement
 
 This section covers how to show a rewarded ad placement, and handle the show result.
 
+[⇧ Back to top](#outline)
+
 ## Using Server-to-Server Redeem Callbacks
 
 
+
+[⇧ Back to top](#outline)
 
 ## Scripting API Reference
 
@@ -177,10 +182,13 @@ See the following class to edit the Services window settings for Unity Ads:
 
 * [UnityEditor.Advertisements.AdvertisementSettings][10]
 
+[⇧ Back to top](#outline)
 
 ## Additional Resources
 
 See the [Resources page][101] for demos, downloads, support, and more.
+
+[⇧ Back to top](#outline)
 
 
 [1]: https://www.assetstore.unity3d.com/en/#!/content/35439
