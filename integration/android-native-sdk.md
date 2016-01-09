@@ -1,5 +1,5 @@
 /*
-Title: Guide for Native Android Apps  
+Title: Android SDK Integration Guide  
 Sort: 20
 */
 
