@@ -17,7 +17,7 @@ The video used to promote your game should be between 15 and 30 seconds in lengt
 
 We do support a wide range of video formats. However, to help ensure that your video upload is accepted by us, please use one of the recommended formats listed below.
 
-#### Required Video Specifications
+#### Video Specifications
 
 * _**Resolution:**_ 640×360 pixels (16:9).
 * _**Length:**_ 15 to 30 seconds.
@@ -29,7 +29,7 @@ We do support a wide range of video formats. However, to help ensure that your v
 
 When the video ends, the user is presented with an end screen that shows a large graphic of your game, with an call-to-action button prompting the user to download the game.
 
-#### Required End Card Specifications
+#### End Card Specifications
 
 * _**Resolution:**_ There are two required end cards. A portrait and landscape version:
   * _**800×600px:**_ The landscape version of the end card. Please include a 100px crop zone on the left and right margins (no important information on left or right side, 100px deep).
