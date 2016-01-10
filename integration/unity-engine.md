@@ -7,7 +7,8 @@ Sort: 30
 
 * [Initial Setup](#initial-setup)
   * [Using the Services Window](#using-the-services-window)
-  * [Using the Asset package](#using-the-asset-package)
+  * [Using the Asset Package](#using-the-asset-package)
+  * [Using Test Mode](#using-test-mode)
 * [Showing an Ad Placement](#showing-an-ad-placement)
 * [Showing a Rewarded Ad Placement](#showing-a-rewarded-ad-placement)
 * [Using Server-to-Server Redeem Callbacks](#using-server-to-server-redeem-callbacks)
@@ -65,14 +66,6 @@ To get started with your Unity Ads integration, follow these steps to setup and 
 
 With Ads enabled through the Services window, Unity Ads will automatically be initialized when the game starts. You can view the game IDs used to initialize Unity Ads under the Advanced section of Ads in the Services window.
 
-#### Test Mode
-
-Test Mode for Unity Ads is enabled by default through the Services window. While this option is enabled, only test ads will be shown in game. Test ads are not limited to the standard limit of 25 ads per day, and will not affect stats or accidentally generate revenue when clicked on, which is ideal for testing.
-
-When you get ready to publish your game, Test Ads should be disabled. You can either disable it from the Services window under Settings, or you can disable it from the [Unity Ads dashboard][3] for your project under under the Settings tab for each platform.
-
-> _If you're still using the [old Unity Ads admin][4], the Test Mode settings can be found under the Monetization Settings tab of your game profile._
-
 See the [Unity Ads section of the Unity Manual][5] for more details. To continue with the integration, skip ahead to [Showing an Ad Placement](#showing-an-ad-placement).
 
 ### Using the Asset Package
@@ -110,32 +103,20 @@ To get started with your Unity Ads integration, follow these steps to setup and 
 ```csharp
 using UnityEngine;
 using System.Collections;
-using UnityEngine.Advertisements;
+using UnityEngine.Advertisements; // Declare the Unity Ads namespace.
 
 public class UnityAdsExample : MonoBehaviour
 {
-	public string iosGameID;
-	public string androidGameID;
-	public bool enableTestMode;
+	// Serialize the private gameId variable
+	//  so that it can be set from the Inspector.
+	[SerializeField] string gameId;
 
-#if !UNITY_ADS // If not enabled in Services window.
 	void Start ()
 	{
-		string gameID = null;
-
-	#if UNITY_IOS // If build platform is iOS.
-		gameID = iosGameID;
-	#elif UNITY_ANDROID // Else if build platform is Android.
-		gameID = androidGameID;
-	#endif
-
-        if (string.IsNullOrEmpty(gameID)) {
-            Debug.LogError("Game ID is null or empty.");
-        } else if (Advertisement.isSupported) {
-			Advertisement.Initialize(gameID, enableTestMode);
+		if (Advertisement.isSupported) { // If the platform is supported,
+			Advertisement.Initialize(gameId); // initialize Unity Ads.
 		}
 	}
-#endif
 }
 ```
 
@@ -144,14 +125,69 @@ public class UnityAdsExample : MonoBehaviour
 1. Select the _UnityAdsExample_ GameObject in the Hierarchy window.
 1. Select **Component > Scripts > Unity Ads Example** from the Unity menu.
 
-**Step 6:** Enter your game IDs into the respective fields of the script.
+**Step 6:** With the GameObject selected, set the Game ID field in the Inspector window.
 
-> _If you don't know what your game IDs are, you can find them in the list of platforms for your project in the [Unity Ads dashboard][3]._
+> _If you don't know what your Game ID is, you can find it in the list of platforms for your project in the [Unity Ads dashboard][3]._
 >
-> _If you are still using the [old Unity Ads admin][4], you can find your game IDs listed under the [Games section][11] of the admin._
+> _If you are still using the [old Unity Ads admin][4], you can find your Game IDs listed under the [Games section][11] of the admin._
 
+#### Improving the UnityAdsExample
+
+Let's expand on the initial example by adding support for the following:
+
+* Game ID fields for both iOS and Android.
+* An option to enable Test Mode for Unity Ads.
+
+```csharp
+using UnityEngine;
+using System.Collections;
+using UnityEngine.Advertisements;
+
+public class UnityAdsExample : MonoBehaviour
+{
+	[SerializeField] string iosGameId;
+	[SerializeField] string androidGameId;
+	[SerializeField] bool enableTestMode;
+
+	void Start ()
+	{
+		string gameId = null;
+
+	#if UNITY_IOS // If build platform is set to iOS...
+		gameId = iosGameId;
+	#elif UNITY_ANDROID // Else if build platform is set to Android...
+		gameId = androidGameId;
+	#endif
+
+		if (string.IsNullOrEmpty(gameId)) { // Make sure the Game ID is set.
+			Debug.LogError("Failed to initialize Unity Ads. Game ID is null or empty.");
+		} else if (!Advertisement.isSupported) {
+			Debug.LogWarning("Unable to initialize Unity Ads. Platform not supported.");
+		} else {
+			Debug.Log(string.Format("Initialize Unity Ads using Game ID {0} with Test Mode {1}.",
+				gameId, enableTestMode ? "enabled" : "disabled"));
+			Advertisement.Initialize(gameId, enableTestMode);
+		}
+	}
+}
+```
 
 [⇧ Back to top](#outline)
+
+### Using Test Mode
+
+We strongly recommend enabling Test Mode for Unity Ads during development. While this option is enabled, only test ads will be shown in game. Test ads are not limited to the standard limit of 25 ads per day, and will not affect stats or accidentally generate revenue when clicked on, which is ideal for testing.
+
+> _**Please be aware that you are prohibited under the [Unity Ads Terms of Service][102] agreement from generating impressions or installs by clicking on ads within your own game. Doing so will put you at risk of being banned from the Unity Ads network for attempted fraud. As a precaution, it's best to leave Test Mode enabled during development and while testing Unity Ads.**_
+
+If you're using the Services window in Unity 5.2 or later, Test Mode for Unity Ads is enabled by default. You can enable or disable this option under Settings for Ads in the Services window.
+
+If instead you are initializing Unity Ads using the `Advertisement.Initialize` method, Test Mode can be set by passing a boolean value as the second parameter to the method. Please see the [Scripting API][12] for further details.
+
+When you get ready to publish your game, Test Ads should be disabled. You can either disable in Unity it before creating your submission build, or you can disable it from the [Unity Ads dashboard][3] under under the Settings tab of each platform in your project.
+
+If you are still using the [old Unity Ads admin][4], the Test Mode settings can be found under the Monetization Settings tab of your game profile.
+
 
 ## Showing an Ad Placement
 
@@ -206,4 +242,6 @@ See the [Resources page][101] for demos, downloads, support, and more.
 [9]: http://docs.unity3d.com/ScriptReference/Advertisements.ShowResult.html
 [10]: http://docs.unity3d.com/ScriptReference/Advertisements.AdvertisementSettings.html
 [11]: https://unityads.unity3d.com/admin/#/games
+[12]: http://docs.unity3d.com/ScriptReference/Advertisements.Advertisement.Initialize.html
 [101]: ../help/resources
+[102]: ../legal/TOS
