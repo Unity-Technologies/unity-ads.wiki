@@ -11,16 +11,16 @@ Sort: 1
 #### Unity Ads Downloads
 
 * [Unity Ads Asset Package for Unity](https://www.assetstore.unity3d.com/en/#!/content/21027)
-* [Unity Ads Native SDK for iOS and Android](https://github.com/Applifier/unity-ads-sdk)
-* [Unity Ads Native SDK Source](https://github.com/Applifier/unity-ads)
+* [Unity Ads SDK for iOS and Android](https://github.com/Applifier/unity-ads-sdk)
+* [Unity Ads SDK Source](https://github.com/Applifier/unity-ads)
 
 #### Unity Ads Demos
 
 * [Space Ads: A Unity Ads Demo for Unity 5x](https://github.com/Applifier/unity-ads-demo)
 * [Unity Ads Helper: A Drag-n-Drop Solution for Unity](https://github.com/Applifier/unity-ads-helper)
-* [Unity Ads Native iOS Example Project using Obj-C in Xcode](https://github.com/Applifier/unity-ads/tree/master/ios)
-* [Unity Ads Native iOS Example Project using Swift in Xcode](https://github.com/artemyarulin/unity-ads-swift)
-* [Unity Ads Native Android SDK Example Project for Android Studio](https://github.com/Applifier/unity-ads/tree/master/android/example)
+* [Unity Ads iOS SDK Example Project using Obj-C](https://github.com/Applifier/unity-ads/tree/master/ios)
+* [Unity Ads iOS SDK Example Project using Swift](https://github.com/artemyarulin/unity-ads-swift)
+* [Unity Ads Android SDK Example Project for Android Studio](https://github.com/Applifier/unity-ads/tree/master/android/example)
 * [Unity Ads Server-to-Server Redeem Callback Example](https://github.com/Applifier/unity-ads-s2s-callback-example)
 
 #### Unity Documentation for Unity Ads
