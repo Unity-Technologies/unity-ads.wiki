@@ -1,7 +1,7 @@
 /*  
 Title: Advertising FAQs  
 Sort: 3  
-*/*
+*/
 
 #### Setup FAQs
 
