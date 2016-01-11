@@ -27,6 +27,8 @@ With the release of Unity 5.2, the Unity Ads API is now included as part of the 
 
 However, if you decide not to use the Services window, you do still have the option of using the Unity Ads asset package in Unity 5.2 and later. The Unity Ads asset package is compatible with Unity 4.3 and later.
 
+[⇧ Back to top](#outline)
+
 ### Using the Services Window
 
 This section covers how to setup and enable Unity Ads using the Services window in Unity 5.2 and later.
@@ -67,7 +69,35 @@ To get started with your Unity Ads integration, follow these steps to setup and 
 
 With Ads enabled through the Services window, Unity Ads will automatically be initialized when the game starts. You can view the game IDs used to initialize Unity Ads under the Advanced section of Ads in the Services window.
 
+#### Disabling Initialization on Startup
+
+If your application design demands more control over when Unity Ads is initialized, you can disable automatic initialization using an editor script.
+
+Create a new C# script called _UnityAdsProcessor_, and place it within the Editor folder in your project. Then copy the following code into the script:
+
+```csharp
+using UnityEditor;
+using UnityEditor.Callbacks;
+using UnityEditor.Advertisements;
+
+public class UnityAdsProcessor : Editor
+{
+	[PostProcessScene]
+	public static void OnPostprocessScene ()
+	{
+		AdvertisementSettings.enabled = true;
+		AdvertisementSettings.initializeOnStartup = false;
+	}
+}
+```
+
+This script will execute just prior to playing the game in editor, and before generating builds. With this script, Unity Ads will be enabled, but will not be initialized when the game starts.
+
+To manually initialize Unity Ads through code in your game, follow Step 3 through Step 6 under the following section for [Using the Asset Package](#using-the-asset-package).
+
 See the [Unity Ads section of the Unity Manual][5] for more details. To continue with the integration, skip ahead to [Showing an Ad Placement](#showing-an-ad-placement).
+
+[⇧ Back to top](#outline)
 
 ### Using the Asset Package
 
@@ -108,9 +138,9 @@ using UnityEngine.Advertisements; // Declare the Unity Ads namespace.
 
 public class UnityAdsExample : MonoBehaviour
 {
-	// Serialize the private gameId variable
-	//  so that it can be set from the Inspector.
-	[SerializeField] string gameId;
+	// Define gameId as a public field
+	//  so it can be set from the Inspector.
+	public string gameId;
 
 	void Start ()
 	{
@@ -146,6 +176,8 @@ using UnityEngine.Advertisements;
 
 public class UnityAdsExample : MonoBehaviour
 {
+	// Serialize private fields
+	//  instead of making them public.
 	[SerializeField] string iosGameId;
 	[SerializeField] string androidGameId;
 	[SerializeField] bool enableTestMode;
@@ -179,20 +211,42 @@ public class UnityAdsExample : MonoBehaviour
 
 We strongly recommend enabling Test Mode for Unity Ads during development. While this option is enabled, only test ads will be shown in game. Test ads are not limited to the standard limit of 25 ads per day, and will not affect stats or accidentally generate revenue when clicked on, which is ideal for testing.
 
-> _**Please be aware that you are prohibited under the [Unity Ads Terms of Service][102] agreement from generating impressions or installs by clicking on ads within your own game. Doing so will put you at risk of being banned from the Unity Ads network for attempted fraud. As a precaution, it's best to leave Test Mode enabled during development and while testing Unity Ads.**_
+> _**Please be aware that you are prohibited under the [Unity Ads Terms of Service][102] agreement from generating impressions or installs by clicking on ads within your own game. Doing so will put you at risk of being banned from the Unity Ads network for attempted fraud. As a precaution, it is best to leave Test Mode enabled during development and while testing Unity Ads.**_
 
-If you're using the Services window in Unity 5.2 or later, Test Mode for Unity Ads is enabled by default. You can enable or disable this option under Settings for Ads in the Services window.
+If you are using the Services window in Unity 5.2 or later, Test Mode for Unity Ads will be enabled by default. You can enable or disable this option under Settings for Ads in the Services window.
 
-If instead you are initializing Unity Ads using the `Advertisement.Initialize` method, Test Mode can be set by passing a boolean value as the second parameter to the method. Please see the [Scripting API][12] for further details.
+If you are initializing Unity Ads using the `Advertisement.Initialize` method instead, Test Mode can be set by passing a boolean value as the second parameter to the method. Please see the [Scripting API][12] for further details.
 
-When you get ready to publish your game, Test Ads should be disabled. You can either disable in Unity it before creating your submission build, or you can disable it from the [Unity Ads dashboard][3] under under the Settings tab of each platform in your project.
+When you get ready to publish your game, Test Ads should be disabled. You can either disable it in Unity before creating your submission build, or you can disable it from the [Unity Ads dashboard][3] under under the Settings tab of each platform in your project.
 
 If you are still using the [old Unity Ads admin][4], the Test Mode settings can be found under the Monetization Settings tab of your game profile.
 
+[⇧ Back to top](#outline)
 
 ## Showing an Ad Placement
 
 This section covers how to simply show an ad placement.
+
+Create a new C# script called _UnityAdsButton_, and add it to a new GameObject in your scene. Then copy the following code into the script:
+
+```csharp
+using UnityEngine;
+using System.Collections;
+using UnityEngine.Advertisements;
+
+public class UnityAdsButton : MonoBehaviour
+{
+	void OnGUI ()
+	{
+		Rect buttonRect = new Rect (10, 10, 150, 50);
+		string buttonText = Advertisement.IsReady () ? "Show Ad" : "Waiting...";
+
+		if (GUI.Button (buttonRect, buttonText)) {
+			Advertisement.Show ();
+		}
+	}
+}
+```
 
 [⇧ Back to top](#outline)
 
@@ -200,11 +254,56 @@ This section covers how to simply show an ad placement.
 
 This section covers how to show a rewarded ad placement, and handle the show result.
 
+Create a new C# script called _UnityAdsRewardedButton_, and add it to a new GameObject in your scene. Then copy the following code into the script:
+
+```csharp
+using UnityEngine;
+using System.Collections;
+using UnityEngine.Advertisements;
+
+public class UnityAdsRewardedButton : MonoBehaviour
+{
+	public string zoneId;
+	public int rewardQty = 250;
+
+	void OnGUI ()
+	{
+		if (string.IsNullOrEmpty (zoneId)) zoneId = null;
+
+		Rect buttonRect = new Rect (10, 10, 150, 50);
+		string buttonText = Advertisement.IsReady (zoneId) ? "Show Ad" : "Waiting...";
+
+		ShowOptions options = new ShowOptions();
+		options.resultCallback = HandleShowResult;
+
+		if (GUI.Button (buttonRect, buttonText)) {
+			Advertisement.Show (zoneId, options);
+		}
+	}
+
+	private void HandleShowResult (ShowResult result)
+	{
+		switch (result)
+		{
+		case ShowResult.Finished:
+			Debug.Log ("Video completed. User rewarded " + rewardQty + " credits.");
+			break;
+		case ShowResult.Skipped:
+			Debug.LogWarning ("Video was skipped.");
+			break;
+		case ShowResult.Failed:
+			Debug.LogError ("Video failed to show.");
+			break;
+		}
+	}
+}
+```
+
 [⇧ Back to top](#outline)
 
 ## Using Server-to-Server Redeem Callbacks
 
-
+See the [Server-to-Server Redeem Callbacks][103] page for more details.
 
 [⇧ Back to top](#outline)
 
@@ -246,3 +345,4 @@ See the [Resources page][101] for demos, downloads, support, and more.
 [12]: http://docs.unity3d.com/ScriptReference/Advertisements.Advertisement.Initialize.html
 [101]: ../help/resources
 [102]: ../legal/TOS
+[103]: ../s2s-redeem-callbacks
