@@ -3,25 +3,25 @@ Title: Contact Us
 Sort: 5  
 */  
 
-For *AdOps* or *Support* related questions, please contact us using the Contact forum in the [Unity Ads dashboard](http://dashboard.unityads.unity3d.com). This form provides us with additional information about your account that can help us expedite a response.
+To help us provide effective and timely support, please submit your AdOps or Support related questions using the **Contact form** available through the [Unity Ads dashboard][1]. This form will provide us with additional account information necessary in expediting a response.
 
-If you are unable to use the Contact form, please email us directly using the respective address with additional details, including:
+If you are unable to use the **Contact form**, please email us directly using the respective address below, along with these additional details:
 
-* Game ID
-* Developer ID
-* Account Email (if unable to login)
-* Store URL (if unable to add store details)
-* Campaign ID (if awaiting moderation)
+* The Game IDs related to the issue.
+* Your Developer ID or Organization Name.
+* If unable to login, the email address you're using to login.
+* If if unable to add store details, the Store URL of your published game.
+* If awaiting campaign moderation, the name of the campaign.
 
-### AdOps Team
+#### Unity Ads AdOps Team
 
-**Contact Email:** [adops@unity3d.com](mailto:adops@unity3d.com)  
+**Contact Email:** [adops@unity3d.com][2]  
 
 The AdOps team primarily handles questions related to running and optimizing campaigns for your games, or issues related to performance if you are monetizing with Unity Ads.
 
-### Support Team
+#### Unity Ads Support Team
 
-**Contact Email:** [unityads-support@unity3d.com](mailto:unityads-support@unity3d.com)
+**Contact Email:** [unityads-support@unity3d.com][3]
 
 The Support team handles general questions and any technical issues you may have with Unity Ads.
 
@@ -29,14 +29,28 @@ If you have a technical issue, please provide a link to your device's error log 
 
 Additionally, please provide us with clear steps to reproduce the issue, and describe where in your game ads are supposed to be shown.
 
-Lastly, please provide us with a list of version numbers for [Unity](http://unity3d.com/get-unity/download/archive), the [Unity Ads SDK](), or the [Unity Ads asset package](https://www.assetstore.unity3d.com/en/#!/content/21027) being used with your Unity Ads integration, and which development environment you are using if you're not using Unity.
+Lastly, please provide us with a list of products along with the version numbers of those products used in your Unity Ads integration:
 
-To ensure stability and reliability, please make sure you are using the latest version of Unity Ads.
+* the [Unity Ads Native SDK][5],
+* the [Unity Ads asset package][6],
+* or the Services window in [Unity][7].
 
-### Sales Team
+If you're using a framework or game engine other than Unity, please let us know which one you are using, and which version it is.
 
-**Contact Email:** [unityads-sales@unity3d.com](mailto:unityads-sales@unity3d.com)
+To ensure the stability and reliability of your integration, please make sure you are using the latest version of Unity Ads.
+
+#### Unity Ads Sales Team
+
+**Contact Email:** [unityads-sales@unity3d.com][4]
 
 The Sales team can work with you to answer any prospective business questions or concerns you may have about Unity Ads.
 
 We look forward in hearing from you!
+
+[1]: http://dashboard.unityads.unity3d.com
+[2]: mailto:adops@unity3d.com
+[3]: mailto:unityads-support@unity3d.com
+[4]: mailto:unityads-sales@unity3d.com
+[5]: https://github.com/Applifier/unity-ads-sdk
+[6]: https://www.assetstore.unity3d.com/en/#!/content/21027
+[7]: http://unity3d.com/get-unity/download/archive
