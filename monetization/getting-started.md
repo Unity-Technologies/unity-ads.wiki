@@ -2,7 +2,7 @@
 Title: Getting Started  
 Description: Step-by-step Guide to Getting Started with Unity Ads  
 Sort: 1
-*/*
+*/
 
 Unity Ads is a games-only mobile ad network that allows you to easily begin monetizing your existing player base.
 
