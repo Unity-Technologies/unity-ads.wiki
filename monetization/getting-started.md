@@ -20,8 +20,8 @@ If you haven't already signed up for a Unity Ads account, please [sign up now][1
 
 If you are developing a mobile game with a framework or engine other than Unity, select the integration guide for your target platform:
 
-  * [iOS SDK Integration Guide][3]
-  * [Android SDK Integration Guide][4]
+  * [Integration Guide for iOS][3]
+  * [Integration Guide for Android][4]
 
 ## Unity Ads in Unity
 
@@ -32,9 +32,11 @@ There are two paths available for integrating Unity Ads in Unity:
 * [Using the Services Window (available in Unity 5.2 and Later)][6]
 * [Using the Asset Package (compatible with Unity 4.3 and Later)][7]
 
-With the release of Unity 5.2, the Unity Ads API is now included as part of the Unity Engine. One of the benefits of having Unity Ads in-engine is that it significantly simplifies the setup and initialization process, getting you up and running faster.
+With the release of Unity 5.2, the Unity Ads API is now included as part of the Unity engine. One of the benefits of having Unity Ads in-engine is that it significantly simplifies the setup and initialization process, getting you up and running faster with Unity.
 
-However, if decide not to use the Services window, you do still have the option of using the Unity Ads asset package in Unity 5.2 and later. The Unity Ads asset package is compatible with Unity 4.3 and later.
+However, if you decide not to use the Services window, you do still have the option of using the Unity Ads asset package in Unity 5.2 and later.
+
+If you are using a version of Unity prior to Unity 5.2, you will need to use the Unity Ads asset package instead. The Unity Ads asset package is compatible with Unity 4.3 and later.
 
 ## Resources
 
