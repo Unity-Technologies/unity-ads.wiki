@@ -10,19 +10,19 @@ Sort: 2
 
 If you have an existing account with Unity Ads, you will need a UDN account to continue using the [old Unity Ads admin][2].
 
-#### Don't have a UDN account?
-
-If you haven't created a UDN account yet, we've created one for you with the same email and password you normally use to login to the Unity Ads admin.
-
-Instead of entering your email and password into the existing login prompt as you normally would, try logging in through the UDN instead by selecting [UDN Login or Sign Up][6] and follow the prompt.
-
-If you are unable to login using the UDN login, please [contact us][1] and provide us with your email address and developer ID for your account.
-
 #### Already have a UDN Account?
 
-If you registered your Unity Ads account before September 8th 2015, and you also have a UDN account with the same email, you should already be setup to use your UDN account to log into the Unity Ads admin.
+If you registered for a Unity Ads account before September 8th 2015, but also have a UDN account registered with the same email address, you should already be setup to use your UDN account to access the Unity Ads admin.
 
-If you are unable to log into the Unity Ads admin, please [contact us][1] and provide us with your developer ID, your UDN email address or username, and the email address you normally use to log into the Unity Ads admin.
+If you are unable to access the Unity Ads admin using the UDN login, please [contact us][1] and provide us with your developer ID, your UDN email address or username, and the email address you normally use to log into the Unity Ads admin.
+
+#### Don't have a UDN account yet?
+
+If you haven't yet created a UDN account, we've created one for you with the same email and password you normally use to login to the Unity Ads admin.
+
+Instead of entering your email and password into the existing login prompt as you normally would, try logging in through the UDN instead. Select [UDN Login or Sign Up][6] and follow the prompt.
+
+If you are unable to login using the UDN login, please [contact us][1] and provide us with your email address and the developer ID of your account.
 
 ## New User Accounts
 
@@ -34,7 +34,7 @@ If you are logging in through the [old Unity Ads admin][2], select [UDN Login or
 
 When you log in for the first time, you will be prompted to complete your Unity Ads account setup. If you are a member of any [UDN organizations][5] and are an owner, you will have the option of selecting one of these organizations for use as your Company.
 
-> _**Note:** If you are using the [old Unity Ads admin][2], the organization can only be set during the initial registration process. Your role in the organization must be set to Owner in order for the organization to be available from the Company field in the sign up form._
+> _**Note:** If you are using the [old Unity Ads admin][2], the organization can only be set during the initial registration process. Your role in the organization must be set to Owner for the organization to be available from the Company field in the sign up form._
 >
 > _If you need to change your organization after registration, please [contact us][1] and let us know which organization you would like to change it to. Also, please be sure to provide us with your developer ID, and the developer ID of the new organization._
 
