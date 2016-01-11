@@ -36,12 +36,18 @@ With the release of Unity 5.2, the Unity Ads API is now included as part of the 
 
 However, if decide not to use the Services window, you do still have the option of using the Unity Ads asset package in Unity 5.2 and later. The Unity Ads asset package is compatible with Unity 4.3 and later.
 
+## Resources
+
+See the [Resources page][8] for demos, downloads, support, and more.
+
+
 [1]: design-guide
 [2]: ../account-migration-notice
-[3]: ../integration/ios-native-sdk
-[4]: ../integration/android-native-sdk
-[5]: ../integration/unity-engine
-[6]: ../integration/unity-engine#using-the-services-window
-[7]: ../integration/unity-engine#using-the-asset-package
+[3]: integration-guide-ios
+[4]: integration-guide-android
+[5]: integration-guide-unity
+[6]: integration-guide-unity#using-the-services-window
+[7]: integration-guide-unity#using-the-asset-package
+[8]: ../help/resources
 [101]: http://dashboard.unityads.unity3d.com
 [102]: http://unityads.unity3d.com/admin

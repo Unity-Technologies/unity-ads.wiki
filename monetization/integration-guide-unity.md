@@ -1,6 +1,7 @@
 /*  
 Title: Integration Guide for Unity  
-Sort: 30  
+Description: A guide to integrating Unity Ads in Unity  
+Sort: 15  
 */
 
 ## Outline
