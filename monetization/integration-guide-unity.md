@@ -23,7 +23,7 @@ There are two paths available for integrating Unity Ads in Unity:
 * [Using the Services Window (available in Unity 5.2 and Later)](#using-the-services-window)
 * [Using the Asset Package (compatible with Unity 4.3 and Later)](#using-the-asset-package)
 
-With the release of Unity 5.2, the Unity Ads API is now included as part of the Unity Engine. One of the benefits of having Unity Ads in-engine is that it significantly simplifies the setup and initialization process, getting you up and running faster.
+With the release of Unity 5.2, the Unity Ads API is now included as part of the Unity engine. One of the benefits of having Unity Ads in-engine is that it significantly simplifies the setup and initialization process, getting you up and running faster.
 
 However, if you decide not to use the Services window, you do still have the option of using the Unity Ads asset package in Unity 5.2 and later. The Unity Ads asset package is compatible with Unity 4.3 and later.
 
@@ -69,18 +69,20 @@ To get started with your Unity Ads integration, follow these steps to setup and 
 
 With Ads enabled through the Services window, Unity Ads will automatically be initialized when the game starts. You can view the game IDs used to initialize Unity Ads under the Advanced section of Ads in the Services window.
 
+See the [Unity Ads section of the Unity Manual][5] for more details. To continue with the integration, skip ahead to [Showing an Ad Placement](#showing-an-ad-placement).
+
 #### Disabling Initialization on Startup
 
 If your application design demands more control over when Unity Ads is initialized, you can disable automatic initialization using an editor script.
 
-Create a new C# script called _UnityAdsProcessor_, and place it within the Editor folder in your project. Then copy the following code into the script:
+Create a new C# script called _UnityAdsBuildProcessor_, and place it within the Editor folder in your project. Then copy the following code into the script:
 
 ```csharp
 using UnityEditor;
 using UnityEditor.Callbacks;
 using UnityEditor.Advertisements;
 
-public class UnityAdsProcessor : Editor
+public class UnityAdsBuildProcessor : Editor
 {
 	[PostProcessScene]
 	public static void OnPostprocessScene ()
@@ -94,8 +96,6 @@ public class UnityAdsProcessor : Editor
 This script will execute just prior to playing the game in editor, and before generating builds. With this script, Unity Ads will be enabled, but will not be initialized when the game starts.
 
 To manually initialize Unity Ads through code in your game, follow Step 3 through Step 6 under the following section for [Using the Asset Package](#using-the-asset-package).
-
-See the [Unity Ads section of the Unity Manual][5] for more details. To continue with the integration, skip ahead to [Showing an Ad Placement](#showing-an-ad-placement).
 
 [⇧ Back to top](#outline)
 

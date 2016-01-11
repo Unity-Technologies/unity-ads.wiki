@@ -76,7 +76,7 @@ Yes, please [contact the AdOps team][100] for more information.
 
 #### Can I block certain source games from showing my campaign?
 
-Contact adops@unity3d.com to block source games based on the source game id.
+Please [contact the AdOps team][100] to block source games based on the source game id.
 
 [⇧ Back to top](#optimization-faqs)
 
@@ -84,7 +84,7 @@ Contact adops@unity3d.com to block source games based on the source game id.
 
 #### Can I target certain source games to show my campaign?
 
-Contact adops@unity3d.com to specifically target some source games based on the source game id.
+Please [contact the AdOps team][100] to specifically target some source games based on the source game id.
 
 [⇧ Back to top](#optimization-faqs)
 
@@ -92,7 +92,7 @@ Contact adops@unity3d.com to specifically target some source games based on the 
 
 #### Can I bid more for a certain source game?
 
-Contact adops@unity3d.com and let us know which source games you want to bid more and we will configure this for you.
+Please [contact the AdOps team][100] and let us know which source games you want to bid more and we will configure this for you.
 
 [⇧ Back to top](#optimization-faqs)
 
@@ -100,7 +100,7 @@ Contact adops@unity3d.com and let us know which source games you want to bid mor
 
 #### Can I target certain categories of games?
 
-Contact adops@unity3d.com and let us know which categories you want to target and we will do it for you.
+Please [contact the AdOps team][100] and let us know which categories you want to target and we will do it for you.
 
 [⇧ Back to top](#optimization-faqs)
 
