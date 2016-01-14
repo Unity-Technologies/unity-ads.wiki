@@ -2,6 +2,8 @@ This page has relocated to http://unityads.unity3d.com/help/monetization/design-
 
 <script type="text/javascript">
 
-window.location = "http://unityads.unity3d.com/help/monetization/design-guide"
+setTimeout(function () {  
+window.location = "http://unityads.unity3d.com/help/monetization/design-guide"  
+}, 3000);  
 
 </script>

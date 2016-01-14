@@ -12,7 +12,7 @@ Getting started with Unity Ads is easy! Sign up for a Unity Ads account. Then se
 
 If you haven't already signed up for a Unity Ads account, please [sign up now][101] before continuing with the integration. If you already have a Unity Ads account, feel free to skip ahead.
 
-> _**NOTICE:** We are currently migrating all Unity Ads user accounts to the Unity Developer Network (UDN). To continue using the [old Unity Ads admin][102] after **January 18th 2016**, you will need login using your UDN account instead of the old Unity Ads login._
+> _**NOTICE:** We are currently migrating all Unity Ads user accounts to the Unity Developer Network (UDN). To continue using the [old Unity Ads admin][102] after **January 25th 2016**, you will need login using your UDN account instead of the old Unity Ads login._
 >
 > _**Please see the [Account Migration Notice][2] for further details, and instructions on how to login with your UDN account.**_
 
