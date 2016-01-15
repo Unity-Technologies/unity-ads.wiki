@@ -1,5 +1,5 @@
 /*  
-Title: Privacy policy  
+Title: Privacy Policy  
 Sort: 10  
 */
 
