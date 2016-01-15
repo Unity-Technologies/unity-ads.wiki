@@ -34,7 +34,7 @@ If you are logging in through the [old Unity Ads admin][2], select [UDN Login or
 
 When you log in for the first time, you will be prompted to complete your Unity Ads account setup. If you are a member of any [UDN organizations][5] and are an owner, you will have the option of selecting one of these organizations for use as your Company.
 
-> _**Note:** If you are using the [old Unity Ads admin][2], the organization can only be set during the initial registration process. Your role in the organization must be set to Owner for the organization to be available from the Company field in the sign up form._
+> _**Note:** If you are using the [old Unity Ads admin][2], the organization can only be set during the initial registration process. If your role in the organization is set to Owner, the organization be selectable from the Company dropdown field in the sign-up form. If you do not see your organization in the dropdown, please double check your role in the organization. Please [contact us][1] if you are still unable to see your organization as an option in the sign-up form._
 >
 > _If you need to change your organization after registration, please [contact us][1] and let us know which organization you would like to change it to. Also, please be sure to provide us with your developer ID, and the developer ID of the new organization._
 
