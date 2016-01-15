@@ -1,5 +1,5 @@
 /*  
-Title: Redirect  
+Title: Redirect Page  
 Description: This page has been relocated.  
 Sort: 3  
 */
