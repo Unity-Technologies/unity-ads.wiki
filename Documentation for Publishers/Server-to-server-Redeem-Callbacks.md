@@ -1,10 +1,12 @@
 /*  
-Title: Redirect  
+Title: Redirect Page  
 Description: This page has been relocated.  
 Sort: 8  
 */
 
-The _Server-to-Server Redeem Callbacks_ page has been relocated to http://unityads.unity3d.com/help/monetization/s2s-redeem-callbacks
+The _Server-to-Server Redeem Callbacks_ page has been relocated to:
+
+http://unityads.unity3d.com/help/monetization/s2s-redeem-callbacks
 
 Automatic redirect in 3 seconds...
 

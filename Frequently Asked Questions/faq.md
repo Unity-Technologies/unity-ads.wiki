@@ -4,7 +4,9 @@ Description: This page has been relocated.
 Sort: 1  
 */
 
-The _General FAQs_ page has been relocated to http://unityads.unity3d.com/help/faq/general
+The _General FAQs_ page has been relocated to:
+
+http://unityads.unity3d.com/help/faq/general
 
 Automatic redirect in 3 seconds...
 

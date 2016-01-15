@@ -4,7 +4,9 @@ Description: This page has been relocated.
 Sort: 3  
 */
 
-The _Payment FAQs_ page has been relocated to http://unityads.unity3d.com/help/faq/monetization
+The _Payment FAQs_ page has been relocated to:
+
+http://unityads.unity3d.com/help/faq/monetization
 
 Automatic redirect in 3 seconds...
 
