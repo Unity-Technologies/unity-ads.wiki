@@ -1,7 +1,17 @@
-This page has relocated to http://unityads.unity3d.com/help/monetization/integration-guide-android
+/*  
+Title: Redirect  
+Description: This page has been relocated.  
+Sort: 6  
+*/
+
+The _Integration Guide for Android_ page has been relocated to http://unityads.unity3d.com/help/monetization/integration-guide-android
+
+Automatic redirect in 3 seconds...
 
 <script type="text/javascript">
 
-window.location = "http://unityads.unity3d.com/help/monetization/integration-guide-android"
+setTimeout(function () {  
+window.location = "http://unityads.unity3d.com/help/monetization/integration-guide-android"  
+}, 3000);  
 
 </script>

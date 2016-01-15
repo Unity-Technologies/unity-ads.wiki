@@ -1,7 +1,17 @@
-This page has relocated to http://unityads.unity3d.com/help/monetization/s2s-redeem-callbacks
+/*  
+Title: Redirect  
+Description: This page has been relocated.  
+Sort: 8  
+*/
+
+The _Server-to-Server Redeem Callbacks_ page has been relocated to http://unityads.unity3d.com/help/monetization/s2s-redeem-callbacks
+
+Automatic redirect in 3 seconds...
 
 <script type="text/javascript">
 
-window.location = "http://unityads.unity3d.com/help/monetization/s2s-redeem-callbacks"
+setTimeout(function () {  
+window.location = "http://unityads.unity3d.com/help/monetization/s2s-redeem-callbacks"  
+}, 3000);  
 
 </script>

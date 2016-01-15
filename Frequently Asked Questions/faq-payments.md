@@ -1,7 +1,17 @@
-This page has relocated to http://unityads.unity3d.com/help/faq/monetization
+/*  
+Title: Redirect  
+Description: This page has been relocated.  
+Sort: 3  
+*/
+
+The _Payment FAQs_ page has been relocated to http://unityads.unity3d.com/help/faq/monetization
+
+Automatic redirect in 3 seconds...
 
 <script type="text/javascript">
 
-window.location = "http://unityads.unity3d.com/help/faq/monetization"
+setTimeout(function () {  
+window.location = "http://unityads.unity3d.com/help/faq/monetization"  
+}, 3000);  
 
 </script>

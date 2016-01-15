@@ -1,7 +1,17 @@
-This page has relocated to http://unityads.unity3d.com/help/help/contact
+/*  
+Title: Redirect  
+Description: This page has been relocated.  
+Sort: 1  
+*/
+
+The _Contact Us_ page has been relocated to http://unityads.unity3d.com/help/help/contact
+
+Automatic redirect in 3 seconds...
 
 <script type="text/javascript">
 
-window.location = "http://unityads.unity3d.com/help/help/contact"
+setTimeout(function () {  
+window.location = "http://unityads.unity3d.com/help/help/contact"  
+}, 3000);  
 
 </script>
