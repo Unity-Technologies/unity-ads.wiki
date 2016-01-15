@@ -3,9 +3,9 @@ Title: Contact Us
 Sort: 5  
 */  
 
-To help us provide effective and timely support, please submit your AdOps or Support related questions using the **Contact form** available through the [Unity Ads dashboard][1]. This form will provide us with additional account information necessary in expediting a response.
+To help us provide effective and timely support, **please submit your AdOps or Support related questions using the Contact form in the [Unity Ads dashboard][1].** This form will provide us with additional account information necessary to expedite a response.
 
-If you are unable to use the **Contact form**, please email us directly using the respective address below, along with these additional details:
+If you are unable to access the Unity Ads dashboard, or use the Contact form, please email us directly using the appropriate address below, and be sure to include the following details:
 
 * The Game IDs related to the issue.
 * Your Developer ID or Organization Name.
