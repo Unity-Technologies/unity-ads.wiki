@@ -1,7 +1,17 @@
-This page has relocated to http://unityads.unity3d.com/help/advertising/campaign-optimization
+/*  
+Title: Redirect  
+Description: This page has been relocated.  
+Sort: 3  
+*/
+
+The _Optimize Your Campaigns_ page has been relocated to http://unityads.unity3d.com/help/advertising/campaign-optomization
+
+Automatic redirect in 3 seconds...
 
 <script type="text/javascript">
 
-window.location = "http://unityads.unity3d.com/help/advertising/campaign-optimization"
+setTimeout(function () {  
+window.location = "http://unityads.unity3d.com/help/advertising/campaign-optomization"  
+}, 3000);  
 
 </script>

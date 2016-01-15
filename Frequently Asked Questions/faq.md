@@ -1,7 +1,17 @@
-This page has relocated to http://unityads.unity3d.com/help/faq/general
+/*  
+Title: Redirect  
+Description: This page has been relocated.  
+Sort: 1  
+*/
+
+The _General FAQs_ page has been relocated to http://unityads.unity3d.com/help/faq/general
+
+Automatic redirect in 3 seconds...
 
 <script type="text/javascript">
 
-window.location = "http://unityads.unity3d.com/help/faq/general"
+setTimeout(function () {  
+window.location = "http://unityads.unity3d.com/help/faq/general"  
+}, 3000);  
 
 </script>

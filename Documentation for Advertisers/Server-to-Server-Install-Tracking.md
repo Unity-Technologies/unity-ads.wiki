@@ -1,7 +1,17 @@
-This page has relocated to http://unityads.unity3d.com/help/advertising/s2s-install-tracking
+/*  
+Title: Redirect  
+Description: This page has been relocated.  
+Sort: 5  
+*/
+
+The _Server-to-Server Install Tracking_ page has been relocated to http://unityads.unity3d.com/help/advertising/s2s-install-tracking
+
+Automatic redirect in 3 seconds...
 
 <script type="text/javascript">
 
-window.location = "http://unityads.unity3d.com/help/advertising/s2s-install-tracking"
+setTimeout(function () {  
+window.location = "http://unityads.unity3d.com/help/advertising/s2s-install-tracking"  
+}, 3000);  
 
 </script>

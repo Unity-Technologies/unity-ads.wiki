@@ -1,7 +1,17 @@
-This page has relocated to http://unityads.unity3d.com/help/advertising/getting-started
+/*  
+Title: Redirect  
+Description: This page has been relocated.  
+Sort: 1  
+*/
+
+The _Getting Started_ page has been relocated to http://unityads.unity3d.com/help/advertising/getting-started
+
+Automatic redirect in 3 seconds...
 
 <script type="text/javascript">
 
-window.location = "http://unityads.unity3d.com/help/advertising/getting-started"
+setTimeout(function () {  
+window.location = "http://unityads.unity3d.com/help/advertising/getting-started"  
+}, 3000);  
 
 </script>
