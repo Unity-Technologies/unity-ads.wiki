@@ -1,10 +1,12 @@
 /*  
-Title: Redirect  
+Title: Redirect Page  
 Description: This page has been relocated.  
 Sort: 3  
 */
 
-The _Design Best Practices_ page has been relocated to http://unityads.unity3d.com/help/monetization/design-guide
+The _Design Best Practices_ page has been relocated to:
+
+http://unityads.unity3d.com/help/monetization/design-guide
 
 Automatic redirect in 3 seconds...
 

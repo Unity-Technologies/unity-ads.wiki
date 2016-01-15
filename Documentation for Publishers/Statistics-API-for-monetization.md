@@ -1,10 +1,12 @@
 /*  
-Title: Redirect  
+Title: Redirect Page  
 Description: This page has been relocated.  
 Sort: 9  
 */
 
-The _Statistics API for Monetization_ page has been relocated to http://unityads.unity3d.com/help/monetization/stats-api
+The _Statistics API for Monetization_ page has been relocated to:
+
+http://unityads.unity3d.com/help/monetization/stats-api
 
 Automatic redirect in 3 seconds...
 

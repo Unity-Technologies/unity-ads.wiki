@@ -1,10 +1,12 @@
 /*  
-Title: Redirect  
+Title: Redirect Page  
 Description: This page has been relocated.  
 Sort: 2  
 */
 
-The _Downloads_ page has been relocated to http://unityads.unity3d.com/help/help/resources
+The _Downloads_ page has been relocated to:
+
+http://unityads.unity3d.com/help/help/resources
 
 Automatic redirect in 3 seconds...
 

@@ -344,5 +344,5 @@ See the [Resources page][101] for demos, downloads, support, and more.
 [11]: https://unityads.unity3d.com/admin/#/games
 [12]: http://docs.unity3d.com/ScriptReference/Advertisements.Advertisement.Initialize.html
 [101]: ../help/resources
-[102]: ../legal/TOS
+[102]: ../legal/terms-publisher
 [103]: s2s-redeem-callbacks

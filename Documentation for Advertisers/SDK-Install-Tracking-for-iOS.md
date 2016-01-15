@@ -1,10 +1,12 @@
 /*  
-Title: Redirect  
+Title: Redirect Page  
 Description: This page has been relocated.  
 Sort: 4  
 */
 
-The _SDK Install Tracking_ page has been relocated to http://unityads.unity3d.com/help/advertising/sdk-install-tracking
+The _SDK Install Tracking_ page has been relocated to:
+
+http://unityads.unity3d.com/help/advertising/sdk-install-tracking
 
 Automatic redirect in 3 seconds...
 
