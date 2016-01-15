@@ -3,8 +3,9 @@ Title: Publisher Terms of Service
 Sort: 1  
 */
 
-# UNITY ADS - PUBLISHER TERMS of SERVICE
+**UNITY ADS**
 
+**PUBLISHER TERMS of SERVICE**
 
 **Last Revised: 25th of August, 2015**
 
@@ -30,19 +31,13 @@ Terms.
 Unity Ads and the Publisher may be hereinafter referred to either alone
 as a ***"Party"*** and both together as the ***"Parties"***.
 
-<span style="background: #ffffff">These Terms sets forth the legally
-binding agreement for the Publisher's use of the Unity Ads’ website's
-administration section, Unity Ads SDK, and Unity Ads service owned and
-operated by Unity Ads (collectively, the </span>***<span
-style="background: #ffffff">"Service"</span>***<span
-style="background: #ffffff">) in connection with Publisher’s
-applications that incorporate the Service (the </span>***<span
-style="background: #ffffff">“Applications”</span>***<span
-style="background: #ffffff">). The Service includes Unity Ads serving
-advertisements in the Applications to end users of the Application
-(</span>***<span style="background: #ffffff">“End Users”</span>***<span
-style="background: #ffffff">).</span>
-
+These Terms sets forth the legally binding agreement for the Publisher's 
+use of the Unity Ads’ website's administration section, Unity Ads SDK,
+and Unity Ads service owned and operated by Unity Ads (collectively,
+the ***"Service"***) in connection with Publisher’s applications that
+incorporate the Service (the ***“Applications”***). The Service includes
+Unity Ads serving advertisements in the Applications to end users of
+the Application (***“End Users”***).
 
 These Terms governs the Publisher's use of all aspects of the Service.
 In case of any conflicts between these Terms and other terms, the
