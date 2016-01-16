@@ -2,7 +2,7 @@
 Title: Integration Guide for Unity  
 Description: A guide to integrating Unity Ads in Unity  
 Sort: 15  
-*/*
+*/
 
 ## Outline
 
@@ -61,7 +61,7 @@ public class ShowAdOnStart : MonoBehaviour
 }
 ```
 
-**JavaScript – ShowAdOnStart.js**
+**JavaScript Example – ShowAdOnStart.js**
 
 ```javascript
 #pragma strict
@@ -146,13 +146,15 @@ To get started with your Unity Ads integration, follow these steps to setup and 
 
 With Ads enabled through the Services window, Unity Ads will automatically be initialized when the game starts. You can view the game IDs used to initialize Unity Ads under the Advanced section of Ads in the Services window.
 
-See the [Unity Ads section of the Unity Manual][5] for more details. To continue with the integration, skip ahead to [Showing an Ad Placement](#showing-an-ad-placement).
+For more details, see the [Unity Ads section of the Unity Manual][5]. To continue with the integration, skip ahead to [Showing an Ad Placement](#showing-an-ad-placement). Also, be sure to review the section on [Using Test Mode](#using-test-mode).
 
 #### Need to disable auto initialization on startup?
 
 If your application design demands more control over when Unity Ads is initialized, you can disable automatic initialization using an editor script.
 
-Create a new C# script called _UnityAdsBuildProcessor_, and place it within the Editor folder in your project. Then copy the following code into the script:
+Please keep in mind though, you should initialize Unity Ads early enough in your game to allow the first video ad to be cached. Providing a minute or two under good network conditions should be sufficient time to initialize Unity Ads and cache the first ad. Also, if you are initializing more than one third-party SDK at the same time, you may need to allow for more time under the additional overhead and shared bandwidth.
+
+To disable the initialization of Unity Ads on startup, create a new C# script called _UnityAdsBuildProcessor_, and place it within the Editor folder in your project. Then copy the following code into the script:
 
 ```csharp
 using UnityEditor;
@@ -208,6 +210,8 @@ To get started with your Unity Ads integration, follow these steps to setup and 
 1. Right-click the script and select **Open** to begin editing it.
 1. Copy the following example code into the script:
 
+**C# Example – UnityAdsExample.cs**
+
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -246,6 +250,8 @@ Let's expand on the initial example by adding support for the following:
 * Game ID fields for both iOS and Android.
 * An option to enable Test Mode for Unity Ads.
 
+**C# Example – UnityAdsExample.cs**
+
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -263,16 +269,18 @@ public class UnityAdsExample : MonoBehaviour
 	{
 		string gameId = null;
 
-	#if UNITY_IOS // If build platform is set to iOS...
+		#if UNITY_IOS // If build platform is set to iOS...
 		gameId = iosGameId;
-	#elif UNITY_ANDROID // Else if build platform is set to Android...
+		#elif UNITY_ANDROID // Else if build platform is set to Android...
 		gameId = androidGameId;
-	#endif
+		#endif
 
 		if (string.IsNullOrEmpty(gameId)) { // Make sure the Game ID is set.
 			Debug.LogError("Failed to initialize Unity Ads. Game ID is null or empty.");
 		} else if (!Advertisement.isSupported) {
 			Debug.LogWarning("Unable to initialize Unity Ads. Platform not supported.");
+		} else if (Advertisement.isInitialized) {
+			Debug.Log("Unity Ads is already initialized.");
 		} else {
 			Debug.Log(string.Format("Initialize Unity Ads using Game ID {0} with Test Mode {1}.",
 				gameId, enableTestMode ? "enabled" : "disabled"));
@@ -306,6 +314,8 @@ This section covers how to simply show an ad placement.
 
 Create a new C# script called _UnityAdsButton_, and add it to a new GameObject in your scene. Then copy the following code into the script:
 
+**C# Example – UnityAdsButton.cs**
+
 ```csharp
 using UnityEngine;
 using System.Collections;
@@ -332,6 +342,8 @@ public class UnityAdsButton : MonoBehaviour
 This section covers how to show a rewarded ad placement, and handle the show result.
 
 Create a new C# script called _UnityAdsRewardedButton_, and add it to a new GameObject in your scene. Then copy the following code into the script:
+
+**C# Example – UnityAdsRewardedButton.cs**
 
 ```csharp
 using UnityEngine;
