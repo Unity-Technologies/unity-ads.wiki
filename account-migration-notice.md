@@ -40,7 +40,7 @@ When you log in for the first time, you will be prompted to complete your Unity 
 
 [1]: help/contact
 [2]: http://unityads.unity3d.com/admin
-[3]: http://dashbaord.unityads.unity3d.com
+[3]: http://dashboard.unityads.unity3d.com
 [4]: https://accounts.unity3d.com/
 [5]: https://accounts.unity3d.com/organizations
 [6]: https://gameads-admin.applifier.com/auth/unity
