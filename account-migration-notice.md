@@ -38,7 +38,7 @@ When you log in for the first time, you will be prompted to complete your Unity 
 >
 > _If you need to change your organization after registration, please [contact us][1] and let us know which organization you would like to change it to. Also, please be sure to provide us with your developer ID, and the developer ID of the new organization._
 
-[1]: ../help/contact
+[1]: help/contact
 [2]: http://unityads.unity3d.com/admin
 [3]: http://dashbaord.unityads.unity3d.com
 [4]: https://accounts.unity3d.com/
