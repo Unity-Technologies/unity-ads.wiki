@@ -2,11 +2,12 @@
 Title: Integration Guide for Unity  
 Description: A guide to integrating Unity Ads in Unity  
 Sort: 15  
-*/
+*/*
 
 ## Outline
 
-* [Initial Setup](#initial-setup)
+* [Quick Start](#quick-start)
+* [Setup and Initialization](#setup-and-initialization)
   * [Using the Services Window](#using-the-services-window)
   * [Using the Asset Package](#using-the-asset-package)
   * [Using Test Mode](#using-test-mode)
@@ -16,16 +17,92 @@ Sort: 15
 * [Scripting API Reference](#scripting-api-reference)
 * [Additional Resources](#additional-resources)
 
-## Initial Setup
+## Quick Start
 
-There are two paths available for integrating Unity Ads in Unity:
+Before going into too much detail, let's start off with a simple integration example. Every Unity Ads integration boils down to just 3 basic steps:
 
-* [Using the Services Window (available in Unity 5.2 and Later)](#using-the-services-window)
-* [Using the Asset Package (compatible with Unity 4.3 and Later)](#using-the-asset-package)
+1. Setup and initialization.
+2. Verify ads are ready.
+3. Show an ad.
 
-With the release of Unity 5.2, the Unity Ads API is now included as part of the Unity engine. One of the benefits of having Unity Ads in-engine is that it significantly simplifies the setup and initialization process, getting you up and running faster.
+The following example initializes Unity Ads on Start, and shows the _default_ ad placement when ready. If the Ads service is enabled in the Services window, Unity will initialize Unity Ads for you instead. The rest of the example is the same, regardless of whether you are using the Services window or the Unity Ads asset package.
 
-However, if you decide not to use the Services window, you do still have the option of using the Unity Ads asset package in Unity 5.2 and later. The Unity Ads asset package is compatible with Unity 4.3 and later.
+**C# Example – ShowAdOnStart.cs**
+
+```csharp
+using UnityEngine;
+using System.Collections;
+using UnityEngine.Advertisements; // Using the Unity Ads namespace.
+
+public class ShowAdOnStart : MonoBehaviour
+{
+	#if !UNITY_ADS // If the Ads service is not enabled...
+	public string gameId; // Set this value from the inspector.
+	public bool enableTestMode = true;
+	#endif
+
+	IEnumerator Start ()
+	{
+		#if !UNITY_ADS // If the Ads service is not enabled...
+		if (Advertisement.isSupported) { // If runtime platform is supported...
+			Advertisement.Initialize(gameId, enableTestMode); // ...initialize.
+		}
+		#endif
+
+		// Wait until Unity Ads is initialized,
+		//  and the default ad placement is ready.
+		while (!Advertisement.isInitialized || !Advertisement.IsReady()) {
+			yield return new WaitForSeconds(0.5f);
+		}
+
+		// Show the default ad placement.
+		Advertisement.Show();
+	}
+}
+```
+
+**JavaScript – ShowAdOnStart.js**
+
+```javascript
+#pragma strict
+import UnityEngine.Advertisements; // Import the Unity Ads namespace.
+
+#if !UNITY_ADS // If the Ads service is not enabled...
+public var gameId : String; // Set this value from the inspector.
+public var enableTestMode : boolean = true;
+#endif
+
+function Start () : IEnumerator
+{
+	#if !UNITY_ADS // If the Ads service is not enabled...
+	if (Advertisement.isSupported) { // If runtime platform is supported...
+		Advertisement.Initialize(gameId, enableTestMode); // ...initialize.
+	}
+	#endif
+
+	// Wait until Unity Ads is initialized,
+	//  and the default ad placement is ready.
+	while (!Advertisement.isInitialized || !Advertisement.IsReady()) {
+		yield WaitForSeconds(0.5);
+	}
+
+	// Show the default ad placement.
+	Advertisement.Show();
+}
+```
+
+Now let's take a closer look at the Unity Ads integration.
+
+## Setup and Initialization
+
+There are two options available for integrating Unity Ads in Unity:
+
+* [**Using the Services Window** (available in Unity 5.2 and Later)](#using-the-services-window)
+* [**Using the Asset Package** (compatible with Unity 4.3 and Later)](#using-the-asset-package)
+
+As of Unity 5.2, the Unity Ads API is now included as part of the Unity engine. One of the benefits of having Unity Ads in-engine is that it significantly simplifies the setup and initialization process, getting you up and running faster.
+
+However, if you decide not to use the Services window, you still have the option of using the Unity Ads asset package in Unity 5.2 and later. The Unity Ads asset package is compatible with Unity 4.3 and later.
 
 [⇧ Back to top](#outline)
 
@@ -71,7 +148,7 @@ With Ads enabled through the Services window, Unity Ads will automatically be in
 
 See the [Unity Ads section of the Unity Manual][5] for more details. To continue with the integration, skip ahead to [Showing an Ad Placement](#showing-an-ad-placement).
 
-#### Disabling Initialization on Startup
+#### Need to disable auto initialization on startup?
 
 If your application design demands more control over when Unity Ads is initialized, you can disable automatic initialization using an editor script.
 
@@ -93,9 +170,9 @@ public class UnityAdsBuildProcessor : Editor
 }
 ```
 
-This script will execute just prior to playing the game in editor, and before generating builds. With this script, Unity Ads will be enabled, but will not be initialized when the game starts.
+This script will execute just prior to playing the game in editor, and before generating builds. With this script, Unity Ads will be _enabled_ and available to use, but will not automatically be initialized when the game starts.
 
-To manually initialize Unity Ads through code in your game, follow Step 3 through Step 6 under the following section for [Using the Asset Package](#using-the-asset-package).
+To manually initialize Unity Ads, follow Step 3 through Step 6 under the following section for [Using the Asset Package](#using-the-asset-package).
 
 [⇧ Back to top](#outline)
 
