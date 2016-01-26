@@ -24,6 +24,12 @@ Instead of entering your email and password into the existing login prompt as yo
 
 If you are unable to login using the UDN login, please [contact us][1] and provide us with your email address and the developer ID of your account.
 
+
+### Cannot login with email anymore?
+We've created a unity account (UDN) for you. You should start by resetting your password https://accounts.unity3d.com/password/new
+
+You must have access to the email you used to login. The password change instructions will be sent to your email.
+ 
 ## New User Accounts
 
 If you don't already have a Unity Ads account setup, you can set one up now by [logging in][3] with your UDN account. If you don't already have a UDN account, you'll need to [register][4] for one first before you can continue.
