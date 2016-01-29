@@ -16,13 +16,6 @@ If you already use an external mobile install tracking service, such as *Mobile 
 ### Tracking URL
 The [Unity Ads Admin Panel][2] lets you define a Custom Tracking URL for your campaigns. This URL reports the user’s identification at impressions (or clicks) of the campaign to your install tracking service. This information is then used by the service to attribute any subsequent installs to the correct ad network and make a callback to that network with the proper user details.
 
-> **IMPORTANT**
->
-> Make sure **ALL** your tracking URLs use **HTTPS** otherwise the attribution will not work correctly.
->
-> If you are using a tracking provider that does not support HTTPS, please contact us in adops@unity3d.com and we will help you. 
-
-
 #### Dynamic Custom Tracking URL Tokens
 The following dynamically replaced tokens are available in the Tracking URL:
 
@@ -40,6 +33,16 @@ The following dynamically replaced tokens are available in the Tracking URL:
 |`{game_id}`|Unity Ads gameId for of the advertised game, for example "11004"|
 |`{source_game_id}`|Unity Ads gameId for of the publisher game where the user is seeing the ad, for example "11017"|
 
+>
+>
+> **IMPORTANT**
+>
+> Make sure **ALL** your tracking URLs are complaint with the following requirements, **otherwise the attribution will not work correctly**:
+>
+> * The URL uses **HTTPS**
+> * The URL contains at least the **{ifa}** dynamic custom token
+> 
+> If you are using a tracking provider that does not support HTTPS, please contact us in adops@unity3d.com and we will help you. 
 
 For example for a Mobile App Tracking URL:
 
