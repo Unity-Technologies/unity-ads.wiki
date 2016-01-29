@@ -37,12 +37,12 @@ The following dynamically replaced tokens are available in the Tracking URL:
 For example for a Mobile App Tracking URL:
 
 ```
-http://hastrk1.com/serve?action=click&publisher_id=XYZ&site_id=XYZ&offer_id=XYZ&ios_ifa={ifa}&response_format=json
+https://hastrk1.com/serve?action=click&publisher_id=XYZ&site_id=XYZ&offer_id=XYZ&ios_ifa={ifa}&response_format=json
 ```
 will be appear as:
 
 ```
-http://hastrk1.com/serve?action=click&publisher_id=XYZ&site_id=XYZ&offer_id=XYZ&ios_ifa=9C528B70-E96D-4590-8766-2A40ED2B3573&response_format=json
+https://hastrk1.com/serve?action=click&publisher_id=XYZ&site_id=XYZ&offer_id=XYZ&ios_ifa=9C528B70-E96D-4590-8766-2A40ED2B3573&response_format=json
 ```
 
 #### Responding to Impressions or Clicks
@@ -122,7 +122,7 @@ and for Android
 ```
 after your tracking URL without the device identification, for example: 			
 ```
-http://control.kochava.com/v1/cpi/click?campaign_id=YOUR_KOCHAVA_CAMPAIGN_ID&network_id=KOCHAVA_NETWORK_ID&creative_id=1&device_id={ifa_md5}&site_id=1&device_id_hash_method=MD5&device_id_is_hashed=true&device_id_type=idfa&mac_md5={mac_address_md5}
+https://control.kochava.com/v1/cpi/click?campaign_id=YOUR_KOCHAVA_CAMPAIGN_ID&network_id=KOCHAVA_NETWORK_ID&creative_id=1&device_id={ifa_md5}&site_id=1&device_id_hash_method=MD5&device_id_is_hashed=true&device_id_type=idfa&mac_md5={mac_address_md5}
 ```
 to the Custom Tracking URL field.
 1. Request Kochava to turn off the redirection from your Tracking URL
@@ -143,7 +143,7 @@ Tracking URL:
 ```
 , for example:
 ```
-http://ad-x.co.uk/API/click/abc1234/abc9876/NET/{ifa_md5}/Applifier?idfa={ifa_md5}&redirect=off
+https://ad-x.co.uk/API/click/abc1234/abc9876/NET/{ifa_md5}/Applifier?idfa={ifa_md5}&redirect=off
 ```
 and insert it to the Custom Tracking URL field.
 1. Uncheck the box: This URL redirects to AppStore / Google Play Store
@@ -167,12 +167,12 @@ The install tracking is performed by sending the [Identifier for Advertising][6]
 
 The installed users are reported identically than in the ***Winner-only transmission***. See the [Postback URL Request][9] section above for details.
 
-[1]: http://zencoder.com/en/formats
+[1]: https://zencoder.com/en/formats
 [2]: https://unityads.unity3d.com/admin
-[3]: http://www.hasoffers.com/
-[4]: http://www.kochava.com/
-[5]: http://www.ad-x.co.uk/
-[6]: http://developer.apple.com/library/ios/#documentation/AdSupport/Reference/ASIdentifierManager_Ref/ASIdentifierManager.html
+[3]: https://www.hasoffers.com/
+[4]: https://www.kochava.com/
+[5]: https://www.ad-x.co.uk/
+[6]: https://developer.apple.com/library/ios/#documentation/AdSupport/Reference/ASIdentifierManager_Ref/ASIdentifierManager.html
 [7]: https://developer.android.com/google/play-services/id.html
 [8]: https://developer.android.com/reference/android/provider/Settings.Secure.html#ANDROID_ID
 [9]: https://github.com/Applifier/unity-ads/wiki/Server-to-Server-Install-Tracking#postback-url-request
