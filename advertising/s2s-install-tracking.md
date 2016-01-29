@@ -18,7 +18,7 @@ The [Unity Ads Admin Panel][2] lets you define a Custom Tracking URL for your ca
 
 > **IMPORTANT**
 >
-> Make sure ALL your tracking URLs use **HTTPS** otherwise the attribution will not work correctly.
+> Make sure **ALL** your tracking URLs use **HTTPS** otherwise the attribution will not work correctly.
 >
 > If you are using a tracking provider that does not support HTTPS, please contact us in adops@unity3d.com and we will help you. 
 
