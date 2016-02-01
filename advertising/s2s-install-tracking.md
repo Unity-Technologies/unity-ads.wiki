@@ -33,8 +33,7 @@ The following dynamically replaced tokens are available in the Tracking URL:
 |`{game_id}`|Unity Ads gameId for of the advertised game, for example "11004"|
 |`{source_game_id}`|Unity Ads gameId for of the publisher game where the user is seeing the ad, for example "11017"|
 
->
->
+
 > **IMPORTANT**
 >
 > Make sure **ALL** your tracking URLs are complaint with the following requirements, **otherwise the attribution will not work correctly**:
