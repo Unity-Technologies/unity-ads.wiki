@@ -11,7 +11,7 @@ There are two main ways to perform a external install tracking in Unity Ads:
 - **Blanket Transmission** – every new install is reported to Unity Ads and Unity Ads determines which installs are attributed to the Unity Ads campaigns based on if the user viewed or clicked the campaign within lookback window.
 
 ### Winner-only Transmission Install Tracking
-If you already use an external mobile install tracking service, such as *AppsFlyer*, *Adjust*, *Mobile App Tracking by Tune*, *Kochava*, etc. the **Winner-only Transmission** is your choice of install tracking methodology. You can easily configure a Tracking URL in Unity Ads to notify your install tracking service the views (or clicks) and then configure an Unity Ads Postback URL in your install tracking service to notify Unity Ads about the install conversions.
+If you already use an external mobile install tracking service, such as [AppsFlyer][10], [Adjust][11], [Mobile App Tracking by Tune][5], [Kochava][4], etc. the **Winner-only Transmission** is your choice of install tracking methodology. You can easily configure a Tracking URL in Unity Ads to notify your install tracking service the views (or clicks) and then configure an Unity Ads Postback URL in your install tracking service to notify Unity Ads about the install conversions.
 
 ### Tracking URL
 The [Unity Ads Admin Panel][2] lets you define a Custom Tracking URL for your campaigns. This URL reports the user’s identification at impressions (or clicks) of the campaign to your install tracking service. This information is then used by the service to attribute any subsequent installs to the correct ad network and make a callback to that network with the proper user details.
@@ -157,7 +157,10 @@ The installed users are reported identically than in the ***Winner-only transmis
 [2]: https://unityads.unity3d.com/admin
 [3]: https://www.hasoffers.com/
 [4]: https://www.kochava.com/
+[5]: https://www.tune.com/
 [6]: https://developer.apple.com/library/ios/#documentation/AdSupport/Reference/ASIdentifierManager_Ref/ASIdentifierManager.html
 [7]: https://developer.android.com/google/play-services/id.html
 [8]: https://developer.android.com/reference/android/provider/Settings.Secure.html#ANDROID_ID
 [9]: http://unityads.unity3d.com/help/advertising/s2s-install-tracking#postback-url-request
+[10]: https://www.appsflyer.com/
+[11]: https://www.adjust.com/
