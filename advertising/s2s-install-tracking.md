@@ -160,4 +160,4 @@ The installed users are reported identically than in the ***Winner-only transmis
 [6]: https://developer.apple.com/library/ios/#documentation/AdSupport/Reference/ASIdentifierManager_Ref/ASIdentifierManager.html
 [7]: https://developer.android.com/google/play-services/id.html
 [8]: https://developer.android.com/reference/android/provider/Settings.Secure.html#ANDROID_ID
-[9]: https://github.com/Applifier/unity-ads/wiki/Server-to-Server-Install-Tracking#postback-url-request
+[9]: http://unityads.unity3d.com/help/advertising/s2s-install-tracking#postback-url-request
