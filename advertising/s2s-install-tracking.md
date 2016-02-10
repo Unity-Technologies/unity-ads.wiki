@@ -55,8 +55,8 @@ will be appear as:
 https://app.appsflyer.com/id1063631875?idfa=9C528B70-E96D-4590-8766-2A40ED2B3573&c=Unity_Android_USA_Target&af_sub2=33333&redirect=false
 ```
 
-#### Responding to Impressions or Clicks
-The Tracking URL can be fired either from an impression (i.e. when the user watched the campaign) or a click (when the user clicks the download link at the end screen after the video has ended). In both cases the URL should not redirect to AppStore or Google play and the server should respond with an HTTP 200 OK. UnityAds SDK will load the respective store page in an app sheet to avoid directing the player outside of the game currently being player.
+#### Server responses to Impressions or Clicks
+The Tracking URL can be fired either from an impression (i.e. when the user watched the campaign) or a click (when the user clicks the download link at the end screen after the video has ended). **In both cases the URL should not redirect to the Apple App Store or Google play and the server should respond with an HTTP 200 OK.** UnityAds SDK will load the respective store page in an app sheet to avoid directing the player outside of the game currently being player.
 
 ### Postback URL Request
 Reporting the converted users, i.e. the new installs of the campaign is done via a Postback URL. The installs can be reported with HTTP GET requests. The URL iOS is:
@@ -115,7 +115,6 @@ The MobileAppTracking postback URL will be configured automatically and your gam
 The following images show how the Tracking Link is generated from the MobileAppTracking panel:
 ![](http://docs-uploads.applifier.com/wp-content/uploads/2013/05/select_applifier_ad_network.png)
 ![](http://docs-uploads.applifier.com/wp-content/uploads/2013/05/configure_offer_and_generate_link.png)
-
 
 #### Kochava
 To configure Unity Ads campaign tracking via [Kochava][4], please repeat the following steps:
