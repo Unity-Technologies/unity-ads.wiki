@@ -11,7 +11,7 @@ There are two main ways to perform a external install tracking in Unity Ads:
 - **Blanket Transmission** – every new install is reported to Unity Ads and Unity Ads determines which installs are attributed to the Unity Ads campaigns based on if the user viewed or clicked the campaign within lookback window.
 
 ### Winner-only Transmission Install Tracking
-If you already use an external mobile install tracking service, such as *Mobile App Tracking by Tune*, *Kochava*, *Ad-X* etc. the **Winner-only Transmission** is your choice of install tracking methodology. You can easily configure a Tracking URL in Unity Ads to notify your install tracking service the views (or clicks) and then configure an Unity Ads Postback URL in your install tracking service to notify Unity Ads about the install conversions.
+If you already use an external mobile install tracking service, such as *AppsFlyer*, *Adjust*, *Mobile App Tracking by Tune*, *Kochava*, etc. the **Winner-only Transmission** is your choice of install tracking methodology. You can easily configure a Tracking URL in Unity Ads to notify your install tracking service the views (or clicks) and then configure an Unity Ads Postback URL in your install tracking service to notify Unity Ads about the install conversions.
 
 ### Tracking URL
 The [Unity Ads Admin Panel][2] lets you define a Custom Tracking URL for your campaigns. This URL reports the user’s identification at impressions (or clicks) of the campaign to your install tracking service. This information is then used by the service to attribute any subsequent installs to the correct ad network and make a callback to that network with the proper user details.
@@ -40,18 +40,19 @@ The following dynamically replaced tokens are available in the Tracking URL:
 >
 > * The URL uses **HTTPS**
 > * The URL contains at least the **{ifa}** dynamic custom token
+> * The URL does not redirect to the App Store or Google Play (UnityAds SDK will load the respective store page in an app sheet to avoid directing the player outside of the game currently being played)
 > 
 > If you are using a tracking provider that does not support HTTPS, please contact us in adops@unity3d.com and we will help you. 
 
-For example for a Mobile App Tracking URL:
+For example for an Adjust Tracking URL:
 
 ```
-https://hastrk1.com/serve?action=click&publisher_id=XYZ&site_id=XYZ&offer_id=XYZ&ios_ifa={ifa}&response_format=json
+https://app.appsflyer.com/id1063631875?idfa={ifa}&redirect=false
 ```
 will be appear as:
 
 ```
-https://hastrk1.com/serve?action=click&publisher_id=XYZ&site_id=XYZ&offer_id=XYZ&ios_ifa=9C528B70-E96D-4590-8766-2A40ED2B3573&response_format=json
+https://app.appsflyer.com/id1063631875?idfa=9C528B70-E96D-4590-8766-2A40ED2B3573&redirect=false
 ```
 
 #### Responding to Impressions or Clicks
@@ -180,7 +181,6 @@ The installed users are reported identically than in the ***Winner-only transmis
 [2]: https://unityads.unity3d.com/admin
 [3]: https://www.hasoffers.com/
 [4]: https://www.kochava.com/
-[5]: https://www.ad-x.co.uk/
 [6]: https://developer.apple.com/library/ios/#documentation/AdSupport/Reference/ASIdentifierManager_Ref/ASIdentifierManager.html
 [7]: https://developer.android.com/google/play-services/id.html
 [8]: https://developer.android.com/reference/android/provider/Settings.Secure.html#ANDROID_ID
