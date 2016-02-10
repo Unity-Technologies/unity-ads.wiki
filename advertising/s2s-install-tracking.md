@@ -160,7 +160,7 @@ If you do not use any third party install tracking services already, a good alte
 
 To be able to use server-to-server install tracking, your game must already be sending the [Identifier for Advertising][6] address to your own servers. Whenever your system gets a new user, that user’s advertising ID must be sent from your servers to Unity Ads servers. Unity Ads then compares these identifiers to those that have seen ads promoting your application. If a match is found, that user is counted as an install via Unity Ads.
 
-The install tracking is performed by sending the [Identifier for Advertising][6] on iOS and [Google Advertising ID][7] and/or [Android ID] on Android [8].
+The install tracking is performed by sending the [Identifier for Advertising][6] on iOS and [Google Advertising ID][7] and/or [Android ID][8] on Android .
 
 > Note: Install tracking only works for iOS6 and onwards. iOS5 devices are no longer supported.
 
