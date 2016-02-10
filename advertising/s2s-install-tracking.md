@@ -101,8 +101,9 @@ If the *status* field is not present, any available errors are available in the 
 
 #### AppsFlyer
 [AppsFlyer][10] provide really good documentation on their official support site. Here you can find some documentation:
-- https://support.appsflyer.com
-- https://support.appsflyer.com/hc/en-us/sections/201695093-AppsFlyer-Ad-Network-Integration
+- <a href="https://support.appsflyer.com" target="_blank">AppsFlyer support</a>
+- <a href="https://support.appsflyer.com/hc/en-us/sections/201695093-AppsFlyer-Ad-Network-Integration" target="_blank">UnityAds-Applifier integration</a>
+
 
 #### Adjust
 [Adjust][11] provide really good documentation on their official support site. Here you can find some documentation:
