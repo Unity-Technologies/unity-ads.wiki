@@ -98,6 +98,17 @@ If the *status* field is not present, any available errors are available in the 
 
 ### Instructions for 3rd party install tracking services
 
+
+#### AppsFlyer
+[AppsFlyer][10] provide really good documentation on their official support site. Here you can find some documentation:
+- https://support.appsflyer.com
+- https://support.appsflyer.com/hc/en-us/sections/201695093-AppsFlyer-Ad-Network-Integration
+
+#### Adjust
+[Adjust][11] provide really good documentation on their official support site. Here you can find some documentation:
+- https://docs.adjust.com/en/tracker-generation/
+- https://docs.adjust.com/en/special-partners/applifier/
+
 #### MobileAppTracking by Tune (previously HasOffers)
 To configure your Unity Ads campaign tracking via [MobileAppTracking by Tune][3]:
 
