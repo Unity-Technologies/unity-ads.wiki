@@ -44,7 +44,7 @@ The following dynamically replaced tokens are available in the Tracking URL:
 > 
 > If you are using a tracking provider that does not support HTTPS, please contact us in adops@unity3d.com and we will help you. 
 
-For example for an Adjust Tracking URL:
+For example for an AppsFlyer Tracking URL:
 
 ```
 https://app.appsflyer.com/id1063631875?idfa={ifa}&redirect=false
