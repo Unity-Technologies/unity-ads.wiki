@@ -40,7 +40,7 @@ The following dynamically replaced tokens are available in the Tracking URL:
 >
 > * The URL uses **HTTPS**
 > * The URL contains at least the **{ifa}** dynamic custom token
-> * The URL does not redirect to the App Store or Google Play (UnityAds SDK will load the respective store page in an app sheet to avoid directing the player outside of the game currently being played)
+> * The URL does not redirect to the App Store or Google Play 
 > 
 > If you are using a tracking provider that does not support HTTPS, please contact us in adops@unity3d.com and we will help you. 
 
@@ -56,7 +56,7 @@ https://app.appsflyer.com/id1063631875?idfa=9C528B70-E96D-4590-8766-2A40ED2B3573
 ```
 
 #### Responding to Impressions or Clicks
-The Tracking URL can be fired either from an impression (i.e. when the user watched the campaign) or a click (when the user clicks the download link at the end screen after the video has ended). In both cases the URL should not redirect to AppStore or Google play. It should return HTTP 200 OK.
+The Tracking URL can be fired either from an impression (i.e. when the user watched the campaign) or a click (when the user clicks the download link at the end screen after the video has ended). In both cases the URL should not redirect to AppStore or Google play and the server should respond with an HTTP 200 OK. UnityAds SDK will load the respective store page in an app sheet to avoid directing the player outside of the game currently being player.
 
 ### Postback URL Request
 Reporting the converted users, i.e. the new installs of the campaign is done via a Postback URL. The installs can be reported with HTTP GET requests. The URL iOS is:
@@ -141,29 +141,6 @@ to the Custom Tracking URL field.
 ##### Postback URL:
 1. Request Kochava to add your Unity Ads Game ID in their system
 1. Select Applifier from the list of integration partners in the Postback Conversion report
-
-#### Ad-X
-To configure your Unity Ads campaign tracking via [Ad-X][5], please repeat the following steps:
-
-Tracking URL:
-
-1. Append the Ad-X Tracking URL after the “NET/” part with: `{ifa_md5}/Applifier?idfa={ifa_md5}&redirect=off` in iOS and
-```
-{ifa}{android_id_md5}/Applifier?idfa={ifa}&android_id={android_id_md5}&ipaddress={ip}&redirect=off
-```
-, for example:
-```
-https://ad-x.co.uk/API/click/abc1234/abc9876/NET/{ifa_md5}/Applifier?idfa={ifa_md5}&redirect=off
-```
-and insert it to the Custom Tracking URL field.
-1. Uncheck the box: This URL redirects to AppStore / Google Play Store
-
-##### Postback URL:
-Insert
-```
-https://impact.applifier.com/games/GAME_ID/install?advertisingTrackingId={idfa}
-```
-where GAME_ID is your Unity Ads gameId to the Postback URL in the Ad-X admin panel.
 
 
 ### Blanket Transmission Install Tracking Explained
