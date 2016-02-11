@@ -100,13 +100,13 @@ If the *status* field is not present, any available errors are available in the 
 
 
 #### AppsFlyer
-[AppsFlyer][10] provide really good documentation on their official support site. Here you can find some documentation:
+[AppsFlyer][10] provide really good documentation on their official support site:
 - <a href="https://support.appsflyer.com" target="_blank">AppsFlyer support</a>
 - <a href="https://support.appsflyer.com/hc/en-us/sections/201695093-AppsFlyer-Ad-Network-Integration" target="_blank">UnityAds(Applifier) integration</a>
 
 
 #### Adjust
-[Adjust][11] provide really good documentation on their official support site. Here you can find some documentation:
+[Adjust][11] provide really good documentation on their official support site:
 - <a href="https://docs.adjust.com/en/tracker-generation/" target="_blank">Adjust tracker generation</a>
 - <a href="https://docs.adjust.com/en/special-partners/applifier/" target="_blank">UnityAds(Applifier) integration</a>
 
