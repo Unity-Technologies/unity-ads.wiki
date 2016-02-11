@@ -1,4 +1,4 @@
-/*  
+1. /*  
 Title: Server-to-Server (S2S) Install Tracking  
 Sort: 21  
 */
@@ -135,6 +135,7 @@ To configure Unity Ads campaign tracking via [Kochava][4], please repeat the fol
 Tracking URL:
 
 1. For iOS, insert
+
 ```
 &device_id={ifa_md5}&site_id=1&device_hash_method=MD5&device_id_is_hashed=true&device_id_type=idfa
 ```
@@ -147,10 +148,12 @@ after your tracking URL without the device identification, for example:
 https://control.kochava.com/v1/cpi/click?campaign_id=YOUR_KOCHAVA_CAMPAIGN_ID&network_id=KOCHAVA_NETWORK_ID&creative_id=1&device_id={ifa_md5}&site_id=1&device_id_hash_method=MD5&device_id_is_hashed=true&device_id_type=idfa&mac_md5={mac_address_md5}
 ```
 to the Custom Tracking URL field.
+
 1. Request Kochava to turn off the redirection from your Tracking URL
 1. Uncheck the box: This URL redirects to AppStore / Google Play Store
 
 ##### Postback URL:
+
 1. Request Kochava to add your Unity Ads Game ID in their system
 1. Select Applifier from the list of integration partners in the Postback Conversion report
 
