@@ -36,11 +36,12 @@ The following dynamically replaced tokens are available in the Tracking URL:
 
 > **IMPORTANT**
 >
-> Make sure **ALL** your tracking URLs are complaint with the following requirements, **otherwise the attribution will not work correctly**:
+> Make sure **ALL** your tracking URLs comply with the following requirements, **otherwise the attribution will not work correctly**:
 >
-> * The URL uses **HTTPS**
-> * The URL contains at least the **{ifa}** dynamic custom token
-> * The URL does not redirect to the App Store or Google Play 
+> * URL uses **HTTPS**
+> * URL contains at least the **{ifa}** dynamic custom token
+> * Redirections should be done via <a href="https://www.w3.org/Protocols/HTTP/HTRESP.html" target="_blank">HTTP 3XX codes</a> and not via HTML/Javascript
+> * URL does not redirect to the App Store or Google Play 
 > 
 > If you are using a tracking provider that does not support HTTPS, please contact us in adops@unity3d.com and we will help you. 
 
