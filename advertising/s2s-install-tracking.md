@@ -75,10 +75,10 @@ The following identification parameters must be relayed in the Postback URL requ
 
 |Key|Description|
 |---|-----------|
-|`advertisingTrackingId` (in iOS)|[Identifier for Advertising (IDFA)][6] in the UPPERCASE form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX". Compulsory for all installs (either raw form or md5 must be used).|
-|`advertisingTrackingIdMD5` (in iOS)|[Identifier for Advertising (IDFA)][6] in md5 hashed form, hashed from UPPERCASE form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX". Compulsory for all installs  (either raw form or md5 must be used).|
-|`advertisingTrackingId` (in Android)|[Google Advertising ID][7] in the lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs whenever available  (either raw form or md5 must be used).|
-|`advertisingTrackingIdMD5` (in Android)|[Google Advertising ID][7] in md5 hashed form, hashed from lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs whenever available  (either raw form or md5 must be used).|
+|`advertisingTrackingId` (on iOS)|[Identifier for Advertising (IDFA)][6] in the UPPERCASE form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX". Compulsory for all installs (either raw form or md5 must be used).|
+|`advertisingTrackingIdMD5` (on iOS)|[Identifier for Advertising (IDFA)][6] in md5 hashed form, hashed from UPPERCASE form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX". Compulsory for all installs  (either raw form or md5 must be used).|
+|`advertisingTrackingId` (on Android)|[Google Advertising ID][7] in the lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs whenever available  (either raw form or md5 must be used).|
+|`advertisingTrackingIdMD5` (on Android)|[Google Advertising ID][7] in md5 hashed form, hashed from lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs whenever available  (either raw form or md5 must be used).|
 |`androidId`| [Android ID][8] (from its original lower case form or an MD5 hash from its original form). **Not recommended**. This parameter is not needed if the Android device has correctly integrated Google Play Services and has Google Play installed. It is compulsory for all Android installs which don't have Google Advertising ID (Devices that don't have Google Play Services and related integrated)|
 |`attributed`|Flag (1 or 0) denoting whether this install is attributed to Unity Ads and can be charged. The default is attributed=1. With attributed=0, the install will only be marked to the player and will not be charged. Note: this parameter should only used if using Blanket Transmission, i.e. all installs are sent instead of just attributed.|
 
