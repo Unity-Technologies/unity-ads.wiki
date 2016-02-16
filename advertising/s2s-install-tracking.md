@@ -21,11 +21,11 @@ The following dynamically replaced tokens are available in the Tracking URL:
 
 |Token|Description|
 |-----|-----------|
-|`{android_id_md5}`|MD5 hashed [Android ID][8] of the Android devices. This is the primary identification currently on Android, but will be soon be replaced with Google Advertising ID as the primary identification method. We cannot currently pass Android ID in its original form in tracking links. Only in MD5 hashed. For example: MD5 ("dc57ba135d7521d8") = "5e0572516f9657268ae0a7ef4f7a5bd1"|
-|`{ifa}` (in iOS)|iOS [Identifier for Advertising (IDFA)][6] in plain text in its original (upper case) form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX".|
-|`{ifa}` (in Android)|[Google Advertising ID][7] in its original (lower case) form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx". This will replace the Android ID as the primary identification method on Android. During the transition phase, both identifiers need to be run in parallel.|
-|`{ifa_md5}` (in iOS)|iOS [Identifier for Advertising (IDFA)][6] in md5 hashed form, hashed from upper case form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX".|
-|`{ifa_md5}` (in Android)|[Google Advertising ID][7] in md5 hashed form, hashed from (lower case) form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx".|
+|`{ifa}` (on iOS)|iOS [Identifier for Advertising (IDFA)][6] in plain text in its original (upper case) form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX".|
+|`{ifa}` (on Android)|[Google Advertising ID][7] in its original (lower case) form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx". This will replace the Android ID as the primary identification method on Android. During the transition phase, both identifiers need to be run in parallel.|
+|`{ifa_md5}` (on iOS)|iOS [Identifier for Advertising (IDFA)][6] in md5 hashed form, hashed from upper case form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX".|
+|`{ifa_md5}` (on Android)|[Google Advertising ID][7] in md5 hashed form, hashed from (lower case) form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx".|
+|`{android_id_md5}`|MD5 hashed [Android ID][8] of the Android devices. This should only be used when the Google Advertising ID {ifa} is not available (when Google Play Services is not installed on the Android device). Only in MD5 hashed. For example: MD5 ("dc57ba135d7521d8") = "5e0572516f9657268ae0a7ef4f7a5bd1"|
 |`{ip}`|IP number of the user in the format “123.123.123.123″. This is provided as informational purposes only – not suitable for user identification in install tracking.|
 |`{country_code}`|User’s ISO 3166-1 alpha-2 country code in lower case (note: gb for the United Kingdom of Great Britain and Northern Ireland.)|
 |`{campaign_id}`|Unity Ads campaign ID, for example "546b9257365339e0031572bd"|
