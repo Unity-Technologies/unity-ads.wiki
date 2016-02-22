@@ -10,6 +10,12 @@ Sort: 2
 
 If you have an existing account with Unity Ads, you will need a UDN account to continue using the [old Unity Ads admin][2].
 
+
+### Cannot login with email anymore?
+We've created a unity account (UDN) for you. You should start by resetting your password https://accounts.unity3d.com/password/new
+
+You must have access to the email you used to login. The password change instructions will be sent to your email.
+
 #### Already have a UDN Account?
 
 If you registered for a Unity Ads account before September 8th 2015, but also have a UDN account registered with the same email address, you should already be setup to use your UDN account to access the Unity Ads admin.
@@ -23,6 +29,7 @@ If you haven't yet created a UDN account, we've created one for you with the sam
 Instead of entering your email and password into the existing login prompt as you normally would, try logging in through the UDN instead. Select [UDN Login or Sign Up][6] and follow the prompt.
 
 If you are unable to login using the UDN login, please [contact us][1] and provide us with your email address and the developer ID of your account.
+
 
 ## New User Accounts
 

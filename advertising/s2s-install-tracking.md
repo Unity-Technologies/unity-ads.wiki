@@ -11,7 +11,7 @@ There are two main ways to perform a external install tracking in Unity Ads:
 - **Blanket Transmission** – every new install is reported to Unity Ads and Unity Ads determines which installs are attributed to the Unity Ads campaigns based on if the user viewed or clicked the campaign within lookback window.
 
 ### Winner-only Transmission Install Tracking
-If you already use an external mobile install tracking service, such as *Mobile App Tracking by Tune*, *Kochava*, *Ad-X* etc. the **Winner-only Transmission** is your choice of install tracking methodology. You can easily configure a Tracking URL in Unity Ads to notify your install tracking service the views (or clicks) and then configure an Unity Ads Postback URL in your install tracking service to notify Unity Ads about the install conversions.
+If you already use an external mobile install tracking service, such as [AppsFlyer][10], [Adjust][11], [Mobile App Tracking by Tune][5], [Kochava][4], etc. the **Winner-only Transmission** is your choice of install tracking methodology. You can easily configure a Tracking URL in Unity Ads to notify your install tracking service the views (or clicks) and then configure an Unity Ads Postback URL in your install tracking service to notify Unity Ads about the install conversions.
 
 ### Tracking URL
 The [Unity Ads Admin Panel][2] lets you define a Custom Tracking URL for your campaigns. This URL reports the user’s identification at impressions (or clicks) of the campaign to your install tracking service. This information is then used by the service to attribute any subsequent installs to the correct ad network and make a callback to that network with the proper user details.
@@ -21,11 +21,11 @@ The following dynamically replaced tokens are available in the Tracking URL:
 
 |Token|Description|
 |-----|-----------|
-|`{android_id_md5}`|MD5 hashed [Android ID][8] of the Android devices. This is the primary identification currently on Android, but will be soon be replaced with Google Advertising ID as the primary identification method. We cannot currently pass Android ID in its original form in tracking links. Only in MD5 hashed. For example: MD5 ("dc57ba135d7521d8") = "5e0572516f9657268ae0a7ef4f7a5bd1"|
-|`{ifa}` (in iOS)|iOS [Identifier for Advertising (IDFA)][6] in plain text in its original (upper case) form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX".|
-|`{ifa}` (in Android)|[Google Advertising ID][7] in its original (lower case) form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx". This will replace the Android ID as the primary identification method on Android. During the transition phase, both identifiers need to be run in parallel.|
-|`{ifa_md5}` (in iOS)|iOS [Identifier for Advertising (IDFA)][6] in md5 hashed form, hashed from upper case form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX".|
-|`{ifa_md5}` (in Android)|[Google Advertising ID][7] in md5 hashed form, hashed from (lower case) form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx".|
+|`{ifa}` (on iOS)|iOS [Identifier for Advertising (IDFA)][6] in plain text in its original (upper case) form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX".|
+|`{ifa}` (on Android)|[Google Advertising ID][7] in its original (lower case) form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx". This will replace the Android ID as the primary identification method on Android. During the transition phase, both identifiers need to be run in parallel.|
+|`{ifa_md5}` (on iOS)|iOS [Identifier for Advertising (IDFA)][6] in md5 hashed form, hashed from upper case form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX".|
+|`{ifa_md5}` (on Android)|[Google Advertising ID][7] in md5 hashed form, hashed from (lower case) form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx".|
+|`{android_id_md5}`|MD5 hashed [Android ID][8] of the Android devices. This should only be used when the Google Advertising ID {ifa} is not available (when Google Play Services is not installed on the Android device). Only in MD5 hashed. For example: MD5 ("dc57ba135d7521d8") = "5e0572516f9657268ae0a7ef4f7a5bd1"|
 |`{ip}`|IP number of the user in the format “123.123.123.123″. This is provided as informational purposes only – not suitable for user identification in install tracking.|
 |`{country_code}`|User’s ISO 3166-1 alpha-2 country code in lower case (note: gb for the United Kingdom of Great Britain and Northern Ireland.)|
 |`{campaign_id}`|Unity Ads campaign ID, for example "546b9257365339e0031572bd"|
@@ -34,19 +34,30 @@ The following dynamically replaced tokens are available in the Tracking URL:
 |`{source_game_id}`|Unity Ads gameId for of the publisher game where the user is seeing the ad, for example "11017"|
 
 
-For example for a Mobile App Tracking URL:
+> **IMPORTANT**
+>
+> Make sure **ALL** your tracking URLs comply with the following requirements, **otherwise the attribution will not work correctly**:
+>
+> * URL and any redirection uses **HTTPS**
+> * URL contains at least the **{ifa}** dynamic custom token
+> * HTTP Redirections should be done via <a href="https://www.w3.org/Protocols/HTTP/HTRESP.html" target="_blank">HTTP 3XX codes</a> and not via HTML/Javascript
+> * URL does not redirect to the App Store or Google Play 
+> 
+> If you are using a tracking provider that does not support HTTPS, please contact us in adops@unity3d.com and we will help you. 
+
+For example for an AppsFlyer Tracking URL:
 
 ```
-http://hastrk1.com/serve?action=click&publisher_id=XYZ&site_id=XYZ&offer_id=XYZ&ios_ifa={ifa}&response_format=json
+https://app.appsflyer.com/id1063631875?idfa={ifa}&c={campaign_name}&af_sub2={source_game_id}&redirect=false
 ```
 will be appear as:
 
 ```
-http://hastrk1.com/serve?action=click&publisher_id=XYZ&site_id=XYZ&offer_id=XYZ&ios_ifa=9C528B70-E96D-4590-8766-2A40ED2B3573&response_format=json
+https://app.appsflyer.com/id1063631875?idfa=9C528B70-E96D-4590-8766-2A40ED2B3573&c=Unity_Android_USA_Target&af_sub2=33333&redirect=false
 ```
 
-#### Responding to Impressions or Clicks
-The Tracking URL can be fired either from an impression (i.e. when the user watched the campaign) or a click (when the user clicks the download link at the end screen after the video has ended). In both cases the URL should not redirect to AppStore or Google play. It should return HTTP 200 OK.
+#### Server responses to Impressions or Clicks
+The Tracking URL can be fired either from an impression (i.e. when the user watched the campaign) or a click (when the user clicks the download link at the end screen after the video has ended). **In both cases the URL should not redirect to the Apple App Store or Google play and the server should respond with an HTTP 200 OK.** UnityAds SDK will load the respective store page in an app sheet to avoid directing the player outside of the game currently being player.
 
 ### Postback URL Request
 Reporting the converted users, i.e. the new installs of the campaign is done via a Postback URL. The installs can be reported with HTTP GET requests. The URL iOS is:
@@ -64,10 +75,10 @@ The following identification parameters must be relayed in the Postback URL requ
 
 |Key|Description|
 |---|-----------|
-|`advertisingTrackingId` (in iOS)|[Identifier for Advertising (IDFA)][6] in the UPPERCASE form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX". Compulsory for all installs (either raw form or md5 must be used).|
-|`advertisingTrackingIdMD5` (in iOS)|[Identifier for Advertising (IDFA)][6] in md5 hashed form, hashed from UPPERCASE form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX". Compulsory for all installs  (either raw form or md5 must be used).|
-|`advertisingTrackingId` (in Android)|[Google Advertising ID][7] in the lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs whenever available  (either raw form or md5 must be used).|
-|`advertisingTrackingIdMD5` (in Android)|[Google Advertising ID][7] in md5 hashed form, hashed from lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs whenever available  (either raw form or md5 must be used).|
+|`advertisingTrackingId` (on iOS)|[Identifier for Advertising (IDFA)][6] in the UPPERCASE form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX". Compulsory for all installs (either raw form or md5 must be used).|
+|`advertisingTrackingIdMD5` (on iOS)|[Identifier for Advertising (IDFA)][6] in md5 hashed form, hashed from UPPERCASE form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX". Compulsory for all installs  (either raw form or md5 must be used).|
+|`advertisingTrackingId` (on Android)|[Google Advertising ID][7] in the lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs whenever available  (either raw form or md5 must be used).|
+|`advertisingTrackingIdMD5` (on Android)|[Google Advertising ID][7] in md5 hashed form, hashed from lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs whenever available  (either raw form or md5 must be used).|
 |`androidId`| [Android ID][8] (from its original lower case form or an MD5 hash from its original form). **Not recommended**. This parameter is not needed if the Android device has correctly integrated Google Play Services and has Google Play installed. It is compulsory for all Android installs which don't have Google Advertising ID (Devices that don't have Google Play Services and related integrated)|
 |`attributed`|Flag (1 or 0) denoting whether this install is attributed to Unity Ads and can be charged. The default is attributed=1. With attributed=0, the install will only be marked to the player and will not be charged. Note: this parameter should only used if using Blanket Transmission, i.e. all installs are sent instead of just attributed.|
 
@@ -88,6 +99,19 @@ If the *status* field is not present, any available errors are available in the 
 
 ### Instructions for 3rd party install tracking services
 
+
+#### AppsFlyer
+[AppsFlyer][10] provide really good documentation on their official support site:
+- <a href="https://support.appsflyer.com" target="_blank">AppsFlyer support</a>
+- <a href="https://support.appsflyer.com/hc/en-us/sections/201695093-AppsFlyer-Ad-Network-Integration" target="_blank">UnityAds(Applifier) integration</a>
+
+
+#### Adjust
+[Adjust][11] provide really good documentation on their official support site:
+- <a href="https://docs.adjust.com/en/tracker-generation/" target="_blank">Adjust tracker generation</a>
+- <a href="https://docs.adjust.com/en/special-partners/applifier/" target="_blank">UnityAds(Applifier) integration</a>
+
+
 #### MobileAppTracking by Tune (previously HasOffers)
 To configure your Unity Ads campaign tracking via [MobileAppTracking by Tune][3]:
 
@@ -106,13 +130,13 @@ The following images show how the Tracking Link is generated from the MobileAppT
 ![](http://docs-uploads.applifier.com/wp-content/uploads/2013/05/select_applifier_ad_network.png)
 ![](http://docs-uploads.applifier.com/wp-content/uploads/2013/05/configure_offer_and_generate_link.png)
 
-
 #### Kochava
 To configure Unity Ads campaign tracking via [Kochava][4], please repeat the following steps:
 
 Tracking URL:
 
 1. For iOS, insert
+
 ```
 &device_id={ifa_md5}&site_id=1&device_hash_method=MD5&device_id_is_hashed=true&device_id_type=idfa
 ```
@@ -122,38 +146,17 @@ and for Android
 ```
 after your tracking URL without the device identification, for example: 			
 ```
-http://control.kochava.com/v1/cpi/click?campaign_id=YOUR_KOCHAVA_CAMPAIGN_ID&network_id=KOCHAVA_NETWORK_ID&creative_id=1&device_id={ifa_md5}&site_id=1&device_id_hash_method=MD5&device_id_is_hashed=true&device_id_type=idfa&mac_md5={mac_address_md5}
+https://control.kochava.com/v1/cpi/click?campaign_id=YOUR_KOCHAVA_CAMPAIGN_ID&network_id=KOCHAVA_NETWORK_ID&creative_id=1&device_id={ifa_md5}&site_id=1&device_id_hash_method=MD5&device_id_is_hashed=true&device_id_type=idfa&mac_md5={mac_address_md5}
 ```
 to the Custom Tracking URL field.
+
 1. Request Kochava to turn off the redirection from your Tracking URL
 1. Uncheck the box: This URL redirects to AppStore / Google Play Store
 
 ##### Postback URL:
+
 1. Request Kochava to add your Unity Ads Game ID in their system
 1. Select Applifier from the list of integration partners in the Postback Conversion report
-
-#### Ad-X
-To configure your Unity Ads campaign tracking via [Ad-X][5], please repeat the following steps:
-
-Tracking URL:
-
-1. Append the Ad-X Tracking URL after the “NET/” part with: `{ifa_md5}/Applifier?idfa={ifa_md5}&redirect=off` in iOS and
-```
-{ifa}{android_id_md5}/Applifier?idfa={ifa}&android_id={android_id_md5}&ipaddress={ip}&redirect=off
-```
-, for example:
-```
-http://ad-x.co.uk/API/click/abc1234/abc9876/NET/{ifa_md5}/Applifier?idfa={ifa_md5}&redirect=off
-```
-and insert it to the Custom Tracking URL field.
-1. Uncheck the box: This URL redirects to AppStore / Google Play Store
-
-##### Postback URL:
-Insert
-```
-https://impact.applifier.com/games/GAME_ID/install?advertisingTrackingId={idfa}
-```
-where GAME_ID is your Unity Ads gameId to the Postback URL in the Ad-X admin panel.
 
 
 ### Blanket Transmission Install Tracking Explained
@@ -161,18 +164,20 @@ If you do not use any third party install tracking services already, a good alte
 
 To be able to use server-to-server install tracking, your game must already be sending the [Identifier for Advertising][6] address to your own servers. Whenever your system gets a new user, that user’s advertising ID must be sent from your servers to Unity Ads servers. Unity Ads then compares these identifiers to those that have seen ads promoting your application. If a match is found, that user is counted as an install via Unity Ads.
 
-The install tracking is performed by sending the [Identifier for Advertising][6] on iOS and [Google Advertising ID][7] and/or [Android ID] on Android [8].
+The install tracking is performed by sending the [Identifier for Advertising][6] on iOS and [Google Advertising ID][7] and/or [Android ID][8] on Android .
 
 > Note: Install tracking only works for iOS6 and onwards. iOS5 devices are no longer supported.
 
 The installed users are reported identically than in the ***Winner-only transmission***. See the [Postback URL Request][9] section above for details.
 
-[1]: http://zencoder.com/en/formats
+[1]: https://zencoder.com/en/formats
 [2]: https://unityads.unity3d.com/admin
-[3]: http://www.hasoffers.com/
-[4]: http://www.kochava.com/
-[5]: http://www.ad-x.co.uk/
-[6]: http://developer.apple.com/library/ios/#documentation/AdSupport/Reference/ASIdentifierManager_Ref/ASIdentifierManager.html
+[3]: https://www.hasoffers.com/
+[4]: https://www.kochava.com/
+[5]: https://www.tune.com/
+[6]: https://developer.apple.com/library/ios/#documentation/AdSupport/Reference/ASIdentifierManager_Ref/ASIdentifierManager.html
 [7]: https://developer.android.com/google/play-services/id.html
 [8]: https://developer.android.com/reference/android/provider/Settings.Secure.html#ANDROID_ID
-[9]: https://github.com/Applifier/unity-ads/wiki/Server-to-Server-Install-Tracking#postback-url-request
+[9]: http://unityads.unity3d.com/help/advertising/s2s-install-tracking#postback-url-request
+[10]: https://www.appsflyer.com/
+[11]: https://www.adjust.com/
