@@ -23,6 +23,11 @@ Sort: 1
 * [Unity Ads Android SDK Example Project for Android Studio](https://github.com/Applifier/unity-ads/tree/master/android/example)
 * [Unity Ads Server-to-Server Redeem Callback Example](https://github.com/Applifier/unity-ads-s2s-callback-example)
 
+#### Unity Ads Articles
+
+* [A Designer's Guide to Using Video Ads, by Oscar Clark - April 15, 2015](http://blogs.unity3d.com/2015/04/15/a-designers-guide-to-using-video-ads/)
+* [Integrating Unity Ads, by Mike Geig - April 9, 2015](http://blogs.unity3d.com/2015/04/09/integrating-unity-ads/)
+
 #### Unity Documentation for Unity Ads
 
 * [Unity Manual: Unity Ads](http://docs.unity3d.com/Manual/UnityAds.html)
