@@ -32,8 +32,9 @@ The following dynamically replaced tokens are available in the Tracking URL:
 |`{campaign_name}`|Unity Ads campaign name|
 |`{game_id}`|Unity Ads gameId for of the advertised game, for example "11004"|
 |`{source_game_id}`|Unity Ads gameId for of the publisher game where the user is seeing the ad, for example "11017"|
-
-
+|`{os}`| Operating system of the device, for example: "9.2.1"|
+|`{device_type}`| Device type, for example: "iPad2"|
+|`{creative_pack}`| Name of the creative pack, for example "Video Creatives Pack - EN - 15s"|
 > **IMPORTANT**
 >
 > Make sure **ALL** your tracking URLs comply with the following requirements, **otherwise the attribution will not work correctly**:
