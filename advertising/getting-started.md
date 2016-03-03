@@ -3,7 +3,7 @@ Title: Getting Started
 Sort: 1  
 */
 
-* [Getting started with advertising](# _Self-Service User Acquisition_)
+* [Getting started with advertising](#self-service-user-acquisition)
 * [Campaign design guide](https://unityads.unity3d.com/help/advertising/campaign-design-guide)
 * [Campaign optimization](https://unityads.unity3d.com/help/advertising/campaign-optimization)
 * [SDK install tracking](https://unityads.unity3d.com/help/advertising/sdk-install-tracking)
