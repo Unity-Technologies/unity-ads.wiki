@@ -32,8 +32,9 @@ The following dynamically replaced tokens are available in the Tracking URL:
 |`{campaign_name}`|Unity Ads campaign name|
 |`{game_id}`|Unity Ads gameId for of the advertised game, for example "11004"|
 |`{source_game_id}`|Unity Ads gameId for of the publisher game where the user is seeing the ad, for example "11017"|
-
-
+|`{os}`| Operating system of the device, for example: "9.2.1" (iOS), "4.4.0" (Android)|
+|`{device_type}`| Device type, for example: "iPad4,1", "motorola XT1254", "samsung SM-G900F"|
+|`{creative_pack}`| Name of the creative pack, for example "Video Creatives Pack - EN - 15s"|
 > **IMPORTANT**
 >
 > Make sure **ALL** your tracking URLs comply with the following requirements, **otherwise the attribution will not work correctly**:
@@ -62,13 +63,15 @@ The Tracking URL can be fired either from an impression (i.e. when the user watc
 ### Postback URL Request
 Reporting the converted users, i.e. the new installs of the campaign is done via a Postback URL. The installs can be reported with HTTP GET requests. The URL iOS is:
 ```
-https://impact.applifier.com/games/GAME_ID/install?advertisingTrackingId=[YOUR_MACRO_FOR_IDFA]
+https://postback.unityads.unity3d.com/games/GAME_ID/install?advertisingTrackingId=[YOUR_MACRO_FOR_IDFA]
 ```
 and in Android:
 ```
-https://impact.applifier.com/games/GAME_ID/install?advertisingTrackingId=[YOUR_MACRO_FOR_GOOGLE_AD_ID]
+https://postback.unityads.unity3d.com/games/GAME_ID/install?advertisingTrackingId=[YOUR_MACRO_FOR_GOOGLE_AD_ID]
 ```
 where `GAME_ID` is your Unity Ads Game ID. You can find this ID by logging into the [Unity Ads Admin Panel][2] and selecting Campaigns under ACQUIRE menu and looking at the Game list on the page. This ID is currently an integer between 1000 and 20000. Note that, the iTunes ID or Google Play ID of your game should not be used in the place of the Unity Ads Game ID currently.
+
+> Note: For existing users, the legacy **impact.applifier.com** domain will continue working in parallel with the new **postback.unityads.unity3d.com** domain, but we encourage you to migrate to the new one. 
 
 #### Postback URL Parameters
 The following identification parameters must be relayed in the Postback URL request. The supported parameters are:
@@ -79,7 +82,8 @@ The following identification parameters must be relayed in the Postback URL requ
 |`advertisingTrackingIdMD5` (on iOS)|[Identifier for Advertising (IDFA)][6] in md5 hashed form, hashed from UPPERCASE form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX". Compulsory for all installs  (either raw form or md5 must be used).|
 |`advertisingTrackingId` (on Android)|[Google Advertising ID][7] in the lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs whenever available  (either raw form or md5 must be used).|
 |`advertisingTrackingIdMD5` (on Android)|[Google Advertising ID][7] in md5 hashed form, hashed from lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs whenever available  (either raw form or md5 must be used).|
-|`androidId`| [Android ID][8] (from its original lower case form or an MD5 hash from its original form). **Not recommended**. This parameter is not needed if the Android device has correctly integrated Google Play Services and has Google Play installed. It is compulsory for all Android installs which don't have Google Advertising ID (Devices that don't have Google Play Services and related integrated)|
+|`rawAndroidId`| [Android ID][8] (from its original lower case form). **Not recommended**. This parameter is not needed if the Android device has correctly integrated Google Play Services and has Google Play installed. It is compulsory for all Android installs which don't have Google Advertising ID (Devices that don't have Google Play Services and related integrated)|
+|`AndroidId`| [Android ID][8] (an MD5 hash from its original form). **Not recommended**. This parameter is not needed if the Android device has correctly integrated Google Play Services and has Google Play installed. It is compulsory for all Android installs which don't have Google Advertising ID (Devices that don't have Google Play Services and related integrated)|
 |`attributed`|Flag (1 or 0) denoting whether this install is attributed to Unity Ads and can be charged. The default is attributed=1. With attributed=0, the install will only be marked to the player and will not be charged. Note: this parameter should only used if using Blanket Transmission, i.e. all installs are sent instead of just attributed.|
 
 ### Postback URL Response Format
