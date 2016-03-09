@@ -26,8 +26,15 @@ The process of using Unity Ads in your applications is described below in outlin
 - Show Unity Ads to user
 - Wait for the user to complete watching the video, and reward the item to the user
 
-> Note:
-> You also need to include ``StoreKit.framework``, ``AdSupport.framework`` and ``CoreTelephony.framework`` to your project to compile the project.
+Your project will needs to include the following frameworks to compile Unity Ads
+
+``AdSupport.framework``, ``AVFoundation.framework``, ``CFNetwork.framework``, ``CoreFoundation.framework``
+
+``CoreMedia.framework``, ``CoreTelephony.framework``, ``StoreKit.framework``, ``SystemConfiguration.framework``
+
+1. Select Project Settings > Build Phases
+2. Expand "Link Binary with Libraries" section
+3. For each framework, click "+", and add the framework to the Project
 
 The actual code-level integration is described in the sections below. Should you have any problems integrating the product, log a ticket with us by emailing unityads-support@unity3d.com.
 
@@ -43,7 +50,7 @@ Then, to your `-application:didFinishLaunchingWithOptions: -method`, add the ini
 
 ```objective-c
 // Initialize Unity Ads
-[[UnityAds sharedInstance] startWithGameId:@"YOUR_GAME_ID_HERE" andViewController:myViewController];
+[[UnityAds sharedInstance] startWithGameId:@"1003843" andViewController:myViewController]; //replace game ID with your own
 ```
 
 >
@@ -56,7 +63,7 @@ If for some reason you cannot pass the view controller to Unity Ads at the time 
 Example:
 
 ```objective-c
-[[UnityAds sharedInstance] startWithGameId:@"YOUR_GAME_ID_HERE"];
+[[UnityAds sharedInstance] startWithGameId:@"1003843"];
 ```
 
 Then you need to, before using Unity Ads, pass the view controller via the ``setViewController`` method:
@@ -67,9 +74,9 @@ Then you need to, before using Unity Ads, pass the view controller via the ``set
 Example:
 
 ```objective-c
-[[UnityAds sharedInstance] startWithGameId:16];
+[[UnityAds sharedInstance] startWithGameId:1003843];
 
-// Other initialisation code
+// Other initialization code
 // ...
 
 // Add the view controller
@@ -77,7 +84,7 @@ Example:
 ```
 
 #### Configuring your ViewController as a Delegate
-Your ViewController needs to act as a delegate for Unity Ads. First, you must register your ViewController as the delegate with:
+Your ViewController needs to act as a delegate for Unity Ads. First, you must register your ViewController as the delegate.
 
 ```objective-c
 [[UnityAds sharedInstance] setDelegate:self];
@@ -107,7 +114,7 @@ The `rewardItemKey` is defined in the [Unity Ads Admin Panel][2] when defining a
 
 ```objective-c
 // Set the zone before checking readiness or attempting to show.
-[[UnityAds sharedInstance] setZone:@"rewardedVideoZone"];
+[[UnityAds sharedInstance] setZone:@"rewardedVideo"];
 
 // Use the canShow method to check for zone readiness,
 //  then use the canShowAds method to check for ad readiness.
