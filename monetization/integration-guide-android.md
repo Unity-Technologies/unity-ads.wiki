@@ -61,13 +61,13 @@ in `project.properties`
 #### Integrate Unity Ads to Your Codebase
 
 ##### Initialize Unity Ads
-The functionality of Unity Ads is offered through the `UnityAds class`. When initialising `UnityAds`, you need to pass it: the parent Activity (in most cases the current class), your game ID, and an `UnityAdsListener`.
+The functionality of Unity Ads is offered through the `UnityAds class`. When initialising `UnityAds`, you need to pass it: the parent Activity (in most cases the current class), your game ID, and a `UnityAdsListener`.
 ```java
 UnityAds.init((Activity)this, "11001", (UnityAdsListener)this);
 ```
 
 ##### Debug and test mode for testing UnityAds
-You can turn on **debug mode** on get a more verbose print of what happens in UnityAds while integration. You will need to recompile the SDK in order to get debug mode working properly as the production libs do not include debug print code at all. The **test mode** will ensure a limitless supply of test ads for integration test purposes. **NOTE: Remember to remove both debug and test mode and do a final smoke test before compilation & submitting to Store**
+You can turn on **debug mode** on get a more verbose print of what happens in UnityAds while integrating. You will need to recompile the SDK in order to get debug mode working properly as the production libs do not include debug print code at all. The **test mode** will ensure a limitless supply of test ads for integration test purposes. **NOTE: Remember to remove both debug and test mode and do a final smoke test before compilation & submitting to Store**
 ```java
 UnityAds.setDebugMode(true);
 UnityAds.setTestMode(true);
