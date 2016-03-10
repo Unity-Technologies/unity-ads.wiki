@@ -69,7 +69,7 @@ and in Android:
 ```
 https://postback.unityads.unity3d.com/games/GAME_ID/install?advertisingTrackingId=[YOUR_MACRO_FOR_GOOGLE_AD_ID]
 ```
-where `GAME_ID` is your Unity Ads Game ID. You can find this ID by logging into the [Unity Ads Admin Panel][2] and selecting Campaigns under ACQUIRE menu and looking at the Game list on the page. This ID is currently an integer between 1000 and 20000. Note that, the iTunes ID or Google Play ID of your game should not be used in the place of the Unity Ads Game ID currently.
+where `GAME_ID` is your Unity Ads Game ID. You can find this ID by logging into the [Unity Ads Admin Panel][2] and selecting Campaigns under ACQUIRE menu and looking at the Game list on the page. Note that, **the iTunes ID or Google Play ID of your game should not be used in the place of the Unity Ads Game ID currently**.
 
 > Note: For existing users, the legacy **impact.applifier.com** domain will continue working in parallel with the new **postback.unityads.unity3d.com** domain, but we encourage you to migrate to the new one. 
 
