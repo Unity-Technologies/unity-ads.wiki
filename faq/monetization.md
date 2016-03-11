@@ -149,7 +149,7 @@ Lastly, impressions relate to **started** while completions relate to **views**.
 
 Yes, and the reason for this is because **ad requests** are a sampled value.
 
-Impressions are counted each time a video is **started**. Only every 23rd **ad request** is recorded due to sampling. If your have only a handful of ad requests per day, only every 13th of them is added to the statistics.
+Impressions are counted each time a video is **started**. Only every 23rd **ad request** is recorded due to sampling. If you have only a handful of ad requests per day, only every 13th of them is added to the statistics.
 
 [⇧ Back to top](#stats-faqs)
 
@@ -226,15 +226,22 @@ No, unfortunately Unity Ads does not use PayPal for earnings payments at this ti
 
 #### What information is required in the invoice?
 
-The basic things we require are listed on Unity Ads payment request instructions (see above). For payment your banking details are needed, including a proper SWIFT code. Our financial system cannot process payments to bank accounts without SWIFT code. The items you have to present in your invoice are dependent of you country’s finance laws, so we can’t provide a general template. You can find many templates with search engines.
+The basic things we require are listed on Unity Ads payment request instructions (see above). For payment your banking details are needed, including a proper SWIFT code. Our financial system cannot process payments to bank accounts without a SWIFT code. The items you have to present in your invoice depend on your country’s finance laws, so we can’t provide a general template. You can find many templates with search engines.
 
 [⇧ Back to top](#payment-faqs)
 
 ----
 
-#### Can I be paid as an individual instead of as a comnpany?
+#### Can I be paid as an individual instead of as a company?
 
-Yes we can pay you. However we handle private persons a bit differently and there might be some taxes that needs to be deducted from your earnings as a private person. For companies or commercial entities, no taxes are withheld.
+Yes we can pay you. However we handle private persons a bit differently:
+
+- When asked to enter a company name, simply enter your own name instead.
+
+- As for VAT, EU members are only required to enter a VAT number if they currently have one. If you are a EU member, you don't need to apply for a VAT number to use Unity Ads. If you do not have a VAT number, simply enter "none" in the field when prompted.
+
+For more information about payment requests, please review the following document:
+https://secure.applifier.com/unityads/files/UnityAds_payment_request_october.pdf
 
 [⇧ Back to top](#payment-faqs)
 
@@ -248,7 +255,7 @@ These agreements are in place to reduce any possible double taxation and sets gu
 
 You should consult your own tax office for further guidance or ask our support for specific tax percentages.
 
-**We will deduct from your payment the taxes that are specified in the tax agreements**, any possible tax refunds or additional taxes need to be sorted by yourself.
+**We won't deduct any taxes from your payment. Handling taxes for your revenue is on your response.**
 
 [⇧ Back to top](#payment-faqs)
 
