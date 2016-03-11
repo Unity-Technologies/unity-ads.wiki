@@ -151,6 +151,11 @@ UnityAds.show(properties);
 
 Once the user has completed watching the video, they should be provided with the promised reward. We also provide a boolean flag that specifies if the user has skipped the advertisement.
 
+```
+Note: The item key functionality is no longer supported.
+It will be deprecated in a future SDK release.
+```
+
 When the video is completed, the `onVideoCompleted(String itemKey, boolean skipped) listener method` is called, and the current reward item key is passed as a parameter.
 
 > **About Item Keys**

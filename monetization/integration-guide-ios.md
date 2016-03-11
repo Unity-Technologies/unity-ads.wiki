@@ -149,6 +149,11 @@ Example:
 
 > If you are not rewarding your users for videos you can safely ignore this section.
 
+```
+Note: The item key functionality is no longer supported.
+It will be deprecated in a future SDK release.
+```
+
 Once the user has completed the video ad, the Unity Ads SDK will call the `-unityAdsVideoCompleted:rewardItemKey:skipped: delegate method`. At this point, you should reward the user with the virtual item that was promised to them. This delegate method passes you the item key of the reward item as a parameter. See section titled “About Item Keys” below to read more about item keys.
 
 > `unityAdsVideoCompleted:rewardItemKey:skipped:` now has a boolean indicating whether user skipped the video or not. If user skips the video he/she _shouldn't_ get the reward, but that is up to developer.
