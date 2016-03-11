@@ -4,7 +4,7 @@ Description: A guide to integrating the Unity Ads SDK for iOS
 Sort: 11  
 */
 
-Unity Ads is a monetization tool that allows you to display video trailers of other games to your users, earn money with each view, and reward users with a virtual item. To monetize your users with Unity Ads, the product must be integrated into your game. This document will guide you through that process.
+Unity Ads is a monetization tool that allows you to display video trailers of other games to your users, earn money with each view, and reward users with a virtual item. To monetize your users with Unity Ads, integrate the Unity Ads SDK into your game. This document will guide you through that process.
 
 > Note: These instructions are meant for non-unity integrations, if you are using Unity please refer to [Unity Specific instructions here](./Integration-Guide-for-Unity-Asset-Store)
 
@@ -66,7 +66,7 @@ Example:
 [[UnityAds sharedInstance] startWithGameId:@"1003843"];
 ```
 
-Then you need to, before using Unity Ads, pass the view controller via the ``setViewController`` method:
+Before you can use Unity Ads, you need to pass the view controller via the ``setViewController`` method:
 
 ```objective-c
 - (void)setViewController:(UIViewController *)viewController;
@@ -100,7 +100,7 @@ This delegate method is called when the user has completed watching a video with
 
 
 #### Showing Video Ads with Unity Ads
-When you have initialized the Unity Ads SDK, and have added your ViewController as the Unity Ads delegate, you can now show ads in your application. Prior to showing ads, however, you should always check if there is an ad available for the current user. You will do this using the `canShow method` that checks if the ad unit can be shown and checks if there is inventory available. When you have done these checks, you can show an ad to the user using the ``show method``.
+When you have initialized the Unity Ads SDK and added your ViewController as the Unity Ads delegate, you can start showing ads in your application. Prior to showing ads, you should always check if there is an ad available for the current user. To see if the ad unit can be shown and whether there is inventory available, use the `canShow method`. When you have done these checks, you can show an ad to the user using the ``show method``.
 
 ##### Using Ad Placement (Zones)
 
@@ -148,6 +148,11 @@ Example:
 #### Rewarding the User
 
 > If you are not rewarding your users for videos you can safely ignore this section.
+
+```
+Note: The item key functionality is no longer supported.
+It will be deprecated in a future SDK release.
+```
 
 Once the user has completed the video ad, the Unity Ads SDK will call the `-unityAdsVideoCompleted:rewardItemKey:skipped: delegate method`. At this point, you should reward the user with the virtual item that was promised to them. This delegate method passes you the item key of the reward item as a parameter. See section titled “About Item Keys” below to read more about item keys.
 
@@ -250,7 +255,7 @@ To register the game, go to the `Games` page from menu of the [Unity Ads Admin P
 
 After the game has been successfully added, it will show up in the games listing. Click on the game to access further options. Click 'Monetizing Settings' to open up the game’s integration details. On this page, you will find the Unity Ads gameId that you need to use when calling `startWithGameId`.
 
-Here you may also change the options of the Ad Placements you want to have in your game. You can create additional placement locations to have separate video and picture ad containers, incentivised ads, or simply to try out different combinations. Each placement's settings is individually adjustable.
+Here you may also change the options of the Ad Placements you want to have in your game. You can create additional placements with different settings for e.g. tracking purposes. Each placement's settings are individually adjustable.
 
 [1]: https://github.com/Applifier/unity-ads-sdk
 [2]: https://unityads.unity3d.com/admin/

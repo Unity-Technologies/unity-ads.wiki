@@ -3,12 +3,12 @@ Title: Monetization Stats API
 Sort: 21
 */
 
-Unity Ads provides an API for Publishers and Advertisers to retrieve monetization and acquisition statistics data directly in CSV format. The Unity Ads Statistics API can used to retrieve the game and campaign data for loading them up to partners own reporting system periodically. In practice, the statistics API is a machine-to-machine interface for fetching the same statistics files that have been available in the [Unity Ads Admin Panel][1] automatically.
+Unity Ads provides an API for Publishers and Advertisers to retrieve monetization and acquisition statistics data directly in CSV format. The Unity Ads Statistics API can used to retrieve the game and campaign data for loading them up to partner's own reporting system periodically. In practice, the statistics API is a machine-to-machine interface for automatically fetching the same statistics files that have been available in the [Unity Ads Admin Panel][1].
 
 ### Overview
-The statistics API works in two stages: First, the user performs an GET request to an authentication server which, after a successful authentication, responds with a 302 HTTP redirect message. This response contains a the final URL to the statistics server.
+The statistics API works in two stages: First, the user performs a GET request to an authentication server which, after a successful authentication, responds with a 302 HTTP redirect message. This response contains the final URL to the statistics server.
 
-Next, when the user performs an GET request to the signed URL, the located server will respond with the requested data in CSV format in the body of the message:
+Next, when the user performs a GET request to the signed URL, the located server will respond with the requested data in CSV format in the body of the message:
 
 ```
 Date,Target campaign id,Target name,clicks
@@ -24,7 +24,7 @@ In order to use the Unity Ads Statistics API, you need to get the API key from t
 
 The API key needs to be placed in the authentication request to the `apikey` HTTP GET parameter.
 
-After a successfull authentication the server will respond with a 302 HTTP-redirect message with the data URL to the statistics server located in the `Location` HTTP-header. The real data is fetched from this given redirect URL. This is a standard HTTP behavior and is supported by all HTTP clients. For example `curl -L "http://gameads-admin.applifier.com/stats/monetization-api?apikey=APIKEY"` will directly output the file to the console.
+After a successful authentication the server will respond with a 302 HTTP-redirect message with the data URL to the statistics server located in the `Location` HTTP-header. The real data is fetched from this given redirect URL. This is a standard HTTP behavior and is supported by all HTTP clients. For example `curl -L "http://gameads-admin.applifier.com/stats/monetization-api?apikey=APIKEY"` will directly output the file to the console.
 
 The statistics server always requires signed URLs and will not work if accessed without a valid signature. If the authentication fails, the authentication server will respond with an HTTP/1.1 200 OK header with an error message in the body:
 
