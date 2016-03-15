@@ -43,7 +43,7 @@ If you want to use the default placement, you can omit (or pass null) the parame
         Advertisement.Show();
     }
 ```
-
+Note: remember to use the same placement ID for the IsReady() and Show() calls.
 
 ## Code examples for native iOS
 With native SDK integration you must either A) always use the default placement or B) remember to call setZone(""); before each show call
