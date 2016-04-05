@@ -69,7 +69,7 @@ and in Android:
 ```
 https://postback.unityads.unity3d.com/games/GAME_ID/install?advertisingTrackingId=[YOUR_MACRO_FOR_GOOGLE_AD_ID]
 ```
-where `GAME_ID` is your Unity Ads Game ID. You can find this ID by logging into the [Unity Ads Admin Panel][2] and selecting Campaigns under ACQUIRE menu and looking at the Game list on the page. This ID is currently an integer between 1000 and 20000. Note that, the iTunes ID or Google Play ID of your game should not be used in the place of the Unity Ads Game ID currently.
+where `GAME_ID` is your Unity Ads Game ID. You can find this ID by logging into the [Unity Ads Admin Panel][2] and selecting Campaigns under ACQUIRE menu and looking at the Game list on the page. Note that, **the iTunes ID or Google Play ID of your game should not be used in the place of the Unity Ads Game ID currently**.
 
 > Note: For existing users, the legacy **impact.applifier.com** domain will continue working in parallel with the new **postback.unityads.unity3d.com** domain, but we encourage you to migrate to the new one. 
 
@@ -107,13 +107,13 @@ If the *status* field is not present, any available errors are available in the 
 #### AppsFlyer
 [AppsFlyer][10] provide really good documentation on their official support site:
 - <a href="https://support.appsflyer.com" target="_blank">AppsFlyer support</a>
-- <a href="https://support.appsflyer.com/hc/en-us/sections/201695093-AppsFlyer-Ad-Network-Integration" target="_blank">UnityAds(Applifier) integration</a>
+- <a href="https://support.appsflyer.com/hc/en-us/sections/201695093-AppsFlyer-Ad-Network-Integration" target="_blank">UnityAds (former Applifier) integration</a>
 
 
 #### Adjust
 [Adjust][11] provide really good documentation on their official support site:
 - <a href="https://docs.adjust.com/en/tracker-generation/" target="_blank">Adjust tracker generation</a>
-- <a href="https://docs.adjust.com/en/special-partners/applifier/" target="_blank">UnityAds(Applifier) integration</a>
+- <a href="https://docs.adjust.com/en/special-partners/unity-ads/" target="_blank">UnityAds integration</a>
 
 
 #### MobileAppTracking by Tune (previously HasOffers)
