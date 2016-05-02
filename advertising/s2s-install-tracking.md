@@ -63,11 +63,11 @@ The Tracking URL can be fired either from an impression (i.e. when the user watc
 ### Postback URL Request
 Reporting the converted users, i.e. the new installs of the campaign is done via a Postback URL. The installs can be reported with HTTP GET requests. The URL iOS is:
 ```
-https://postback.unityads.unity3d.com/games/GAME_ID/install?advertisingTrackingId=[YOUR_MACRO_FOR_IDFA]
+https://postback.unityads.unity3d.com/games/[YOUR_MACRO_FOR_UNITY_ADS_GAME_ID]/install?advertisingTrackingId=[YOUR_MACRO_FOR_IDFA]
 ```
 and in Android:
 ```
-https://postback.unityads.unity3d.com/games/GAME_ID/install?advertisingTrackingId=[YOUR_MACRO_FOR_GOOGLE_AD_ID]
+https://postback.unityads.unity3d.com/games/[YOUR_MACRO_FOR_UNITY_ADS_GAME_ID]/install?advertisingTrackingId=[YOUR_MACRO_FOR_GOOGLE_AD_ID]
 ```
 where `GAME_ID` is your Unity Ads Game ID. You can find this ID by logging into the [Unity Ads Admin Panel][2] and selecting Campaigns under ACQUIRE menu and looking at the Game list on the page. Note that, **the iTunes ID or Google Play ID of your game should not be used in the place of the Unity Ads Game ID currently**.
 
