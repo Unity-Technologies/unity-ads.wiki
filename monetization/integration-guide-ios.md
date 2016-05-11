@@ -64,10 +64,8 @@ UIViewController* vc = self.window.rootViewController;
 [[UnityAds sharedInstance] startWithGameId:@"YOUR_GAME_ID_HERE" andViewController:vc];
 ```
 
->
 > Note: Replace `YOUR_GAME_ID_HERE` above with your Unity Ads gameId.
 > You can find this in the [Unity Ads Admin Panel][3] under the section ``“Publisher > Games”``.
->
 
 #### Configuring your ViewController as a Delegate
 Your ViewController needs to act as a delegate for Unity Ads. First, register your ViewController as the delegate.
@@ -115,7 +113,7 @@ When the ad view is closed, it will automatically remove itself from the ViewCon
 #### Rewarding the User
 
 ```
-Note: The item key functionality is no longer supported.
+Note: Item key functionality is no longer supported.
 It will be deprecated in a future SDK release.
 ```
 
@@ -126,10 +124,6 @@ Once the user has completed the video ad, the Unity Ads SDK will call the `-unit
 > Also note: that the call to the `-unityAdsVideoCompleted:rewardItemKey:skipped: method`
 > is not a guarantee of the Unity Ads adView being closed, for that, please use the
 >  `-unityAdsWillHide: delegate method`.
-
-#### About Item Keys
-
-> Item keys have been deprecated, and are no longer supported.
 
 #### Testing your Integration
 To test your integration, you can run Unity Ads in test mode. This can be achieved by calling the setTestMode:(BOOL)testModeEnabled method of the UnityAds class prior to calling `startWithGameId`. Example:
