@@ -81,9 +81,10 @@ The Unity Ads SDK needs to be notified of changes in the activity lifecycle so i
 Example:
 ```java
 @Override
-public void onResume() {
-  super.onResume();
-  UnityAds.changeActivity(this);
+public void onResume()
+{
+	super.onResume();
+	UnityAds.changeActivity(this);
 }
 ```
 In most cases, this is sufficient, but if you are seeing sporadic behaviour in your application when launching Unity Ads, we recommend that you call `changeActivity(this)` in the `onCreate() method` of the Activity as well.
@@ -106,8 +107,9 @@ The interface also provides information about user interaction with the Unity Ad
 Once Unity Ads SDK has been initialized, you can show Unity Ads ads to the user. You need to verify that the ad unit is ready and there is inventory for the current user with the `canShow method`. Afterwards you can simply call the `show method` that will show the ad to the user. By default the default zone configuration is used.
 
 ```java
-if(UnityAds.canShow()) {
-  UnityAds.show();
+if ( UnityAds.canShow() )
+{
+	UnityAds.show();
 }
 ```
 
@@ -117,21 +119,27 @@ This functionality allows different configurations for different ads setup in th
 ```java
   public boolean setZone(String zoneId)
 ```
+If the zone ID is not valid, the return value of `setZone` will be `false`.
 
-You should call `setZone` just before attempting to show an ad using a specific zone.
+The return values of `setZone` and `canShow` should both return `true` before attempting to show an ad. This is advised since the `canShow` method does not currently validate the set zone ID.
 
-Example:
+For example:
 ```java
-UnityAds.setZone("rewardedVideo");
-
-if(UnityAds.canShow()) {
-  UnityAds.show();
+if ( UnityAds.setZone("rewardedVideo") && UnityAds.canShow() )
+{
+	UnityAds.show();
 }
 ```
 
 The `zoneId` is defined in the [Unity Ads Admin Panel][1] when defining an Ad-placement.
 
-You can get the currently active zone with `getZone` method that returns the currently active zoneId as a String.
+You can also get the currently active zone with `getZone` method, which returns the currently active zoneId as a String.
+
+**Note:** Current functionality for the SDK requires you to implement the API using one of two use cases:
+
+1. Never call the `setZone` method, and use the default zone instead. During initialization, the default zone is assigned as the current zone.
+
+2. Call the `setZone` method each time you call `canShow`, or before you call `show` in order to set the current zone.
 
 **Note:** The way this API works is that you either don't call `setZone` at all and use the default ad placement settings everywhere, or you explicitly call `setZone` always before calling `show`.
 
