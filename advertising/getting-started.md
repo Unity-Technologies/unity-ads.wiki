@@ -61,7 +61,7 @@ After you've added your game, the next step in starting a UA campaign will be to
 
 **Step 2:** By default, we create an empty creative pack for you. Select this creative pack by clicking on "Video Creative Packs"
 
-**Step 3:** Once you're inside of the default creative pack, you can drag and drop your video and end cards into their respective field. For more information on our creative specs, check out the [Video Creative Documentation](https://github.com/Applifier/unity-ads/wiki/Campaign-Creatives-for-video-ads). Make sure to save your creative pack after everything has uploaded properly (you'll see "Asset uploaded successfully")
+**Step 3:** Once you're inside of the default creative pack, you can drag and drop your video and end cards into their respective field. For more information on our creative specs, check out the [Video Creative Documentation](http://unityads.unity3d.com/help/advertising/campaign-design-guide). Make sure to save your creative pack after everything has uploaded properly (you'll see "Asset uploaded successfully")
 
 
 
