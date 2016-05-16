@@ -135,7 +135,7 @@ There are a few things to be aware of:
 
 2. As long as there is at least one ad available, the response is only counted as 1 **available** for each **ad request** regardless of the number of ads available.
 
-3. For performance reasons, the reported values for **ad request** and **available** are samplings and not actual values; every 23rd **ad request** is counted and multiplied by 23 to obtain it's value, while every 13th **available** is counted and multiplied by 13 to obtain it's value. This is why you'll notice values for **ad request** as multiples of 23, and **available** as multiples of 13.
+3. For performance reasons, the reported values for **ad request** and **available** are samplings and not actual values; every 23rd **ad request** and **available** is counted and multiplied by 23 to obtain it's value. This is why you'll notice values for **ad request** and **available** as multiples of 23.
 
 4. After initialization, another **ad request** is sent to refresh the list of available ads after every 10 started.
 
