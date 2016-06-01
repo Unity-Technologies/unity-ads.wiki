@@ -1,5 +1,6 @@
 /*
 Title: Welcome to Unity Ads  
+Description: Unity Ads is a games-only video ad network for iOS and Android.  
 Sort: 1  
 */
 
