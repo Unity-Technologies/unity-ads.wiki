@@ -4,7 +4,9 @@ Description: Step-by-step Guide to Getting Started with Unity Ads
 Sort: 1
 */
 
-Unity Ads is a games-only mobile ad network that allows you to easily begin monetizing your existing player base.
+> _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0 BETA](../beta) release!
+
+Unity Ads is a video ad network for iOS and Android that allows you to easily begin monetizing your existing player base.
 
 Getting started with Unity Ads is easy! Sign up for a Unity Ads account. Then select from the guides below to begin integrating Unity Ads in your game. Don’t forget to check out our [Design Guide for Video Ads][1] to learn more about how to design your game with ads in mind, and how to make the most out of your Unity Ads integration.
 
