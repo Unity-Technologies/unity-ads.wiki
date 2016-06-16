@@ -20,7 +20,7 @@ iTunes application ID or the iTunes URL for your application. For example:
 or
 > #### 457251993
 
-To register the game, go to the `Games` page from menu of the [Unity Ads Admin Panel][2] and click Add New Game.
+To register the game, go to the `Games` page from menu of the [Unity Ads Admin Panel][3] and click Add New Game.
 
 After the game has been successfully added, it will show up in the games listing. Click on the game to access further options. Click 'Monetizing Settings' to open up the game’s integration details. On this page, you will find the Unity Ads gameId that you need to use when calling `startWithGameId`.
 
