@@ -3,6 +3,8 @@ Title: Contact Us
 Sort: 5  
 */  
 
+> _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0 BETA](../beta) release!
+
 To help us provide effective and timely support, **please submit your AdOps or Support related questions using the Contact form in the [Unity Ads dashboard][1].** This form will provide us with additional account information necessary to expedite a response.
 
 If you are unable to access the Unity Ads dashboard, or use the Contact form, please email us directly using the appropriate address below, and be sure to include the following details:

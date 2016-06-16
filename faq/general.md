@@ -3,6 +3,8 @@ Title: General FAQs
 Sort: 1  
 */
 
+> _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0 BETA](../beta) release!
+
 #### Account FAQs
 
 * [How do I create a Unity Ads account?](#how-do-i-create-a-unity-ads-account-)

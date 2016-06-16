@@ -4,6 +4,8 @@ Description: A guide to integrating the Unity Ads SDK for iOS
 Sort: 11  
 */
 
+> _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0 BETA](../beta) release!
+
 Unity Ads is a monetization tool that allows you to display video ads to your users, earn money, and reward users with a virtual item. This document will guide you through the integration process.
 
 An iOS quick-start guide and example project can be found here: https://github.com/Applifier/unity-ads-quickstart-ios

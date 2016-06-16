@@ -4,6 +4,8 @@ Description: Design Best Practices for Unity Ads Integrations
 Sort: 3  
 */  
 
+> _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0 BETA](../beta) release!
+
 Unity Ads offers video ads that can be shown as either rewarded or non-rewarded placements. Rewarded ad placements typically yield higher eCPMs (effective Cost Per 1000 Impressions), since they offer more engagement from users by allowing them to opt-in before watching an ad in exchange for some in-game reward. There are a number of ways you can do this, though.
 
 The following article by Unity Ads evangelist Oscar Clark explores several integration examples from successful games, and discusses what not to do as well.
