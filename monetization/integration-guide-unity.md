@@ -4,6 +4,8 @@ Description: A guide to integrating Unity Ads in Unity
 Sort: 15  
 */
 
+> _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0 BETA](../beta) release!
+
 ## Outline
 
 * [Quick Start](#quick-start)
