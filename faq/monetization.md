@@ -129,7 +129,7 @@ Yes of course. Some supported are MoPub, Fyber. We have adapters ready from them
 
 #### What do the fields in the monetization stat reports mean?
 
-**Ad requests** are typically generated during SDK initialization. **Available** corresponds to responses to the number of successful **Ad Requests**. Fill rate is the number of **available** over the number of **ad reqeusts**.
+**Ad requests** are typically generated during SDK initialization. **Available** corresponds to responses to the number of successful **Ad Requests**. Fill rate is the number of **available** over the number of **ad requests**.
 
 There are a few things to be aware of:
 
