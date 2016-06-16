@@ -1,7 +1,7 @@
 /*  
 Title: Unity Ads SDK 2.0 BETA  
 Sort: 3  
-*/*
+*/
 
 We’ve launched the new Unity Ads SDK 2.0 BETA release! And with it, comes [brand ads][1] that offer a new way to boost your eCPMs. Now you can get access to a whole new network of advertisers competing for space in your game, and paying top dollar.
 
