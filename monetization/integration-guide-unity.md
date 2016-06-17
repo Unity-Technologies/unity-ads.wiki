@@ -196,7 +196,7 @@ To get started with your Unity Ads integration, follow these steps to setup and 
 1. Select iOS or Android from the **Platform** list.
 1. Select **Switch Platform**.
 
-**Step 2:** Download and import the [Unity Ads asset package][1].
+**Step 2:** Download and import the [Unity Ads asset package][13].
 
 **Step 3:** Create a new GameObject called _UnityAdsExample_.
 
@@ -434,6 +434,7 @@ See the [Resources page][101] for demos, downloads, support, and more.
 [10]: http://docs.unity3d.com/ScriptReference/Advertisements.AdvertisementSettings.html
 [11]: https://unityads.unity3d.com/admin/#/games
 [12]: http://docs.unity3d.com/ScriptReference/Advertisements.Advertisement.Initialize.html
+[13]: https://www.assetstore.unity3d.com/en/#!/content/21027
 [101]: ../help/resources
 [102]: ../legal/terms-publisher
 [103]: s2s-redeem-callbacks
