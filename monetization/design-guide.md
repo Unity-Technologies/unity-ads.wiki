@@ -12,7 +12,12 @@ The following article by Unity Ads evangelist Oscar Clark explores several integ
 
 > **[Unity Blog: A Designer's Guide to Using Video Ads][2]**
 
+To get an idea of just how much rewarded video ads can impact your game, check out the following blog post. The info graphics within are the distillation of results from the more than 2,000 mobile game developer surveyed.
+
+> **[Unity Blog: Best Practices for Rewarded Video Ads][3]**
+
 Please [contact us][1] with any questions or comments you might have about designing your game with Unity Ads in mind.
 
-[1]: ../help/contact
-[2]: http://blogs.unity3d.com/2015/04/15/a-designers-guide-to-using-video-ads
+[1]:../help/contact
+[2]:http://blogs.unity3d.com/2015/04/15/a-designers-guide-to-using-video-ads
+[3]:http://blogs.unity3d.com/2016/04/20/best-practices-for-rewarded-video-ads-2/
