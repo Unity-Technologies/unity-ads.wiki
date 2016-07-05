@@ -9,9 +9,7 @@ Please see the [brand ads signup page][1] for more details.
 
 ## Unity Engine
 
-We are currently working to add support for the Unity Ads SDK 2.0 in Unity.
-
-[Signup][1] to be notified when it becomes available.
+Support for Unity Ads SDK 2.0 BETA in Unity is provided as a plugin.
 
 ### Unity Integration Guide
 
