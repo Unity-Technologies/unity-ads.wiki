@@ -7,7 +7,7 @@ Sort: 1
 
 #### Unity Ads Support
 
-* [Unity Ads Forum](http://forum.unity3d.com/forums/unity-ads.67/)
+* [Unity Ads Forum](https://community.unity.com/t5/forums/filteredbylabelpage/board-id/Ecosystem/label-name/unity%20ads)
 * [Unity Ads Feedback & Feature Requests](https://feedback.unity3d.com/forums/unity/suggestions?utf8=%E2%9C%93&status=0&category=ads&view=hottest)
 
 #### Unity Ads Downloads
