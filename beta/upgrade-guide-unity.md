@@ -1,9 +1,7 @@
 /*  
-Title: Unity Ads SDK 2.0 BETA  
+Title: Upgrade Guide for Unity  
 Sort: 1  
 */
-
-## Upgrade Guide for Unity
 
 The Unity Ads 2.0 SDK plugin supports the existing Unity Ads 1.x plugin API. Which means you can continue to use your existing integration code. However, you will need to disable or remove any previous version of Unity Ads before importing the BETA plugin.
 
