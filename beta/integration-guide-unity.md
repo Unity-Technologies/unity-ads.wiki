@@ -1,9 +1,7 @@
 /*  
-Title: Unity Ads SDK 2.0 BETA  
+Title: Integration Guide for Unity  
 Sort: 2  
 */
-
-## Integration Guide for Unity
 
 > If you are upgrading an existing integration, please see the [Upgrade Guide for Unity](upgrade-guide-unity) instead.
 >
