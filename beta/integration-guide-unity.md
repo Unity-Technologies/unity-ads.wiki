@@ -52,7 +52,8 @@ public class UnityAdsInitializer : MonoBehaviour
 **Step 3:** Use a Unity UI button to show an ad when clicked.
 
 1. Select **GameObject > UI > Button** from the Unity menu.
-1. Add the following script to the UI button:
+1. Add the following script to the UI button.
+1. Set the placement ID to the placement you want to show. 
 
 ```csharp
 using UnityEngine;
