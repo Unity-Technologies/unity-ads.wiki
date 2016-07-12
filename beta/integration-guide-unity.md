@@ -53,7 +53,7 @@ public class UnityAdsInitializer : MonoBehaviour
 
 1. Select **GameObject > UI > Button** from the Unity menu.
 1. Add the following script to the UI button.
-1. Set the placement ID to the placement you want to show. 
+1. Set the placement ID to the placement you want to show.
 
 ```csharp
 using UnityEngine;
@@ -99,4 +99,4 @@ public class UnityAdsButton : MonoBehaviour
 
 [2]:https://www.assetstore.unity3d.com/en/#!/content/21027
 [3]:https://www.assetstore.unity3d.com/en/#!/content/35439
-[4]:https://cdn.unityads.unity3d.com/unitypackage/2.0.0-beta4/UnityAds.unitypackage
+[4]:https://cdn.unityads.unity3d.com/unitypackage/2.0.0-beta5/UnityAds.unitypackage

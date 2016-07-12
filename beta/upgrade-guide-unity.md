@@ -74,4 +74,4 @@ public class UnityAdsInitializer : MonoBehaviour
 
 [2]:https://www.assetstore.unity3d.com/en/#!/content/21027
 [3]:https://www.assetstore.unity3d.com/en/#!/content/35439
-[4]:https://cdn.unityads.unity3d.com/unitypackage/2.0.0-beta4/UnityAds.unitypackage
+[4]:https://cdn.unityads.unity3d.com/unitypackage/2.0.0-beta5/UnityAds.unitypackage
