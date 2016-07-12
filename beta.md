@@ -38,4 +38,4 @@ Then see the following guides to upgrade your existing integration, or to get st
 
 
 [1]:http://response.unity3d.com/brand-ads-beta-release-signup
-[2]:https://cdn.unityads.unity3d.com/unitypackage/2.0.0-beta4/UnityAds.unitypackage
+[2]:https://cdn.unityads.unity3d.com/unitypackage/2.0.0-beta5/UnityAds.unitypackage
