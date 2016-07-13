@@ -7,7 +7,7 @@ The Unity Ads 2.0 SDK plugin supports the existing Unity Ads 1.x plugin API. Whi
 
 Follow the steps outlined below to upgrade your existing Unity Ads integration.
 
-> **Please note:** the Unity Ads 2.0 SDK plugin for Unity supports Unity 5.0.1 and later. If you are using Unity 4.x, you will either need to upgrade your version of Unity to use the Unity Ads 2.0 SDK plugin, or continue using the [legacy plugin][2].
+> **Please note:** the Unity Ads 2.0 SDK plugin for Unity supports Unity 5.3.0 and later. If you are using an earlier version of Unity, you will either need to upgrade to a compatible version of Unity to use the Unity Ads 2.0 SDK plugin, or continue using the [legacy plugin][2].
 
 **Step 1:** Disable the Ads service (or remove previously imported Unity Ads plugin).
 
