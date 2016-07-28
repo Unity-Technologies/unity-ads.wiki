@@ -8,7 +8,7 @@ Sort: 13
 
 Unity Ads is a monetization tool that allows you to display video trailers of other games to your users, earn money with each view, and reward users with a virtual item. To monetize your users with Unity Ads, the product must be integrated into your game. This document will guide you through that process.
 
-> Note: These instructions are meant for non-unity integrations, if you are using Unity please refer to [Unity Specific instructions here](./Integration-Guide-for-Unity-Asset-Store)
+> Note: These instructions are meant for non-unity integrations, if you are using Unity please refer to [Unity Specific instructions here](./integration-guide-unity)
 
 Unity Ads Integration consists of the following parts:
 - Integrating Unity Ads to your Android game

@@ -10,7 +10,7 @@ Unity Ads is a monetization tool that allows you to display video ads to your us
 
 An iOS quick-start guide and example project can be found here: https://github.com/Applifier/unity-ads-quickstart-ios
 
-> Note: These instructions are meant for non-unity integrations, if you are using Unity please refer to [Unity Specific instructions here](./Integration-Guide-for-Unity-Asset-Store)
+> Note: These instructions are meant for non-unity integrations, if you are using Unity please refer to [Unity Specific instructions here](./integration-guide-unity)
 
 ### Create a new Game ID
 Log into the [Unity Ads Admin Panel][3] using an existing UDN account.
