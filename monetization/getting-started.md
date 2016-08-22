@@ -4,7 +4,7 @@ Description: Step-by-step Guide to Getting Started with Unity Ads
 Sort: 1
 */
 
-> _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0 BETA](../beta) release!
+> _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0][1000]!
 
 Unity Ads is a video ad network for iOS and Android that allows you to easily begin monetizing your existing player base.
 
@@ -55,3 +55,4 @@ See the [Resources page][8] for demos, downloads, support, and more.
 [8]: ../help/resources
 [101]: http://dashboard.unityads.unity3d.com
 [102]: http://unityads.unity3d.com/admin
+[1000]:https://blogs.unity3d.com/2016/08/22/unity-ads-platform-update-integration-tutorials/
