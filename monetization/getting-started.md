@@ -4,15 +4,23 @@ Description: Step-by-step Guide to Getting Started with Unity Ads
 Sort: 1
 */
 
-> _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0][1000]!
+Unity Ads is a video ad network for iOS and Android that allows you to easily monetize your existing player base.
 
-Unity Ads is a video ad network for iOS and Android that allows you to easily begin monetizing your existing player base.
+## NEW! Unity Ads SDK 2.0
+
+Improve revenue and reliability by updating to our new SDK:  
+
+- For Unity Asset package integration, [click here](https://www.assetstore.unity3d.com/en/#!/content/66123).  
+- For native Android integration, [click here](https://github.com/Unity-Technologies/unity-ads-android).
+- For native iOS integration, [click here](https://github.com/Unity-Technologies/unity-ads-ios).
+- Unity Services integration coming soon!
+
+Native integration 2.0 video guides are available here:  
+> https://blogs.unity3d.com/2016/08/22/unity-ads-platform-update-integration-tutorials
+
+## Unity Ads SDK 1.5 integration
 
 Getting started with Unity Ads is easy! Sign up for a Unity Ads account. Then select from the guides below to begin integrating Unity Ads in your game. Don’t forget to check out our [Design Guide for Video Ads][1] to learn more about how to design your game with ads in mind, and how to make the most out of your Unity Ads integration.
-
-## Sign Up
-
-If you haven't already signed up for a Unity Ads account, please [sign up now][101] before continuing with the integration. If you already have a Unity Ads account, feel free to skip ahead.
 
 > _**NOTICE:** We are currently migrating all Unity Ads user accounts to the Unity Developer Network (UDN). To continue using the [old Unity Ads admin][102] after **January 25th 2016**, you will need login using your UDN account instead of the old Unity Ads login._
 >
@@ -55,4 +63,4 @@ See the [Resources page][8] for demos, downloads, support, and more.
 [8]: ../help/resources
 [101]: http://dashboard.unityads.unity3d.com
 [102]: http://unityads.unity3d.com/admin
-[1000]:https://blogs.unity3d.com/2016/08/22/unity-ads-platform-update-integration-tutorials/
+[200]:
