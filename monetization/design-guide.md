@@ -1,7 +1,7 @@
 /*
 Title: Designing for Video Ads  
 Description: Design Best Practices for Unity Ads Integrations  
-Sort: 3  
+Sort: 50  
 */  
 
 > _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0][1000]!

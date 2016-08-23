@@ -1,9 +1,9 @@
 /*
 Title: Server-to-Server (S2S) Redeem Callbacks  
-Sort: 20
+Sort: 70
 */
 
-> _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0 BETA](../beta) release!
+> _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0][1000] release!
 
 Note: By default the server-to-server redeem callbacks are not available. Please contact our support to enable the server-to-server callbacks for your game by emailing unityads-support@unity3d.com. Provide your game ID(s) and their respective callback URL(s) in the message.
 
@@ -103,3 +103,5 @@ header('HTTP/1.1 200 OK');
 echo "1";
 ?>
 ```
+
+[1000]: https://blogs.unity3d.com/2016/08/22/unity-ads-platform-update-integration-tutorials/
