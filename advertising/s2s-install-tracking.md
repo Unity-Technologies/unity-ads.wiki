@@ -120,7 +120,9 @@ If the *status* field is not present, any available errors are available in the 
 
 #### MobileAppTracking by Tune (previously HasOffers)
 [MAT][5] provide really good documentation on their official support site:
+- <a href="https://help.tune.com/marketing-console/setting-up-an-integrated-advertising-partner/" target="_blank">Setting up an integrated advertising partner</a>
 - <a href="https://help.tune.com/marketing-console/attribution-analytics-getting-started-guide/" target="_blank">TUNE starting guide</a>
+
 
 #### Kochava
 To configure Unity Ads campaign tracking via [Kochava][4], please repeat the following steps:
