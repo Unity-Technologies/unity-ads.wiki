@@ -35,6 +35,8 @@ The following dynamically replaced tokens are available in the Tracking URL:
 |`{os}`| Operating system of the device, for example: "9.2.1" (iOS), "4.4.0" (Android)|
 |`{device_type}`| Device type, for example: "iPad4,1", "motorola XT1254", "samsung SM-G900F"|
 |`{creative_pack}`| Name of the creative pack, for example "Video Creatives Pack - EN - 15s"|
+|`{cpi}`| Bid cost in $, for example: "3.59"|
+
 > **IMPORTANT**
 >
 > Make sure **ALL** your tracking URLs comply with the following requirements, **otherwise the attribution will not work correctly**:
