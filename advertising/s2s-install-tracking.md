@@ -119,22 +119,8 @@ If the *status* field is not present, any available errors are available in the 
 
 
 #### MobileAppTracking by Tune (previously HasOffers)
-To configure your Unity Ads campaign tracking via [MobileAppTracking by Tune][3]:
-
-1. Select Unity Ads from the available Ad Networks list from the HasOffers panel
-1. Select the offer from your offer’s list. Leave the destination at Default
-1. Hit Generate Link button
-1. Hit the Copy button to copy the link to your clipboard
-1. Paste the link to the Unity Ads Tracking URL field
-1. Enable sending the postback call to Unity Ads’s Postback URL
-
-The MobileAppTracking postback URL will be configured automatically and your game ID is sent with the link automatically to MobileAppTracking. You just need to enable sending the postback call.
-
-> Note: If you edit the tracking URL, **DO NOT** edit or remove the existing parameters.
-
-The following images show how the Tracking Link is generated from the MobileAppTracking panel:
-![](http://docs-uploads.applifier.com/wp-content/uploads/2013/05/select_applifier_ad_network.png)
-![](http://docs-uploads.applifier.com/wp-content/uploads/2013/05/configure_offer_and_generate_link.png)
+[MAT][5] provide really good documentation on their official support site:
+- <a href="https://help.tune.com/marketing-console/attribution-analytics-getting-started-guide/" target="_blank">TUNE starting guide</a>
 
 #### Kochava
 To configure Unity Ads campaign tracking via [Kochava][4], please repeat the following steps:
