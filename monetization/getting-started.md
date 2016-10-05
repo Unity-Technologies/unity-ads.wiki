@@ -15,7 +15,9 @@ Improve revenue and reliability by updating to our new SDK:
 - For native iOS integration, [click here](https://github.com/Unity-Technologies/unity-ads-ios).
 - Unity Services integration coming soon!
 
-Native integration 2.0 video guides are available here:  
+- To upgrade existing Unity Ads integrations to 2.0, please see our [upgrade guide](2.0-integration-guide-unity).  
+
+Native iOS and Android integration video guides for SDK 2.0 are available here:  
 > https://blogs.unity3d.com/2016/08/22/unity-ads-platform-update-integration-tutorials
 
 ## Unity Ads SDK 1.5 integration
