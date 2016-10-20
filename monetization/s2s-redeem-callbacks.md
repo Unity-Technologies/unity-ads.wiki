@@ -122,7 +122,7 @@ Content-Length: 12
 Duplicate order
 ```
 
-####Callback example in node.js
+#### Callback example in node.js
 The following example shows how to verify the signature using node.js + express.
 ```
 // NODE.js S2S callback endpoint sample implementation
@@ -180,7 +180,7 @@ app.get('/', function (req, res) {
 });
 ```
 
-####Callback example in PHP
+#### Callback example in PHP
 The following example shows how to verify the signature in PHP.
 ```
 <?php
