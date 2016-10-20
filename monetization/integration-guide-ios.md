@@ -20,7 +20,7 @@ It's possible to "fake" an embedded video by using a screenshot that links to th
  Example projects can be found on [GitHub][70].
 
 ### Contents:  
-- [Quickstart guide](#unity-ads-quickstart-guide-for-ios)
+- [Quickstart guide](#quickstart-guide)
   - [Using the Dashboard](#create-a-game-project-in-the-unity-ads-dashboard)
   - [Integration guides](#integrate-unity-ads-in-swift)
     - [Swift](#integrate-unity-ads-in-swift)
@@ -33,37 +33,37 @@ It's possible to "fake" an embedded video by using a screenshot that links to th
 
 
 
-# Unity Ads Quickstart Guide for iOS
+# Quickstart Guide
 ### Create a Game Project in the Unity Ads Dashboard
 
-1. Log into the [Unity Ads Dashboard][50] using your UDN account.
+Log into the [Unity Ads Dashboard][50] using your UDN account.
   - If you don't have a UDN account yet, sign up [here][52].
 
-2. From the Dashboard, create a new game project.
+From the Dashboard, create a new game project.
  > NOTE: Leave the _"targets children under 13"_ option OFF unless your game is _specifically_ designed for children. Games for all ages are not required to enable [COPPA compliance][100].
 
-3. Locate the (7-digit) **Game ID** by selecting your game project. You will use this number to activate Unity Ads.
+Locate the (7-digit) **Game ID** by selecting your game project. You will use this number to activate Unity Ads.
 
-4. Locate your *placement IDs* by selecting a game ID (iOS or Android), then clicking the **Placements** tab.
+Locate your *placement IDs* by selecting a game ID (iOS or Android), then clicking the **Placements** tab.
   Initially, each game ID has two placements:
   - `video` (default / skip video after 5 seconds)
   - `rewardedVideo` (no skip option)
 
-5. Enable test mode *for each game ID* under the settings tab.
+Enable test mode *for each game ID* under the settings tab.
   > Apple Store > Settings > Test mode: Force ON
 
 
-### Integrate Unity Ads in Swift
+## Integrate Unity Ads in Swift
 > Scroll down for Objective-C
 #### Import Unity Ads
 
-1. [download the latest Unity Ads Framework][31].
+[download the latest Unity Ads Framework][31].
 
-2. Drag-and-drop the Framework into your project, and copy it.
+Drag-and-drop the Framework into your project, and copy it.
 
 <!--- ADD IMAGE OF PROJECT SETTINGS -->
 
-3. In your ViewController, import Unity Ads and set the Unity Ads delegate:
+In your ViewController, import Unity Ads and set the Unity Ads delegate:
 
 ```Swift
 import UnityAds
@@ -71,7 +71,7 @@ import UnityAds
 class GameViewController: UIViewController, UnityAdsDelegate {
 ```
 
-4. Add the UnityAds callbacks to the UnityAdsDelegate:
+Add the UnityAds callbacks to the UnityAdsDelegate:
   -  _unityAdsReady_
   - _unityAdsDidStart_
   - _unityAdsDidError_
@@ -131,14 +131,16 @@ func unityAdsDidFinish(_ placementId: String, with state: UnityAdsFinishState) {
 }
 ```
 
-### Integrate Unity Ads in Objective-C
+----
+
+## Integrate Unity Ads in Objective-C
 #### Import Unity Ads
 
-1. [download the latest Unity Ads Framework][31].
+[download the latest Unity Ads Framework][31].
 
-2. Drag-and-drop the Framework into your project, and copy it.
+Drag-and-drop the Framework into your project, and copy it.
 
-3. In your ViewController header (.h), import Unity Ads and set the Unity Ads delegate:
+In your ViewController header (.h), import Unity Ads and set the Unity Ads delegate:
 
 ```
 #import "UnityAds/UnityAds.h"
@@ -146,7 +148,7 @@ func unityAdsDidFinish(_ placementId: String, with state: UnityAdsFinishState) {
 @interface ViewController : UIViewController<UnityAdsDelegate>
 ```
 
-4. In your Viewcontroller implementation (.m), add the following _@required_ methods:
+In your Viewcontroller implementation (.m), add the following _@required_ methods:
 
 ```
 - (void)unityAdsReady:(NSString *)placementId{
