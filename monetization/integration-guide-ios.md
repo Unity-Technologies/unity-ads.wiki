@@ -2,140 +2,251 @@
 Title: Integration Guide for iOS
 Description: A guide to integrating the Unity Ads SDK for iOS  
 Sort: 12  
-*/
+*/* *
 
-> _**NOTICE:**_ We’ve launched the new [Unity Ads 2.0][1000]]!
+# Unity Ads Integration Guide for iOS
 
-Unity Ads is a monetization tool that allows you to display video ads to your users, earn money, and reward users with a virtual item. This document will guide you through the integration process.
+This is a guide will show you how to integrate Unity Ads into a native iOS project in Objective-C or Swift.
 
-An iOS quick-start guide and example project can be found here: https://github.com/Applifier/unity-ads-quickstart-ios
+Video tutorials available here
+  - ObjC: [YouTube][62] (5:41)
+  - Swift: [YouTube][63] (6:34)
 
+<<<<<<< HEAD
 > Note: These instructions are meant for non-unity integrations, if you are using Unity please refer to [Unity Specific instructions here](./integration-guide-unity)
+=======
+<!---
+It's possible to "fake" an embedded video by using a screenshot that links to the video:
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+-->
+>>>>>>> revisions
 
-### Create a new Game ID
-Log into the [Unity Ads Admin Panel][3] using an existing UDN account.
+ Example projects can be found on [GitHub][70].
 
-Create a new
-iTunes application ID or the iTunes URL for your application. For example:
+### Contents:  
+- [Quickstart guide](#unity-ads-quickstart-guide-for-ios)
+  - [Using the Dashboard](#create-a-game-project-in-the-unity-ads-dashboard)
+  - [Integration guides](#integrate-unity-ads-in-swift)
+    - [Swift](#integrate-unity-ads-in-swift)
+    - [Objective-C](#integrate-unity-ads-in-objective-c)
+- [Advanced Guides](#unity-ads-ios-advanced-guides)
 
-> #### https://itunes.apple.com/us/app/fatcat-rush/id457251993?mt=8
-or
-> #### 457251993
+[//]: (comments)
 
-To register the game, go to the `Games` page from menu of the [Unity Ads Admin Panel][3] and click Add New Game.
-
-After the game has been successfully added, it will show up in the games listing. Click on the game to access further options. Click 'Monetizing Settings' to open up the game’s integration details. On this page, you will find the Unity Ads gameId that you need to use when calling `startWithGameId`.
-
-Here you may also change the options of the Ad Placements you want to have in your game. You can create additional placements with different settings for e.g. tracking purposes. Each placement's settings are individually adjustable.
-
-### Integrating Unity Ads into your iOS Game
-
-First Download the [Unity Ads SDK from GitHub][1], then:
-
-1. Import (drag and drop) `UnityAds.framework` and `UnityAds.bundle` into your Xcode project
-  from the root directory of your SDK folder
-
-Important: Your project will needs to include the following frameworks
-
-``AdSupport.framework``, ``AVFoundation.framework``, ``CFNetwork.framework``, ``CoreFoundation.framework``
-
-``CoreMedia.framework``, ``CoreTelephony.framework``, ``StoreKit.framework``, ``SystemConfiguration.framework``
-
-To add these frameworks:
-- Select Project Settings > Build Phases
-- Expand "Link Binary with Libraries" section
-- For each framework, click "+", and add the framework to the Project
-
-Should you have any problems integrating the product, please contact us at unityads-support@unity3d.com.
+----
 
 
-#### Initializing Unity Ads
 
-First, add the UnityAds class to your App Delegate
+# Unity Ads Quickstart Guide for iOS
+### Create a Game Project in the Unity Ads Dashboard
 
-In AppDelegate.h:
-```objective-c
-#import <UnityAds/UnityAds.h>
+1. Log into the [Unity Ads Dashboard][50] using your UDN account.
+  - If you don't have a UDN account yet, sign up [here][52].
+
+2. From the Dashboard, create a new game project.
+ > NOTE: Leave the _"targets children under 13"_ option OFF unless your game is _specifically_ designed for children. Games for all ages are not required to enable [COPPA compliance][100].
+
+3. Locate the (7-digit) **Game ID** by selecting your game project. You will use this number to activate Unity Ads.
+
+4. Locate your *placement IDs* by selecting a game ID (iOS or Android), then clicking the **Placements** tab.
+  Initially, each game ID has two placements:
+  - `video` (default / skip video after 5 seconds)
+  - `rewardedVideo` (no skip option)
+
+5. Enable test mode *for each game ID* under the settings tab.
+  > Apple Store > Settings > Test mode: Force ON
+
+
+### Integrate Unity Ads in Swift
+> Scroll down for Objective-C
+#### Import Unity Ads
+
+1. [download the latest Unity Ads Framework][31].
+
+2. Drag-and-drop the Framework into your project, and copy it.
+
+<!--- ADD IMAGE OF PROJECT SETTINGS -->
+
+3. In your ViewController, import Unity Ads and set the Unity Ads delegate:
+
+```Swift
+import UnityAds
+
+class GameViewController: UIViewController, UnityAdsDelegate {
 ```
 
-Then, Initialize Unity Ads by passing your Unity Ads gameId (created in the [Unity Ads Admin Panel][3]), and your root view controller.
+4. Add the UnityAds callbacks to the UnityAdsDelegate:
+  -  _unityAdsReady_
+  - _unityAdsDidStart_
+  - _unityAdsDidError_
+  - _unityAdsDidFinish_
 
-```objective-c
-// Initialize Unity Ads
-UIViewController* vc = self.window.rootViewController;
-[[UnityAds sharedInstance] startWithGameId:@"YOUR_GAME_ID_HERE" andViewController:vc];
+```Swift
+func unityAdsReady(_ placementId: String) { }
+
+func unityAdsDidStart(_ placementId: String) { }
+
+func unityAdsDidError(_ error: UnityAdsError, withMessage message: String) { }
+
+func unityAdsDidFinish(_ placementId: String, with state: UnityAdsFinishState) { }
 ```
+:white_check_mark: At this point, the project should compile.
 
-> Note: Replace `YOUR_GAME_ID_HERE` above with your Unity Ads gameId.
-> You can find this in the [Unity Ads Admin Panel][3] under the section ``“Publisher > Games”``.
+#### Initialize Unity Ads & show a video
 
-#### Configuring your ViewController as a Delegate
-Your ViewController needs to act as a delegate for Unity Ads. First, register your ViewController as the delegate.
+Initialize the SDK with `UnityAds.initialize()`.
 
-```objective-c
-[[UnityAds sharedInstance] setDelegate:self];
-```
+Enter your **7-digit Game ID** from the dashboard, and enter **self** for the UnityAdsDelegate:
 
-The delegate must implement the following method:
-
-```objective-c
-- (void)unityAdsVideoCompleted:(NSString *)rewardItemKey skipped:(BOOL)skipped
-```
-
-The above is called when the user has finished watching a video with Unity Ads. More on this below.
-
-
-#### Showing Video Ads with Unity Ads
-When you have initialized the Unity Ads SDK and added your ViewController as the Unity Ads delegate, you can start showing ads in your application. Prior to showing ads, you should always check if there is an ad available for the current user.
-
-To see whether an ad can be shown, use the `(bool)canShow` method to check availability of ads and the `(bool)setZone` method to ensure that your placement ID is valid.
-
-##### Using Ad Placement (Zones)
-
-This functionality allows different configurations for different ads setup in the [Unity Ads Admin Panel][3]. Typical example would be a game that shows both: incentivized (watch video get 100 coins) and non-incentivized ads. Usually ad skipping is disabled for incentivized ads and enabled for non-incentivized ads.
-
-The `zoneId` is defined in the [Unity Ads Admin Panel][3], under "Placements".
-
-
-```objective-c
-if ([[UnityAds sharedInstance] setZone:@"video"] && [[UnityAds sharedInstance]canShow]) {
-  //placement is valid, and ads are available!
-  [[UnityAds sharedInstance] show]; //Show an ad
+```Swift
+override func viewDidLoad() {
+  super.viewDidLoad()
+  UnityAds.initialize("1003843", delegate: self)
 }
 ```
 
-When the ad view is closed, it will automatically remove itself from the ViewController. If you need to close the ad view from your code, you can call the `hide` method:
+Check that a video is ready, then show a video using a valid placement ID:
 
-```objective-c
-[[UnityAds sharedInstance] hide]
+```swift
+let placement = "rewardedVideo"
+if (UnityAds.isReady(placement)) {
+  //a video is ready & placement is valid
+  UnityAds.show(self, placementId: placement)
+}
+```
+At this point, you should be able to watch video ads in your game.
+
+#### Reward the player for watching an ad
+
+To maximize revenue with Unity Ads, it's important to reward your players in-game for watching an ad. Common rewards include:
+
+- Free in-game currency
+- A performance boost for a few minutes
+- An opportunity to continue after a game over
+- In-game item or unlocks
+
+Use the `unityAdsDidFinish()` callback method to check that the video was not skipped, then reward your player:
+
+```swift
+func unityAdsDidFinish(_ placementId: String, with state: UnityAdsFinishState) {
+  if state != .skipped{
+    //Add code to reward the player here
+  }
+}
 ```
 
-**Note:** The way this API works is that you either don't call `setZone` at all and use the default ad placement settings everywhere, or you explicitly call `setZone` always before calling `show`.
+### Integrate Unity Ads in Objective-C
+#### Import Unity Ads
 
-#### Rewarding the User
+1. [download the latest Unity Ads Framework][31].
+
+2. Drag-and-drop the Framework into your project, and copy it.
+
+3. In your ViewController header (.h), import Unity Ads and set the Unity Ads delegate:
 
 ```
-Note: Item key functionality is no longer supported.
-It will be deprecated in a future SDK release.
+#import "UnityAds/UnityAds.h"
+
+@interface ViewController : UIViewController<UnityAdsDelegate>
 ```
 
-Once the user has completed the video ad, the Unity Ads SDK will call the `-unityAdsVideoCompleted:rewardItemKey:skipped: delegate method`. At this point, you should reward the user with the virtual item that was promised to them.
+4. In your Viewcontroller implementation (.m), add the following _@required_ methods:
 
-> `unityAdsVideoCompleted:rewardItemKey:skipped:` has a boolean indicating whether user skipped the video or not. If user skips the video he/she _shouldn't_ get the reward.
+```
+- (void)unityAdsReady:(NSString *)placementId{
+}
 
-> Also note: that the call to the `-unityAdsVideoCompleted:rewardItemKey:skipped: method`
-> is not a guarantee of the Unity Ads adView being closed, for that, please use the
->  `-unityAdsWillHide: delegate method`.
+- (void)unityAdsDidError:(UnityAdsError)error withMessage:(NSString *)message{
+}
 
-#### Testing your Integration
-To test your integration, you can run Unity Ads in test mode. This can be achieved by calling the setTestMode:(BOOL)testModeEnabled method of the UnityAds class prior to calling `startWithGameId`. Example:
-```objective-c
-[[UnityAds sharedInstance] setTestMode:YES];
-[[UnityAds sharedInstance] setDebugMode:YES];
+- (void)unityAdsDidStart:(NSString *)placementId{
+}
 
-[[UnityAds sharedInstance] startWithGameId:@"YOUR_GAME_ID_HERE" andWithViewController:myViewController];
+- (void)unityAdsDidFinish:(NSString *)placementId withFinishState:(UnityAdsFinishState)state{
+}
 ```
 
-[1]: https://github.com/Applifier/unity-ads-sdk
-[3]: https://dashboard.unityads.unity3d.com/
-[1000]: https://github.com/Unity-Technologies/unity-ads-ios
+:white_check_mark: At this point, the project should compile.
+
+#### Initialize Unity Ads and show a video
+
+Initialize the SDK with `UnityAds.initialize()`:
+
+ > NOTE: Enter your _7-digit Game ID_ as a string.
+
+```Swift
+- (void)viewDidLoad {
+  [super viewDidLoad];
+  [UnityAds initialize:@"1088169" delegate:self];
+}
+```
+
+> NOTE: Initialization can take 10 seconds or more, so initialize UnityAds early in your game's lifecycle
+
+Check that a video is ready, then show a video using an existing placement ID from the dashboard:
+
+```
+if ([UnityAds isReady:@"rewardedVideo"]) {
+  [UnityAds show:self placementId:@"rewardedVideo"];
+}
+```
+:white_check_mark: At this point, you should be able to watch video ads in your game.
+
+#### Reward the player for watching an ad
+
+To maximize revenue with Unity Ads, it's important to reward your players for watching an ad. Common rewards include:
+
+- Free in-game currency
+- A performance boost for a few minutes
+- An opportunity to continue after a game over
+- In-game item or level unlocks
+
+To reward a player, use the `unityAdsDidFinish()` callback method, and check that the video was not skipped:
+
+```
+func unityAdsDidFinish(_ placementId: String, with state: UnityAdsFinishState) {
+  if state != .skipped{
+    //reward the player!
+  }
+}
+```
+
+At this point, you should be able to show videos and reward the player.
+
+----
+## Unity Ads iOS Advanced Guides
+
+- [API Reference][API ref]
+  - [Errors][Errors]
+  - [Finish States][Finish States]
+  - [Placement States][Placement States]
+- [Mediation network guide][Mediation]
+- [Server-to-Server callbacks][s2s]
+
+For Additional questions, please contact us at **unityads-support@unity3d.com**
+
+<!--- Internal links -->
+
+[10]: optimize-ad-revenue
+[12]: placements
+
+
+<!--- SDK 2.0 download links -->
+[31]: https://github.com/Unity-Technologies/unity-ads-ios
+
+<!--- Dashboards -->
+[50]: https://dashboard.unityads.unity3d.com
+[52]: https://id.unity.com
+
+<!--- Internal Docs -->
+[62]: https://www.youtube.com/watch?v=T6VIC5E_Wt0&p=OBJECTIVEC
+[63]: https://www.youtube.com/watch?v=Dhxivc9wWZ8&p=SWIFT
+
+[70]: https://github.com/Unity-Technologies/unity-ads-ios/tree/master/UnityAdsExample
+
+[API ref]: https://github.com/Unity-Technologies/unity-ads-ios/wiki/sdk_ios_api_reference
+[Errors]: https://github.com/Unity-Technologies/unity-ads-ios/wiki/sdk_ios_api_errors
+[Finish States]: https://github.com/Unity-Technologies/unity-ads-ios/wiki/sdk_ios_api_finishstates
+[Placement States]: https://github.com/Unity-Technologies/unity-ads-ios/wiki/sdk_ios_api_placementstates
+[Mediation]: https://github.com/Unity-Technologies/unity-ads-ios/wiki/sdk_metadata_mediation
+[s2s]: https://github.com/Unity-Technologies/unity-ads-ios/wiki/sdk_metadata_s2s_callbacks
