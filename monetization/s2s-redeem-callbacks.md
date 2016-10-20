@@ -5,7 +5,7 @@ Sort: 70
 
 > _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0][1000] release!
 
-![S2S callback illustration](unityads_s2s_illustration.png)
+![S2S callback illustration](http://cdn.applifier.com/files/unityads_s2s_illustration.png)
 
 Server-to-server callbacks are sent to your server when a user has watched an ad. You can use these callbacks to reward players with virtual goods and to e.g. detect and prevent cheating.
 
