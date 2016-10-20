@@ -5,11 +5,68 @@ Sort: 70
 
 > _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0][1000] release!
 
-Note: By default the server-to-server redeem callbacks are not available. Please contact our support to enable the server-to-server callbacks for your game by emailing unityads-support@unity3d.com. Provide your game ID(s) and their respective callback URL(s) in the message.
+![S2S callback illustration](unityads_s2s_illustration.png)
 
-After the user has completed the video view, the Unity Ads server will perform a callback to the virtual item Callback URL specified by the publisher. This is done before the actual end of the video, so that the awarding cycle can be completed before user comes back to the game. Please note that the client should not show a notification to the user until the callback about the Unity Ads dialog closing has been received by the client. This is to avoid any distraction for the user until the video has actually ended.
+Server-to-server callbacks are sent to your server when a user has watched an ad. You can use these callbacks to reward players with virtual goods and to e.g. detect and prevent cheating.
+
+Note: By default the server-to-server redeem callbacks are not available. If you want to enable them for your game, please contact our support by emailing unityads-support@unity3d.com. Provide your game ID(s) and their respective callback URL(s) in the message. Then we'll send you a secret hash used to sign and validate the callbacks.
+
+After your player has completed the video view, the Unity Ads server will send a signed callback to the URL you've specified. This is done before the actual end of the video, so that the awarding cycle can be completed before user comes back to the game. Show the reward notification after the ad view is finished. This is to avoid any distraction for the user until the video has actually ended.
 
 Depending on the traffic, it can take some time for the callbacks to arrive. To ensure a smooth gameplay experience, reward the players immediately and use the S2S callbacks for sanity checks against cheating.
+
+To use S2S callbacks, you need to set server ID (sid) before showing an ad.
+
+Unity example:
+
+```
+using UnityEngine;
+using System.Collections;
+using UnityEngine.Advertisements;
+
+public class UnityAdsManager : MonoBehaviour
+{
+    // an integer string of usually 5-7 digits, example: "12345"
+    public string gameId;
+
+    // Call this function when Advertisement.IsReady == true
+    public void showAd() {
+        ShowOptions options = new ShowOptions();
+
+        // setting the server ID
+        options.gamerSid = "example";
+
+        Advertisement.Show (gameId, options);
+    }
+}
+
+```
+
+
+In the native Unity Ads SDKs, this is done with PlayerMetaData API class.
+
+Android example:
+```
+    if(UnityAds.isReady()) {
+        PlayerMetaData playerMetaData = new PlayerMetaData(context);
+        playerMetaData.setServerId("example");
+        playerMetaData.commit();
+
+        UnityAds.show(activity);
+    }
+```
+
+iOS example:
+
+```
+    if([UnityAds isReady]) {
+        id playerMetaData = [[UADSPlayerMetaData alloc] init];
+        [playerMetaData setServerId:@"example"];
+        [playerMetaData commit];
+
+        [UnityAds show:self];
+    }
+```
 
 #### Callback Origin
 The callback will come from the IP addresses/networks listed in [http://static.applifier.com/public_ips.json](http://static.applifier.com/public_ips.json) - the list will be updated on the first of each month. Publisher can safely ignore or block callbacks from everywhere else.
@@ -65,7 +122,65 @@ Content-Length: 12
 Duplicate order
 ```
 
-####Callback Example in PHP
+####Callback example in node.js
+The following example shows how to verify the signature using node.js + express.
+```
+// NODE.js S2S callback endpoint sample implementation
+// Unity Ads
+
+var express = require('express');
+var crypto = require('crypto')
+var app = express();
+
+
+app.listen(process.env.PORT || 3412);
+
+function getHMAC(parameters, secret) {
+	var sortedParameterString = sortParams(parameters);
+	return crypto.createHmac('md5', secret).update(sortedParameterString).digest('hex');
+}
+
+function sortParams(parameters) {
+	var params = parameters || {};
+	return Object.keys(params)
+		.filter(key => key !== 'hmac')
+		.sort()
+		.map(key => params[key] === null ? `${key}=` : `${key}=${params[key]}`)
+		.join(',');
+}
+
+app.get('/', function (req, res) {
+
+	var sid = req.query.sid;
+	var oid = req.query.oid;
+	var hmac = req.query.hmac;
+
+	// Save the secret as an environment variable. If none is set, default to xyzKEY
+	var secret = process.env.UNITYADSSECRET || 'xyzKEY';
+
+	var newHmac = getHMAC(req.query, secret);
+
+	if (hmac === newHmac) {
+		// Signatures match
+
+		// Check for duplicate oid here (player already received reward) and return 403 if it exists
+
+		// If there's no duplicate - give virtual goods to player. Return 500 if it fails.
+
+		// Save the oid for duplicate checking. Return 500 if it fails.
+
+		// Callback passed, return 200 and include '1' in the message body
+		res.status(200).send('1');
+
+	} else {
+		// no match
+		res.sendStatus(403);
+	}
+
+});
+```
+
+####Callback example in PHP
 The following example shows how to verify the signature in PHP.
 ```
 <?php
@@ -82,7 +197,7 @@ function generate_hash($params, $secret) {
 
 $hash = $_GET['hmac'];
 unset($_GET['hmac']);
-$signature = generate_hash($_GET, 'xyzKEY'); // insert here the shared hash key from the Unity Ads Admin Panel
+$signature = generate_hash($_GET, 'xyzKEY'); // insert here the secret hash key you received from Unity Ads support
 error_log("req hmac".$hash);
 error_log("sig hmac".$signature);
 
@@ -95,7 +210,7 @@ if(check_duplicate_orders($_GET['oid']) { header('HTTP/1.1 403 Forbidden'); echo
 // if not then give the player the item and check that it succeeds.
 if(!give_item_to_player($_GET['sid'], $_GET['product']) { header('HTTP/1.1 500 Internal Server Error'); echo "Failed to give item to the player"; exit; }
 
-// save the order ID for dublicate checking
+// save the order ID for duplicate checking
 if(save_order_number($_GET['oid']) { header('HTTP/1.1 500 Internal Server Error'); echo "Order ID saving failed, user granted item"; exit; }
 
 // everything OK, return "1"
