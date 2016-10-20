@@ -12,14 +12,10 @@ Video tutorials available here
   - ObjC: [YouTube][62] (5:41)
   - Swift: [YouTube][63] (6:34)
 
-<<<<<<< HEAD
-> Note: These instructions are meant for non-unity integrations, if you are using Unity please refer to [Unity Specific instructions here](./integration-guide-unity)
-=======
 <!---
 It's possible to "fake" an embedded video by using a screenshot that links to the video:
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
 -->
->>>>>>> revisions
 
  Example projects can be found on [GitHub][70].
 
