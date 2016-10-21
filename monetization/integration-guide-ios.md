@@ -4,7 +4,7 @@ Description: A guide to integrating the Unity Ads SDK for iOS
 Sort: 12  
 */
 
-This is a guide will show you how to integrate Unity Ads into a native iOS project in Objective-C or Swift.
+This guide will show you how to integrate Unity Ads into a native iOS project in Objective-C or Swift.
 
 Video tutorials available here
   - ObjC: [YouTube][62] (5:41)
@@ -38,7 +38,7 @@ Log into the [Unity Ads Dashboard][50] using your UDN account.
   - If you don't have a UDN account yet, sign up [here][52].
 
 From the Dashboard, create a new game project.
- > NOTE: Leave the _"targets children under 13"_ option OFF unless your game is _specifically_ designed for children. Games for all ages are not required to enable [COPPA compliance][100].
+ > NOTE: Leave the _"targets children under 13"_ option OFF unless your game is specifically designed for children in the USA. Games for all ages are not required to enable COPPA compliance.
 
 Locate the (7-digit) **Game ID** by selecting your game project. You will use this number to activate Unity Ads.
 
@@ -48,8 +48,7 @@ Locate your *placement IDs* by selecting a game ID (iOS or Android), then clicki
   - `rewardedVideo` (no skip option)
 
 Enable test mode *for each game ID* under the settings tab.
-  > Apple Store > Settings > Test mode: Force ON
-
+  > Apple/Play Store Game ID > Settings > Test mode: Force ON
 
 ## Integrate Unity Ads in Swift
 > Scroll down for Objective-C
@@ -90,7 +89,7 @@ func unityAdsDidFinish(_ placementId: String, with state: UnityAdsFinishState) {
 
 Initialize the SDK with `UnityAds.initialize()`.
 
-Enter your **7-digit Game ID** from the dashboard, and enter **self** for the UnityAdsDelegate:
+Enter your **7-digit Game ID** from the dashboard, and enter **self** for the UnityAdsDelegate, for example:
 
 ```Swift
 override func viewDidLoad() {
