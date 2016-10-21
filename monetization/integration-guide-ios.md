@@ -83,7 +83,7 @@ func unityAdsDidError(_ error: UnityAdsError, withMessage message: String) { }
 
 func unityAdsDidFinish(_ placementId: String, with state: UnityAdsFinishState) { }
 ```
-:white_check_mark: At this point, the project should compile.
+At this point, the project should compile.
 
 #### Initialize Unity Ads & show a video
 
