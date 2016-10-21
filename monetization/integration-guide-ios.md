@@ -6,6 +6,8 @@ Sort: 12
 
 This guide will show you how to integrate Unity Ads into a native iOS project in Objective-C or Swift.
 
+Download the Unity Ads Framework [here][31].
+
 Video tutorials available here
   - ObjC: [YouTube][62] (5:41)
   - Swift: [YouTube][63] (6:34)
@@ -54,7 +56,7 @@ Enable test mode *for each game ID* under the settings tab.
 > Scroll down for Objective-C
 #### Import Unity Ads
 
-[download the latest Unity Ads Framework][31].
+Download the latest Unity Ads Framework [here][31].
 
 Drag-and-drop the Framework into your project, and copy it.
 
@@ -133,7 +135,7 @@ func unityAdsDidFinish(_ placementId: String, with state: UnityAdsFinishState) {
 ## Integrate Unity Ads in Objective-C
 #### Import Unity Ads
 
-[download the latest Unity Ads Framework][31].
+Download the latest Unity Ads Framework [here][31].
 
 Drag-and-drop the Framework into your project, and copy it.
 

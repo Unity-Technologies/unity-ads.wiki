@@ -6,9 +6,9 @@ Sort: 13
 
 This guide will show you how to integrate Unity Ads into an Android Studio project.
 
-Video tutorial available here
+Download the latest Unity Ads [here][2].
 
-* Android: [YouTube][5] (6:57)
+Android video tutorial available on [YouTube][5] (6:57)
 
 Example project can be found on [GitHub][3]
 
@@ -78,12 +78,8 @@ If you can't use the AAR packages with your build system, we also provide the sa
 
 For Additional questions, please contact us at **unityads-support@unity3d.com**
 
-Best practices (with android code examples)
-- Integration examples
-- Optimize ad revenue (link)
-
 [1]:https://dashboard.unityads.unity3d.com
-[2]:https://github.com/Unity-Technologies/unity-ads-android/releases/latest
+[2]:https://github.com/Unity-Technologies/unity-ads-android/releases
 [3]:https://github.com/Unity-Technologies/unity-ads-android/tree/master/app
 [4]:https://github.com/Unity-Technologies/unity-ads-android/blob/master/app/src/main/java/com/unity3d/ads/example/UnityAdsExample.java
 [5]:https://www.youtube.com/watch?v=MNdJ0KWlYPw
@@ -94,31 +90,3 @@ Best practices (with android code examples)
 [Placement States]: https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_placementstates
 [Mediation]: https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_metadata_mediation
 [s2s]: https://unityads.unity3d.com/help/monetization/s2s-redeem-callbacks
-
-
-<!---
-
-Intro to unity ads features
-
-- Link to Quickstart guide & video
-
-table of contents
-- Intro to rewarded integrations
-- Integration guide
-	- Import Unity Ads
-	- Initialize Unity Ads
-	- Show rewarded Video Ads
-	- receive callbacks
-	- error handling
-
-- Links:
-	- Dashboard overview
-	- Placements
-	- Best practices
-	- Callbacks
-
-Best practices (copied)
-- Integration examples
-- Optimize ad revenue
-
--->
