@@ -1,5 +1,5 @@
 /*
-Title: Integration Guide for Adroid
+Title: Integration Guide for Android
 Description: A guide to integrating the Unity Ads SDK for Android
 Sort: 13
 */
