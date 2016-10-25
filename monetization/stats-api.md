@@ -3,8 +3,6 @@ Title: Monetization Stats API
 Sort: 80
 */
 
-> _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0][1000] release!
-
 Unity Ads provides an API for Publishers and Advertisers to retrieve monetization and acquisition statistics data directly in CSV format. The Unity Ads Statistics API can used to retrieve the game and campaign data for loading them up to partner's own reporting system periodically. In practice, the statistics API is a machine-to-machine interface for automatically fetching the same statistics files that have been available in the [Unity Ads Admin Panel][1].
 
 ### Overview
