@@ -4,9 +4,9 @@ Description: Step-by-step Guide to Getting Started with Unity Ads
 Sort: 1
 */
 
-Unity Ads is a video ad network for iOS and Android that allows you to easily monetize your games.
+Unity Ads is a video ad network for iOS and Android that allows you to easily monetize your iOS and Android games.
 
-Unity Ads is available for iOS and Android, and can be integrated in Unity or natively in iOS and Android projects.
+Unity Ads can be integrated via the Unity Engine, or directly into your native iOS and Android projects.
 
 - Unity Engine integration, [click here](https://www.assetstore.unity3d.com/en/#!/content/66123).
 
