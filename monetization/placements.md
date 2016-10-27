@@ -3,8 +3,6 @@ Title: Intro to Ad Placements
 Sort: 60
 */
 
-> _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0][1000] release!
-
 ## What are ad placements
 Ad placements allow you to have better control on where and how your ads are shown in the game.
 

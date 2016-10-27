@@ -4,8 +4,6 @@ Description: A guide to integrating Unity Ads in Unity
 Sort: 11  
 */
 
-> _**NOTICE:**_ We’ve launched the new [Unity Ads 2.0][1000] release!
-
 ## Outline
 
 * [Quick Start](#quick-start)
