@@ -138,7 +138,7 @@ On the other side of the coin, increases in volume can be attributed to the inve
 [⇧ Back to top](#optimization-faqs)
 
 
-[1]: http://unityads.unity3d.com/help/advertising/campaign-design-specs
+[1]: https://unityads.unity3d.com/help/advertising/campaign-design-guide
 [100]: ../help/contact
 [101]: ../advertising/s2s-install-tracking
 [102]: ../advertising/sdk-install-tracking
