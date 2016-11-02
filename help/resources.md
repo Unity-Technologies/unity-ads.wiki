@@ -3,8 +3,6 @@ Title: Resources
 Sort: 1  
 */  
 
-> _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0 BETA](../beta) release!
-
 #### Unity Ads Support
 
 * [Unity Ads Forum](https://community.unity.com/t5/forums/filteredbylabelpage/board-id/Ecosystem/label-name/unity%20ads)
