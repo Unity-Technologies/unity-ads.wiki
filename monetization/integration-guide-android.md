@@ -1,184 +1,92 @@
 /*
 Title: Integration Guide for Android
-Description: A guide to integrating the Unity Ads SDK for Android   
-Sort: 13  
+Description: A guide to integrating the Unity Ads SDK for Android
+Sort: 13
 */
 
-> _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0 BETA](../beta) release!
+This guide will show you how to integrate Unity Ads into an Android Studio project.
 
-Unity Ads is a monetization tool that allows you to display video trailers of other games to your users, earn money with each view, and reward users with a virtual item. To monetize your users with Unity Ads, the product must be integrated into your game. This document will guide you through that process.
+Download the latest Unity Ads [here][2].
 
-> Note: These instructions are meant for non-unity integrations, if you are using Unity please refer to [Unity Specific instructions here](./Integration-Guide-for-Unity-Asset-Store)
+Android video tutorial available on [YouTube][5] (6:57)
 
-Unity Ads Integration consists of the following parts:
-- Integrating Unity Ads to your Android game
-- Configuring Unity Ads on the [Unity Ads Admin Panel][1]
+Example project can be found on [GitHub][3]
 
-### Integrating Unity Ads to your Android Game
-> Note: If you have not done so already, download the [Unity Ads SDK from GitHub][2].
+### Contents:  
+- [Quickstart guide](#quickstart-guide)
+  - [Using the Dashboard](#create-a-new-game-project-in-the-unity-ads-dashboard)
+  - [Integration guide](#integrate-unity-ads-in-android-studio)
+- [Advanced Guides](#unity-ads-android-advanced-guides)
 
-The process of integrating Unity Ads to your Android game is fairly straightforward and does not require heavy integration.
-The process of using Unity Ads in your applications is described below in outlined steps:
+If you are upgrading your integration from Unity Ads 1.5.x, please refer to the [Android transition guide](sdk_android_transition_guide) instead.
 
-- Import the `unity-ads` library project into your application
-- Initialize the SDK with your game ID
-- Verify that there are campaigns available to the user
-- Show Unity Ads to user
-- Wait for the user to complete watching the video and (optionally) reward an item to the user
+# Quickstart guide
 
-The actual code-level integration is described in the sections below. Should you have any problems integrating the product, log a ticket with us by emailing unityads-support@unity3d.com.
+### Create a new game project in the [Unity Ads dashboard](https://dashboard.unityads.unity3d.com)
 
-#### Add the Unity Ads SDK to Your Project (Android Studio)
+Log into the [Unity Ads Dashboard][50] using your UDN account.
+  - If you don't have a UDN account yet, sign up [here][52].
 
-Download `unity-ads.aar` from SDK repository. This package contains all binaries and configuration files for Unity Ads SDK.
+From the Dashboard, create a new game project.
+ > NOTE: Leave the _"targets children under 13"_ option OFF unless your game is specifically designed for children in the USA. Games for all ages are not required to enable COPPA compliance.
 
-You start importing Unity Ads by selecting 'File' > 'New' > 'New Module' and choosing 'Import .JAR/.AAR Package'. Select the downloaded aar file from your computer and import the file.
+Locate the (7-digit) **Game ID** by selecting your game project. You will use this number to activate Unity Ads.
 
-Now you need to add the imported Unity Ads module as a dependency to your own module. Right click your app module, select 'Open Module Settings' and open 'Dependencies' tab. Add a new dependency as 'Module Dependency' and select Unity Ads module.
+Locate your *placement IDs* by selecting a game ID (iOS or Android), then clicking the **Placements** tab.
+  Initially, each game ID has two placements:
+  - `video` (default / skip video after 5 seconds)
+  - `rewardedVideo` (no skip option)
 
-#### Add the Unity Ads SDK to Your Project (Eclipse)
+Enable test mode *for each game ID* under the settings tab.
+  > Apple/Play Store Game ID > Settings > Test mode: Force ON
 
-The SDK contains a directory called `unity-ads`, which is the SDK Eclipse project itself.
+### Integrate Unity Ads in Android Studio:
 
-You can import the project into any Eclipse workspace, but make sure there is no existing `unity-ads` project
-in your workspace. If one exists, it is possibly referencing an older Unity Ads SDK. You should either
-delete it or change your workspace.
+1. Download the [latest release][2] binaries from GitHub, specifically **unity-ads.aar**.
+*  Create or open your existing Android project in Android Studio.
+*  Add new module and import **unity-ads.aar**. Name the module "unity-ads" for example.
+*  Open Module Settings for the app and add "unity-ads" module as a dependency.
+*  Add the following imports to your java Activity file:
+  * `import com.unity3d.ads.IUnityAdsListener;`
+  * `import com.unity3d.ads.UnityAds;`
+*  Add `implements IUnityAdsListener` to your class, and have Android Studio generate the required callback methods
+*  Within the activity that implements `IUnityAdsListener`, initialize Unity Ads by calling `UnityAds.initialize(this, gameId, this)` where `gameId` is a String value set to the game ID of the Android platform, found under your project in the [Unity Ads dashboard][1].  
+   _**Note:** Unity Ads is only initialized once. SDK 2.0 has a more robust network retry logic. So you can safely initialize even without network connectivity. The SDK will request ads when the network becomes available._
+*  The following code will then show an ad for your _default_ placement:  
+   `if (UnityAds.isReady()) { UnityAds.show(this); }`
 
-To import the SDK library project, go to Eclipse's 'File' > 'Import' menu, and select
-'General' / 'Existing Projects into Workspace'
+Unity Ads SDK 2.0 takes activity argument in each show method invocation (`this` in the above example).
 
-Browse to select the root of your SDK folder. The SDK should appear in the list as 'unity-ads'
+See [Unity Ads Android API reference](sdk_android_api_reference) for more information on the API, e.g. showing ads for different placements and refer to [the example application][4] for an example on how to implement the Unity Ads SDK into your project.
 
-You should unselect the 'Copy projects into workspace', this is useful if you expect to update
-the SDK in-place in the future and have your workspace's library project update accordingly.
+### Integrating without Android Studio
 
-After importing the library project, your application needs to be linked to the SDK library project.
-View the properties for the project, and navigate to the 'Android' tab. In the lower part of the
-dialog, click 'Add' and choose the 'unity-ads' project from the workspace
+If you can't use the AAR packages with your build system, we also provide the same resources in a ZIP file, **unity-ads.zip** in GitHub releases. You need to do three things to use Unity Ads successfully.
 
-When using Unity Ads SDK as a library project, you shouldn't need to worry about merging `AndroidManifest.xml`
-changes or Proguard settings. If you run into problems, make sure `manifestmerger.enabled` is set to `true`
-in `project.properties`
+* Include **classes.jar** in your build.
+* Manually merge manifest from **AndroidManifest.xml**. Make sure you include both `AdUnitActivity` and `AdUnitSoftwareActivity` activities. You also need to add `INTERNET` and `ACCESS_NETWORK_STATE` permissions.
+* If you are using ProGuard, add all lines from **proguard.txt** to your ProGuard configuration.
 
-#### Integrate Unity Ads to Your Codebase
+## Unity Ads Android Advanced Guides
 
-##### Initialize Unity Ads
-The functionality of Unity Ads is offered through the `UnityAds class`. When initialising `UnityAds`, you need to pass it: the parent Activity (in most cases the current class), your game ID, and an `UnityAdsListener`.
+- [API Reference][API ref]
+  - [Errors][Errors]
+  - [Finish States][Finish States]
+  - [Placement States][Placement States]
+- [Mediation network guide][Mediation]
+- [Server-to-Server callbacks][s2s]
 
-```java
-UnityAds.init((Activity)this, "11001", (UnityAdsListener)this);
-```
+For Additional questions, please contact us at **unityads-support@unity3d.com**
 
-##### Debug and test mode for testing UnityAds
-You can turn on **debug mode** on get a more verbose print of what happens in UnityAds while integration. You will need to recompile the SDK in order to get debug mode working properly as the production libs do not include debug print code at all. The **test mode** will ensure a limitless supply of test ads for integration test purposes. **NOTE: Remember to remove both debug and test mode and do a final smoke test before compilation & submitting to Store**
+[1]:https://dashboard.unityads.unity3d.com
+[2]:https://github.com/Unity-Technologies/unity-ads-android/releases
+[3]:https://github.com/Unity-Technologies/unity-ads-android/tree/master/app
+[4]:https://github.com/Unity-Technologies/unity-ads-android/blob/master/app/src/main/java/com/unity3d/ads/example/UnityAdsExample.java
+[5]:https://www.youtube.com/watch?v=MNdJ0KWlYPw
 
-```java
-UnityAds.setDebugMode(true);
-UnityAds.setTestMode(true);
-```
-
-##### Integrate With the Activity Lifecycle
-The Unity Ads SDK needs to be notified of changes in the activity lifecycle so it can keep track of the current activity. This can be easily achieved by calling the `changeActivity(Activity) method` in your `onResume method`.
-
-Example:
-```java
-@Override
-public void onResume()
-{
-	super.onResume();
-	UnityAds.changeActivity(this);
-}
-```
-In most cases, this is sufficient, but if you are seeing sporadic behaviour in your application when launching Unity Ads, we recommend that you call `changeActivity(this)` in the `onCreate() method` of the Activity as well.
-
-##### The UnityAdsListener Interface
-The Unity Ads SDK notifies your game of important events through the `UnityAdsListener interface`, which you must pass to `UnityAds` upon initialization. You can also configure alternate listeners via the `setListener(UnityAdsListener) method`. The most important methods of the interface are `onFetchCompleted` and `onFetchFailed` which notify your game of the availability of ads for the current user.
-
-When you initialize `UnityAds` with call to `init` -method, it will automatically check for inventory asynchronously. When this check is complete, it will call either the `onFetchCompleted method` if there are campaigns available, or `onFetchFailed` if there was no inventory available (or inventory could not be retrieved for example due to limited connectivity). You should not promote any offers or try to show the ads to the user prior to receiving the `onFetchCompleted` information.
-
-The interface also provides information about user interaction with the Unity Ads, via the following method:
-
-- `onShow()` – Called when the Unity Ads is shown to the user
-- `onHide()` – Called when the Unity Ads is closed by the user
-- `onVideoStarted()` – Called when video playback is initiated by the user
-- `onVideoCompleted(String itemKey, boolean skipped)` – Called when the video playback is completed. This step also notifies you that the user should be rewarded.
-
-> Note: Item keys have been deprecated, and will be removed in SDK 2.0
-
-##### Showing Unity Ads
-Once Unity Ads SDK has been initialized, you can show Unity Ads ads to the user. You need to verify that the ad unit is ready and there is inventory for the current user with the `canShow method`. Afterwards you can simply call the `show method` that will show the ad to the user. By default the default zone configuration is used.
-
-```java
-if ( UnityAds.canShow() )
-{
-	UnityAds.show();
-}
-```
-
-###### Using Ad Placement (Zones)
-This functionality allows different configurations for different ads setup in the [Unity Ads Admin Panel][1]. Typical example would be a game that shows both: incentivized (watch video get 100 coins) and interstitial ads. Usually ad skipping is disabled for incentivized ads and enabled for interstitial ads.
-
-```java
-  public boolean setZone(String zoneId)
-```
-If the zone ID is not valid, the return value of `setZone` will be `false`.
-
-The return values of `setZone` and `canShow` should both return `true` before attempting to show an ad. This is advised since the `canShow` method does not currently validate the set zone ID.
-
-For example:
-```java
-if ( UnityAds.setZone("rewardedVideo") && UnityAds.canShow() )
-{
-	UnityAds.show();
-}
-```
-
-The `zoneId` is defined in the [Unity Ads Admin Panel][1] when defining an Ad-placement.
-
-You can also get the currently active zone with `getZone` method, which returns the currently active zoneId as a String.
-
-**Note:** Current functionality for the SDK requires you to implement the API using one of two use cases:
-
-1. Never call the `setZone` method, and use the default zone instead. During initialization, the default zone is assigned as the current zone.
-
-2. Call the `setZone` method each time you call `canShow`, or before you call `show` in order to set the current zone.
-
-**Note:** The way this API works is that you either don't call `setZone` at all and use the default ad placement settings everywhere, or you explicitly call `setZone` always before calling `show`.
-
-#### Item keys have been deprecated, and will be removed in SDK 2.0
-
-**Please use Zones to track specific ad placements**
-
-You can pass an optional parameter for Unity Ads by passing the `show method` a `Map object` that defines the requested properties.
-
-- `UnityAds.UNITY_ADS_OPTION_GAMERSID_KEY` –
-
-```java
-HashMap<String,Object> properties = new HashMap<String,Object>();
-properties.put(UnityAds.UNITY_ADS_OPTION_GAMERSID_KEY, "gamerSid");
-UnityAds.show(properties);
-```
-
-#### Rewarding the User
-
-
-> If you are not rewarding your users for videos you can safely ignore this section.
-
-Once the user has completed watching the video, they should be provided with the promised reward. We also provide a boolean flag that specifies if the user has skipped the advertisement.
-
-```
-Note: The item key functionality is no longer supported.
-It will be deprecated in a future SDK release.
-```
-
-Once the user has completed watching the video, you can provide a promised reward.
-
-When the video is completed, the `onVideoCompleted(String itemKey, boolean skipped) listener method` is called.
-
-> If **skipped** is false, the player has watched an ad, and should be rewarded.
-
-#### Integration Support
-Should you have any problems integrating the product, log a ticket with us by emailing unityads-support@unity3d.com.
-
-[1]: https://unityads.unity3d.com/admin
-[2]: https://github.com/Applifier/unity-ads-sdk
+[API ref]: https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_reference
+[Errors]: https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_errors
+[Finish States]: https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_finishstates
+[Placement States]: https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_placementstates
+[Mediation]: https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_metadata_mediation
+[s2s]: https://unityads.unity3d.com/help/monetization/s2s-redeem-callbacks

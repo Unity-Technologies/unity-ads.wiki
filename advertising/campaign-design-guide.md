@@ -23,7 +23,7 @@ We do support a wide range of video formats. However, to help ensure that your v
 * _**Length:**_ 15 to 30 seconds.
 * _**File Format:**_ H.264-encoded MOV, MP4, or AVI file formats.
 * _**File Size:**_ Recommended size is 10MB. Maximum size is 30MB. Videos will be re-encode to be suitable for various bitrates. The final video shown will be optimized for the user's available network speed and cache settings.
-* _**For iOS Only:**_ Videos for iOS campaigns _**must not**_ display the Google Play badge. They can only display the iTunes App Store badge, or none at all.
+* _**For iOS Only:**_ If the video contains more than one store logo, _**App Store logo should always appear in first position.**_
 
 ## End Card Asset
 
@@ -35,4 +35,4 @@ When the video ends, the user is presented with an end screen that shows a large
   * _**800×600px:**_ The landscape version of the end card. Please include a 100px crop zone on the left and right margins (no important information on left or right side, 100px deep).
   * _**600×800px:**_ The portrait version of the end card. Please include a 100px crop zone on the top and bottom margins (no important information on top or bottom, 100px deep).
 * _**File Format:**_ JPG or PNG.
-* _**For iOS Only:**_ End cards for iOS campaigns _**must not**_ display the Google Play badge. They can only display the iTunes App Store badge, or none at all.
+* _**For iOS Only:**_ If the video end card contains more than one store logo (App Store, Google Play, etc...), _**App Store logo should always appear in first position.**_

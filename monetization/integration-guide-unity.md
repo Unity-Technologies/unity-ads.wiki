@@ -1,10 +1,8 @@
 /*  
-Title: Integration Guide for Unity  
+Title: Integration Guide for Unity
 Description: A guide to integrating Unity Ads in Unity  
-Sort: 15  
+Sort: 11  
 */
-
-> _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0 BETA](../beta) release!
 
 ## Outline
 
@@ -438,3 +436,4 @@ See the [Resources page][101] for demos, downloads, support, and more.
 [101]: ../help/resources
 [102]: ../legal/terms-publisher
 [103]: s2s-redeem-callbacks
+[1000]: https://www.assetstore.unity3d.com/en/#!/content/66123
