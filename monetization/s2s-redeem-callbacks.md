@@ -26,15 +26,17 @@ public class UnityAdsManager : MonoBehaviour
 {
     // an integer string of usually 5-7 digits, example: "12345"
     public string gameId;
+    public string placement = "rewardedVideo"
 
     // Call this function when Advertisement.IsReady == true
     public void showAd() {
+
         ShowOptions options = new ShowOptions();
 
         // setting the server ID
         options.gamerSid = "example";
 
-        Advertisement.Show (gameId, options);
+        Advertisement.Show (placement, options);
     }
 }
 
