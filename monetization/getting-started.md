@@ -8,7 +8,7 @@ Unity Ads is a video ad network for iOS and Android that allows you to easily mo
 
 Unity Ads can be integrated via the Unity Engine, or directly into your native iOS and Android projects.
 
-- Unity Engine integration, [click here](https://www.assetstore.unity3d.com/en/#!/content/66123).
+- Unity Engine integration, [click here][5].
 
 - Native Android integration, [click here][4].
 

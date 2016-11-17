@@ -31,7 +31,8 @@ Additionally, please provide us with clear steps to reproduce the issue, and des
 
 Lastly, please provide us with a list of products along with the version numbers of those products used in your Unity Ads integration:
 
-* the [Unity Ads Native SDK][5],
+* the [Unity Ads Native Android SDK][5],
+* the [Unity Ads Native iOS SDK][11],
 * the [Unity Ads asset package][6],
 * or the Services window in [Unity][7].
 
@@ -51,6 +52,7 @@ We look forward in hearing from you!
 [2]: mailto:adops@unity3d.com
 [3]: mailto:unityads-support@unity3d.com
 [4]: mailto:unityads-sales@unity3d.com
-[5]: https://github.com/Applifier/unity-ads-sdk
-[6]: https://www.assetstore.unity3d.com/en/#!/content/21027
+[5]: https://github.com/Unity-Technologies/unity-ads-android/releases
+[6]: https://www.assetstore.unity3d.com/en/#!/content/66123
 [7]: http://unity3d.com/get-unity/download/archive
+[11]: https://github.com/Unity-Technologies/unity-ads-ios
