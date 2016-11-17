@@ -3,9 +3,6 @@ Title: Advertising FAQs
 Sort: 3  
 */
 
-> _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0 BETA](../beta) release!
-
-
 #### Setup FAQs
 
 * [How does the campaign approval process work?](#how-does-the-campaign-approval-process-work-)

@@ -3,8 +3,6 @@ Title: Monetization FAQs
 Sort: 2  
 */
 
-> _**NOTICE:**_ We’ve launched the new [Unity Ads SDK 2.0 BETA](../beta) release!
-
 #### Integration FAQs
 
 * [Which version of Unity should I be using?](#which-version-of-unity-should-i-be-using-)
