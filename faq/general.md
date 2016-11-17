@@ -20,11 +20,15 @@ Sort: 1
 
 #### How do I create a Unity Ads account?
 
+1. Enter the [Unity Ads publisher dashboard][2] - then either use your existing UDN account to log in or crete a new UDN account.
+
 [⇧ Back to top](#account-faqs)
 
 ----
 
 #### How do I know what my UDN account login is?
+
+It is the e-mail address you used to sign in.
 
 [⇧ Back to top](#account-faqs)
 
@@ -83,4 +87,5 @@ However, we are actively investigating the Windows Phone market. If you are inte
 
 
 [1]: https://accounts.unity3d.com/password/new
+[2]: https://dashboard.unityads.unity3d.com
 [100]: ../help/contact

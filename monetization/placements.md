@@ -25,7 +25,7 @@ You can use the placements by calling them from your game's code. You can also e
 
 It's up to you when to actually show the ads, but to get an idea about using different placements, take a look at our example game (Space Ads):
 
-https://github.com/Applifier/unity-ads/wiki/Downloads
+https://github.com/Applifier/unity-ads-demo
 
 
 ## Code examples for Unity Ads package and the Unity Services window -based integration

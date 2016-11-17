@@ -5,6 +5,6 @@ Sort: 10
 
 <script type="text/javascript">
 
-window.location = "http://unity3d.com/legal/privacy-policy"
+window.location = "https://unity3d.com/legal/privacy-policy"
 
 </script>
