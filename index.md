@@ -8,9 +8,13 @@ Unity Ads is a video ad network for iOS and Android that can easily be used to m
 
 ## Announcements
 
+### October 25, 2016 - Account migration completed
+
+All (almost) publishers have been migrated to the new side. Feel free to reach our support if you have any concerns.
+
 ### June 8, 2016 – Unity Ads SDK 2.0 Enters Open Beta
 
-We’ve launched the new [Unity Ads SDK 2.0 BETA](beta) release! And with it, comes [brand ads][1] that offer a new way to boost your eCPMs. Now you can get access to a whole new network of advertisers competing for space in your game, and paying top dollar.
+We’ve launched the new [Unity Ads SDK 2.0 BETA](beta) release! And with it, comes [brand ads][1] that offer a new way to boost your revenue. Now you can get access to a whole new network of advertisers competing for space in your game, and paying top dollar.
 
 ### January 5, 2016 – Account Migration Begins
 

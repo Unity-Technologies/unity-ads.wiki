@@ -62,6 +62,10 @@ In any case, it's always recommend to use the latest version of Unity Ads.
 
 #### Why am I not able to see any ads in game?
 
+1. Have you initialized Unity Ads? Are you using the correct game ID? Note that these are platform-dependent, so use an iOS game ID on an iOS game.
+1. Are you waiting for Unity Ads to be ready before attempting to show the ads? It usually takes a few seconds to download the ad and before this - IsReady() returns false.
+1. Is your device connected to the Internet?
+1. Have you shown too many ads for the day? There's a hard limit of 25 ads per day per user. Mark your device as a test device from the [dashboard][150] if you want to see more - and use test ads.
 
 
 ----
@@ -95,7 +99,7 @@ There are many games successfully monetizing with Unity Ads. These are just a fe
 
 #### Is it possible to block certain types of ads from my game?
 
-You can select to filter out genres in your Unity Ads dashboard.
+You can select to filter out genres in your [Unity Ads dashboard][150].
 
 Please [contact us][100] if this feature is not available at the moment.
 
@@ -310,4 +314,5 @@ It does not mean the funds have been paid, it means they have been cleared. The 
 [18]: https://secure.applifier.com/unityads/files/WireTransferForm-UnityAds.pdf
 [19]: https://secure.applifier.com/unityads/files/PaymentRequest-UnityAds.pdf
 [100]: ../help/contact
+[150]: https://dashboard.unityads.unity3d.com
 [200]: mailto:accountspayable-fi@unity3d.com

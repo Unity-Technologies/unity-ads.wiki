@@ -12,9 +12,9 @@ Sort: 1
 
 #### Unity Ads Downloads
 
-* [Unity Ads Asset Package for Unity](https://www.assetstore.unity3d.com/en/#!/content/21027)
-* [Unity Ads SDK for iOS and Android](https://github.com/Applifier/unity-ads-sdk)
-* [Unity Ads SDK Source](https://github.com/Applifier/unity-ads)
+* [Unity Ads Asset Package for Unity](https://www.assetstore.unity3d.com/en/#!/content/66123)
+* [Unity Ads SDK for iOS](https://github.com/Unity-Technologies/unity-ads-ios)
+* [Unity Ads SDK for Android](https://github.com/Unity-Technologies/unity-ads-android/releases)
 
 #### Unity Ads Demos
 

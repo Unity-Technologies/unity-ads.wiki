@@ -37,7 +37,7 @@ If you don't already have a Unity Ads account setup, you can set one up now by [
 
 Once you've registered for a UDN account, you can complete your Unity Ads account setup by logging into the [new Unity Ads dashboard][3] using your UDN login credentials.
 
-If you are logging in through the [old Unity Ads admin][2], select [UDN Login or Sign Up][6]. Do not use the legacy login prompt on the sign-in page. The legacy prompt does not work with UDN login credentials.
+If you are logging in through the [old Unity Ads admin][2], select [UDN Login or Sign Up][6].
 
 When you log in for the first time, you will be prompted to complete your Unity Ads account setup. If you are a member of any [UDN organizations][5] and are an owner, you will have the option of selecting one of these organizations for use as your Company.
 
