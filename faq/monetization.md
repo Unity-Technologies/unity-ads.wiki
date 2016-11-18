@@ -44,7 +44,7 @@ Sort: 2
 
 #### Which version of Unity should I be using?
 
-Unity Ads supports all licensed versions of Unity alike. We always recommend using the [latest release][1] or [patch release][2] version of Unity. However, we advise against using Unity Ads with beta releases of Unity since they can be unstable.
+We always recommend using the [latest release][1] or [patch release][2] version of Unity. However, we advise against using Unity Ads with beta releases of Unity since they can be unstable.
 
 If you're using Unity 5.2 or later, it's strongly recommend that you use the in-engine version of Unity Ads through the [Services window in Unity][3].
 
