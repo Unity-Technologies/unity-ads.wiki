@@ -212,21 +212,32 @@ To get started with your Unity Ads integration, follow these steps to setup and 
 
 **C# Example – UnityAdsExample.cs**
 
-```csharp
+```csharp  
 using UnityEngine;
-using System.Collections;
-using UnityEngine.Advertisements; // Declare the Unity Ads namespace.
+using UnityEngine.Advertisements;
 
-public class UnityAdsExample : MonoBehaviour
+public class UnityAdsInitializer : MonoBehaviour
 {
-	// Define gameId as a public field
-	//  so it can be set from the Inspector.
-	public string gameId;
+	[SerializeField]
+	private string
+		androidGameId = "18658",
+		iosGameId = "18660";
+
+	[SerializeField]
+	private bool testMode;
 
 	void Start ()
 	{
-		if (Advertisement.isSupported) { // If the platform is supported,
-			Advertisement.Initialize(gameId); // initialize Unity Ads.
+		string gameId = null;
+
+		#if UNITY_ANDROID
+		gameId = androidGameId;
+		#elif UNITY_IOS
+		gameId = iosGameId;
+		#endif
+
+		if (Advertisement.isSupported && !Advertisement.isInitialized) {
+			Advertisement.Initialize(gameId, testMode);
 		}
 	}
 }
@@ -259,10 +270,10 @@ using UnityEngine.Advertisements;
 
 public class UnityAdsExample : MonoBehaviour
 {
-	// Serialize private fields
-	//  instead of making them public.
-	[SerializeField] string iosGameId;
-	[SerializeField] string androidGameId;
+
+  [SerializeField] private string androidGameId = "18658"; //ID for testing
+  [SerializeField] private string iosGameId = "18660"; //ID for testing
+
 	[SerializeField] bool enableTestMode;
 
 	void Start ()
