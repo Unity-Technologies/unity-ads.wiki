@@ -131,19 +131,23 @@ Yes of course. Some supported are MoPub, Fyber. We have adapters ready from them
 
 #### What do the fields in the monetization stat reports mean?
 
-**Ad requests** are typically generated during SDK initialization. **Available** corresponds to responses to the number of successful **Ad Requests**. Fill rate is the number of **available** over the number of **ad requests**.
+Unity ads reports use the following terms:
+
+* **started**: Recorded when a video begins playing.
+* **views**: Recorded when a video completes.
+* **Ad requests** Recorded during SDK initialization.
+* **Available** Recorded when an **Ad Request** is successful.
+* **Fill rate** is the number of **available** over the number of **ad requests**. (**Available/Requests**)
 
 There are a few things to be aware of:
 
-1. The content of these **available** responses are a list of up to 25 ads.
+1. Unity Ads will provide a list of up to 25 video ads when initialized.
 
 2. As long as there is at least one ad available, the response is only counted as 1 **available** for each **ad request** regardless of the number of ads available.
 
-3. For performance reasons, the reported values for **ad request** and **available** are samplings and not actual values; every 23rd **ad request** and **available** is counted and multiplied by 23 to obtain it's value. This is why you'll notice values for **ad request** and **available** as multiples of 23.
+3. For performance reasons, only every 23rd **ad request** and **available** is counted and multiplied by 23 to obtain it's value. This is why you'll notice values for **ad request** and **available** are multiples of 23.
 
-4. After initialization, another **ad request** is sent to refresh the list of available ads after every 10 started.
-
-Lastly, impressions relate to **started** while completions relate to **views**. The values for **started** and **views** are actual values; they are not sampled values like those for **ad requests** and **available**.
+4. After showing 10 videos, an **ad request** is sent to refresh the list of available ads.
 
 [⇧ Back to top](#stats-faqs)
 
