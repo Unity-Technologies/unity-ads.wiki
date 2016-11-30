@@ -10,11 +10,11 @@ Unity Ads can be integrated via the Unity Engine, or directly into your native i
 
 - Unity Engine integration, [click here][5].
 
+- To update an existing Unity integration, [click here][9].
+
 - Native Android integration, [click here][4].
 
 - Native iOS integration, [click here][3].
-
-- To update an existing Unity integration, [click here][9].
 
 For Additional questions, please contact us at **unityads-support@unity3d.com**
 
@@ -22,7 +22,7 @@ For Additional questions, please contact us at **unityads-support@unity3d.com**
 [2]: ../account-migration-notice
 [3]: integration-guide-ios
 [4]: integration-guide-android
-[5]: 2.0-integration-guide-unity
+[5]: integration-guide-unity
 [6]: integration-guide-unity#using-the-services-window
 [7]: integration-guide-unity#using-the-asset-package
 [8]: ../help/resources
