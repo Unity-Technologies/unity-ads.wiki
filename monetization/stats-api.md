@@ -1,7 +1,7 @@
 /*
 Title: Monetization Stats API  
 Sort: 80
-*
+*/
 
 Unity Ads provides an API for Publishers and Advertisers to retrieve monetization data directly in CSV format.
 
