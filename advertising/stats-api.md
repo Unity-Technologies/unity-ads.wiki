@@ -52,6 +52,8 @@ where:
 
 - `<apikey>` is the api authentication key retrieved from the [Unity Ads Admin Panel][1]
 - `<fields>` contains a comma separated list of available fields:
+ - started - number of impressions recorded
+ - views - number of completed views recorded
  - clicks – number of clicks recorded
  - installs – number of installs recorded
  - spend – how much money was spent
