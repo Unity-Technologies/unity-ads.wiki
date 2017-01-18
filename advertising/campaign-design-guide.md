@@ -7,7 +7,7 @@ This design guide outlines the requirements for creating a Unity Ads campaign.
 
 > The following assets must be included with each campaign:
 >
-> * A video adverting your game (length: min. 15s, max. 30s).
+> * A video advertising your game (length: min. 15s, max. 30s).
 > * One landscape (800×600 pixels) promotional graphic with 100-pixel crop zones on left and right sides.
 > * One portrait (600×800 pixels) promotional graphic with 100-pixel crop zones at the top and bottom.
 
