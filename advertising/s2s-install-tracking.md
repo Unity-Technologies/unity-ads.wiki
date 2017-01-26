@@ -39,6 +39,7 @@ The following dynamically replaced tokens are available in the Tracking URL:
 |`{user_agent}`| Device user agent, for example: "Mozilla/5.0 (iPhone; CPU iPhone OS 9_3_5 like Mac OS X) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/13G36" (iOS), "Mozilla/5.0 (Linux; Android 6.0.1; SM-G920V Build/MMB29K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/52.0.2743.98 Mobile Safari/537.36" (Android) |
 |`{device_make}`| Device maker, for example: "Apple" (iOS), "samsung" (Android)|
 |`{device_model}`| Device model, for example: "iPhone7,2" (iOS), "SM-G900F" (Android) |
+|`{cpi}`| Cost per install in $US for example: 2.85  |
 
 > **IMPORTANT**
 >
