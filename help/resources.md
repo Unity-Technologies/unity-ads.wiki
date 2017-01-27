@@ -18,7 +18,6 @@ Sort: 1
 * [Test app for Unity + Asset Store Ads SDK](https://github.com/Unity-Technologies/unity-ads-assetstore-test)
 * [Space Ads: A Unity Ads Demo for Unity 5x](https://github.com/Applifier/unity-ads-demo)
 * [Unity Ads Helper: A Drag-n-Drop Solution for Unity](https://github.com/Applifier/unity-ads-helper)
-* [Unity Ads iOS SDK Example Project using Obj-C](https://github.com/Applifier/unity-ads/tree/master/ios)
 * [Unity Ads iOS SDK Example Project using Swift](https://github.com/artemyarulin/unity-ads-swift)
 * [Unity Ads Android SDK Example Project for Android Studio](https://github.com/Applifier/unity-ads/tree/master/android/example)
 * [Unity Ads Server-to-Server Redeem Callback Example](https://github.com/Applifier/unity-ads-s2s-callback-example)
