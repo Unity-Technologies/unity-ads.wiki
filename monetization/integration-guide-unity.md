@@ -309,7 +309,7 @@ We strongly recommend enabling Test Mode for Unity Ads during development. While
 
 > _**Please be aware that you are prohibited under the [Unity Ads Terms of Service][102] agreement from generating impressions or installs by clicking on ads within your own game. Doing so will put you at risk of being banned from the Unity Ads network for attempted fraud. As a precaution, it is best to leave Test Mode enabled during development and while testing Unity Ads.**_
 
-If you are using the Services window in Unity 5.2 or later, Test Mode for Unity Ads will be enabled by default. You can enable or disable this option under Settings for Ads in the Services window.
+If you are using the Services window in Unity 5.2 or later, Test Mode for Unity Ads will be disabled by default. You can enable or disable this option under Settings for Ads in the Services window.
 
 If you are initializing Unity Ads using the `Advertisement.Initialize` method instead, Test Mode can be set by passing a boolean value as the second parameter to the method. Please see the [Scripting API][12] for further details.
 
