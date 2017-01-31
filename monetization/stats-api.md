@@ -14,15 +14,6 @@ The statistics API works in two stages:
 
 2. When the user performs a GET request to the signed URL, the server will respond with the requested data in CSV format in the body of the message.
 
-```
-Date,Target campaign id,Target name,clicks
-2016-02-28 00:00:00,"5065e1f1fdeb285e4d0430ce","Campaign 1",129
-2016-02-28 00:00:00,"50ed569d57fe1e324415fbf7","Campaign 2",428
-2016-02-28 00:00:00,"50eeb7c39610c9d21c0225cb","Campaign 3",812
-2016-02-28 00:00:00,"511e5f7a73452a3363062d5d","Campaign 4",130
-...
-```
-
 ### Authentication
 The API uses the API key from the [Unity Ads Admin Panel][1]. The API key is located in the [Account Settings][2] page.
 
