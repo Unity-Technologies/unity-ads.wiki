@@ -57,7 +57,7 @@ Enable test mode *for each game ID* under the settings tab.
 
 Unity Ads SDK 2.0 takes activity argument in each show method invocation (`this` in the above example).
 
-See [Unity Ads Android API reference](sdk_android_api_reference) for more information on the API, e.g. showing ads for different placements and refer to [the example application][4] for an example on how to implement the Unity Ads SDK into your project.
+See [Unity Ads Android API reference][API ref] for more information on the API, e.g. showing ads for different placements and refer to [the example application][4] for an example on how to implement the Unity Ads SDK into your project.
 
 ### Integrating without Android Studio
 
