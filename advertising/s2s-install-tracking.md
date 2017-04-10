@@ -5,11 +5,6 @@ Sort: 21
 
 To help launch CPI campaigns in Unity Ads, we allow developers to send install tracking information via a server-to-server integration, so the advertised applications do not need to be updated to include install tracking specifically for Unity Ads. This document instructs you to integrate a third party install tracking service or your own application servers to notify Unity Ads of new installs in your iOS and Android games.
 
-There are two main ways to perform a external install tracking in Unity Ads:
-
-- **Winner-only Transmission** – only those installs that originated from Unity Ads are reported back – the attribution is usually performed by a third party install tracking service.
-- **Blanket Transmission** – every new install is reported to Unity Ads and Unity Ads determines which installs are attributed to the Unity Ads campaigns based on if the user viewed or clicked the campaign within lookback window.
-
 ### Winner-only Transmission Install Tracking
 If you already use an external mobile install tracking service, such as [AppsFlyer][10], [Adjust][11], [Mobile App Tracking by Tune][5], [Kochava][4], etc. the **Winner-only Transmission** is your choice of install tracking methodology. You can easily configure a Tracking URL in Unity Ads to notify your install tracking service the views (or clicks) and then configure an Unity Ads Postback URL in your install tracking service to notify Unity Ads about the install conversions.
 
@@ -111,62 +106,28 @@ If the *status* field is not present, any available errors are available in the 
 
 
 #### AppsFlyer
-[AppsFlyer][10] provide really good documentation on their official support site:
+[AppsFlyer][10] documentation:
 - <a href="https://support.appsflyer.com" target="_blank">AppsFlyer support</a>
 - <a href="https://support.appsflyer.com/hc/en-us/sections/201695093-AppsFlyer-Ad-Network-Integration" target="_blank">UnityAds (former Applifier) integration</a>
 
 
 #### Adjust
-[Adjust][11] provide really good documentation on their official support site:
+[Adjust][11] documentation:
 - <a href="https://docs.adjust.com/en/tracker-generation/" target="_blank">Adjust tracker generation</a>
 - <a href="https://docs.adjust.com/en/special-partners/unity-ads/" target="_blank">UnityAds integration</a>
 
 
 #### MobileAppTracking by Tune (previously HasOffers)
-[MAT][5] provide really good documentation on their official support site:
+[MAT][5] documentation:
 - <a href="https://help.tune.com/marketing-console/setting-up-an-integrated-advertising-partner/" target="_blank">Setting up an integrated advertising partner</a>
 - <a href="https://help.tune.com/marketing-console/attribution-analytics-getting-started-guide/" target="_blank">TUNE starting guide</a>
 
 
 #### Kochava
-To configure Unity Ads campaign tracking via [Kochava][4], please repeat the following steps:
+[Kochava][12] documentation:
+- <a href="http://support.kochava.com" target="_blank">Kochava support</a>
+- <a href="http://support.kochava.com/campaign-management/create-an-install-campaign" target="_blank">Create an install campaign</a>
 
-Tracking URL:
-
-1. For iOS, insert
-
-```
-&device_id={ifa_md5}&site_id=1&device_hash_method=MD5&device_id_is_hashed=true&device_id_type=idfa
-```
-and for Android
-```
-&device_id={android_id_md5}&site_id=1&device_hash_method=md5&device_id_is_hashed=true&device_id_type=android_id&adid={ifa}&pbr=1
-```
-after your tracking URL without the device identification, for example: 			
-```
-https://control.kochava.com/v1/cpi/click?campaign_id=YOUR_KOCHAVA_CAMPAIGN_ID&network_id=KOCHAVA_NETWORK_ID&creative_id=1&device_id={ifa_md5}&site_id=1&device_id_hash_method=MD5&device_id_is_hashed=true&device_id_type=idfa&mac_md5={mac_address_md5}
-```
-to the Custom Tracking URL field.
-
-1. Request Kochava to turn off the redirection from your Tracking URL
-1. Uncheck the box: This URL redirects to AppStore / Google Play Store
-
-##### Postback URL:
-
-1. Request Kochava to add your Unity Ads Game ID in their system
-1. Select Applifier from the list of integration partners in the Postback Conversion report
-
-
-### Blanket Transmission Install Tracking Explained
-If you do not use any third party install tracking services already, a good alternative for the Winner-only Transmission is the Blanket Transmission install tracking method. In this, you will report all of your new installs to the Unity Ads postback URL and let Unity Ads to determine which Install came through Unity Ads. Specifically, a user, who has never installed your application before, watched an Unity Ads campaign video and installed and started up your game within 72 hours from the video view, will be counted as a chargeable install for your campaign.
-
-To be able to use server-to-server install tracking, your game must already be sending the [Identifier for Advertising][6] address to your own servers. Whenever your system gets a new user, that user’s advertising ID must be sent from your servers to Unity Ads servers. Unity Ads then compares these identifiers to those that have seen ads promoting your application. If a match is found, that user is counted as an install via Unity Ads.
-
-The install tracking is performed by sending the [Identifier for Advertising][6] on iOS and [Google Advertising ID][7] and/or [Android ID][8] on Android .
-
-> Note: Install tracking only works for iOS6 and onwards. iOS5 devices are no longer supported.
-
-The installed users are reported identically than in the ***Winner-only transmission***. See the [Postback URL Request][9] section above for details.
 
 [1]: https://zencoder.com/en/formats
 [2]: https://unityads.unity3d.com/admin
@@ -179,3 +140,5 @@ The installed users are reported identically than in the ***Winner-only transmis
 [9]: http://unityads.unity3d.com/help/advertising/s2s-install-tracking#postback-url-request
 [10]: https://www.appsflyer.com/
 [11]: https://www.adjust.com/
+[12]: https://www.kochava.com/
+[13]: http://support.kochava.com/
