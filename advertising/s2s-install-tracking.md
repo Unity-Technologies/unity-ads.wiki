@@ -5,13 +5,8 @@ Sort: 21
 
 To help launch CPI campaigns in Unity Ads, we allow developers to send install tracking information via a server-to-server integration, so the advertised applications do not need to be updated to include install tracking specifically for Unity Ads. This document instructs you to integrate a third party install tracking service or your own application servers to notify Unity Ads of new installs in your iOS and Android games.
 
-There are two main ways to perform a external install tracking in Unity Ads:
-
-- **Winner-only Transmission** – only those installs that originated from Unity Ads are reported back – the attribution is usually performed by a third party install tracking service.
-- **Blanket Transmission** – every new install is reported to Unity Ads and Unity Ads determines which installs are attributed to the Unity Ads campaigns based on if the user viewed or clicked the campaign within lookback window.
-
 ### Winner-only Transmission Install Tracking
-If you already use an external mobile install tracking service, such as [AppsFlyer][10], [Adjust][11], [Mobile App Tracking by Tune][5], [Kochava][4], etc. the **Winner-only Transmission** is your choice of install tracking methodology. You can easily configure a Tracking URL in Unity Ads to notify your install tracking service the views (or clicks) and then configure an Unity Ads Postback URL in your install tracking service to notify Unity Ads about the install conversions.
+If you already use an external mobile install tracking service, such as [AppsFlyer][10], [Adjust][11], [Mobile App Tracking by Tune][5], [Kochava][4], etc. you can easily configure a Tracking URL in Unity Ads to notify your install tracking service the views (or clicks) and then configure an Unity Ads Postback URL in your install tracking service to notify Unity Ads about the install conversions.
 
 ### Tracking URL
 The [Unity Ads Admin Panel][2] lets you define a Custom Tracking URL for your campaigns. This URL reports the user’s identification at impressions (or clicks) of the campaign to your install tracking service. This information is then used by the service to attribute any subsequent installs to the correct ad network and make a callback to that network with the proper user details.
@@ -21,10 +16,10 @@ The following dynamically replaced tokens are available in the Tracking URL:
 
 |Token|Description|
 |-----|-----------|
-|`{ifa}` (on iOS)|iOS [Identifier for Advertising (IDFA)][6] in plain text in its original (upper case) form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX".|
-|`{ifa}` (on Android)|[Google Advertising ID][7] in its original (lower case) form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx". This will replace the Android ID as the primary identification method on Android. During the transition phase, both identifiers need to be run in parallel.|
-|`{ifa_md5}` (on iOS)|iOS [Identifier for Advertising (IDFA)][6] in md5 hashed form, hashed from upper case form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX".|
-|`{ifa_md5}` (on Android)|[Google Advertising ID][7] in md5 hashed form, hashed from (lower case) form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx".|
+|`{ifa}` (on iOS)|iOS [Identifier for Advertising (IDFA)][6] in plain text in its original (upper case) form: "33EB7AE0-2950-4A69-B290-88038EB4324D".|
+|`{ifa}` (on Android)|[Google Advertising ID][7] in its original (lower case) form: "b7cd3f27-8064-44b6-b9f6-a7657a5f399d4". This will replace the Android ID as the primary identification method on Android. During the transition phase, both identifiers need to be run in parallel.|
+|`{ifa_md5}` (on iOS)|iOS [Identifier for Advertising (IDFA)][6] in md5 hashed form, hashed from upper case form: "DE7A778EA2B8D2BCA909A860EC705090".|
+|`{ifa_md5}` (on Android)|[Google Advertising ID][7] in md5 hashed form, hashed from (lower case) form: "53E2A8B25482634D1EE14245330AF063".|
 |`{android_id_md5}`|MD5 hashed [Android ID][8] of the Android devices. This should only be used when the Google Advertising ID {ifa} is not available (when Google Play Services is not installed on the Android device). Only in MD5 hashed. For example: MD5 ("dc57ba135d7521d8") = "5e0572516f9657268ae0a7ef4f7a5bd1"|
 |`{ip}`|IP number of the user in the format “123.123.123.123″. This is provided as informational purposes only – not suitable for user identification in install tracking.|
 |`{country_code}`|User’s ISO 3166-1 alpha-2 country code in lower case (note: gb for the United Kingdom of Great Britain and Northern Ireland.)|
@@ -85,9 +80,9 @@ The following identification parameters must be relayed in the Postback URL requ
 |Key|Description|
 |---|-----------|
 |`advertisingTrackingId` (on iOS)|[Identifier for Advertising (IDFA)][6] in the UPPERCASE form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX". Compulsory for all installs (either raw form or md5 must be used).|
-|`advertisingTrackingIdMD5` (on iOS)|[Identifier for Advertising (IDFA)][6] in md5 hashed form, hashed from UPPERCASE form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX". Compulsory for all installs  (either raw form or md5 must be used).|
+|`advertisingTrackingIdMD5` (on iOS)|[Identifier for Advertising (IDFA)][6] in md5 hashed form, hashed from UPPERCASE form. Compulsory for all installs  (either raw form or md5 must be used).|
 |`advertisingTrackingId` (on Android)|[Google Advertising ID][7] in the lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs whenever available  (either raw form or md5 must be used).|
-|`advertisingTrackingIdMD5` (on Android)|[Google Advertising ID][7] in md5 hashed form, hashed from lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs whenever available  (either raw form or md5 must be used).|
+|`advertisingTrackingIdMD5` (on Android)|[Google Advertising ID][7] in md5 hashed form, hashed from lowercase form. Compulsory for all installs whenever available  (either raw form or md5 must be used).|
 |`rawAndroidId`| [Android ID][8] (from its original lower case form). **Not recommended**. This parameter is not needed if the Android device has correctly integrated Google Play Services and has Google Play installed. It is compulsory for all Android installs which don't have Google Advertising ID (Devices that don't have Google Play Services and related integrated)|
 |`androidId`| [Android ID][8] (an MD5 hash from its original form). **Not recommended**. This parameter is not needed if the Android device has correctly integrated Google Play Services and has Google Play installed. It is compulsory for all Android installs which don't have Google Advertising ID (Devices that don't have Google Play Services and related integrated)|
 |`attributed`|Flag (1 or 0) denoting whether this install is attributed to Unity Ads and can be charged. The default is attributed=1. With attributed=0, the install will only be marked to the player and will not be charged. Note: this parameter should only used if using Blanket Transmission, i.e. all installs are sent instead of just attributed.|
@@ -111,62 +106,28 @@ If the *status* field is not present, any available errors are available in the 
 
 
 #### AppsFlyer
-[AppsFlyer][10] provide really good documentation on their official support site:
+[AppsFlyer][10] documentation:
 - <a href="https://support.appsflyer.com" target="_blank">AppsFlyer support</a>
 - <a href="https://support.appsflyer.com/hc/en-us/sections/201695093-AppsFlyer-Ad-Network-Integration" target="_blank">UnityAds (former Applifier) integration</a>
 
 
 #### Adjust
-[Adjust][11] provide really good documentation on their official support site:
+[Adjust][11] documentation:
 - <a href="https://docs.adjust.com/en/tracker-generation/" target="_blank">Adjust tracker generation</a>
 - <a href="https://docs.adjust.com/en/special-partners/unity-ads/" target="_blank">UnityAds integration</a>
 
 
 #### MobileAppTracking by Tune (previously HasOffers)
-[MAT][5] provide really good documentation on their official support site:
+[MAT][5] documentation:
 - <a href="https://help.tune.com/marketing-console/setting-up-an-integrated-advertising-partner/" target="_blank">Setting up an integrated advertising partner</a>
 - <a href="https://help.tune.com/marketing-console/attribution-analytics-getting-started-guide/" target="_blank">TUNE starting guide</a>
 
 
 #### Kochava
-To configure Unity Ads campaign tracking via [Kochava][4], please repeat the following steps:
+[Kochava][12] documentation:
+- <a href="http://support.kochava.com" target="_blank">Kochava support</a>
+- <a href="http://support.kochava.com/campaign-management/create-an-install-campaign" target="_blank">Create an install campaign</a>
 
-Tracking URL:
-
-1. For iOS, insert
-
-```
-&device_id={ifa_md5}&site_id=1&device_hash_method=MD5&device_id_is_hashed=true&device_id_type=idfa
-```
-and for Android
-```
-&device_id={android_id_md5}&site_id=1&device_hash_method=md5&device_id_is_hashed=true&device_id_type=android_id&adid={ifa}&pbr=1
-```
-after your tracking URL without the device identification, for example: 			
-```
-https://control.kochava.com/v1/cpi/click?campaign_id=YOUR_KOCHAVA_CAMPAIGN_ID&network_id=KOCHAVA_NETWORK_ID&creative_id=1&device_id={ifa_md5}&site_id=1&device_id_hash_method=MD5&device_id_is_hashed=true&device_id_type=idfa&mac_md5={mac_address_md5}
-```
-to the Custom Tracking URL field.
-
-1. Request Kochava to turn off the redirection from your Tracking URL
-1. Uncheck the box: This URL redirects to AppStore / Google Play Store
-
-##### Postback URL:
-
-1. Request Kochava to add your Unity Ads Game ID in their system
-1. Select Applifier from the list of integration partners in the Postback Conversion report
-
-
-### Blanket Transmission Install Tracking Explained
-If you do not use any third party install tracking services already, a good alternative for the Winner-only Transmission is the Blanket Transmission install tracking method. In this, you will report all of your new installs to the Unity Ads postback URL and let Unity Ads to determine which Install came through Unity Ads. Specifically, a user, who has never installed your application before, watched an Unity Ads campaign video and installed and started up your game within 72 hours from the video view, will be counted as a chargeable install for your campaign.
-
-To be able to use server-to-server install tracking, your game must already be sending the [Identifier for Advertising][6] address to your own servers. Whenever your system gets a new user, that user’s advertising ID must be sent from your servers to Unity Ads servers. Unity Ads then compares these identifiers to those that have seen ads promoting your application. If a match is found, that user is counted as an install via Unity Ads.
-
-The install tracking is performed by sending the [Identifier for Advertising][6] on iOS and [Google Advertising ID][7] and/or [Android ID][8] on Android .
-
-> Note: Install tracking only works for iOS6 and onwards. iOS5 devices are no longer supported.
-
-The installed users are reported identically than in the ***Winner-only transmission***. See the [Postback URL Request][9] section above for details.
 
 [1]: https://zencoder.com/en/formats
 [2]: https://unityads.unity3d.com/admin
@@ -179,3 +140,5 @@ The installed users are reported identically than in the ***Winner-only transmis
 [9]: http://unityads.unity3d.com/help/advertising/s2s-install-tracking#postback-url-request
 [10]: https://www.appsflyer.com/
 [11]: https://www.adjust.com/
+[12]: https://www.kochava.com/
+[13]: http://support.kochava.com/
