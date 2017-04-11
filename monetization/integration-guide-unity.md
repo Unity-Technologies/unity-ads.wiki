@@ -415,7 +415,6 @@ See the Unity Scripting API for Unity Ads:
   * [UnityEngine.Advertisements.Advertisement][6]
   * [UnityEngine.Advertisements.ShowOptions][7]
 * Enumerations
-  * [UnityEngine.Advertisements.Advertisement.DebugLevel][8]
   * [UnityEngine.Advertisements.ShowResult][9]
 
 See the following class to edit the Services window settings for Unity Ads:
@@ -438,7 +437,6 @@ See the [Resources page][101] for demos, downloads, support, and more.
 [5]: http://docs.unity3d.com/Manual/UnityAdsHowTo.html
 [6]: http://docs.unity3d.com/ScriptReference/Advertisements.Advertisement.html
 [7]: http://docs.unity3d.com/ScriptReference/Advertisements.ShowOptions.html
-[8]: http://docs.unity3d.com/ScriptReference/Advertisements.Advertisement.DebugLevel.html
 [9]: http://docs.unity3d.com/ScriptReference/Advertisements.ShowResult.html
 [10]: http://docs.unity3d.com/ScriptReference/Advertisements.AdvertisementSettings.html
 [11]: https://unityads.unity3d.com/admin/#/games
