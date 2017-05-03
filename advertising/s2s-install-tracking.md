@@ -80,7 +80,7 @@ The following identification parameters must be relayed in the Postback URL requ
 |Key|Description|
 |---|-----------|
 |`advertisingTrackingId` (on iOS)|[Identifier for Advertising (IDFA)][6] in the UPPERCASE form: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX". Compulsory for all installs (either raw form or md5 must be used).|
-|`advertisingTrackingIdMD5` (on iOS)|[Identifier for Advertising (IDFA)][6] in md5 hashed form, hashed from UPPERCASE form. Compulsory for all installs  (either raw form or md5 must be used).|
+|`advertisingTrackingIdMD5` (on iOS)|[Identifier for Advertising (IDFA)][6] in md5 hashed form, hashed from lowercase form. Compulsory for all installs  (either raw form or md5 must be used).|
 |`advertisingTrackingId` (on Android)|[Google Advertising ID][7] in the lowercase form: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxx". Compulsory for all installs whenever available  (either raw form or md5 must be used).|
 |`advertisingTrackingIdMD5` (on Android)|[Google Advertising ID][7] in md5 hashed form, hashed from lowercase form. Compulsory for all installs whenever available  (either raw form or md5 must be used).|
 |`rawAndroidId`| [Android ID][8] (from its original lower case form). **Not recommended**. This parameter is not needed if the Android device has correctly integrated Google Play Services and has Google Play installed. It is compulsory for all Android installs which don't have Google Advertising ID (Devices that don't have Google Play Services and related integrated)|
