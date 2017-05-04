@@ -300,7 +300,7 @@ It does not mean the funds have been paid, it means they have been cleared. The 
 [2]: http://unity3d.com/unity/qa/patch-releases
 [3]: http://docs.unity3d.com/Manual/UnityAdsHowTo.html
 [4]: https://www.assetstore.unity3d.com/en/#!/content/21027
-[5]: https://itunes.apple.com/en/app/crossy-road-endless-arcade/id924373886?mt=8
+[5]: https://itunes.apple.com/us/app/crossy-road-endless-arcade-hopper/id924373886?mt=8
 [6]: https://play.google.com/store/apps/details?id=com.yodo1.crossyroad
 [7]: http://madewith.unity.com/games/crossy-road
 [8]: https://itunes.apple.com/us/app/temple-run-2/id572395608?mt=8
@@ -311,7 +311,7 @@ It does not mean the funds have been paid, it means they have been cleared. The 
 [13]: https://itunes.apple.com/us/app/4-pics-1-word/id595558452?mt=8
 [14]: https://play.google.com/store/apps/details?id=de.lotum.whatsinthefoto.us
 [15]: https://itunes.apple.com/fi/app/dumb-ways-to-die/id639930688?mt=8
-[16]: https://play.google.com/store/apps/details?id=air.au.com.metro.DumbWaysToDie
+[16]: https://play.google.com/store/apps/details?id=air.au.com.metro.DumbWaysToDie2
 [17]: https://secure.applifier.com/unityads/files/Invoice_example-UnityAds.xlsx
 [18]: https://secure.applifier.com/unityads/files/WireTransferForm-UnityAds.pdf
 [19]: https://secure.applifier.com/unityads/files/PaymentRequest-UnityAds.pdf

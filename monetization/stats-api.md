@@ -93,4 +93,5 @@ For additional questions, please contact us at unityads-support@unity3d.com.
 
 ---
 
-[1]:https:/dashboard.unityads.unity3d.com
+[1]:https://dashboard.unityads.unity3d.com
+[2]:https://unityads.unity3d.com/admin/#/account/settings

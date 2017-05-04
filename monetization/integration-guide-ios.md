@@ -1,5 +1,5 @@
 /*
-Title: Integration Guide for iOS
+Title: Integration Guide for native iOS apps
 Description: A guide to integrating the Unity Ads SDK for iOS  
 Sort: 12  
 */
