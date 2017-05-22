@@ -48,7 +48,7 @@ We always recommend using the [latest release][1] or [patch release][2] version 
 
 If you're using Unity 5.2 or later, it's strongly recommend that you use the in-engine version of Unity Ads through the [Services window in Unity][3].
 
-If for whatever reason you prefer not to use the Services window, you can still use the latest [Unity Ads asset package][4] instead, available for free through the Unity Asset Store. The Unity Ads asset package supports Unity 4.3 and later.
+If for whatever reason you prefer not to use the Services window, you can still use the latest [Unity Ads asset package][4] instead, available for free through the Unity Asset Store. The Unity Ads asset package supports Unity 4.7 and later.
 
 In any case, it's always recommend to use the latest version of Unity Ads.
 
