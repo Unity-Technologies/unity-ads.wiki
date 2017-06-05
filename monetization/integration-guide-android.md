@@ -1,10 +1,10 @@
 /*
-Title: Integration Guide for Android
-Description: A guide to integrating the Unity Ads SDK for Android
+Title: Integration Guide for native Android apps
+Description: A guide to integrating the Unity Ads SDK for native Android apps
 Sort: 13
 */
 
-This guide will show you how to integrate Unity Ads into an Android Studio project.
+This guide will show you how to integrate Unity Ads into an Android Studio project, i.e. when developing native Android apps.
 
 Download the latest Unity Ads [here][2].
 
@@ -18,11 +18,9 @@ Example project can be found on [GitHub][3]
   - [Integration guide](#integrate-unity-ads-in-android-studio)
 - [Advanced Guides](#unity-ads-android-advanced-guides)
 
-If you are upgrading your integration from Unity Ads 1.5.x, please refer to the [Android transition guide](sdk_android_transition_guide) instead.
-
 # Quickstart guide
 
-### Create a new game project in the [Unity Ads dashboard](https://dashboard.unityads.unity3d.com)
+### Create a Game Project in the Unity Ads Dashboard
 
 Log into the [Unity Ads Dashboard][50] using your UDN account.
   - If you don't have a UDN account yet, sign up [here][52].
@@ -90,3 +88,7 @@ For Additional questions, please contact us at **unityads-support@unity3d.com**
 [Placement States]: https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_placementstates
 [Mediation]: https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_metadata_mediation
 [s2s]: https://unityads.unity3d.com/help/monetization/s2s-redeem-callbacks
+
+<!--- Dashboards -->
+[50]: https://dashboard.unityads.unity3d.com
+[52]: https://id.unity.com

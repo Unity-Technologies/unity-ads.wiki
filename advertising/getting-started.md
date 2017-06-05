@@ -6,7 +6,6 @@ Sort: 1
 * [Getting started with advertising](#_self-service-user-acquisition_)
 * [Campaign design guide](https://unityads.unity3d.com/help/advertising/campaign-design-guide)
 * [Campaign optimization](https://unityads.unity3d.com/help/advertising/campaign-optimization)
-* [SDK install tracking](https://unityads.unity3d.com/help/advertising/sdk-install-tracking)
 * [Server-to-Server (S2S) Install Tracking](https://unityads.unity3d.com/help/advertising/s2s-install-tracking)
 * [Advertising Stats API](https://unityads.unity3d.com/help/advertising/stats-api)
 
@@ -108,7 +107,7 @@ Search the country you want to target by using the "Type country to search" box 
 
 * Connection Targeting: This allows you to target users that are connected to WiFi or a cellular connection. If your game is above the download limits (iOS - 100mb/ Google Play - 50mb), then we suggest targeting WiFi only, as users on cellular wouldn't be able to download your game (which lowers conversion rates and makes you less competitive in our network).
 
-**Third Party Tracking Url:** This is where you will input your tracking URL. This is required for all campaigns that do not have the Unity Ads SDK integrated. For more information on how to set up tracking links, please check out our [S2S Install Tracking](http://unityads.unity3d.com/help/Documentation%20for%20Advertisers/Server-to-Server-Install-Tracking).
+**Third Party Tracking Url:** This is where you will input your tracking URL. For more information on how to set up tracking links, please check out our [S2S Install Tracking](http://unityads.unity3d.com/help/Documentation%20for%20Advertisers/Server-to-Server-Install-Tracking).
 
 [⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)
 ## Submit For Moderation
