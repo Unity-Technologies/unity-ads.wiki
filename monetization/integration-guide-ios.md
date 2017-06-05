@@ -246,4 +246,4 @@ For Additional questions, please contact us at **unityads-support@unity3d.com**
 [Finish States]: https://github.com/Unity-Technologies/unity-ads-ios/wiki/sdk_ios_api_finishstates
 [Placement States]: https://github.com/Unity-Technologies/unity-ads-ios/wiki/sdk_ios_api_placementstates
 [Mediation]: https://github.com/Unity-Technologies/unity-ads-ios/wiki/sdk_metadata_mediation
-[s2s]: https://github.com/Unity-Technologies/unity-ads-ios/wiki/sdk_metadata_s2s_callbacks
+[s2s]: https://unityads.unity3d.com/help/monetization/s2s-redeem-callbacks
