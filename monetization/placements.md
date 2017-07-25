@@ -13,17 +13,20 @@ The default placements for your game are:
 
 ## When should I use the different placements?
 
-You can show (typically skippable) advertisement videos using the default placement. This is a common practice for interstitials.
+You can use any placement to show monetized videos. By default, there are two placements:
 
-If you wish to show rewarded ads - where a user gets a coin/gem/extra life for watching a video, you can use a placement with skipping disabled.
+- "video" (skip after 5 seconds)
+- "rewardedVideo" (skip disabled - 30 second video)
 
-If you need more than the two default placements (for e.g. tracking), you can create new placements in the [Ads dashboard](https://dashboard.unityads.unity3d.com/).
+If you wish to show rewarded ads - where a user gets a coin/gem/extra life for watching a video, we recommend using "rewardedVideo" to diable skipping.
+
+You can create new placements and modify placement settings in the [Ads dashboard](https://dashboard.unityads.unity3d.com/), by selecting Project -> Game ID -> Settings
 
 ## How to select which placement to show?
 
-You can use the placements by calling them from your game's code. You can also edit or create new placements.
+You can use the placements by calling them from your game's code. You can also edit or create new placements in the [dashboard](https://dashboard.unityads.unity3d.com/).
 
-It's up to you when to actually show the ads, but to get an idea about using different placements, take a look at our example game (Space Ads):
+It's up to you when to actually show the ads, but to get an idea about using different placements, take a look at our example game [Space Ads]():
 
 https://github.com/Applifier/unity-ads-demo
 
@@ -43,24 +46,19 @@ If you want to use the default placement, you can omit (or pass null) the parame
         Advertisement.Show();
     }
 ```
-Note: remember to use the same placement ID for the IsReady() and Show() calls.
 
 ## Code examples for native iOS
-With native SDK integration you must either A) always use the default placement or B) remember to call setZone(""); before each show call
 
 ```
-if ([[UnityAds sharedInstance] canShow]) {
-    [[UnityAds sharedInstance] setZone:@"PLACEMENT ID"];
-    [[UnityAds sharedInstance] show:....];
+if ([UnityAds isReady]) {
+    [UnityAds show:self placementId:@"rewardedVideo"];
 }
 ```
 ## Code examples for Android
-With native SDK integration you must either A) always use the default placement or B) remember to call setZone(""); before each show call
 
 ```
-if(UnityAds.canShow()){
-    UnityAds.setZone("PLACEMENT ID");
-    UnityAds.show(options);
+if (UnityAds.isReady()) {
+    UnityAds.show(this, "rewardedVideo");
 }
 ```
 [1000]: https://blogs.unity3d.com/2016/08/22/unity-ads-platform-update-integration-tutorials/
