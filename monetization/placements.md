@@ -26,7 +26,7 @@ You can create new placements and modify placement settings in the [Ads dashboar
 
 You can use the placements by calling them from your game's code. You can also edit or create new placements in the [dashboard](https://dashboard.unityads.unity3d.com/).
 
-It's up to you when to actually show the ads, but to get an idea about using different placements, take a look at our example game [Space Ads]():
+It's up to you when to actually show the ads, but to get an idea about using different placements, take a look at our [guide to video ads](https://blogs.unity3d.com/2015/04/15/a-designers-guide-to-using-video-ads).
 
 https://github.com/Applifier/unity-ads-demo
 
