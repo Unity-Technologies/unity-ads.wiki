@@ -10,6 +10,13 @@ Download the latest Unity Ads [here][2].
 
 Android video tutorial available on [YouTube][5] (6:57)
 
+<!---
+It's possible to "fake" an embedded video by using a screenshot that links to the video:
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+-->
+
+[![Integration Video (6m:57s)](https://img.youtube.com/vi/MNdJ0KWlYPw/0.jpg)](https://www.youtube.com/watch?v=MNdJ0KWlYPw)
+
 Example project can be found on [GitHub][3]
 
 ### Contents:  
