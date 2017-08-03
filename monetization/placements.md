@@ -1,64 +1,61 @@
 /*
-Title: Intro to Ad Placements  
+Title: Dashboard Settings & Placements
 Sort: 60
 */
 
-## What are ad placements
-Ad placements allow you to have better control on where and how your ads are shown in the game.
+## Video Placements
 
-The default placements for your game are:
+Placements are a setting [dashboard](https://dashboard.unityads.unity3d.com) that let you control how your videos are shown.
 
-* default placement: Skipping enabled after 5 seconds
-* Rewarded placement: No skipping allowed
-
-## When should I use the different placements?
+<!--- Insert dashboard screenshots -->
 
 You can use any placement to show monetized videos. By default, there are two placements:
 
 - "video" (skip after 5 seconds)
 - "rewardedVideo" (skip disabled - 30 second video)
 
-If you wish to show rewarded ads - where a user gets a coin/gem/extra life for watching a video, we recommend using "rewardedVideo" to diable skipping.
+When showing rewarded ads (where users opt-in to watch a video), we recommend using the "rewardedVideo" placement to diable skipping.
 
-You can create new placements and modify placement settings in the [Ads dashboard](https://dashboard.unityads.unity3d.com/), by selecting Project -> Game ID -> Settings
+You can create new placements and modify placement settings in the [Ads dashboard](https://dashboard.unityads.unity3d.com/), by selecting **Project** -> **Game ID** -> **Settings**
 
-## How to select which placement to show?
+## Select a placement
 
-You can use the placements by calling them from your game's code. You can also edit or create new placements in the [dashboard](https://dashboard.unityads.unity3d.com/).
+You can select the placements by including the placement string as a perameter when calling Show().
 
-It's up to you when to actually show the ads, but to get an idea about using different placements, take a look at our [guide to video ads](https://blogs.unity3d.com/2015/04/15/a-designers-guide-to-using-video-ads).
+This is the same in C#, Obj-C, Swift, & Java:
 
-https://github.com/Applifier/unity-ads-demo
+### Unity (C#)
 
-
-## Code examples for Unity Ads package and the Unity Services window -based integration
-
-Using different placements in Unity Ads inside Unity C# code is simple. Just add the placement ID in the call parameter
 ```
-    if(Advertisement.IsReady("PLACEMENT ID")) {
-        Advertisement.Show("PLACEMENT ID");
+	//show a video with the "rewardedVideo" placement
+    if(Advertisement.IsReady("rewardedVideo")) {
+        Advertisement.Show("rewardedVideo");
     }
 ```
 
-If you want to use the default placement, you can omit (or pass null) the parameter
+### iOS (Obj-C)
+
 ```
+	if ([UnityAds isReady]) {
+	    [UnityAds show:self placementId:@"rewardedVideo"];
+	}
+```
+
+### Android (Java)
+
+```
+	if (UnityAds.isReady()) {
+	    UnityAds.show(this, "rewardedVideo");
+	}
+```
+
+If no placement is selected, the game ID's *default* placement will be selected. The default can be changed in the [Ads dashboard](https://dashboard.unityads.unity3d.com).
+
+```
+	//show a video with the default placement
     if(Advertisement.IsReady()) {
         Advertisement.Show();
     }
 ```
 
-## Code examples for native iOS
-
-```
-if ([UnityAds isReady]) {
-    [UnityAds show:self placementId:@"rewardedVideo"];
-}
-```
-## Code examples for Android
-
-```
-if (UnityAds.isReady()) {
-    UnityAds.show(this, "rewardedVideo");
-}
-```
-[1000]: https://blogs.unity3d.com/2016/08/22/unity-ads-platform-update-integration-tutorials/
+It's up to you when to actually show the ads, but to get an idea about using different placements, take a look at our [guide to video ads](https://blogs.unity3d.com/2015/04/15/a-designers-guide-to-using-video-ads).

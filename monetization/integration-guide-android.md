@@ -1,5 +1,5 @@
 /*
-Title: Integration Guide for native Android apps
+Title: Integration Guide for Android Studio
 Description: A guide to integrating the Unity Ads SDK for native Android apps
 Sort: 13
 */
@@ -15,8 +15,6 @@ It's possible to "fake" an embedded video by using a screenshot that links to th
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
 -->
 
-[![Integration Video (6m:57s)](https://img.youtube.com/vi/MNdJ0KWlYPw/0.jpg)](https://www.youtube.com/watch?v=MNdJ0KWlYPw)
-
 Example project can be found on [GitHub][3]
 
 ### Contents:  
@@ -26,6 +24,8 @@ Example project can be found on [GitHub][3]
 - [Advanced Guides](#unity-ads-android-advanced-guides)
 
 # Quickstart guide
+
+[![Integration Video (6m:57s)](https://img.youtube.com/vi/MNdJ0KWlYPw/0.jpg)](https://www.youtube.com/watch?v=MNdJ0KWlYPw)
 
 ### Create a Game Project in the Unity Ads Dashboard
 

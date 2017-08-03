@@ -1,5 +1,5 @@
 /*
-Title: Integration Guide for native iOS apps
+Title: Integration Guide for XCode (iOS)
 Description: A guide to integrating the Unity Ads SDK for iOS  
 Sort: 12  
 */
@@ -30,8 +30,6 @@ It's possible to "fake" an embedded video by using a screenshot that links to th
 [//]: (comments)
 
 ----
-
-
 
 # Quickstart Guide
 ### Create a Game Project in the Unity Ads Dashboard
