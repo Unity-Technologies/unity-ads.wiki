@@ -30,7 +30,7 @@ First, configure your project for a supported platform.
 1. Open your game project, or create a new Unity project.
 2. Select **Edit** > **Build Settings**, and set the platform to **iOS** or **Android**.
 
-![Build Settings][build-settings]
+![Build Settings](https://s3.amazonaws.com/ads-image-hosting/build-settings.png)
 
 ## Enabling the Ads Service
 
@@ -39,7 +39,7 @@ This process varies slightly depending on your integration preference.
 #### Services Window Method
 Configure your project for **Unity Services**. This requires setting an **Organization** and **Project Name**.
 
-![Services Window][services-window]
+![Services Window](https://s3.amazonaws.com/ads-image-hosting/services.png)
 
 For detailed instructions on doing so, [click here](https://docs.unity3d.com/Manual/SettingUpProjectServices.html). Once you've configured your project for Services, enable **Ads**.
 
@@ -53,21 +53,23 @@ Before integrating the Asset Package, you'll need to create a **Unity Ads Game I
 
 1. Navigate to <a href="https://dashboard.unityads.unity3d.com" target="_blank">the Unity Ads Dashboard</a>, and select **Add new project**:
 
-![Create a new game project][new-project-1]
+![Create a new game project](https://s3.amazonaws.com/ads-image-hosting/new1.png)
 
 2. Next, select applicable platforms (**iOS**, **Android**, or **both**):
 
-![Select your platform][new-project-2]
+![Select your platform](https://s3.amazonaws.com/ads-image-hosting/new2.png)
 
 3. Finally, locate the platform-specific **Game ID** and copy it for later:
 
-![Locate your game ID][new-project-3]
+![Locate your game ID](https://s3.amazonaws.com/ads-image-hosting/new3.png)
 
-4. Declare the Unity Ads namespace in the header of your script:
+4. Import the [Unity Ads Asset Package](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123) through the Asset Store.
+
+5. Declare the Unity Ads namespace in the header of your script:
 
  	`using UnityEngine.Advertisements;`
 
-5. Inititalize Unity Ads in your script (Note: This call usually goes in the Start() function that's already defined):
+6. Inititalize Unity Ads in your script (Note: This call usually goes in the Start() function that's already defined):
 
 	`Advertisement.Initialize(string gameId)`
 
@@ -204,15 +206,15 @@ For questions about this code, please see the [Unity Ads forum](http://forum.uni
 
 Log in to the [Unity Ads dashboard](https://dashboard.unityads.unity3d.com/Dashboard) using your UDN Account, then locate the project for your game.
 
-![dashboard][ads-dashb-1]
+![dashboard(https://s3.amazonaws.com/ads-image-hosting/ads-dashb-1.png)
 
 Next, select a platform (iOS or Android).
 
-![dashboard][ads-dashb-2]
+![dashboard(https://s3.amazonaws.com/ads-image-hosting/ads-dashb-2.png)
 
 Now you can modify [placements](http://unityads.unity3d.com/help/monetization/placements) and other game-specific settings.
 
-![dashboard][ads-dashb-3]
+![dashboard(https://s3.amazonaws.com/ads-image-hosting/ads-dashb-3.png)
 
 -------------------------------------------------------------------------
 
