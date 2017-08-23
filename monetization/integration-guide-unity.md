@@ -51,9 +51,9 @@ For detailed instructions on doing so, [click here](https://docs.unity3d.com/Man
 #### Asset Package Method
 Before integrating the Asset Package, you'll need to create a **Unity Ads Game ID**.
 
-1. Navigate to <a href="https://dashboard.unityads.unity3d.com" target="_blank">the Unity Ads Dashboard</a>, and select **Add new project**:
+1. Navigate to <a href="http://dashboard.unityads.unity3d.com" target="_blank">the Unity Ads Dashboard</a>, and select **Add new project**:
 
-![Create a new game project](https://s3.amazonaws.com/ads-image-hosting/new1.png)
+![Create a new game project](http://s3.amazonaws.com/ads-image-hosting/new1.png)
 
 2. Next, select applicable platforms (**iOS**, **Android**, or **both**):
 
