@@ -206,15 +206,15 @@ For questions about this code, please see the [Unity Ads forum](http://forum.uni
 
 Log in to the [Unity Ads dashboard](https://dashboard.unityads.unity3d.com/Dashboard) using your UDN Account, then locate the project for your game.
 
-![dashboard(https://s3.amazonaws.com/ads-image-hosting/ads-dashb-1.png)
+![dashboard](https://s3.amazonaws.com/ads-image-hosting/ads-dashb-1.png)
 
 Next, select a platform (iOS or Android).
 
-![dashboard(https://s3.amazonaws.com/ads-image-hosting/ads-dashb-2.png)
+![dashboard](https://s3.amazonaws.com/ads-image-hosting/ads-dashb-2.png)
 
 Now you can modify [placements](http://unityads.unity3d.com/help/monetization/placements) and other game-specific settings.
 
-![dashboard(https://s3.amazonaws.com/ads-image-hosting/ads-dashb-3.png)
+![dashboard](https://s3.amazonaws.com/ads-image-hosting/ads-dashb-3.png)
 
 -------------------------------------------------------------------------
 
