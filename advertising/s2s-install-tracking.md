@@ -35,7 +35,7 @@ The following dynamically replaced tokens are available in the Tracking URL:
 |`{device_make}`| Device maker, for example: "Apple" (iOS), "samsung" (Android)|
 |`{device_model}`| Device model, for example: "iPhone7,2" (iOS), "SM-G900F" (Android) |
 |`{cpi}`| Cost per install in $US for example: 2.85  |
-|`{video_orientation}`| Video orientation: "portrait" or "landscape"  |
+|`{video_orientation}`| Returns orientation of the creative that was shown: "portrait" or "landscape. Note: Only available on Unity Ads SDK 2.0 or above  |
 
 
 > **IMPORTANT**
