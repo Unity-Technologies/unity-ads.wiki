@@ -1,11 +1,8 @@
 /*  
-Title: Integration Guide for Unity
+Title: Unity Editor Integration
 Description: A guide to integrating Unity Ads in Unity  
 Sort: 11  
 */
-
-
-# Unity Editor Integration
 
 This article covers both methods for integrating **Unity Ads** in the Unity engine:
 - **Services Window Integration**
