@@ -17,9 +17,11 @@ The video used to promote your game should be between 15 and 30 seconds in lengt
 
 We do support a wide range of video formats. However, to help ensure that your video upload is accepted by us, please use one of the recommended formats listed below.
 
+Both landscape and portrait versions of the same video can be added into one creative pack when setting up a campaign. Our SDK tracks the orientation of the device and selects  video based on orientation. Also the valuation algorithm selects campaigns with suitable video orientations to games as the conversion will be higher with full screen video.  
+
 #### Video Specifications
 
-* _**Resolution:**_ 640×360 pixels (16:9).
+* _**Resolution:**_ 640×360 pixels (16:9) for landscape video and 360x640 pixels (9:16) for portrait.
 * _**Length:**_ 15 to 30 seconds.
 * _**File Format:**_ H.264-encoded MOV, MP4, or AVI file formats.
 * _**File Size:**_ Recommended size is 10MB. Maximum size is 30MB. Videos will be re-encode to be suitable for various bitrates. The final video shown will be optimized for the user's available network speed and cache settings.
