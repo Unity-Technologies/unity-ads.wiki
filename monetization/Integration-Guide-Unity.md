@@ -1,5 +1,5 @@
 /*  
-Title: Unity Editor Integration
+Title: Integration Guide for Unity
 Description: A guide to integrating Unity Ads in Unity  
 Sort: 11  
 */
