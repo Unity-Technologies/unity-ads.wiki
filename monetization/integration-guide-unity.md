@@ -183,7 +183,7 @@ public class UnityAdsButton : MonoBehaviour
 
     void ShowAd ()
     {
-        var options = new ShowOptions();
+        ShowOptions options = new ShowOptions();
         options.resultCallback = HandleShowResult;
 
         Advertisement.Show(placementId, options);
