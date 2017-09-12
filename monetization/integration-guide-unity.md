@@ -104,7 +104,7 @@ To reward players for completing a video ad, use the `HandleShowResult` callback
 ```cs
 void ShowRewardedVideo ()
 {
-	var options = new ShowOptions();
+    ShowOptions options = new ShowOptions();
 	options.resultCallback = HandleShowResult;
 	
 	Advertisement.Show("rewardedVideo", options);
