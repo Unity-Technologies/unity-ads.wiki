@@ -25,8 +25,8 @@ The following dynamically replaced tokens are available in the Tracking URL:
 |`{country_code}`|User’s ISO 3166-1 alpha-2 country code in lower case (note: gb for the United Kingdom of Great Britain and Northern Ireland.)|
 |`{campaign_id}`|Unity Ads campaign ID, for example "546b9257365339e0031572bd"|
 |`{campaign_name}`|Unity Ads campaign name|
-|`{game_id}`|Unity Ads gameId for of the advertised game, for example "11004"|
-|`{source_game_id}`|Unity Ads gameId for of the publisher game where the user is seeing the ad, for example "11017"|
+|`{game_id}`|Unity Ads gameId of the advertised game, for example "11004"|
+|`{source_game_id}`|Unity Ads gameId of the publisher game where the user is seeing the ad, for example "11017"|
 |`{os}`| Operating system of the device, for example: "9.2.1" (iOS), "4.4.0" (Android)|
 |`{device_type}`| Device type, for example: "iPad4,1", "motorola XT1254", "samsung SM-G900F"|
 |`{creative_pack}`| Name of the creative pack, for example "Video Creatives Pack - EN - 15s"|
