@@ -27,5 +27,5 @@ For Additional questions, please contact us at **unityads-support@unity3d.com**
 [7]: integration-guide-unity#using-the-asset-package
 [8]: ../help/resources
 [9]: 2.0-upgrade-guide-unity
-[101]: http://dashboard.unityads.unity3d.com
-[102]: http://unityads.unity3d.com/admin
+[101]: https://dashboard.unityads.unity3d.com
+[102]: https://unityads.unity3d.com/admin

@@ -23,22 +23,22 @@ Sort: 1
 
 #### Unity Ads Articles
 
-* [How Next Games unlocked the secret to ad success, by Rick Armstrong - May 19, 2016](http://blogs.unity3d.com/2016/05/19/how-next-games-unlocked-the-secret-to-ad-success/)
-* [Best practices for rewarded video ads, by Rick Armstrong - April 20, 2016](http://blogs.unity3d.com/2016/04/20/best-practices-for-rewarded-video-ads-2/)
-* [New study reveals the future of mobile game monetization, by Rick Armstrong - April 6, 2016](http://blogs.unity3d.com/2016/04/06/new-study-reveals-the-future-of-mobile-game-monetization/)
-* [Ad engagement sending Futureplay’s revenue through the roof, by Rick Armstrong - March 14, 2016](http://blogs.unity3d.com/2016/03/14/ad-engagement-sending-futureplays-revenue-through-the-roof/)
-* [A Designer's Guide to Using Video Ads, by Oscar Clark - April 15, 2015](http://blogs.unity3d.com/2015/04/15/a-designers-guide-to-using-video-ads/)
-* [Integrating Unity Ads, by Mike Geig - April 9, 2015](http://blogs.unity3d.com/2015/04/09/integrating-unity-ads/)
+* [How Next Games unlocked the secret to ad success, by Rick Armstrong - May 19, 2016](https://blogs.unity3d.com/2016/05/19/how-next-games-unlocked-the-secret-to-ad-success/)
+* [Best practices for rewarded video ads, by Rick Armstrong - April 20, 2016](https://blogs.unity3d.com/2016/04/20/best-practices-for-rewarded-video-ads-2/)
+* [New study reveals the future of mobile game monetization, by Rick Armstrong - April 6, 2016](https://blogs.unity3d.com/2016/04/06/new-study-reveals-the-future-of-mobile-game-monetization/)
+* [Ad engagement sending Futureplay’s revenue through the roof, by Rick Armstrong - March 14, 2016](https://blogs.unity3d.com/2016/03/14/ad-engagement-sending-futureplays-revenue-through-the-roof/)
+* [A Designer's Guide to Using Video Ads, by Oscar Clark - April 15, 2015](https://blogs.unity3d.com/2015/04/15/a-designers-guide-to-using-video-ads/)
+* [Integrating Unity Ads, by Mike Geig - April 9, 2015](https://blogs.unity3d.com/2015/04/09/integrating-unity-ads/)
 
 #### Unity Documentation for Unity Ads
 
-* [Unity Manual: Unity Ads](http://docs.unity3d.com/Manual/UnityAds.html)
-* [Unity Scripting API: _UnityEngine.Advertisements.Advertisement_](http://docs.unity3d.com/ScriptReference/Advertisements.Advertisement.html)
-* [Unity Scripting API: _UnityEngine.Advertisements.ShowOptions_](http://docs.unity3d.com/ScriptReference/Advertisements.ShowOptions.html)
-* [Unity Scripting API: _UnityEditor.Advertisements.AdvertisementSettings_](http://docs.unity3d.com/ScriptReference/Advertisements.AdvertisementSettings.html)
+* [Unity Manual: Unity Ads](https://docs.unity3d.com/Manual/UnityAds.html)
+* [Unity Scripting API: _UnityEngine.Advertisements.Advertisement_](https://docs.unity3d.com/ScriptReference/Advertisements.Advertisement.html)
+* [Unity Scripting API: _UnityEngine.Advertisements.ShowOptions_](https://docs.unity3d.com/ScriptReference/Advertisements.ShowOptions.html)
+* [Unity Scripting API: _UnityEditor.Advertisements.AdvertisementSettings_](https://docs.unity3d.com/ScriptReference/Advertisements.AdvertisementSettings.html)
 
 #### Unity Developer Network (UDN) Resources
 
 * [UDN Services Dashboard](https://developer.cloud.unity3d.com)
-* [UDN Account Overview](http://accounts.unity3d.com)
-* [UDN Organizations](http://accounts.unity3d.com/organizations)
+* [UDN Account Overview](https://accounts.unity3d.com)
+* [UDN Organizations](https://accounts.unity3d.com/organizations)

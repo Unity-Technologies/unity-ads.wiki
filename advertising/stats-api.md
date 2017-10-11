@@ -24,7 +24,7 @@ In order to use the Unity Ads Statistics API, you need to get the API key from t
 
 The API key needs to be placed in the authentication request to the `apikey` HTTP GET parameter.
 
-After a successfull authentication the server will respond with a 302 HTTP-redirect message with the data URL to the statistics server located in the `Location` HTTP-header. The real data is fetched from this given redirect URL. This is a standard HTTP behavior and is supported by all HTTP clients. For example `curl -L "http://gameads-admin.applifier.com/stats/acquisition-api?apikey=APIKEY"` will directly output the file to the console.
+After a successfull authentication the server will respond with a 302 HTTP-redirect message with the data URL to the statistics server located in the `Location` HTTP-header. The real data is fetched from this given redirect URL. This is a standard HTTP behavior and is supported by all HTTP clients. For example `curl -L "https://gameads-admin.applifier.com/stats/acquisition-api?apikey=APIKEY"` will directly output the file to the console.
 
 The statistics server always requires signed URLs and will not work if accessed without a valid signature. If the authentication fails, the authentication server will respond with an HTTP/1.1 200 OK header with an error message in the body:
 
@@ -46,7 +46,7 @@ See separate document about monetisation stats API here:  [Unity Ads statistics 
 The acquisition statistics API is similar to the monetization one and supports the following request format:
 
 ```
-http://gameads-admin.applifier.com/stats/acquisition-api?apikey=<apikey>&fields=<fields>[&splitBy=<splitbyfields>][&scale=<scale>][&start=<startDate>][&end=<endDate>]([&targetIds=<targetIds>]|[&campaigns=<campaignIds>]
+https://gameads-admin.applifier.com/stats/acquisition-api?apikey=<apikey>&fields=<fields>[&splitBy=<splitbyfields>][&scale=<scale>][&start=<startDate>][&end=<endDate>]([&targetIds=<targetIds>]|[&campaigns=<campaignIds>]
 ```
 where:
 
@@ -94,7 +94,7 @@ The default start date is `-7` and end date is `0` to get the past week’s data
 
 Example:
 ```
-curl -L "http://gameads-admin.applifier.com/stats/acquisition-api?apikey=c4ca4238a0b923820dcc509a6f75849bc81e728d9d4c2f636f067f89cc14862c&splitBy=campaign,country&fields=views,clicks&start=-31&scale=all&targetIds=8234,7432"
+curl -L "https://gameads-admin.applifier.com/stats/acquisition-api?apikey=c4ca4238a0b923820dcc509a6f75849bc81e728d9d4c2f636f067f89cc14862c&splitBy=campaign,country&fields=views,clicks&start=-31&scale=all&targetIds=8234,7432"
 ```
 
 ### Response Format
@@ -115,7 +115,7 @@ The rightmost fields are the data fields requested in the same order as in the r
 
 For example:
 ```
-$ curl -L "http://gameads-admin.applifier.com/stats/acquisition-api?apikey=c4ca4238a0b923820dcc509a6f75849bc81e728d9d4c2f636f067f89cc14862c&splitBy=country,campaign"
+$ curl -L "https://gameads-admin.applifier.com/stats/acquisition-api?apikey=c4ca4238a0b923820dcc509a6f75849bc81e728d9d4c2f636f067f89cc14862c&splitBy=country,campaign"
 Date,Target campaign id,Target name,Country code,Country tier,clicks,installs,spend
 2013-03-01 00:00:00,"50ed569d57fe1f324a15fbf7","Campaign #5","AU",2,71,30,"45.00"
 2013-03-01 00:00:00,"50ed569d57fe1f324a15fbf7","Campaign #5","CA",2,129,88,"132.00"

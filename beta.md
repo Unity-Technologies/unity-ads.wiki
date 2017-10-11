@@ -5,6 +5,6 @@ Sort: 3
 
 <script type="text/javascript">
 
-window.location = "http://unityads.unity3d.com/help/monetization/getting-started"
+window.location = "https://unityads.unity3d.com/help/monetization/getting-started"
 
 </script>

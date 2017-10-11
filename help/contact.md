@@ -48,11 +48,11 @@ The Sales team can work with you to answer any prospective business questions or
 
 We look forward in hearing from you!
 
-[1]: http://dashboard.unityads.unity3d.com
+[1]: https://dashboard.unityads.unity3d.com
 [2]: mailto:adops@unity3d.com
 [3]: mailto:unityads-support@unity3d.com
 [4]: mailto:unityads-sales@unity3d.com
 [5]: https://github.com/Unity-Technologies/unity-ads-android/releases
 [6]: https://www.assetstore.unity3d.com/en/#!/content/66123
-[7]: http://unity3d.com/get-unity/download/archive
+[7]: https://unity3d.com/get-unity/download/archive
 [11]: https://github.com/Unity-Technologies/unity-ads-ios

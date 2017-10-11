@@ -127,8 +127,8 @@ If the *status* field is not present, any available errors are available in the 
 
 #### Kochava
 [Kochava][12] documentation:
-- <a href="http://support.kochava.com" target="_blank">Kochava support</a>
-- <a href="http://support.kochava.com/campaign-management/create-an-install-campaign" target="_blank">Create an install campaign</a>
+- <a href="https://support.kochava.com" target="_blank">Kochava support</a>
+- <a href="https://support.kochava.com/campaign-management/create-an-install-campaign" target="_blank">Create an install campaign</a>
 
 
 [1]: https://zencoder.com/en/formats
@@ -139,8 +139,8 @@ If the *status* field is not present, any available errors are available in the 
 [6]: https://developer.apple.com/library/ios/#documentation/AdSupport/Reference/ASIdentifierManager_Ref/ASIdentifierManager.html
 [7]: https://developer.android.com/google/play-services/id.html
 [8]: https://developer.android.com/reference/android/provider/Settings.Secure.html#ANDROID_ID
-[9]: http://unityads.unity3d.com/help/advertising/s2s-install-tracking#postback-url-request
+[9]: https://unityads.unity3d.com/help/advertising/s2s-install-tracking#postback-url-request
 [10]: https://www.appsflyer.com/
 [11]: https://www.adjust.com/
 [12]: https://www.kochava.com/
-[13]: http://support.kochava.com/
+[13]: https://support.kochava.com/

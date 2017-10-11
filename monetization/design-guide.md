@@ -17,5 +17,5 @@ To get an idea of just how much rewarded video ads can impact your game, check o
 Please [contact us][1] with any questions or comments you might have about designing your game with Unity Ads in mind.
 
 [1]:../help/contact
-[2]:http://blogs.unity3d.com/2015/04/15/a-designers-guide-to-using-video-ads
-[3]:http://blogs.unity3d.com/2016/04/20/best-practices-for-rewarded-video-ads-2
+[2]:https://blogs.unity3d.com/2015/04/15/a-designers-guide-to-using-video-ads
+[3]:https://blogs.unity3d.com/2016/04/20/best-practices-for-rewarded-video-ads-2

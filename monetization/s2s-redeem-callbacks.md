@@ -3,7 +3,7 @@ Title: Server-to-Server (S2S) Redeem Callbacks
 Sort: 70
 */
 
-![S2S callback illustration](http://cdn.applifier.com/files/unityads_s2s_illustration.png)
+![S2S callback illustration](https://cdn.applifier.com/files/unityads_s2s_illustration.png)
 
 Server-to-server callbacks are sent to your server when a user has watched an ad. You can use these callbacks to reward players with virtual goods and to e.g. detect and prevent cheating.
 
@@ -69,7 +69,7 @@ iOS example:
 ```
 
 #### Callback Origin
-The callback will come from the IP addresses/networks listed in [http://static.applifier.com/public_ips.json](http://static.applifier.com/public_ips.json) - the list will be updated on the first of each month. Publisher can safely ignore or block callbacks from everywhere else.
+The callback will come from the IP addresses/networks listed in [https://static.applifier.com/public_ips.json](https://static.applifier.com/public_ips.json) - the list will be updated on the first of each month. Publisher can safely ignore or block callbacks from everywhere else.
 
 #### Callback URL Format
 The request is a HTTP/1.1 GET request to an URL of the following format:
@@ -81,7 +81,7 @@ where the parameters and the contents can be explained as follows.
 
 |Parameter|Content|
 |---------|-------|
-|CALLBACK_URL|The base URL of the callback URL, for example: `http://developer.example.com/award.php?productid=1234`. To configure this, contact unityads-support@unity3d.com |
+|CALLBACK_URL|The base URL of the callback URL, for example: `https://developer.example.com/award.php?productid=1234`. To configure this, contact unityads-support@unity3d.com |
 |SEPARATOR1|`&` or `?`: If `?` does not exist in the URL yet, `?` is used, otherwise `&` is used.|
 |SID|the User ID or any custom data you want to send to your endpoint. Above examples illustrate setting the Server ID on different platforms. For example `1234567890`|
 |SEPARATOR|`&`|

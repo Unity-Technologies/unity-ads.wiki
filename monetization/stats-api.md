@@ -21,7 +21,7 @@ The API key must be included in the authentication GET request, as the `apikey` 
 
 After a successful authentication, the server will respond with a 302 HTTP-redirect message with the data URL, located in the `Location` HTTP-header.
 
-The real data is fetched from the redirect URL. This is standard HTTP behavior that is supported by all HTTP clients. For example `curl -L "http://gameads-admin.applifier.com/stats/monetization-api?apikey=APIKEY"` will directly output the file to the console.
+The real data is fetched from the redirect URL. This is standard HTTP behavior that is supported by all HTTP clients. For example `curl -L "https://gameads-admin.applifier.com/stats/monetization-api?apikey=APIKEY"` will directly output the file to the console.
 
 The statistics server will not work if accessed without a valid URL signature. If the authentication fails, the authentication server will respond with an HTTP/1.1 200 OK header, with an error message in the body:
 
@@ -36,13 +36,13 @@ The statistics server will not work if accessed without a valid URL signature. I
 The monetization statistics API supports the following request format:
 
 ```
-http://gameads-admin.applifier.com/stats/monetization-api?apikey=<apikey>&fields=<fields>[&splitBy=<splitbyfields>][&scale=<scale>][&start=<startDate>][&end=<endDate>][&sourceIds=<sourceIds>]
+https://gameads-admin.applifier.com/stats/monetization-api?apikey=<apikey>&fields=<fields>[&splitBy=<splitbyfields>][&scale=<scale>][&start=<startDate>][&end=<endDate>][&sourceIds=<sourceIds>]
 ```
 
 For Example:
 
 ```
-curl -L "http://gameads-admin.applifier.com/stats/monetization-api?apikey=a0db655ac99b68cb4d1835e878e06473277dd061782dbeec813cb3b14cb723ee&splitBy=zone,country&fields=adrequests,available,views,revenue&start=2016-01-01&end=2016-10-01&scale=day&sourceIds=1003843" > ~/Desktop/UnityAdsMonetization.csv
+curl -L "https://gameads-admin.applifier.com/stats/monetization-api?apikey=a0db655ac99b68cb4d1835e878e06473277dd061782dbeec813cb3b14cb723ee&splitBy=zone,country&fields=adrequests,available,views,revenue&start=2016-01-01&end=2016-10-01&scale=day&sourceIds=1003843" > ~/Desktop/UnityAdsMonetization.csv
 ```
 
 ##### Definitions:

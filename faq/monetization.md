@@ -296,16 +296,16 @@ It does not mean the funds have been paid, it means they have been cleared. The 
 [⇧ Back to top](#payment-faqs)
 
 
-[1]: http://unity3d.com/get-unity/download/archive
-[2]: http://unity3d.com/unity/qa/patch-releases
-[3]: http://docs.unity3d.com/Manual/UnityAdsHowTo.html
+[1]: https://unity3d.com/get-unity/download/archive
+[2]: https://unity3d.com/unity/qa/patch-releases
+[3]: https://docs.unity3d.com/Manual/UnityAdsHowTo.html
 [4]: https://www.assetstore.unity3d.com/en/#!/content/21027
 [5]: https://itunes.apple.com/us/app/crossy-road-endless-arcade-hopper/id924373886?mt=8
 [6]: https://play.google.com/store/apps/details?id=com.yodo1.crossyroad
-[7]: http://madewith.unity.com/games/crossy-road
+[7]: https://madewith.unity.com/games/crossy-road
 [8]: https://itunes.apple.com/us/app/temple-run-2/id572395608?mt=8
 [9]: https://play.google.com/store/apps/details?id=com.imangi.templerun2
-[10]: http://madewith.unity.com/games/temple-run-2
+[10]: https://madewith.unity.com/games/temple-run-2
 [11]: https://itunes.apple.com/us/app/sonic-dash/id582654048?mt=8
 [12]: https://play.google.com/store/apps/details?id=com.sega.sonicdash
 [13]: https://itunes.apple.com/us/app/4-pics-1-word/id595558452?mt=8
