@@ -147,9 +147,6 @@ private string gameId = "1486550";
 
 //-------------------------------------------------------------------//
 
-ColorBlock newColorBlock = new ColorBlock();
-public Color green = new Color(0.1F, 0.8F, 0.1F, 1.0F);
-
 [RequireComponent(typeof(Button))]
 public class UnityAdsButton : MonoBehaviour
 {
