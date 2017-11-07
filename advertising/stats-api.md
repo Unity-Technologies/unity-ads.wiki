@@ -106,7 +106,6 @@ The leftmost field is always the `Date`. The date is in ISO format `YYYY-MM-DD H
 
 The next fields are the split dimensions (if selected) in the following order:
 
-- For `source` splitted data, two fields `"Source game id"` and `"Source game name"` will be shown. Game id is an integer.
 - For `target` splitted data, two fields `"Target game id"` and `"Target name"` will be shown.
 - For `campaign` splitted data, two fields `"Target campaign id"` and `"Target name"` will be shown.
 - For `country` splitted data, two fields `"Country code"` and `"Country tier"` will be shown. Country code is the `ISO 3166-1` alpha-2 country codes in upper case based the users’ GeoIP data. `"--"` is shown for those user IPs whose GeoIP location was unknown. - - The country tier is an integer denoting country’s classification in Applifier’s tier structure.
