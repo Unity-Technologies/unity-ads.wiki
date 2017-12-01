@@ -159,10 +159,6 @@ public class UnityAdsButton : MonoBehaviour
         m_Button = GetComponent<Button>();
         if (m_Button) m_Button.onClick.AddListener(ShowAd);
 
-        if (Advertisement.isSupported) {
-            Advertisement.Initialize (gameId, true);
-        }
-
         //---------- ONLY NECESSARY FOR ASSET PACKAGE INTEGRATION: ----------//
 
         if (Advertisement.isSupported) {
