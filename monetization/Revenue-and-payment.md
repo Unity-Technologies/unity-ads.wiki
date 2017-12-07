@@ -29,7 +29,7 @@ For more information, please review documentation on Requesting Ad Revenue Payme
 #### Developer ID
 To find your Developer ID on the [Developer Dashboard](https://developer.cloud.unity3d.com/projects/), select the Operate tab, then Invoices from the left navigation bar. 
 
-![Locate your Developer ID in the Developer Dashboard](http://mdeditor.infra.hq.unity3d.com/uploads/Main/DeveloperID.png)
+![Locate your Developer ID in the Developer Dashboard](https://docs.unity3d.com/ads/DeveloperID.png)
 
 #### Invoice numbers
 Choose an invoice number that makes sense for your finance tracking. For example, you may use “0000001” for your first Unity Ads payment request. If you are submitting an invoice on behalf of a larger company, you may wish to speak with your finance team in order to determine the Invoice Number.
