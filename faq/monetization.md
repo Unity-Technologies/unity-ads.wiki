@@ -6,8 +6,6 @@ Sort: 2
 #### Integration FAQs
 
 * [Which version of Unity should I be using?](#which-version-of-unity-should-i-be-using-)
-* [Which game engines or frameworks are supported?](#which-game-engines-or-frameworks-are-supported-)
-* [Which platforms are supported by Unity Ads?](general#which-platforms-are-supported-with-unity-ads-)
 * [Why am I not able to see any ads in game?](#why-am-i-not-able-to-see-any-ads-in-game-)
 * [Why am I only seeing 2 or 3 ads at a time?](#why-am-i-only-seeing-2-or-3-ads-at-a-time-)
 * [What are some games that currently use Unity Ads?](#what-are-some-games-that-currently-use-unity-ads-)
@@ -34,7 +32,6 @@ Sort: 2
 * [How does the payment process work?](#how-does-the-payment-process-work-)
 * [Can you send payments to my PayPal account?](#can-you-send-payments-to-my-paypal-account-)
 * [What information is required in the invoice?](#what-information-is-required-in-the-invoice-)
-* [Can I be paid as an individual instead of as a comnpany?](#can-i-be-paid-as-an-individual-instead-of-as-a-comnpany-)
 * [Do I need to pay taxes on payments as an individual?](#do-i-need-to-pay-taxes-on-payments-as-an-individual-)
 * [Do I need to provide a VAT number?](#do-i-need-to-provide-a-vat-number-)
 * [When can I expect to be paid?](#when-can-i-expect-to-be-paid-)
