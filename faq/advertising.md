@@ -19,7 +19,6 @@ Sort: 3
 * [Can I block certain source games from showing my campaign?](#can-i-block-certain-source-games-from-showing-my-campaign-)
 * [Can I target certain source games to show my campaign?](#can-i-target-certain-source-games-to-show-my-campaign-)
 * [Can I bid more for a certain source game?](#can-i-bid-more-for-a-certain-source-game-)
-* [Can I target certain categories of games?](#can-i-target-certain-categories-of-games-)
 * [Why did my install volume change?](#why-did-my-install-volume-change-)
 
 ----
@@ -81,15 +80,6 @@ Please [contact the AdOps team][100] to block source games based on the source g
 [⇧ Back to top](#optimization-faqs)
 
 ----
-
-#### Can I target certain source games to show my campaign?
-
-Please [contact the AdOps team][100] to specifically target some source games based on the source game id.
-
-[⇧ Back to top](#optimization-faqs)
-
-----
-
 #### Can I bid more for a certain source game?
 
 Please [contact the AdOps team][100] and let us know which source games you want to bid more and we will configure this for you.
