@@ -19,7 +19,6 @@ Sort: 3
 * [Can I block certain source games from showing my campaign?](#can-i-block-certain-source-games-from-showing-my-campaign-)
 * [Can I target certain source games to show my campaign?](#can-i-target-certain-source-games-to-show-my-campaign-)
 * [Can I bid more for a certain source game?](#can-i-bid-more-for-a-certain-source-game-)
-* [Can I target certain categories of games?](#can-i-target-certain-categories-of-games-)
 * [Why did my install volume change?](#why-did-my-install-volume-change-)
 
 ----
@@ -97,15 +96,6 @@ Please [contact the AdOps team][100] and let us know which source games you want
 [⇧ Back to top](#optimization-faqs)
 
 ----
-
-#### Can I target certain categories of games?
-
-Please [contact the AdOps team][100] and let us know which categories you want to target and we will do it for you.
-
-[⇧ Back to top](#optimization-faqs)
-
-----
-
 #### Why did my install volume change?
 
 Possible Reasons for Changes in Campaign Performance
