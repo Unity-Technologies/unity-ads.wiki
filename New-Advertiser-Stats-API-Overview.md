@@ -10,15 +10,15 @@ Using the Unity Ads Statistics API requires an API key token. You can generate a
 
 You can use the key token in two ways:
 
-1. Place the key token in the GET request URL ‘**apikey**’ parameter. (For example, https://stats.unityads.unity3d.com/organizations/:organization_id/reports/acquisitions?apikey=<token>) 
+1. Place the key token in the GET request URL ‘**apikey**’ parameter. (For example, https://stats.unityads.unity3d.com/organizations/:organization_id/reports/acquisitions?apikey=:APIkey) 
 
-2. Place the key token in the ‘**Authorization**’ header of the GET request, prefixed with ‘**Bearer**’. (For example, curl https://stats.unityads.unity3d.com/organizations/:organization_id/reports/acquisitions -H "Authorization: Bearer <token>") 
+2. Place the key token in the ‘**Authorization**’ header of the GET request, prefixed with ‘**Bearer**’. (For example, curl https://stats.unityads.unity3d.com/organizations/:organization_id/reports/acquisitions -H "Authorization: Bearer :APIkey") 
 
 ## **GET Request**
 
 Make a GET request to the following example URL:
 
-* URL: https://stats.unityads.unity3d.com/organizations/:organizationId/reports/acquisitions?splitBy=campaignSet,country&fields=timestamp,campaignSet,country,clicks,installs,spend&apikey=<token>
+* URL: https://stats.unityads.unity3d.com/organizations/:organizationId/reports/acquisitions?splitBy=campaignSet,country&fields=timestamp,campaignSet,country,clicks,installs,spend&apikey=:APIkey
 
 The following parameters define the period and scope of requested data:
 
@@ -133,6 +133,7 @@ Split 'campaign' data results in two fields:
 ### Example response
 
 $ curl -L "https://stats.unityads.unity3d.com/organizations/:organizationId/reports/acquisitions?splitBy=campaignSet,country&fields=timestamp,campaignSet,country,clicks,installs,spend&apikey=:APIkey"
+
 
 timestamp,campaign set id,campaign set name,country,clicks,installs,spend
 2013-03-01T00:00:00.000Z,50ed569d57fe1f324a15fbf7,"Campaign set #5",AU,71,30,45
