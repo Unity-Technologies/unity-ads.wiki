@@ -1,5 +1,7 @@
-## **New Advertiser Stats API Overview**
-/* Title: New Advertiser Stats API Overview Sort: 31 */
+/*
+Title: New Advertiser Stats API Overview
+Sort: 31
+*/
 
 *Note: The following documentation applies to the API beta version; aspects of the domain and/or functionality are subject to change for general release.* 
 
