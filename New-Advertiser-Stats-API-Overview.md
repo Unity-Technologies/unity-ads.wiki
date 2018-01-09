@@ -3,6 +3,8 @@ Title: New Advertiser Stats API Overview
 Sort: 31
 */
 
+*Note: The new advertiser stats API should be only used to pull data regarding games/apps migrated to our new Unity Ads advertiser dashboard. If your game/app is not running in the new dashboard, you should still use the existing [advertiser stats API](https://unityads.unity3d.com/help/advertising/stats-api).
+
 *Note: The following documentation applies to the API beta version; aspects of the domain and/or functionality are subject to change for general release.* 
 
 The Statistics API is an HTTP interface that allows advertisers to retrieve acquisition statistics data in CSV format. 
