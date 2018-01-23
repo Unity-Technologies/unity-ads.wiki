@@ -14,8 +14,6 @@ Unity Ads can be integrated via the Unity Engine, or directly into your native i
 
 - XCode integration, [click here][3].
 
-- To update an existing Unity integration from 1.5 -> 2.x, [click here][9].
-
 For Additional questions, please contact us at **unityads-support@unity3d.com**
 
 [1]: design-guide
