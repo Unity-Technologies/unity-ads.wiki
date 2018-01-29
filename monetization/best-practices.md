@@ -33,7 +33,7 @@ Like any other game mechanic, remember that effective ads implementation require
 #### Let the player choose
 Allow players to opt in to watching ads, so they can choose between skipping them or receiving a reward. When players voluntarily watch an ad, they are more likely to pay attention and show interest in the advertised product. This is turn increases the quality of your impressions.
 
-![Opt-in Rewarded Ad](https://cdn.applifier.com/files/Rovio1.png)
+![Opt-in Rewarded Ad](https://github.com/Applifier/unity-ads/wiki/monetization/Rovio1.PNG)
 > _Example of rewarded ads implementation with opt-in, courtesy of Rovio._
 
 #### Identify the right incentive
