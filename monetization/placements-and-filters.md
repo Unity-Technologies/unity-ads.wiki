@@ -20,7 +20,7 @@ The **AD PLACEMENTS** tab displays a list of all Placements associated with the 
 
 ![Platform Placements list](https://github.com/Applifier/unity-ads/wiki/monetization/PlatformPlacementsList.png)
 
-_A list of Placements for the specified platform._
+<p align="center"><i>A list of Placements for the specified platform.</i></p>
 
 Rewarded Video Placements are often the most effective implementation of Unity Ads in your game. Learn more about why in our **[Best practices guide](https://unityads.unity3d.com/help/monetization/design-guide)**.
 
@@ -35,7 +35,7 @@ To create a new Placement, select **ADD NEW PLACEMENT** to open the **Create a n
 
 ![Create New Placement](https://github.com/Applifier/unity-ads/wiki/monetization/CreateNewPlacement.png)
 
-_Creating a new Placement in the dashboard._
+<p align="center"><i>Creating a new Placement in the dashboard.</i></p>
 
 ### Editing existing Placements
 Select **EDIT** next to the Placement you wish to edit to bring up the **Edit placement** configuration window. You can edit the same fields available through the Placement creation process.
@@ -56,7 +56,7 @@ Unity Ads provides tools to refine your ad Placement strategy by targeting speci
 
 ![Ad content filters](https://github.com/Applifier/unity-ads/wiki/monetization/AdContentFilters.png)
 
-_Applying ad content filters in the dashboard._
+<p align="center"><i>Applying ad content filters in the dashboard.</i></p>
 
 Using a combination of these three sections is the best way to ensure certain content gets excluded. For example, if your game targets users under 13 years old, checking the following would safely  reduce the possibility of them seeing ad content related to gambling:
 
