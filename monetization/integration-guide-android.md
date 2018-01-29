@@ -1,7 +1,7 @@
 /*
-Title: Integration Guide for Android Studio
+Title: Integration guide for Android Studio
 Description: A guide to integrating the Unity Ads SDK for native Android apps
-Sort: 13
+Sort: 50
 */
 
 This guide will show you how to integrate Unity Ads into an Android Studio project, i.e. when developing native Android apps.

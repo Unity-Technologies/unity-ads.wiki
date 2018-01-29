@@ -1,7 +1,7 @@
 /*  
-Title: Integration Guide for Unity
+Title: Integration guide for Unity
 Description: A guide to integrating Unity Ads in Unity  
-Sort: 11  
+Sort: 30 
 */
 
 This guide covers both methods for integrating Unity Ads in the Unity engine:
@@ -99,7 +99,7 @@ To reward players for completing a video ad, use the `HandleShowResult` callback
 2. Pass the method as a parameter when when calling `Show()`.
 3. Call `Show()` with the `"rewardedVideo"` placement to make the video unskippable.
 
-**Note**: See [Unity Ads documentation](https://unityads.unity3d.com/help/monetization/placements) for more detailed information on `placements`.
+**Note**: See [Unity Ads documentation](https://unityads.unity3d.com/help/monetization/placements-and-filters) for more detailed information on `placements`.
 
 ```cs
 void ShowRewardedVideo ()
@@ -205,7 +205,7 @@ For further guidance, see the [Unity Ads forum](https://forum.unity3d.com/forums
 
 ## Managing settings in the Ads Dashboard
 
-Use settings to modify placements and other game-specific settings in your project. (See [Unity Ads documentation](https://unityads.unity3d.com/help/monetization/placements) for further information on placements.)
+Use settings to modify placements and other game-specific settings in your project. (See [Unity Ads documentation](https://unityads.unity3d.com/help/monetization/placements-and-filters) for further information on placements.)
 
 1. In your web browser, navigate to the [Unity Ads Dashboard](https://dashboard.unityads.unity3d.com/), using your Unity Developer Network [UDN](https://id.unity.com/account/new) Account, and locate the project for your game. <br/> <br/>
     ![Unity Ads Dashboard with project selection highlighted](https://docs.unity3d.com/uploads/Main/DashSelectProject.png "Unity Ads Dashboard with project selection highlighted")
@@ -213,5 +213,5 @@ Use settings to modify placements and other game-specific settings in your proje
 2. Select an applicable platform (iOS or Android). <br/><br/> 
     ![Unity Ads Dashboard with platform selection highlighted](https://docs.unity3d.com/uploads/Main/DashSelectStore.png "Unity Ads Dashboard with platform selection highlighted")
 
-3. Select placement. (See [Unity Ads documentation](https://unityads.unity3d.com/help/monetization/placements).) <br/><br/> 
+3. Select placement. (See [Unity Ads documentation](https://unityads.unity3d.com/help/monetization/placements-and-filters).) <br/><br/> 
     ![Unity Ads Dashboard showing placement information](https://docs.unity3d.com/uploads/Main/DashSelectPlacement.png "Unity Ads Dashboard showing placement information")

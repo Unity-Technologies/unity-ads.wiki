@@ -1,7 +1,7 @@
 /*
-Title: Integration Guide for XCode (iOS)
+Title: Integration guide for iOS (XCode)
 Description: A guide to integrating the Unity Ads SDK for iOS  
-Sort: 12  
+Sort: 40  
 */
 
 This guide will show you how to integrate Unity Ads into a native iOS project in Objective-C or Swift.

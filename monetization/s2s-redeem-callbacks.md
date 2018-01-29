@@ -1,6 +1,6 @@
 /*
-Title: Server-to-Server (S2S) Redeem Callbacks  
-Sort: 70
+Title: Server-to-server (S2S) redeem callbacks  
+Sort: 80
 */
 
 ![S2S callback illustration](https://cdn.applifier.com/files/unityads_s2s_illustration.png)

@@ -13,32 +13,30 @@ If you are unable to access the Unity Ads dashboard, or use the Contact form, pl
 * If if unable to add store details, the Store URL of your published game.
 * If awaiting campaign moderation, the name of the campaign.
 
-#### Unity Ads AdOps Team
-
-**Contact Email:** [adops@unity3d.com][2]  
-
-The AdOps team primarily handles questions related to running and optimizing campaigns for your games, or issues related to performance if you are monetizing with Unity Ads.
-
 #### Unity Ads Support Team
 
 **Contact Email:** [unityads-support@unity3d.com][3]
 
-The Support team handles general questions and any technical issues you may have with Unity Ads.
+The Support team handles general questions and any technical issues you may have integrating Unity Ads into your game.
 
-If you have a technical issue, please provide a link to your device's error log or debug output, and provide a download link to a build that we can test locally and attempt to reproduce the issue.
+If you have a technical issue, please provide a device log or debug output, along with clear steps to reproduce the issue, and a description of where ads appear in your game.
 
-Additionally, please provide us with clear steps to reproduce the issue, and describe where in your game ads are supposed to be shown.
-
-Lastly, please provide us with a list of products along with the version numbers of those products used in your Unity Ads integration:
+Lastly, please provide a list of products along with the version numbers of those products used in your Unity Ads integration:
 
 * the [Unity Ads Native Android SDK][5],
 * the [Unity Ads Native iOS SDK][11],
 * the [Unity Ads asset package][6],
 * or the Services window in [Unity][7].
 
-If you're using a framework or game engine other than Unity, please let us know which one you are using, and which version it is.
+If you're using a framework or game engine other than Unity, please tell us which one and which version you're using.
 
 To ensure the stability and reliability of your integration, please make sure you are using the latest version of Unity Ads.
+
+#### Unity Ads AdOps Team
+
+**Contact Email:** [adops@unity3d.com][2]  
+
+The AdOps team primarily handles questions related to running and optimizing campaigns for your games.
 
 #### Unity Ads Sales Team
 

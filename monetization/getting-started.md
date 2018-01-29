@@ -1,29 +1,28 @@
 /*
-Title: Getting Started
-Description: Step-by-step Guide to Getting Started with Unity Ads  
+Title: Getting started
 Sort: 1
 */
 
-Unity Ads is a video ad network for iOS and Android that allows you to easily monetize your iOS and Android games.
 
-Unity Ads can be integrated via the Unity Engine, or directly into your native iOS and Android projects.
+## Overview
+[Unity Ads](https://unity3d.com/solutions/mobile-monetization) is a video ad network for iOS and Android that allows you to quickly and effectively monetize your games. Getting started is easy!
 
-- Unity Engine integration, [click here][5].
+## At a glance
+### Integration
+Integrate Unity Ads via the Unity Engine, or directly into your native iOS and Android projects.
 
-- Android Studio integration, [click here][4].
+- For Unity engine integration, [click here](https://unityads.unity3d.com/help/monetization/integration-guide-unity).
+- For iOS (XCode) integration, [click here](https://unityads.unity3d.com/help/monetization/integration-guide-ios).
+- For Android Studio integration, [click here](https://unityads.unity3d.com/help/monetization/integration-guide-android).
 
-- XCode integration, [click here][3].
+### Implementation
+Be sure to review our **[Best practices guide](https://unityads.unity3d.com/help/monetization/best-practices)** for a better understanding of how to leverage design to maximize your ads revenue. It includes plenty of tips, resources, and case studies for inspiration.
 
-For Additional questions, please contact us at **unityads-support@unity3d.com**
+### Management and analysis 
+The [Unity Developer Dashboard](https://operate.dashboard.unity3d.com) allows you to [manage your ads implementation](https://unityads.unity3d.com/help/monetization/dashboard-guide). Use the dashboard's [robust metrics tools](https://unityads.unity3d.com/help/monetization/statistics) to adopt a data-driven approach to fine-tuning your monetization strategy.  
 
-[1]: design-guide
-[2]: ../account-migration-notice
-[3]: integration-guide-ios
-[4]: integration-guide-android
-[5]: integration-guide-unity
-[6]: integration-guide-unity#using-the-services-window
-[7]: integration-guide-unity#using-the-asset-package
-[8]: ../help/resources
-[9]: 2.0-upgrade-guide-unity
-[101]: https://dashboard.unityads.unity3d.com
-[102]: https://unityads.unity3d.com/admin
+### Support
+Have questions? We're here to help! The following resources can assist in addressing your issue:
+- Browse the Unity Ads [community forums](https://forum.unity.com/forums/unity-ads.67/).
+- Search the Unity Ads [monetization Knowledge Base](https://support.unity3d.com/hc/en-us/sections/201163835-Ads-Publishers).
+- Contact [Unity Ads support](mailto:unityads-support@unity3d.com) with your inquiry.
