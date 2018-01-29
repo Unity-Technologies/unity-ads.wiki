@@ -23,13 +23,15 @@ To link your game to its published retail product, select **ADD STORE DETAILS** 
 
 For the Google Play store, enter the game’s **bundleID**, Extract the bundleID from your game’s URL, as shown in the highlighted section of the following URL:
 
-![Google bundleID](https://cdn.applifier.com/files/GoogleBundleID.png)
-> _Locating your game’s Google Play bundleID._  
+![Google bundleID](https://github.com/Applifier/unity-ads/wiki/monetization/GoogleBundleID.png)
+
+_Locating your game’s Google Play bundleID._  
 
 For the iTunes store, extract the game’s **storeID** from its URL, as shown in the highlighted section of the following URL:
 
-![Ad content filters](https://cdn.applifier.com/files/AppleStoreID.png)
-> _Locating your game’s iTunes storeID._
+![Ad content filters](https://github.com/Applifier/unity-ads/wiki/monetization/AppleStoreID.png)
+
+_Locating your game’s iTunes storeID._
 
 **Note** : If you released your game recently, our system may not be able to access its store information. 
 
@@ -46,8 +48,9 @@ To access the Ads monetization dashboard, navigate to the Developer Dashboard an
 
 Selecting a Project from the **Projects** menu allows you to manage its [Placements](https://unityads.unity3d.com/help/monetization/placements-and-filters) and [metrics](https://unityads.unity3d.com/help/monetization/statistics) reports. At any time, you can return to the Projects menu by selecting the up arrow icon, or navigate directly to another Project by opening the Project drop-down menu.
 
-![Dashboard Navigation](https://cdn.applifier.com/files/DashNavigation.png)
-> _Navigating Projects in the Ads dashboard._
+![Dashboard Navigation](https://github.com/Applifier/unity-ads/wiki/monetization/DashNavigation.png)
+
+_Navigating Projects in the Ads dashboard._
 
 ### Managing Projects
 #### Adding Projects 
@@ -66,13 +69,15 @@ Follow these steps to configure a new Project for Ads:
 1. From the **Projects** page, select **ADD NEW PROJECT**.
 2. Select the **Create a new project and enable Unity Ads** radio button, then enter a name for the new Project.
 
-![New Ads Project](https://cdn.applifier.com/files/NewAdsProject.png)
-> _Creating a new Unity Ads-enabled Project in the dashboard._
+![New Ads Project](https://github.com/Applifier/unity-ads/wiki/monetization/NewAdsProject.png)
+
+_Creating a new Unity Ads-enabled Project in the dashboard._
 
 3. Check the platforms (Apple App Store or Google Play) you wish to publish on. If the game is in development, check **This game has not been published yet**. If the game is released, uncheck that option and use the game’s lookup ID to link it to the dashboard (for more information on how to do this, see the above section on [Store details](#store-details-optional)). 
 
-![Select Platforms](https://cdn.applifier.com/files/EditPlatforms.png)
-> _Enabling platforms for a new Project in the dashboard._
+![Select Platforms](https://github.com/Applifier/unity-ads/wiki/monetization/EditPlatforms.png)
+
+_Enabling platforms for a new Project in the dashboard._
 
 #### Editing Projects
 To edit your Project name or [transfer it to a different organization](https://support.unity3d.com/hc/en-us/articles/213524303-How-do-I-transfer-my-Project-to-a-different-Unity-Organization-), navigate to the **Develop** tab of the Developer Dashboard, then select **Settings** > **General** from the left navigation bar.
@@ -90,5 +95,6 @@ You can register an iOS or Android phone or tablet as a test device to test your
 2. Enter your device's name into the first input field.
 3. Enter your **IDFA** (ID for advertising) into the second input field. For more information on locating your device's IDFA, review [this guide](http://blog.mparticle.com/how-to-find-your-mobile-device-identifiers/).
 
-![Register Test Device](https://cdn.applifier.com/files/RegisterTestDevice.png)
-> _Registering test devices on the dashboard._
+![Register Test Device](https://github.com/Applifier/unity-ads/wiki/monetization/RegisterTestDevice.png)
+
+_Registering test devices on the dashboard._
