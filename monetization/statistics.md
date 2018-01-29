@@ -20,7 +20,7 @@ To generate a CSV report for your Organization:
 
 ![Download Raw CSV File](https://github.com/Applifier/unity-ads/wiki/monetization/DownloadRawCSV.png)
 
-_Downloading raw CSV metrics data from the dashboard._
+<p align="center"><i>Downloading raw CSV metrics data from the dashboard.</i></p>
 
 To generate a CSV report for a specific Project, select your Project from the **Operate** tab before following the same steps.
 
@@ -33,13 +33,13 @@ To create automated reports on a specified cadence:
 
 ![Create Automated Report](https://github.com/Applifier/unity-ads/wiki/monetization/AutomatedReport.png)
 
-_Creating automated metrics reports in the dashboard._
+<p align="center"><i>Creating automated metrics reports in the dashboard.</i></p>
 
 4. In the configuration prompt, name the report, then set how to split the data (by country, placement, or platform) and how often you want to generate the report. Finally, enter the email addresses (separated by commas) to receive the reports.
 
 ![Ad content filters](https://github.com/Applifier/unity-ads/wiki/monetization/ConfigureAutomatedReport.png)
 
-_Setting parameters for automated metrics reports in the dashboard._
+<p align="center"><i>Setting parameters for automated metrics reports in the dashboard.</i></p>
 
 ## Using the Monetization Stats API
 ### Overview
