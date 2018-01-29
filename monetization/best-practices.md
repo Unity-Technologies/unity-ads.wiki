@@ -34,49 +34,49 @@ Like any other game mechanic, remember that effective ads implementation require
 Allow players to opt in to watching ads, so they can choose between skipping them or receiving a reward. When players voluntarily watch an ad, they are more likely to pay attention and show interest in the advertised product. This is turn increases the quality of your impressions.
 
 ![Opt-in Rewarded Ad](https://github.com/Applifier/unity-ads/wiki/monetization/Rovio1.PNG)
-> _Example of rewarded ads implementation with opt-in, courtesy of Rovio._
+_Example of rewarded ads implementation with opt-in, courtesy of Rovio._
 
 #### Identify the right incentive
 Encouraging players to voluntarily watch an ad requires a compelling incentive. Successful implementations tend to offer in-game currency, power-ups, additional lives, or consumable items such as potions that help players recover and flourish in the game. 
 
-![Incentivized ads](https://cdn.applifier.com/files/Zynga1.png)
-> _Example of implementing rewarded ads to provide unlock keys, courtesy of Zynga._
+![Incentivized ads](https://github.com/Applifier/unity-ads/wiki/monetization/Zynga1.PNG)
+_Example of implementing rewarded ads to provide unlock keys, courtesy of Zynga._
 
 #### Identify the right placement
 Take the above tip a step further, by choosing the right incentive at the right time and place. When considering your ad [Placements](https://unityads.unity3d.com/help/monetization/placements-and-filters), think about stress points in your game that might be a good opportunity for an injection of resources. Consider the following examples to spur the creative process:
 
 - Implement a special shop type that allows the player to purchase unique items in exchange for watching an ad.
 
-![Specialty Merchant](https://cdn.applifier.com/files/NextGames.png)
-> _Example of implementing rewarded ads as a specialty merchant, courtesy of Next Games._
+![Specialty Merchant](https://github.com/Applifier/unity-ads/wiki/monetization/NextGames.png)
+_Example of implementing rewarded ads as a specialty merchant, courtesy of Next Games._
 
 - Augment retention mechanics by boosting their rewards in exchange for watching an ad. For example, double the rewards from a daily login bonus, or offer extra daily attempts to win in-game prizes. 
 
-![Double Login Bonus](https://cdn.applifier.com/files/Futureplay1.png)
-> _Example of implementing rewarded ads to boost daily login bonuses, courtesy of Futureplay._
+![Double Login Bonus](https://github.com/Applifier/unity-ads/wiki/monetization/Futureplay1.PNG)
+_Example of implementing rewarded ads to boost daily login bonuses, courtesy of Futureplay._
 
-![Extra Spins](https://cdn.applifier.com/files/Zynga2.png)
-> _Example of implementing rewarded ads to provide extra chances at prizes, courtesy of Zynga._
+![Extra Spins](https://github.com/Applifier/unity-ads/wiki/monetization/Zynga2.png)
+_Example of implementing rewarded ads to provide extra chances at prizes, courtesy of Zynga._
 
 - Create a fun mini-game available to players that choose to watch an ad.
 
-![Carnival Mini-Game](https://cdn.applifier.com/files/Futureplay2.png)
-> _Example of implementing rewarded ads as a mini-game, courtesy of Futureplay._
+![Carnival Mini-Game](https://github.com/Applifier/unity-ads/wiki/monetization/Futureplay2.PNG)
+_Example of implementing rewarded ads as a mini-game, courtesy of Futureplay._
 
 - Allow players to continue playing if they run out of lives, in exchange for watching an ad.
 
-![Continue Playing](https://cdn.applifier.com/files/Rovio2.png)
-> _Example of implementing rewarded ads to provide extra lives, courtesy of Rovio._
+![Continue Playing](https://github.com/Applifier/unity-ads/wiki/monetization/Rovio2.PNG)
+_Example of implementing rewarded ads to provide extra lives, courtesy of Rovio._
 
 - When starting a new game session, promote engagement by presenting a chance to receive 30 minutes of double points or earned currency in exchange for watching an ad. 
 
-![Double Currency](https://cdn.applifier.com/files/Futureplay3.png)
-> _Example of implementing rewarded ads to boost earned currency for a period, courtesy of Futureplay._
+![Double Currency](https://github.com/Applifier/unity-ads/wiki/monetization/Futureplay3.png)
+_Example of implementing rewarded ads to boost earned currency for a period, courtesy of Futureplay._
 
 - Offer a power-up or boost if the player is about to lose, in exchange for watching an ad.
 
-![Avoid Losing](https://cdn.applifier.com/files/Twimler.png)
-> _Example of implementing rewarded ads to stave off losing, courtesy of Twimler._
+![Avoid Losing](https://github.com/Applifier/unity-ads/wiki/monetization/Twimler.png)
+_Example of implementing rewarded ads to stave off losing, courtesy of Twimler._
 
 - Get creative! Offer players earned currency when they don’t have enough to purchase an item at a shop; place a character or shop right before a challenging boss fight that offers to completely heal and regenerate the player character’s resources; offer a unique consumable boost to help push players who continue to fail a mission over the top. 
 
