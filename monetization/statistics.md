@@ -18,8 +18,9 @@ To generate a CSV report for your Organization:
 2. Under the **DOWNLOAD RAW DATA IN CSV FORMAT** section, configure the parameters of your report. Specify the date range, data split (by platform, country, and placement), and granularity of statistics reported.
 3. Click the **DOWNLOAD** button.
 
-![Download Raw CSV File](https://cdn.applifier.com/files/DownloadRawCSV.png)
-> _Downloading raw CSV metrics data from the dashboard._
+![Download Raw CSV File](https://github.com/Applifier/unity-ads/wiki/monetization/DownloadRawCSV.png)
+
+_Downloading raw CSV metrics data from the dashboard._
 
 To generate a CSV report for a specific Project, select your Project from the **Operate** tab before following the same steps.
 
@@ -30,13 +31,15 @@ To create automated reports on a specified cadence:
 2. Select **Statistics** from the left navigation bar.
 3. Under the **CONFIGURE AUTOMATED REPORTING** section, click the **ADD NEW REPORT** button. 
 
-![Create Automated Report](https://cdn.applifier.com/files/AutomatedReport.png)
-> _Creating automated metrics reports in the dashboard._
+![Create Automated Report](https://github.com/Applifier/unity-ads/wiki/monetization/AutomatedReport.png)
+
+_Creating automated metrics reports in the dashboard._
 
 4. In the configuration prompt, name the report, then set how to split the data (by country, placement, or platform) and how often you want to generate the report. Finally, enter the email addresses (separated by commas) to receive the reports.
 
-![Ad content filters](https://cdn.applifier.com/files/ConfigureAutomatedReport.png)
-> _Setting parameters for automated metrics reports in the dashboard._
+![Ad content filters](https://github.com/Applifier/unity-ads/wiki/monetization/ConfigureAutomatedReport.png)
+
+_Setting parameters for automated metrics reports in the dashboard._
 
 ## Using the Monetization Stats API
 ### Overview
