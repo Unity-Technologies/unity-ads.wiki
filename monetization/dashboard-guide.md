@@ -25,13 +25,13 @@ For the Google Play store, enter the game’s **bundleID**, Extract the bundleID
 
 ![Google bundleID](https://github.com/Applifier/unity-ads/wiki/monetization/GoogleBundleID.png)
 
-_Locating your game’s Google Play bundleID._  
+<p align="center"><i>Locating your game’s Google Play bundleID.</i></p>  
 
 For the iTunes store, extract the game’s **storeID** from its URL, as shown in the highlighted section of the following URL:
 
 ![Ad content filters](https://github.com/Applifier/unity-ads/wiki/monetization/AppleStoreID.png)
 
-_Locating your game’s iTunes storeID._
+<p align="center"><i>Locating your game’s iTunes storeID.</i></p>
 
 **Note** : If you released your game recently, our system may not be able to access its store information. 
 
@@ -50,7 +50,7 @@ Selecting a Project from the **Projects** menu allows you to manage its [Placeme
 
 ![Dashboard Navigation](https://github.com/Applifier/unity-ads/wiki/monetization/DashNavigation.png)
 
-_Navigating Projects in the Ads dashboard._
+<p align="center"><i>Navigating Projects in the Ads dashboard.</i></p>
 
 ### Managing Projects
 #### Adding Projects 
@@ -71,13 +71,13 @@ Follow these steps to configure a new Project for Ads:
 
 ![New Ads Project](https://github.com/Applifier/unity-ads/wiki/monetization/NewAdsProject.png)
 
-_Creating a new Unity Ads-enabled Project in the dashboard._
+<p align="center"><i>Creating a new Unity Ads-enabled Project in the dashboard.</i></p>
 
 3. Check the platforms (Apple App Store or Google Play) you wish to publish on. If the game is in development, check **This game has not been published yet**. If the game is released, uncheck that option and use the game’s lookup ID to link it to the dashboard (for more information on how to do this, see the above section on [Store details](#store-details-optional)). 
 
 ![Select Platforms](https://github.com/Applifier/unity-ads/wiki/monetization/EditPlatforms.png)
 
-_Enabling platforms for a new Project in the dashboard._
+<p align="center"><i>Enabling platforms for a new Project in the dashboard.</i></p>
 
 #### Editing Projects
 To edit your Project name or [transfer it to a different organization](https://support.unity3d.com/hc/en-us/articles/213524303-How-do-I-transfer-my-Project-to-a-different-Unity-Organization-), navigate to the **Develop** tab of the Developer Dashboard, then select **Settings** > **General** from the left navigation bar.
@@ -97,4 +97,4 @@ You can register an iOS or Android phone or tablet as a test device to test your
 
 ![Register Test Device](https://github.com/Applifier/unity-ads/wiki/monetization/RegisterTestDevice.png)
 
-_Registering test devices on the dashboard._
+<p align="center"><i>Registering test devices on the dashboard.</i></p>
