@@ -9,17 +9,6 @@ This guide covers both methods for integrating Unity Ads in the Unity engine:
 * Services Window integration
 * Asset Package integration
 
-**Contents**
-
-* Setting build targets
-* Enabling the Ads Service
-    * Services Window method
-    * Asset Package method
-* Showing an ad
-* Rewarding players for watching ads
-    * Example rewarded ads button code
-* Managing Settings in the Ads Dashboard
-
 ## Setting build targets
 
 Configure your project for a supported platform using the [Build Settings window](BuildSettings).
@@ -63,17 +52,13 @@ Before integrating Ads the Asset Package, you need to create a Unity Ads Game ID
         using UnityEngine.Advertisements;
     ```
 
-2. Inititalize Unity Ads in your script using the copied Game ID string, `gameId`: <br/>
+2. Inititalize Unity Ads early in the game’s runtime lifecycle, preferably at launch, using the copied Game ID string, `gameId`: <br/>
 
 	```
 	    Advertisement.Initialize(string gameId)
 	```
-	
-**Note**: The initialization call typically goes in the `Start()` function of your code.
 
 ## Showing ads
-
-**Note**: Unity Ads is available from the Services Window in Unity 5.2 or later.
 
 With the Service enabled, you can implement the code in any script to display ads.
 
@@ -114,6 +99,7 @@ void HandleShowResult (ShowResult result)
 {
 	if(result == ShowResult.Finished) {
 		Debug.Log("Video completed - Offer a reward to the player");
+		// Reward your player here.
 		
 	}else if(result == ShowResult.Skipped) {
 		Debug.LogWarning("Video was skipped - Do NOT reward the player");
