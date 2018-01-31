@@ -1,5 +1,5 @@
 /*
-Title: Revenue and Payment  
+Title: Revenue and payment  
 Sort: 90
 */
 
@@ -11,8 +11,10 @@ Unity Ads facilitates different campaign types with different billing points (fo
 ### Monetization factors
 The average [eCPM](https://en.wikipedia.org/wiki/Cost_per_mille) for Unity Ads depends on many factors, such as platform, region, player demographics, and in-game placements. The biggest factor is the number of players engaging in your game. The Ads monetization [**Best practices guide**](https://unityads.unity3d.com/help/monetization/best-practices) provides advice on maximizing revenue through strategic implementation.
 
-### Analyzing Revenue
+### Analyzing revenue
 You can view statistics on your Ads monetization on the [Ads Monetization Developer Dashboard](https://operate.dashboard.unity3d.com/). If your revenue displays as $0.00, you may need to be patient. Each time a video is started, it creates an impression. However, Unity only records 1 in 23 ad requests for statistical analysis due to sampling. If you only have a handful of ad requests per day, 1 in 23 is reflected through your stats. Because of this sampling, it usually takes 5000 or more impressions to determine the quality of the users provided. 
+
+For more information on using the Developer Dashboard to analyze revenue metrics, see documentation on [**Monetization statistics**](https://unityads.unity3d.com/help/monetization/statistics).
 
 ## Payment
 ### Invoices

@@ -18,8 +18,9 @@ The **AD PLACEMENTS** tab displays a list of all Placements associated with the 
 - **Video**, which allows users to skip the ad after 5 seconds
 - **Rewarded Video**, which requires user opt-in to watch a video in exchange for incentives, but does not allow skipping
 
-![Platform Placements list](https://cdn.applifier.com/files/PlatformPlacementsList.png)
-> _A list of Placements for the specified platform._
+![Platform Placements list](https://github.com/Applifier/unity-ads/wiki/monetization/PlatformPlacementsList.png)
+
+<p align="center"><i>A list of Placements for the specified platform.</i></p>
 
 Rewarded Video Placements are often the most effective implementation of Unity Ads in your game. Learn more about why in our **[Best practices guide](https://unityads.unity3d.com/help/monetization/design-guide)**.
 
@@ -32,8 +33,9 @@ To create a new Placement, select **ADD NEW PLACEMENT** to open the **Create a n
 - Check **mute audio** if you want the ad to default to muted audio.
 - If you did not check **Rewarded video**, you can specify the number of seconds to **Allow skip after** for ads displayed through this Placement.
 
-![Create New Placement](https://cdn.applifier.com/files/CreateNewPlacement.png)
-> _Creating a new Placement in the dashboard._
+![Create New Placement](https://github.com/Applifier/unity-ads/wiki/monetization/CreateNewPlacement.png)
+
+<p align="center"><i>Creating a new Placement in the dashboard.</i></p>
 
 ### Editing existing Placements
 Select **EDIT** next to the Placement you wish to edit to bring up the **Edit placement** configuration window. You can edit the same fields available through the Placement creation process.
@@ -52,8 +54,9 @@ Unity Ads provides tools to refine your ad Placement strategy by targeting speci
    - **C)** Check options in the **EXCLUDE CONTENT** section to filter out ad content for apps targeting specific age ratings. 
 5. Select **SAVE** to apply your selected filters.
 
-![Ad content filters](https://cdn.applifier.com/files/AdContentFilters.png)
-> _Applying ad content filters in the dashboard._
+![Ad content filters](https://github.com/Applifier/unity-ads/wiki/monetization/AdContentFilters.png)
+
+<p align="center"><i>Applying ad content filters in the dashboard.</i></p>
 
 Using a combination of these three sections is the best way to ensure certain content gets excluded. For example, if your game targets users under 13 years old, checking the following would safely  reduce the possibility of them seeing ad content related to gambling:
 
