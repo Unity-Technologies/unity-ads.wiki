@@ -1,6 +1,6 @@
 /*  
 Title: Advertising FAQs  
-Sort: 40  
+Sort: 2  
 */
 
 #### Setup FAQs
