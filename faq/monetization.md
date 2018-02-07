@@ -201,9 +201,7 @@ Our system always selects the best (ie. in terms of money) possible campaigns fo
 
 #### How much money can I expect to make with my game?
 
-The revenue for your game depends on many factors - which platform are you on (iOS or Android), from which country your players are from, what kind of placements you do, etc., but most important is the number of players you have.
-
-Typically the revenue delivered per 1000 video starts is between 6 .. 12 USD, depending on the country.
+The average [eCPM](https://en.wikipedia.org/wiki/Cost_per_mille) for Unity Ads depends on many factors, such as platform, region, player demographics, and in-game placements. The biggest factor is the number of players engaging in your game. The Ads monetization [**Best practices guide**](https://unityads.unity3d.com/help/monetization/best-practices) provides advice on maximizing revenue through strategic implementation.
 
 [⇧ Back to top](#revenue-faqs)
 
