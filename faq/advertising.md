@@ -65,33 +65,9 @@ The first and foremost is to have an enticing advertisement. A video which is cl
 
 ----
 
-#### Is it possible to A/B test campaign creatives?
-
-Yes, please [contact the AdOps team][100] for more information.
-
-[⇧ Back to top](#optimization-faqs)
-
-----
-
 #### Can I block certain source games from showing my campaign?
 
 Please [contact the AdOps team][100] to block source games based on the source game id.
-
-[⇧ Back to top](#optimization-faqs)
-
-----
-
-#### Can I target certain source games to show my campaign?
-
-Please [contact the AdOps team][100] to specifically target some source games based on the source game id.
-
-[⇧ Back to top](#optimization-faqs)
-
-----
-
-#### Can I bid more for a certain source game?
-
-Please [contact the AdOps team][100] and let us know which source games you want to bid more and we will configure this for you.
 
 [⇧ Back to top](#optimization-faqs)
 
