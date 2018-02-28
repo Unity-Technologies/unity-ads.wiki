@@ -43,11 +43,11 @@ Select **EDIT** next to the Placement you wish to edit to bring up the **Edit pl
 **Note**: You cannot edit the **PlacementID**, nor does it change if the Placement **Name** does.
 
 ## Filtering ad content
-Unity Ads provides tools to refine your ad Placement strategy by targeting specific demographics with specific content.
+Unity Ads provides tools to refine your ad strategy by targeting specific demographics with specific content.
  
 1. From the [**Operate** tab](https://operate.dashboard.unity3d.com) of the Developer Dashboard, select your Project.
 2. Select **Platforms** from the left navigation bar to view a list of your Project's active platforms.
-3. Select the platform with Placements you wish to filter.
+3. Select the platform you wish to filter.
 4. Select the **AD FILTERING** tab to bring up the configuration menu. Here you can exclude ad categories to suit your game's target audience, using the following filter criteria:
    - **A)** Check options in the **GAME CATEGORIES** section to filter out ad content for games of a certain genre.
    - **B)** Check options in the **OTHER CATEGORIES** section to filter out ad content for games containing certain content or themes.
