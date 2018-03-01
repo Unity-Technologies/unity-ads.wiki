@@ -33,4 +33,11 @@ Sort: 1
 #### [When can I expect to be paid?](https://unityads.unity3d.com/help/monetization/Revenue-and-payment#schedule)
 #### [My earnings balance was deducted by the amount invoiced, but I have yet to receive payment. What is the reason for this?](https://unityads.unity3d.com/help/monetization/Revenue-and-payment#schedule)
 
-<!-- IAP Promo FAQs -->
+## IAP Promo FAQs
+#### [Can I delete Placements in the dashboard?](https://support.unity3d.com/hc/en-us/articles/360000326546-Can-I-delete-Placements-in-the-dashboard-)
+#### [How can I cap the frequency of Placements that get called often (e.g. return to lobby)?](https://support.unity3d.com/hc/en-us/articles/360000326526-How-can-I-cap-the-frequency-of-Placements-that-get-called-often-e-g-return-to-lobby-)
+#### [How do I set up a limited-time offer?](https://support.unity3d.com/hc/en-us/articles/360000326466-How-do-I-set-up-a-limited-time-offer-)
+#### [How does are creatives uploaded for different devices and languages handled?](https://support.unity3d.com/hc/en-us/articles/360000326566-How-are-creatives-uploaded-for-different-devices-and-languages-handled-)
+#### [Why am I seeing an error when trying to export my IAP Product Catalog to JSON in Unity 2017.3?](https://support.unity3d.com/hc/en-us/articles/360000326303-Why-am-I-seeing-an-error-when-trying-to-export-my-IAP-Product-Catalog-to-JSON-in-Unity-2017-3-)
+#### [Why doesn’t the creative I uploaded exactly match what I see on my device?](https://support.unity3d.com/hc/en-us/articles/360000326586-Why-doesn-t-the-creative-I-uploaded-exactly-match-what-I-see-on-my-device-)
+#### [Why isn't my Placement showing any Promotions?](https://support.unity3d.com/hc/en-us/articles/360000326446-Why-isn-t-my-Placement-showing-any-Promotions-)
