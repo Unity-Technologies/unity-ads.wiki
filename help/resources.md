@@ -45,6 +45,7 @@ Sort: 1
 * [How-to video: Placements](https://youtu.be/OSXAl82Ov9g)
 * [How-to video: IAP catalogs](https://youtu.be/SGkzskwVMug)
 * [How-to video: Dashboard setup](https://youtu.be/Xbp38T6xis0)
+* [Promo creative template](https://drive.google.com/file/d/1iMp-m9NY7g0Ck6b3BHpJyWeo7dJvu5rn/view)
 * [Implementation code sample](https://drive.google.com/file/d/1NW4WucfzUFMALWelFs-v2aFWrLj5f2cc/view)
 * [Knowledge Base FAQs](https://support.unity3d.com/hc/en-us/sections/360000059083-IAP-Promo)
 
