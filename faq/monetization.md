@@ -8,8 +8,8 @@ Sort: 1
 #### [Why am I not able to see any ads in game?](https://support.unity3d.com/hc/en-us/articles/217262566-Why-don-t-I-see-ads-in-my-game-)
 #### [Why am I only seeing 2 or 3 ads at a time?](https://unityads.unity3d.com/help/monetization/placements-and-filters#fill-rate)
 #### [What are some games that currently use Unity Ads?](https://unityads.unity3d.com/help/monetization/best-practices)
-#### [Is it possible to block certain types of ads from my game?](https://unityads.unity3d.com/help/monetization/placements-and-filters)
-#### [Is it possible to block ads from certain developers?](https://unityads.unity3d.com/help/monetization/placements-and-filters)
+#### [Is it possible to block certain types of ads from my game?](https://unityads.unity3d.com/help/monetization/placements-and-filters#filtering-ad-content)
+#### [Is it possible to block ads from certain developers?](https://unityads.unity3d.com/help/monetization/placements-and-filters#filtering-ad-content)
 #### [Can the daily number of available ads be limited?](https://unityads.unity3d.com/help/monetization/placements-and-filters#fill-rate)
 #### [Can Unity Ads be implemented through mediation?](https://unityads.unity3d.com/help/monetization/getting-started)
 
@@ -26,7 +26,7 @@ Sort: 1
 
 ## Payment FAQs
 #### [How does the payment process work?](https://unityads.unity3d.com/help/monetization/Revenue-and-payment#payment)
-#### [Can you send payments to my PayPal account?](https://unityads.unity3d.com/help/monetization/Revenue-and-payment#payment-method)
+#### [Can you send payments to my PayPal account?](https://unityads.unity3d.com/help/monetization/Revenue-and-payment#payment-methods)
 #### [What information is required in the invoice?](https://unityads.unity3d.com/help/monetization/Revenue-and-payment#invoices)
 #### [Do I need to pay taxes on payments as an individual?](https://unityads.unity3d.com/help/monetization/Revenue-and-payment#tax-considerations)
 #### [Do I need to provide a VAT number?](https://unityads.unity3d.com/help/monetization/Revenue-and-payment#tax-considerations)
