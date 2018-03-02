@@ -129,9 +129,6 @@ The following section details some useful relationships between data points to c
 #### Ad requests with no ad starts
 Test mode may cause this issue. Check to ensure you’ve disabled it. 
 
-#### Impressions without ad requests
-This can occur due to sampling.  For performance reasons, the reported values for ad requests and available ads are sampled and not representative of actual values. The statistics dashboard samples every 23rd request and and multiplies by 23 to obtain an estimated value.
-
 #### Low eCPM
 This number reflects a blend of the volume and quality of impressions your game provides; consider reviewing your integration design and marketing strategy. The following user interaction types are listed in escalating order of quality and earning potential:
  
