@@ -20,13 +20,11 @@ For more information on using the Developer Dashboard to analyze revenue metrics
 ### Invoices
 To receive payment, please submit an invoice to _accountspayable-fi@unity3d.com_. The minimum earnings balance required to submit an invoice is $100 USD. 
 
-1. Download [Payment Request Form](https://static.applifier.com/unityads/files/WireTransferForm-UnityAds.pdf) and enter your banking information, so that Unity may direct payment to the correct account.
+1. Download [Payment Request Form](https://static.applifier.com/unityads/files/WireTransferForm-UnityAds.pdf) and enter your banking information, so that Unity may direct payment to the correct account (Note that you only need to complete this step when submitting for the first time, or if your banking information has changed).
 2. Download and complete the [Invoice Template](https://static.applifier.com/unityads/files/Invoice_example-UnityAds.xlsx).
 3. Send the completed documents as PDF files to _accountspayable-fi@unity3d.com_.
 
 In order to process payments, your invoice must provide banking details, including a proper [SWIFT code](https://en.wikipedia.org/wiki/ISO_9362). Other invoice requirements depend on your country’s finance laws.
-
-For more information, please review documentation on Requesting Ad Revenue Payment.
 
 #### Developer ID
 To find your Developer ID on the [Developer Dashboard](https://developer.cloud.unity3d.com/projects/), select the Operate tab, then Invoices from the left navigation bar. 
