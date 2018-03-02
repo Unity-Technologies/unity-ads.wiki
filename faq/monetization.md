@@ -15,7 +15,6 @@ Sort: 1
 
 ## Stats FAQs
 #### [What do the fields in the monetization stat reports mean?](https://unityads.unity3d.com/help/monetization/statistics#understanding-unity-ads-metrics)
-#### [Is it possible to have 0 ad requests despite having impressions?](https://unityads.unity3d.com/help/monetization/statistics#impressions-without-ad-requests)
 #### [Is it possible to automatically generate stat reports?](https://unityads.unity3d.com/help/monetization/statistics#configuring-an-automated-report)
 #### [How often are monetization stats updated?](https://unityads.unity3d.com/help/monetization/statistics#understanding-unity-ads-metrics)
 
