@@ -118,7 +118,7 @@ An **_available_** ad refers to a successful response to an ad request.
 **_Fill rate_** is the rate of **_available_** ads served divided by the number of **_ad requests_**. Unity Ads generally has a 95%+ fill rate, though several factors such as region and player base may mitigate this. 
 
 #### Impressions (see also, Ad start)
-**_Impressions_** indicate the number of times an ad is fetched from the server, and tally every time a video begins playing. Impressions earn revenue, however, the quality of impressions vary (see section on **_Understanding the data_**, below). 
+**_Impressions_** indicate the number of times an ad is fetched from the server, and tally every time a video begins playing. Impressions earn revenue, however, the quality of impressions vary (see section on **_Interpreting the data_**, below). 
 
 #### Views
 A **_view_** counts when a player watches a video ad to completion.
