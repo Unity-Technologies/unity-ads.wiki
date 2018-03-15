@@ -1,13 +1,11 @@
 
 /*  
 Title: Designing Campaigns  
-Sort: 3  
+Sort: 30  
 */
 
 
-<script type="text/javascript">
-	window.location = "https://unityads.unity3d.com/help/advertisement/configuring-campaigns#creative-asset-specs"
-</script>
+<script type="text/javascript">window.location = "https://unityads.unity3d.com/help/advertisement/configuring-campaigns#creative-asset-specs"</script>
 
 <!--
 This design guide outlines the requirements for creating a Unity Ads campaign.
