@@ -28,7 +28,7 @@ Once you’ve created and verified your account, you can start adding apps to th
 2. When prompted, enter the app’s store URL.
 3. Select **ADVERTISE THIS APP** to continue.
 
-<img align="left" src="https://github.com/Applifier/unity-ads/wiki/advertising/AdvertiseApp.png"
+<img align="left" src="https://github.com/Applifier/unity-ads/wiki/advertising/AdvertiseApp.png">
 <i>Locating you app by its product URL.</i>
 
 ## Creating campaigns
@@ -39,7 +39,7 @@ To create a new campaign for your app, select **CREATE CAMPAIGN**.
   
 Next, name your campaign. We recommend using a format that includes the app name, platform, and targeted region for clarity (for example, “*TrashDash_iOS_Tier1*”). Select **CREATE** to create the campaign.
  
-<img align="left" src="https://github.com/Applifier/unity-ads/wiki/advertising/NameCampaign.png"
+<img align="left" src="https://github.com/Applifier/unity-ads/wiki/advertising/NameCampaign.png">
 <i>Naming a new campaign.</i>
 
 ### Campaign status
