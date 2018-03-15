@@ -1,6 +1,6 @@
 /*  
 Title: Creative asset specs  
-Sort: 100  
+Sort: 3  
 */
 
 ## End cards
