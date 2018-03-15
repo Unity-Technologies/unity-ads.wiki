@@ -1,6 +1,6 @@
 
 /*  
-Title: Designing Campaigns  
+Title: Creative asset specs  
 Sort: 100  
 */
 
