@@ -1,6 +1,6 @@
 /*  
 Title: Server-to-Server (S2S) Install Tracking  
-Sort: 21  
+Sort: 5 
 */
 
 To help launch CPI campaigns in Unity Ads, we allow developers to send install tracking information via a server-to-server integration, so the advertised applications do not need to be updated to include install tracking specifically for Unity Ads. This document instructs you to integrate a third party install tracking service or your own application servers to notify Unity Ads of new installs in your iOS and Android games.

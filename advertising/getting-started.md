@@ -1,118 +1,76 @@
 /*  
-Title: Getting Started  
+Title: Getting started  
 Sort: 1  
 */
 
-* [Getting started with advertising](#_self-service-user-acquisition_)
-* [Campaign design guide](https://unityads.unity3d.com/help/advertising/campaign-design-guide)
-* [Campaign optimization](https://unityads.unity3d.com/help/advertising/campaign-optimization)
-* [Server-to-Server (S2S) Install Tracking](https://unityads.unity3d.com/help/advertising/s2s-install-tracking)
-* [Advertising Stats API](https://unityads.unity3d.com/help/advertising/stats-api)
+# Overview
+This documentation suite helps advertisers acquire users through Unity’s self-serve ad [Campaigns dashboard](https://advertiser.unityads.unity3d.com/). Use the dashboard to quickly and easily create high-performing advertising campaigns for your apps. 
 
-# _Self-Service User Acquisition_
+## Quick links
+* [Creating a Unity Developer Network account](#creating-a-unity-developer-network-account)
+* [Adding apps to the Campaigns dashboard](#adding-apps-to-the-campaigns-dashboard)
+* [Creating campaigns](#creating-campaigns)
+* [Configuring campaigns](#configuring-campaigns)
+* [Optimizing campaigns](#optimizing-campaigns)
 
-This document serves to help marketers quickly get started with user acquisition campaigns through Unity Ads
+# Creating a Unity Developer Network account
+To get started, create a Unity Developer Network (UDN) account. If you already have one, skip this step.
 
-## Outline
-* [Sign Up and Verify Account](#sign-up-and-verify-account)
-* [Add a Game](#add-a-game)
-* [Add Video Creatives](#add-video-creatives)
-* [Set Up a Campaign](#set-up-a-campaign)
-* [Submit for Moderation](#submit-for-moderation)
+1. Click [here](http://id.unity.com) to access the Unity ID login page and choose to create an account.
+2. Follow the instructions to create a user ID and password.
+3. Verify your account via email.
+4. Navigate to the [Acquire](https://advertiser.unityads.unity3d.com/) section of the Developer Dashboard to start adding apps and campaigns.
 
-## Sign Up and Verify Account
-The first step in getting started with Unity Ads is to create an account. You can do this by following the steps below:
+# Adding apps to the Campaigns dashboard
+Once you’ve created and verified your account, you can start adding apps to the [Developer Dashboard](https://advertiser.unityads.unity3d.com/): 
 
-**Step 1:** [Create a Unity Developer Network account](https://accounts.unity3d.com/sign-up)
+1. From the **Campaigns** page, select **ADVERTISE APP** in the top-right corner of the dashboard.
+2. When prompted, enter the app’s store URL.
+3. Select **ADVERTISE THIS APP** to continue.
 
-**Step 2:** Verify your UDN account via email
+![Locating you app by its product URL.](https://github.com/Applifier/unity-ads/wiki/advertising/AdvertiseApp.png)
+<p align="center"><i>Locating you app by its product URL.</i></p>
 
-**Step 3:** [Sign in to the UDN](https://accounts.unity3d.com/sign-in)
+# Creating campaigns
+To create a new campaign for your app, select **CREATE CAMPAIGN**. 
 
-**Step 4:** Head over to the [Unity Ads signup page](https://unityads.unity3d.com/admin/#signup) and register for the Unity Ads service
+![Creating a new campaign for an app.](https://github.com/Applifier/unity-ads/wiki/advertising/CreateCampaign.png)
+<p align="center"><i>Creating a new campaign for an app.</i></p>
+  
+Next, name your campaign. We recommend using a format that includes the app name, platform, and targeted region for clarity (for example, “*TrashDash_iOS_Tier1*”). Select **CREATE** to create the campaign.
+ 
+![Naming a new campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/NameCampaign.png)
+<p align="center"><i>Naming a new campaign.</i></p> 
 
+## Campaign status
+Upon creating a new campaign, its status appears at the top of the Campaign page. Each campaign requires three minimum components to activate: 
 
-[⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)
+* [Creative packs](...)
+* [Bids](...)
+* [Attribution links](...)
 
-## Add a Game
-The next step after creating and verifying your account is to add a game. All campaigns and creatives will be stored at the game level in the Unity Ads dashboard.
+![Campaign status.](https://github.com/Applifier/unity-ads/wiki/advertising/CampaignStatus.png)
+<p align="center"><i>Campaign status.</i></p> 
 
-![](https://cdn.applifier.com/files/add_game.png)
+For more information on these settings, see documentation on **[Configuring campaigns](https://unityads.unity3d.com/help/advertising/configuring-campaigns)**.
 
-**Step 1:** Select "Games" from the left-hand side of the dashboard
+The option to activate your campaign remains disabled until it meets these criteria. Once it does, return to the campaign status section and select **GO LIVE WITH YOUR CAMPAIGN** to activate it.  
 
-**Step 2:** Hit "Add New Game" to begin the process of adding your game
+**Note:** Your campaign will go live once it has been approved (see documentation on [campaign moderation](https://unityads.unity3d.com/help/faq/advertising#has-the-campaign-approval-process-changed-)). If your campaign is live, you will see a **PAUSE CAMPAIGN** button instead. If your campaign is paused, you will see **RESUME CAMPAIGN**.
 
-**Step 3:** Select which platform your game is live on and input your game's store URL. Then, scrape the app store using the "Look Up Application" button
+Change any of your campaign’s settings at any time from the dashboard [Campaigns](https://advertiser.unityads.unity3d.com/) page. Locate your app to view a list of its associated campaigns and their name, remaining budget, and status (**live** or **paused**).  Select the campaign’s **Campaign Name** to edit its settings.
 
-![](https://cdn.applifier.com/files/add_game_2.png)
+# Configuring campaigns
+Next, you’ll want to configure the campaign to your liking. The documentation on **[Configuring campaigns](https://unityads.unity3d.com/help/advertising/configuring-campaigns)** covers the following topics in depth:
 
-**Step 4:** Review your game's information, then select the appropriate COPPA targeting for your game and hit "Continue"
+* [Creative packs](https://unityads.unity3d.com/help/advertising/configuring-campaigns#creative-packs) 
+* [Bids](https://unityads.unity3d.com/help/advertising/configuring-campaigns#bids)
+* [Budgets](https://unityads.unity3d.com/help/advertising/configuring-campaigns#budgets)
+* [Scheduling](https://unityads.unity3d.com/help/advertising/configuring-campaigns#scheduling)
+* [User targeting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#targeting)
+* [Attribution tracking links](https://unityads.unity3d.com/help/advertising/configuring-campaigns#tracking-links) 
 
-[⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)
+# Optimizing campaigns
+Finally, we recommend [reading up on best practices](https://unityads.unity3d.com/help/advertising/campaign-optimization) for getting the most out of your campaign designs.
 
-## Add Video Creatives
-After you've added your game, the next step in starting a UA campaign will be to add the creative assets. These are the videos and end cards that will be shown when the campaigns have begun.
-
-**Step 1:** Head into the game you just added. To do this, select "Games" from the left-hand side of the dashboard, select the game by clicking on the game name, and then head over to the "Ad Creatives"  
-
-![](https://cdn.applifier.com/files/add_creative.png)
-
-**Step 2:** By default, we create an empty creative pack for you. Select this creative pack by clicking on "Video Creative Packs"
-
-**Step 3:** Once you're inside of the default creative pack, you can drag and drop your video and end cards into their respective field. For more information on our creative specs, check out the [Video Creative Documentation](https://unityads.unity3d.com/help/advertising/campaign-design-guide). Make sure to save your creative pack after everything has uploaded properly (you'll see "Asset uploaded successfully")
-
-
-
-[⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)
-
-## Set Up a Campaign
-Now that you've added your game to the dashboard and creatives to your game, its time to set up a new campaign.
-
-![](https://cdn.applifier.com/files/add_campaign.png)
-
-**Step 1:** Head back into your game, but this time select "Ad Campaigns", then select "+ Create a Campaign Now" and go through the campaign set up process:
-
-**Campaign Name:** The name of your campaign (required)
-
-**Ad Type:** The type of ad you'd like to run on our network (required - only video ads available at this time)
-
-**Campaign Type:** The payment method you'd like to use for this campaign
-
-* CPI - Cost per Install. You will only be charged when a user installs your app (recommended)
-
-* CPV - Cost per Completed View. You will be charged every time a user completely watches one of your video ads
-
-**Budget Type:** The type of budget you'd like to use for this campaign
-
-* Single budget - this budget input will only be used for this campaign
-
-* Shared budget - you can use this option if you wanted more than one campaign to share a single budget
-
-**Scheduling:** The start and end date that you want to run your campaign for. By default, there won't be an end date
-
-**Creatives Pack:** This is the video that will run on this specific campaign. You can select "Change" to change to a different creative pack. Keep in mind that you'll only see one creative pack by default, unless you've added more than one creative pack.
-
-**Countries and Prices:** In this section, you can change the countries that you want this campaign to target, as well as set the prices for each of those countries. First, click on "Change", which will open up the expanded targeting window.
-![](https://cdn.applifier.com/files/countries_and_prices.png)
-
-Search the country you want to target by using the "Type country to search" box and hit enter to add that country to the targeting list. You can then change the bid by clicking on the country code box. This will bring up a pop-up window where you can change the bid. Hit "OK" to save the bid for that country.
-
-**Targeting:**
-![](https://cdn.applifier.com/files/targeting.png)
-
-* Operating System Targeting: The minimum and maximum Operating System targeting parameter allows you to target a specific range of operating systems
-
-* Device Targeting: The device targeting section allows you to target a series of devices (iPad, iPhone, iPad) or a specific device (iPhone 6, iPad Mini 3). This granular targeting is only available on iOS, but will be coming to Android in the near future. Android targeting is broken down by screen size.
-
-* Connection Targeting: This allows you to target users that are connected to WiFi or a cellular connection. If your game is above the download limits (iOS - 100mb/ Google Play - 50mb), then we suggest targeting WiFi only, as users on cellular wouldn't be able to download your game (which lowers conversion rates and makes you less competitive in our network).
-
-**Third Party Tracking Url:** This is where you will input your tracking URL. For more information on how to set up tracking links, please check out our [S2S Install Tracking](https://unityads.unity3d.com/help/Documentation%20for%20Advertisers/Server-to-Server-Install-Tracking).
-
-[⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)
-## Submit For Moderation
-
-Once your campaign has been completely set up, you'll be able to submit it for moderation. Save your campaign, then head to the top of the campaign's page. There you will see a "Submit for Moderation" button. Someone from the Unity Ads team will moderate your campaign within 24-48 hours.
-![](https://cdn.applifier.com/files/moderation.png)
-
-[⇧ Back to top](#getting-started-with-unity-ads-self-service-user-acquisition)
+[⇧ Back to top](#overview)
