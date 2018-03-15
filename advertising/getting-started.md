@@ -3,17 +3,17 @@ Title: Getting started
 Sort: 1  
 */
 
-## Overview
+# Overview
 This documentation suite helps advertisers acquire users through Unity’s self-serve ad [Campaigns dashboard](https://advertiser.unityads.unity3d.com/). Use the dashboard to quickly and easily create high-performing advertising campaigns for your apps. 
 
-### Quick links
+## Quick links
 * [Creating a Unity Developer Network account](#creating-a-unity-developer-network-account)
 * [Adding apps to the Campaigns dashboard](#adding-apps-to-the-campaigns-dashboard)
 * [Creating campaigns](#creating-campaigns)
 * [Configuring campaigns](#configuring-campaigns)
 * [Optimizing campaigns](#optimizing-campaigns)
 
-## Creating a Unity Developer Network account
+# Creating a Unity Developer Network account
 To get started, create a Unity Developer Network (UDN) account. If you already have one, skip this step.
 
 1. Click [here](http://id.unity.com) to access the Unity ID login page and choose to create an account.
@@ -21,36 +21,39 @@ To get started, create a Unity Developer Network (UDN) account. If you already h
 3. Verify your account via email.
 4. Navigate to the [Acquire](https://advertiser.unityads.unity3d.com/) section of the Developer Dashboard to start adding apps and campaigns.
 
-## Adding apps to the Campaigns dashboard
+# Adding apps to the Campaigns dashboard
 Once you’ve created and verified your account, you can start adding apps to the [Developer Dashboard](https://advertiser.unityads.unity3d.com/): 
 
 1. From the **Campaigns** page, select **ADVERTISE APP** in the top-right corner of the dashboard.
 2. When prompted, enter the app’s store URL.
 3. Select **ADVERTISE THIS APP** to continue.
 
-<img align="left" src="https://github.com/Applifier/unity-ads/wiki/advertising/AdvertiseApp.png"><br>
-<i>Locating you app by its product URL.</i>
+![Locating you app by its product URL.](https://github.com/Applifier/unity-ads/wiki/advertising/AdvertiseApp.png)
+<p align="center"><i>Locating you app by its product URL.</i></p>
 
-## Creating campaigns
+# Creating campaigns
 To create a new campaign for your app, select **CREATE CAMPAIGN**. 
 
-<img align="left" src="https://github.com/Applifier/unity-ads/wiki/advertising/CreateCampaign.png"><br>
-<i>Creating a new campaign for an app.</i>
+<img align="left" src="https://github.com/Applifier/unity-ads/wiki/advertising/CreateCampaign.png">
+<!--
+![Creating a new campaign for an app.](https://github.com/Applifier/unity-ads/wiki/advertising/CreateCampaign.png)
+<p align="center"><i>Creating a new campaign for an app.</i></p>
+-->
   
 Next, name your campaign. We recommend using a format that includes the app name, platform, and targeted region for clarity (for example, “*TrashDash_iOS_Tier1*”). Select **CREATE** to create the campaign.
  
-<img align="left" src="https://github.com/Applifier/unity-ads/wiki/advertising/NameCampaign.png"><br>
-<i>Naming a new campaign.</i>
+![Naming a new campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/NameCampaign.png)
+<p align="center"><i>Naming a new campaign.</i></p> 
 
-### Campaign status
+## Campaign status
 Upon creating a new campaign, its status appears at the top of the Campaign page. Each campaign requires three minimum components to activate: 
 
-* [Creative packs](https://unityads.unity3d.com/help/advertising/configuring-campaigns#creative-packs)
-* [Bids](https://unityads.unity3d.com/help/advertising/configuring-campaigns#bids)
-* [Attribution links](https://unityads.unity3d.com/help/advertising/configuring-campaigns#tracking-links)
+* [Creative packs](...)
+* [Bids](...)
+* [Attribution links](...)
 
-<img align="left" src="https://github.com/Applifier/unity-ads/wiki/advertising/CampaignStatus.png"><br>
-<i>Campaign status.</i> 
+![Campaign status.](https://github.com/Applifier/unity-ads/wiki/advertising/CampaignStatus.png)
+<p align="center"><i>Campaign status.</i></p> 
 
 For more information on these settings, see documentation on **[Configuring campaigns](https://unityads.unity3d.com/help/advertising/configuring-campaigns)**.
 
@@ -60,7 +63,7 @@ The option to activate your campaign remains disabled until it meets these crite
 
 Change any of your campaign’s settings at any time from the dashboard [Campaigns](https://advertiser.unityads.unity3d.com/) page. Locate your app to view a list of its associated campaigns and their name, remaining budget, and status (**live** or **paused**).  Select the campaign’s **Campaign Name** to edit its settings.
 
-## Configuring campaigns
+# Configuring campaigns
 Next, you’ll want to configure the campaign to your liking. The documentation on **[Configuring campaigns](https://unityads.unity3d.com/help/advertising/configuring-campaigns)** covers the following topics in depth:
 
 * [Creative packs](https://unityads.unity3d.com/help/advertising/configuring-campaigns#creative-packs) 
@@ -70,5 +73,7 @@ Next, you’ll want to configure the campaign to your liking. The documentation 
 * [User targeting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#targeting)
 * [Attribution tracking links](https://unityads.unity3d.com/help/advertising/configuring-campaigns#tracking-links) 
 
-## Optimizing campaigns
+# Optimizing campaigns
 Finally, we recommend [reading up on best practices](https://unityads.unity3d.com/help/advertising/campaign-optimization) for getting the most out of your campaign designs.
+
+[⇧ Back to top](#overview)
