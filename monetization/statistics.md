@@ -27,7 +27,7 @@ To generate a CSV report for a specific Project, select your Project from the **
 ## Configuring an automated report
 To create automated reports on a specified cadence: 
 
-1. From the [**Operate** tab](https://operate.dashboard.unity3d.com) of the Developer Dashboard, select the Project for which you want to generate reports.
+1. From the [**Operate** tab](https://operate.dashboard.unity3d.com) of the Developer Dashboard, select the organization for which you want to generate reports.
 2. Select **Statistics** from the left navigation bar.
 3. Under the **CONFIGURE AUTOMATED REPORTING** section, click the **ADD NEW REPORT** button. 
 
