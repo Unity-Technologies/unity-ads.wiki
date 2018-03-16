@@ -34,7 +34,7 @@ To create automated reports on a specified cadence:
 
 <p align="center"><i>Creating automated metrics reports in the dashboard.</i></p>
 
-4. In the configuration prompt, name the report, then set how to split the data (by country, placement, or platform) and how often you want to generate the report. Finally, enter the email addresses (separated by commas) to receive the reports.
+3. In the configuration prompt, name the report, then set how to split the data (by country, placement, or platform) and how often you want to generate the report. Finally, enter the email addresses (separated by commas) to receive the reports.
 
 ![Ad content filters](https://github.com/Applifier/unity-ads/wiki/monetization/ConfigureAutomatedReport.png)
 
