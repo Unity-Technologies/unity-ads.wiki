@@ -203,7 +203,7 @@ The attribution event executes when the video ends.
 ### Click 
 The attribution event executes when a user clicks the download button.
 
-**Note:** Campaigns require a **Click** attribution link. However, we recommend assigning **Start** and **View** impression attribution links as well, in order to support higher conversion rate.
+**Note:** Campaigns require a **Click** attribution link. However, we recommend assigning **Start** or **View** impression attribution links as well, in order to support higher conversion rate.
 
 For more information on attribution links, see documentation on **[Server-to-server install tracking](https://unityads.unity3d.com/help/advertising/s2s-install-tracking)**.
 
