@@ -54,7 +54,6 @@ The type of ad to run on our network (required; only video ads are available at 
 The payment method to use for this campaign.
 
 * **CPI**: Cost per install. You will only be charged when a user installs your app (recommended).
-* **CPV**: Cost per completed view. You will be charged every time a user finishes one of your video ads.
 
 ### Budget Type
 The type of budget to use for this campaign.
