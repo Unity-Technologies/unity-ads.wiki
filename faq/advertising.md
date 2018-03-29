@@ -22,7 +22,7 @@ Sort: 100
 * [Why did my install volume change?](#why-did-my-install-volume-change-)
 
 # New Campaigns dashboard FAQs
-The [new advertiser dashboard](https://advertiser.unityads.unity3d.com/) is a self-serve system with improved UI to enable faster, smoother user acquisition campaign management. To ensure familiarity, it uses a similar interface and functionality to the previous version, but includes several new features (with more on the way in the coming months).
+The [new advertiser dashboard](https://acquire.dashboard.unity3d.com) is a self-serve system with improved UI to enable faster, smoother user acquisition campaign management. To ensure familiarity, it uses a similar interface and functionality to the previous version, but includes several new features (with more on the way in the coming months).
 
 ### What has changed in the new dashboard?
 * **Campaign structure**: You can now run multiple creative packs under the same campaign. This means you no longer need the video name in the campaign name. You can track each creative pack’s performance by adding the dynamic ```{creative_pack}``` macro in your tracking URL, or by pulling reports from the dashboard or updated [Statistics API](https://unityads.unity3d.com/help/advertising/stats-api).
@@ -59,7 +59,7 @@ If your campaign hasn’t received moderation after 48 business hours, please [c
 
 # Advertising account FAQs
 ### Can I access the new dashboard with the same login credentials as before?
-Yes. Please log in to the new [dashboard](https://advertiser.unityads.unity3d.com/) with the same credentials that you used before. 
+Yes. Please log in to the new [dashboard](https://acquire.dashboard.unity3d.com) with the same credentials that you used before. 
 
 ### How do I add users to my organization?
 You must have owner or manager privileges to add new members to an organization. To do so, follow these steps:
