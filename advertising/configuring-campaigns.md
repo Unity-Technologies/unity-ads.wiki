@@ -5,7 +5,7 @@ Sort: 2
 
 
 # Overview
-This article provides a comprehensive look at each setting for your campaigns. Access campaigns through the [Developer Dashboard](https://advertiser.unityads.unity3d.com/).
+This article provides a comprehensive look at each setting for your campaigns. Access campaigns through the [Developer Dashboard](https://acquire.dashboard.unity3d.com).
 
 * [Creative packs](#adding-a-new-creative-pack) 
 * [Bids](#bids)
