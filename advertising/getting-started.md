@@ -4,7 +4,7 @@ Sort: 1
 */
 
 # Overview
-This documentation suite helps advertisers acquire users through Unity’s self-serve ad [Campaigns dashboard](https://advertiser.unityads.unity3d.com/). Use the dashboard to quickly and easily create high-performing advertising campaigns for your apps. 
+This documentation suite helps advertisers acquire users through Unity’s self-serve ad [Campaigns dashboard](https://acquire.dashboard.unity3d.com). Use the dashboard to quickly and easily create high-performing advertising campaigns for your apps. 
 
 ## Quick links
 * [Creating a Unity Developer Network account](#creating-a-unity-developer-network-account)
@@ -19,10 +19,10 @@ To get started, create a Unity Developer Network (UDN) account. If you already h
 1. Click [here](http://id.unity.com) to access the Unity ID login page and choose to create an account.
 2. Follow the instructions to create a user ID and password.
 3. Verify your account via email.
-4. Navigate to the [Acquire](https://advertiser.unityads.unity3d.com/) section of the Developer Dashboard to start adding apps and campaigns.
+4. Navigate to the [Acquire](https://acquire.dashboard.unity3d.com) section of the Developer Dashboard to start adding apps and campaigns.
 
 # Adding apps to the Campaigns dashboard
-Once you’ve created and verified your account, you can start adding apps to the [Developer Dashboard](https://advertiser.unityads.unity3d.com/): 
+Once you’ve created and verified your account, you can start adding apps to the [Developer Dashboard](https://acquire.dashboard.unity3d.com): 
 
 1. From the **Campaigns** page, select **ADVERTISE APP** in the top-right corner of the dashboard.
 2. When prompted, enter the app’s store URL.
@@ -58,7 +58,7 @@ The option to activate your campaign remains disabled until it meets these crite
 
 **Note:** Your campaign will go live once it has been approved (see documentation on [campaign moderation](https://unityads.unity3d.com/help/faq/advertising#has-the-campaign-approval-process-changed-)). If your campaign is live, you will see a **PAUSE CAMPAIGN** button instead. If your campaign is paused, you will see **RESUME CAMPAIGN**.
 
-Change any of your campaign’s settings at any time from the dashboard [Campaigns](https://advertiser.unityads.unity3d.com/) page. Locate your app to view a list of its associated campaigns and their name, remaining budget, and status (**live** or **paused**).  Select the campaign’s **Campaign Name** to edit its settings.
+Change any of your campaign’s settings at any time from the dashboard [Campaigns](https://acquire.dashboard.unity3d.com) page. Locate your app to view a list of its associated campaigns and their name, remaining budget, and status (**live** or **paused**).  Select the campaign’s **Campaign Name** to edit its settings.
 
 # Configuring campaigns
 Next, you’ll want to configure the campaign to your liking. The documentation on **[Configuring campaigns](https://unityads.unity3d.com/help/advertising/configuring-campaigns)** covers the following topics in depth:
