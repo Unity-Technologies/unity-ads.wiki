@@ -5,7 +5,7 @@ Sort: 7
 
 
 # Overview
-This article details how to create and manage campaigns for advertisers whose content hasn't yet been migrated to the new [Campaigns dashboard](https://advertiser.unityads.unity3d.com/). We highly recommend using our new self-service dashboard. Please contact the [Ad Ops team](adops@unity3d.com) if you have questions regarding campaign migration.
+This article details how to create and manage campaigns for advertisers whose content hasn't yet been migrated to the new [Campaigns dashboard](https://acquire.dashboard.unity3d.com). We highly recommend using our new self-service dashboard. Please contact the [Ad Ops team](adops@unity3d.com) if you have questions regarding campaign migration.
 
 # Adding an app
 To add an app for campaigns, follow these steps:
