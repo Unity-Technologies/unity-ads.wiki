@@ -91,10 +91,6 @@ This [help article](https://support.unity3d.com/hc/en-us/articles/115000075126-H
 #### Registering test devices
 You can register an iOS or Android phone or tablet as a test device to test your Unity Ads integration without monetizing the device.
 
-1. From the [**Operate** tab](https://operate.dashboard.unity3d.com) of the Developer Dashboard, select **Test Devices** from the left navigation bar.
+1. From the [**Operate** tab](https://operate.dashboard.unity3d.com) of the Developer Dashboard, select **Monetization** > **Test Devices** from the left navigation bar.
 2. Enter your device's name into the first input field.
 3. Enter your **IDFA** (ID for advertising) into the second input field. For more information on locating your device's IDFA, review [this guide](http://blog.mparticle.com/how-to-find-your-mobile-device-identifiers/).
-
-![Register Test Device](https://github.com/Applifier/unity-ads/wiki/monetization/RegisterTestDevice.png)
-
-<p align="center"><i>Registering test devices on the dashboard.</i></p>
