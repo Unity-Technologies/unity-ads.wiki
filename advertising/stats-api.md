@@ -115,6 +115,8 @@ Split ```target``` data results in three fields:
 * ```target store id```
 * ```target name```
 
+**Note**: Splitting data by too many dimensions may impact response times for querying the API. To avoid lagging or timeouts, we recommend querying 1 day of data at a time when splitting by ```source``` and ```country```.
+
 ### Example response
 ```
 $ curl -L
