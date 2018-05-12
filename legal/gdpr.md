@@ -7,7 +7,7 @@ On May 25, 2018, the General Data Protection Regulation ([GDPR](https://en.wikip
 
 ## What this means
 ### Older versions of the SDK
-We recommend that you update to the latest version of the SDK, but it is not required for GDPR compliance. After the deadline, legacy versions (2.0 and below) of our SDK will only serve contextual ads to users, strictly based on geographic location and current gameplay. No historical data will be used for ad targeting, including user behavior within the app and across other apps, or installs. 
+We recommend that you update to the latest version of the SDK, but it is not required for GDPR compliance. After the deadline, legacy versions (below version 2.0) of our SDK will only serve contextual ads to users, strictly based on geographic location and current gameplay. No historical data will be used for ad targeting, including user behavior within the app and across other apps, or installs. 
 
 ### Newer versions of the SDK
 Versions 2.0 and above will automatically present users with an opportunity to opt-out of targeted advertising, with no implementation needed from the publisher. On a per-app basis, the first time a Unity ad appears, the user will see a banner with the option to opt-out of behaviorally targeted advertising. Thereafter, the user can click an information button to receive the opt-out again. 
