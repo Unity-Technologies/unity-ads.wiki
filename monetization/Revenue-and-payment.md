@@ -17,7 +17,7 @@ You can view statistics on your Ads monetization on the [Ads Monetization Develo
 For more information on using the Developer Dashboard to analyze revenue metrics, see documentation on [**Monetization statistics**](https://unityads.unity3d.com/help/monetization/statistics).
 
 ## Payment
-Unity Ads now offers automated payouts for your revenue. During the transition period, you may still submit [invoices](#invoices) through May 24th. Both methods are detailed below. 
+Unity Ads now offers automated payouts for your revenue. During the transition period, you may still submit [invoices](#invoices). Both methods are detailed below. 
 
 ### Automated payouts
 Eligible publishers can receive automated payouts for their Unity Ads earnings every month. This article provides a step-by-step guide to configuring automated payouts for your Organization. To get started, log in to the [Unity ID](https://id.unity.com) portal.
@@ -33,7 +33,8 @@ To navigate to the desired Organization’s payout profile interface:
 
 1. Log in to the [Unity ID](https://id.unity.com) portal.
 2. Select **Organizations** from the left navigation bar.
-3. Select the desired Organization from the list (you can also view your role within the Organization from this list; verify that you are the Organization’s **Owner**).
+3. Select the desired Organization from the list (you can also view your role within the Organization from this list; verify that you are the Organization’s **Owner**).<br><br>
+**Important**: Make sure you select the correct Organization, especially if you have Owner permissions for multiple Organizations. Failing to do so may result in not receiving payouts.<br><br>
 4. Select **Payout Profile** from the left navigation bar sub-menu.
 
 ##### Creating a payout profile
@@ -156,6 +157,8 @@ You can view records of your Unity Ads payouts at any time:
 4. Select **Transaction History** from the left navigation bar sub-menu.
 5. Select the **Payouts** tab.
 6. Select the date range you wish to query, then click the **Apply** button to view a list of invoices.
+
+If you experience any issues configuring automated payouts, please [contact Unity Ads support](mailto:unityads-support@unity3d.com).
 
 ### Invoices
 To receive payment, please submit an invoice to _accountspayable-fi@unity3d.com_. The minimum earnings balance required to submit an invoice is $100 USD. 
