@@ -20,7 +20,7 @@ If publishers wish to implement a custom solution for user consent, they can pas
 #### Unity (C#):
 ```
 MetaData gdprMetaData = new MetaData("gdpr");
-gdprMetaData.Set("consent", true);
+gdprMetaData.Set("consent", "true");
 Advertisement.SetMetaData(gdprMetaData);
 ```
 
