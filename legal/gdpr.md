@@ -34,7 +34,7 @@ UADSMetaData *gdprConsentMetaData = [[UADSMetaData alloc] init];
 #### Android:
 ```
 MetaData gdprMetaData = new MetaData(this);
-gdprMetaData.set("gdpr.consent", true);
+gdprMetaData.set("gdpr.consent", "true");
 gdprMetaData.commit();
 ```
 
