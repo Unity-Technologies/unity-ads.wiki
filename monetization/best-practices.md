@@ -115,6 +115,12 @@ Design your ads to fit your game, with as little disruption to the user experien
 In general, focus on well-designed ad placements and incentives rather than sheer volume. A great ads implementation becomes part of the game experience, making it more enticing for players to engage. Done right, it can be a positive experience that players look forward to repeating on top of the reward incentive. At the end of the day, your ads monetization success depends on this engagement, as building traffic and DAU in turn boosts impressions.  
 
 ## Case studies and references
+Uken paired rewarded ads with IAP to improve baseline engagement, retention, and overall revenue with no cannibalization of in-app purchases.
+- [Read the case study](https://unity3d.com/mobile-games-monetization--case-stories/uken)
+
+Pixonic used rewarded ads to lift revenue without cannibalizing from paying players.
+- [Read the case study](https://venturebeat.com/2018/04/29/how-to-add-video-ads-to-a-game-and-make-people-ask-for-more/)
+
 Space Ape used Unity as its exclusive ad supplier to help balance IAP with rewarded videos in a way that makes players happy. The result was improved DAU, user LTV, and ad revenue.
 - [Read the case study](https://drive.google.com/open?id=1gY6Mv83SHgD0i4MOwgFC5K7B8sVjKC9M)
 
