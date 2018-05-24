@@ -115,27 +115,24 @@ void HandleShowResult (ShowResult result)
 Use the code below to create a rewarded ads button. The ads button displays an ad when pressed as long as ads are available.
 
 1. Select __Game Object__ > __UI__ > __Button__ to add a button to your [Scene](https://docs.unity3d.com/Manual/UsingTheSceneView.html).
-2. Select the button you added to your Scene, then add a script component to it using the [Inspector](https://docs.unity3d.com/Manual/UsingTheInspector.html). (In the Inspector, select  __Add Component__ > __New Script__ .) Name the button as UnityAdsButton to match the class name. 
-3. [Open the script](https://docs.unity3d.com/Manual/CreatingAndUsingScripts.html) and add the following code: <br/> <br/>**Note**: You need to comment out the two sections of code that are specific to Asset Package integration. <br/> 
+2. Select the button you added to your Scene, then add a script component to it using the [Inspector](https://docs.unity3d.com/Manual/UsingTheInspector.html). (In the Inspector, select  __Add Component__ > __New Script__ .) Name the script UnityAdsButton to match the class name.
+3. [Open the script](https://docs.unity3d.com/Manual/CreatingAndUsingScripts.html) and add the following code: <br/> <br/>**Note**: If you are using engine integrated version of Ads SDK, you need to remove the two sections of code that are marked with `ONLY NECESSARY FOR ASSET PACKAGE INTEGRATION`.<br/>
 
 ``` cs
- using UnityEngine;
+using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.Advertisements;
 
 [RequireComponent(typeof(Button))]
 public class UnityAdsButton : MonoBehaviour
 {
-//---------- ONLY NECESSARY FOR ASSET PACKAGE INTEGRATION: ----------//
-
-#if UNITY_IOS
-private string gameId = "1486551";
-#elif UNITY_ANDROID
-private string gameId = "1486550";
-#endif
-
-//-------------------------------------------------------------------//
-
+    //---------- ONLY NECESSARY FOR ASSET PACKAGE INTEGRATION: ----------//
+    #if UNITY_IOS
+    private string gameId = "1486551";
+    #elif UNITY_ANDROID
+    private string gameId = "1486550";
+    #endif
+    //-------------------------------------------------------------------//
 
     Button m_Button;
 
@@ -147,13 +144,10 @@ private string gameId = "1486550";
         if (m_Button) m_Button.onClick.AddListener(ShowAd);
 
         //---------- ONLY NECESSARY FOR ASSET PACKAGE INTEGRATION: ----------//
-
         if (Advertisement.isSupported) {
             Advertisement.Initialize (gameId, true);
         }
-
         //-------------------------------------------------------------------//
-
     }
 
     void Update ()
