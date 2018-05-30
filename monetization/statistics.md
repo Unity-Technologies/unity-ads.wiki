@@ -50,7 +50,10 @@ The statistics API works in two stages:
 2. When the user performs a GET request to the signed URL, the server responds with the requested data in the body of the message in CSV format.
 
 ### Authentication
-The API uses a key from the Developer Dashboard. From the [**Operate** tab](https://operate.dashboard.unity3d.com) of the Developer Dashboard, select **API Keys** from the left navigation bar to find your API key.
+The API uses a key from the Developer Dashboard. To find it:
+
+1. From the [**Operate** tab](https://operate.dashboard.unity3d.com) of the Developer Dashboard, ensure that you are viewing you Organization dashboard (in other words, no specific Project is selected).
+2. Click **Monetization** on the left navigation bar to expand its options, then select **API Keys**.
  
 You must include the API Key in the authentication GET request, as the ```apikey``` parameter.
 
