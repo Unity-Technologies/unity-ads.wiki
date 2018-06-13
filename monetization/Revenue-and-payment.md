@@ -170,11 +170,11 @@ You can edit your information at any time from the **Payout Profile** page:
 **Note**: Any changes might not affect payouts for the current month. If you need the changes to take effect immediately, or have general issues signing up for automated payouts, please [contact Unity Ads support](mailto:unityads-support@unity3d.com).
 
 ## Manual Invoices
-If you signed up for automated payouts, you do not need to submit invoices. If you haven't you can submit invoices to _accountspayable-fi@unity3d.com_. The minimum earnings balance required to submit an invoice is $100 USD. 
+If you signed up for automated payouts, you do not need to submit invoices. If you haven't you can submit invoices to [accountspayable-fi@unity3d.com](mailto:accountspayable-fi@unity3d.com). The minimum earnings balance required to submit an invoice is $100 USD.
 
 1. Download [Payment Request Form](https://static.applifier.com/unityads/files/WireTransferForm-UnityAds.pdf) and enter your banking information, so that Unity may direct payment to the correct account (Note that you only need to complete this step when submitting for the first time, or if your banking information has changed).
 2. Download and complete the [Invoice Template](https://static.applifier.com/unityads/files/Invoice_example-UnityAds.xlsx).
-3. Send the completed documents as PDF files to _accountspayable-fi@unity3d.com_.
+3. Send the completed documents as PDF files to [accountspayable-fi@unity3d.com](mailto:accountspayable-fi@unity3d.com).
 
 In order to process payments, your invoice must provide banking details, including a proper [SWIFT code](https://en.wikipedia.org/wiki/ISO_9362). Other invoice requirements depend on your country’s finance laws.
 
@@ -189,7 +189,7 @@ Choose an invoice number that makes sense for your finance tracking. For example
 ### Invoice payment schedule
 Once Unity receives your invoice, it takes 30 days to release the funds.
 
-When you see funds deducted from your account, Unity has processed your payout and requested a bank transfer. It generally takes an additional 3-5 business days for the wire transfer to process. To protect your bank information, ONLY send invoices to _accountspayable-fi@unity3d.com_, and not to any other email accounts. Unity never requests financial information from any other email address.
+When you see funds deducted from your account, Unity has processed your payout and requested a bank transfer. It generally takes an additional 3-5 business days for the wire transfer to process. To protect your bank information, ONLY send invoices to [accountspayable-fi@unity3d.com](mailto:accountspayable-fi@unity3d.com), and not to any other email accounts. Unity never requests financial information from any other email address.
 
 ### Invoice payment methods
 Currently, Unity Ads only offers payments for manual invoices by wire transfer. When you submit an invoice for the first time, you must include your bank account information using the [Payment Request Form](https://secure.applifier.com/unityads/files/WireTransferForm-UnityAds.pdf). If wire transfers are not possible in your region, please note that in your invoice request so the Finance team can accommodate you.
