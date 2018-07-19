@@ -5,42 +5,73 @@ Sort: 60
 
 
 ## Overview
-Placements are triggered events within your game that display ads from the Unity network. How you choose to implement them is entirely up to you. Our **[Best practices guide](https://unityads.unity3d.com/help/monetization/best-practices)** provides some advice and examples of effective implementation. Settings in the [Ads Monetization Dashboard](https://operate.dashboard.unity3d.com) control how those Placements display ad content. 
+
+Placements are triggered events within your game that display ads from the Unity network. How you choose to implement them is entirely up to you. Our [**Best practices guide**](https://unityads.unity3d.com/help/monetization/best-practices) provides some advice and examples of effective implementation. Settings in the [**Operate** tab](https://operate.dashboard.unity3d.com) of the Developer Dashboard control how those Placements display ad content. 
 
 ## Managing Placements
 1. From the [**Operate** tab](https://operate.dashboard.unity3d.com) of the Developer Dashboard, select your Project.
-2. Select **Platforms** from the left navigation bar to view a list of your Project's active platforms.
-3. Select the platform with Placements to manage.
+2. Select **Monetization** from the left navigation bar to view a list of your Project's monetization options.
+3. Select **Placements** to manage and create ad Placements.
+
+![Navigating to Placements on the dashboard.](https://github.com/Applifier/unity-ads/wiki/monetization/Navigation.png)
 
 ### Default Placements
-The **AD PLACEMENTS** tab displays a list of all Placements associated with the Project and platform. Newly created Projects include two default Placements:
+The **Placements** menu displays a list of all Placements associated with the Project and its platforms. Newly created Projects include two default Placements:
 
 - **Video**, which allows users to skip the ad after 5 seconds
 - **Rewarded Video**, which requires user opt-in to watch a video in exchange for incentives, but does not allow skipping
 
-![Platform Placements list](https://github.com/Applifier/unity-ads/wiki/monetization/PlatformPlacementsList.png)
+Rewarded Video Placements are often the most effective implementation of Unity Ads in your game. Learn more about why in our [**Best practices guide**](https://unityads.unity3d.com/help/monetization/design-guide).
 
-<p align="center"><i>A list of Placements for the specified platform.</i></p>
+### Creating new Placements
+To create a new Placement, click **ADD PLACEMENT** to open the **Create new placement** configuration window. 
 
-Rewarded Video Placements are often the most effective implementation of Unity Ads in your game. Learn more about why in our **[Best practices guide](https://unityads.unity3d.com/help/monetization/design-guide)**.
+![Creating a new Placement.](https://github.com/Applifier/unity-ads/wiki/monetization/NewPlacement.png)
 
-### Creating New Placements
-To create a new Placement, select **ADD NEW PLACEMENT** to open the **Create a new placement** configuration window. Next, specify the following fields:
+Next, populate the following information:
+ 
+- The **Placement name** you specify auto-generates a **Placement ID**, which you call in your code implementation. Note that you can change **Placement name** later, but once you create the Placement, you cannot change the corresponding **Placement ID**.
+- Select **Non-skippable (Rewarded ad)** to make the ads displayed through this Placement unskippable. This setting is usually used for a rewarded ad.
+- Select **Skippable (Interstitial ad)** to make the ads displayed through this Placement skippable.
 
-- Check **Rewarded video** to make the ads displayed through this Placement unskippable.
-- Select the ad **Type** to display through this Placement (currently, **Video** is the only option). 
-- **Name** the Placement. The **Placement ID**, which you call in your code implementation, automatically populates based on your entry.
-- Check **mute audio** if you want the ad to default to muted audio.
-- If you did not check **Rewarded video**, you can specify the number of seconds to **Allow skip after** for ads displayed through this Placement.
-
-![Create New Placement](https://github.com/Applifier/unity-ads/wiki/monetization/CreateNewPlacement.png)
-
-<p align="center"><i>Creating a new Placement in the dashboard.</i></p>
+![Configuring a new Placement.](https://github.com/Applifier/unity-ads/wiki/monetization/NewPlacementConfig.png)
 
 ### Editing existing Placements
-Select **EDIT** next to the Placement you wish to edit to bring up the **Edit placement** configuration window. You can edit the same fields available through the Placement creation process.
+From the **Placements** menu on the dashboard, click on the Placement you wish to edit to bring up the **General settings** configuration menu.
 
-**Note**: You cannot edit the **PlacementID**, nor does it change if the Placement **Name** does.
+![Placement configuration settings.](https://github.com/Applifier/unity-ads/wiki/monetization/PlacementSettings.png)
+
+The available settings are defined below.
+
+#### 1. Platform-specific settings
+To configure settings specific to each platform (iOS and Android), click the Options icon in the upper-right corner of the General Settings menu, then click **USE PLATFORM SETTINGS**.  
+
+![Create a new Placement.](https://github.com/Applifier/unity-ads/wiki/monetization/PlatformSpecific.png)
+
+Once you enable platform-specific settings, you must configure separate settings for each platform.
+
+#### 2. Status
+By default, a new Placement's status is **Live**. Click the Edit icon, then uncheck **Enable placement** and click **SAVE** to change its status to **Disabled**. Disabled Placements will not show ads or [IAP Promos](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromo.html). 
+
+#### 3. Placement Name
+Click the Edit icon to change the Placement name. Changing this setting does not impact the Placement ID.
+
+#### 4. Ad Types
+By default, a new Placement's ad types are **Video** and **Playable**. Click the Edit icon to check each ad type you wish to include.
+
+- **Video** ads are full screen video advertisements.
+- **Display** ads are full screen static images.
+- **Playable** ads are full screen interactive advertisements.
+
+**Note**: For rewarded ads, Unity recommends using a mix of Video and Playable ads; for interstitial ads, Unity recommends a mix of Video and Display ads.
+
+#### 5. Muting
+By default, a new Placement is not muted. Click the Edit icon, then check **Mute audio** if you want ads in this Placement to default to muted audio. 
+
+#### 6. Allow skip
+Click the Edit icon to specify the number of seconds after which users can skip ads in this Placement. 
+
+**Note**: Set this option to **No** (video is not skippable) if you wish to run [rewarded ads](https://unityads.unity3d.com/help/monetization/best-practices#rewarded-ads) in this Placement. 
 
 ## Filtering ad content
 Unity Ads provides tools to refine your ad strategy by targeting specific demographics with specific content.
