@@ -109,10 +109,12 @@ The country of your bank dictates the type of transfer (local or international) 
 
 Once you’ve completed the Worldpay form, you will return to the **Add Payout Method** page. 
 
-**Note**: Depending on your bank, you may incur transfer fees associated with payment processing intermediaries. 
+**Note**: For bank transfers, Unity deducts a transaction fee of 1.5 EUR in the U.S. and 7.5 EUR in all other countries. The intermediate or receiving bank may charge additional fees. If you want receive the payment in any currency other than USD, there will be conversion fees. 
 
 #### PayPal
 To set up PayPal deposits, all you need to provide is the minimum payout amount (see section below) and your registered PayPal email address.
+
+**Note**: For every 20,000 USD in revenue paid out through Paypal, Unity deducts a transaction fee of 2% (up to 14 USD in the E.U., and 90 USD outside of the E.U.).
 
 #### Minimum payout amount and fulfillment
 Set a minimum amount of accrued earnings for which to receive a payment. Unity processes payments at the end of each month on a net 60 cadence, which means that your outstanding balance is paid in full and received within 60 days of each payment period, so long as your earnings met or exceeded the minimum payout amount. 
