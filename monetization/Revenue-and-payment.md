@@ -4,7 +4,7 @@ Sort: 90
 */
 
 # Earning revenue
-Unity Ads generates revenue by displaying paid advertisements in your game. The more traffic and [impressions](https://en.wikipedia.org/wiki/Impression_(online_media) your game creates, the more money you can earn.
+Unity Ads generates revenue by displaying paid advertisements in your game. The more traffic and [impressions](https://en.wikipedia.org/wiki/Impression_(online_media)) your game creates, the more money you can earn.
  
 Unity Ads facilitates different campaign types with different billing points (for example, completed views, clicks, or installs), and always selects the highest-earning campaign to display to your users. 
 
