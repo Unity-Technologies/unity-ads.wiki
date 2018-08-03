@@ -8,6 +8,7 @@ Sort: 1
 #### [Why am I not able to see any ads in game?](https://support.unity3d.com/hc/en-us/articles/217262566-Why-don-t-I-see-ads-in-my-game-)
 #### [Why am I only seeing 2 or 3 ads at a time?](https://unityads.unity3d.com/help/monetization/placements-and-filters#fill-rate)
 #### [What are some games that currently use Unity Ads?](https://unityads.unity3d.com/help/monetization/best-practices)
+#### [Can I use ad Placements to promote my other games?](https://unityads.unity3d.com/help/monetization/cross-promotions)
 #### [Is it possible to block certain types of ads from my game?](https://unityads.unity3d.com/help/monetization/placements-and-filters#filtering-ad-content)
 #### [Is it possible to block ads from certain developers?](https://unityads.unity3d.com/help/monetization/placements-and-filters#filtering-ad-content)
 #### [Can the daily number of available ads be limited?](https://unityads.unity3d.com/help/monetization/placements-and-filters#fill-rate)
