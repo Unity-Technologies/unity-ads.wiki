@@ -21,7 +21,7 @@ Each Organization may create up to two Campaigns.
 ### Selecting an app to cross-promote
 Select **Cross promotion** from the left navigation bar, then click **CROSS-PROMOTE APP** to choose a target Project. 
 
-![Navigating to Cross-Promotions on the dashboard.](https://github.com/Applifier/unity-ads/wiki/monetization/Home.png)
+![Navigating to Cross-Promotions on the dashboard.](https://github.com/Applifier/unity-ads/wiki/monetization/xPromoHome.png)
 
 Select a target app to promote using a store URL lookup. The target Project must be published in an app store, so that users can click the ad to install the app.
 
