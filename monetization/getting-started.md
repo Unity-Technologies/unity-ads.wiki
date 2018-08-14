@@ -10,7 +10,7 @@ Sort: 1
 ## At a glance
 ### Requirements
 - We always recommend using the latest Unity Ads SDK, either through the [Asset store](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123), or the Unity Editor Services Window (see integration links, below).
-- The Unity Ads Asset package is compatable with Unity versions 4.6 or higher.
+- The Unity Ads Asset package is compatible with Unity versions 4.6 or higher.
 - Unity versions 5.5 or higher allows you to enable Unity Ads 2.x through the Editor's Services Window.
 
 ### Integration
