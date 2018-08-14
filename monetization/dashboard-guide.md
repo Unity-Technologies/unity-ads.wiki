@@ -21,7 +21,7 @@ To link your game to its published retail product, select **ADD STORE DETAILS** 
 
 **Note**: Setting this field has no impact on your ability to show ads or monetize with Unity Ads. 
 
-For the Google Play store, enter the game’s **bundleID**, Extract the bundleID from your game’s URL, as shown in the highlighted section of the following URL:
+For the Google Play store, enter the game’s **bundleID**, extract the bundleID from your game’s URL, as shown in the highlighted section of the following URL:
 
 ![Google bundleID](https://github.com/Applifier/unity-ads/wiki/monetization/GoogleBundleID.png)
 
