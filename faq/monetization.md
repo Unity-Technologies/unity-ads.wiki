@@ -26,12 +26,10 @@ Sort: 1
 
 ## Payment FAQs
 #### [How does the payment process work?](https://unityads.unity3d.com/help/monetization/Revenue-and-payment#payment)
-#### [Can you send invoice payments to my PayPal account?](https://unityads.unity3d.com/help/monetization/Revenue-and-payment#invoice-payment-methods)
-#### [What information is required in the invoice?](https://unityads.unity3d.com/help/monetization/Revenue-and-payment#manual-invoices)
 #### [Do I need to pay taxes on payments as an individual?](https://unityads.unity3d.com/help/monetization/Revenue-and-payment#requesting-payment-as-an-individual)
 #### [Do I need to provide a VAT number?](https://unityads.unity3d.com/help/monetization/Revenue-and-payment#tax-information)
-#### [When can I expect to be paid?](https://unityads.unity3d.com/help/monetization/Revenue-and-payment#invoice-payment-schedule)
-#### [My earnings balance was deducted by the amount invoiced, but I have yet to receive payment. What is the reason for this?](https://unityads.unity3d.com/help/monetization/Revenue-and-payment#invoice-payment-schedule)
+#### [When can I expect to be paid?](https://unityads.unity3d.com/help/monetization/Revenue-and-payment#minimum-payout-amount-and-fulfillment)
+#### [My earnings balance was deducted by the amount invoiced, but I have yet to receive payment. What is the reason for this?](https://unityads.unity3d.com/help/monetization/Revenue-and-payment#minimum-payout-amount-and-fulfillment)
 
 ## IAP Promo FAQs
 #### [Can I delete Placements in the dashboard?](https://support.unity3d.com/hc/en-us/articles/360000326546-Can-I-delete-Placements-in-the-dashboard-)
