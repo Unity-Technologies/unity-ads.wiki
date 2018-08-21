@@ -16,10 +16,10 @@ The **Statistics** page provides customizable reporting tools that allow you to 
 #### Platforms
 The **Platforms** page shows your **Game ID** for each store platform, which you need to [integrate Unity Ads in your game](https://unityads.unity3d.com/help/monetization/getting-started). Selecting an enabled platform opens its **Placements** menu. Placements are a critical component of Ads integration (for more information, see documentation on [**Placements and filters**](https://unityads.unity3d.com/help/monetization/placements-and-filters)). 
 
-##### Store details (Optional)
-To link your game to its published retail product, select **ADD STORE DETAILS** for the respective storefront. Doing so customizes your dashboard view to display your game’s store icon instead of the default Google Play or iTunes icons. 
+##### Store details
+To link your game to its published retail product, select **ADD STORE DETAILS** for the respective storefront. Skipping this step does not prevent you from showing ads, however, some of Unity's advertising partners require this information. In order to maximize revenue opportunities, please be sure to include it. 
 
-**Note**: Setting this field has no impact on your ability to show ads or monetize with Unity Ads. 
+**Note**: If you recently published your app, Unity may be unable to look up its ID. Should you encounter this error, please try again 5-7 days after the publish date. 
 
 For the Google Play store, enter the game’s **bundleID**, extract the bundleID from your game’s URL, as shown in the highlighted section of the following URL:
 
