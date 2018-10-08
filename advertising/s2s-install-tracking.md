@@ -3,7 +3,7 @@ Title: Server-to-Server (S2S) Install Tracking
 Sort: 5 
 */
 
-> **NOTE**
+> **NOTE: **
 > A 3rd party or in-house attribution service provider is needed to correctly run campaigns in Unity Ads.
 >
 >
