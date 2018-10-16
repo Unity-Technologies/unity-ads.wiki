@@ -4,6 +4,7 @@ Sort: 100
 */
 
 
+
 ## Overview
 Incorporating Unity Ads is simple, but maximizing monetization requires an effective implementation strategy. When considering this, it is important to first understand how Unity Ads generates revenue, then determine the design and placement of ads in your game accordingly. In this guide, we share effective strategies and tips for optimizing your Unity Ads implementation using **Rewarded Ads**. 
 
