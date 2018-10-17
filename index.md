@@ -1,13 +1,12 @@
 /*
 Title: Welcome to Unity Ads  
-Description: Unity Ads is a video ad network for iOS and Android.  
 Sort: 1  
 */
 
-Unity Ads is a video ad network for iOS and Android. Use it to easily monetize your existing player base, or fuel your player acquisition strategy by advertising your game across the world's largest gaming community.
+Unity Ads is a comprehensive monetization platform for Unity, iOS, and Android developers. Use it to easily monetize your existing player base, or fuel your player acquisition strategy by advertising your game across the world's largest gaming community.
 
 ### [Monetization guide][4]
-Monetize your player base with rewarded video ads.
+Monetize your player base with rewarded ads and IAP promotions.
 
 ---
 
