@@ -54,7 +54,7 @@ No. We still need to review the following components of your campaign prior to a
 * Google Play icons do not appear in iOS creative packs.
 * Server-to-server tracking links are validated.
 
-To expedite the review process, please be sure to follow the requirements detailed in the **[Creative packs](https://unityads.unity3d.com/help/advertisement/configuring-campaigns#creative-packs)** section of the **Configuring campaigns** documentation.
+To expedite the review process, please be sure to follow the requirements detailed in the [**Creative packs**](https://unityads.unity3d.com/help/advertising/configuring-campaigns#creative-packs) section of the **Configuring campaigns** documentation.
 
 If your campaign hasn’t received moderation after 48 business hours, please [contact the Ad Ops team](https://unityads.unity3d.com/help/help/contact) to follow up on its status.
 
