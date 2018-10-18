@@ -274,7 +274,7 @@ public static PlacementContent GetPlacementContent (string placementId);
 
 The ```placementId``` parameter is the [Placement ID as configured in the Developer Dashboard](https://unityads.unity3d.com/help/monetization/placements#creating-new-placements). The function returns a ```PlacementContent``` object if one is available, or null if it isn’t.
 
-**Note**: When setting the ```PlacementContent``` as a variable, you must cast it as the correct type ([```ShowAdPlacementContent```](#showadplacementcontent) or [```PromoAdPlacementContent```](#promoadplacementcontent)). For more information, see documentation on [content types](https://unityads.unity3d.com/help/resources/content-types).
+**Note**: When setting the ```PlacementContent``` as a variable, you must cast it as the correct type ([```ShowAdPlacementContent```](#showadplacementcontent) or [```PromoAdPlacementContent```](#promoadplacementcontent)). For more information, see documentation on [content types](https://unityads.unity3d.com/help/monetization/content-types).
 
 ### ```IMonetizationListener```
 An interface that you implements and pass to the SDK.
