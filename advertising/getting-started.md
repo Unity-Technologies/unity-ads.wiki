@@ -56,7 +56,7 @@ For more information on these settings, see documentation on **[Configuring camp
 
 The option to activate your campaign remains disabled until it meets these criteria. Once it does, return to the campaign status section and select **GO LIVE WITH YOUR CAMPAIGN** to activate it.  
 
-**Note:** Your campaign will go live once it has been approved (see documentation on [campaign moderation](https://unityads.unity3d.com/help/faq/advertising#has-the-campaign-approval-process-changed-)). If your campaign is live, you will see a **PAUSE CAMPAIGN** button instead. If your campaign is paused, you will see **RESUME CAMPAIGN**.
+**Note:** Your campaign will go live once it has been approved (see documentation on [campaign moderation](https://unityads.unity3d.com/help/advertising/advertising#has-the-campaign-approval-process-changed-)). If your campaign is live, you will see a **PAUSE CAMPAIGN** button instead. If your campaign is paused, you will see **RESUME CAMPAIGN**.
 
 Change any of your campaign’s settings at any time from the dashboard [Campaigns](https://acquire.dashboard.unity3d.com) page. Locate your app to view a list of its associated campaigns and their name, remaining budget, and status (**live** or **paused**).  Select the campaign’s **Campaign Name** to edit its settings.
 
