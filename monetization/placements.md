@@ -144,7 +144,7 @@ Creating a new Personalized Placement is as simple as selecting multiple **Ad ty
 [Verify](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoIntegration.html#testing-your-integration) that your Promotions appear as expected. You can test Product IDs one by one on the dashboard by using a [Button](https://docs.unity3d.com/Manual/script-Button.html) in your Scene to trigger the Placement.
 
 ### Contacting Unity to enable Personalized Placements
-When you’ve verified that the Promo Placement is working properly, [contact Unity Support](mailto:IAP-Promo@unity3d.com) with your **Game ID** and any Promo **Placement IDs** and **Placement Names** you want to personalize. Unity Support will enable Personalized Placements and send you confirmation.
+When you’ve verified that the Promo Placement is working properly, [contact Unity Support](mailto:personalizedplacements@unity3d.com) with your **Game ID** and any Promo **Placement IDs** and **Placement Names** you want to personalize. Unity Support will enable Personalized Placements and send you confirmation.
 
 
 
