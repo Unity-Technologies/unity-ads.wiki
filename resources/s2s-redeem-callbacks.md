@@ -7,7 +7,7 @@ Sort: 3
 
 Server-to-server callbacks are sent to your server when a user has watched an ad. You can use these callbacks to reward players with virtual goods and to e.g. detect and prevent cheating.
 
-Note: By default the server-to-server redeem callbacks are not available. If you want to enable them for your game, please [contact our support](unityads-support@unity3d.com). Provide your game ID(s) and their respective callback URL(s) in the message. Then we'll send you a secret hash used to sign and validate the callbacks.
+Note: By default the server-to-server redeem callbacks are not available. If you want to enable them for your game, please [contact our support](mailto:unityads-support@unity3d.com). Provide your game ID(s) and their respective callback URL(s) in the message. Then we'll send you a secret hash used to sign and validate the callbacks.
 
 After your player has completed the video view, the Unity Ads server will send a signed callback to the URL you've specified. This is done before the actual end of the video, so that the awarding cycle can be completed before user comes back to the game. Show the reward notification after the ad view is finished. This is to avoid any distraction for the user until the video has actually ended.
 
