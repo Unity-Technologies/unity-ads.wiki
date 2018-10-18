@@ -41,7 +41,7 @@ Sort: 1
 * [Promo Placements](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoPlacements.html)
 * [Product Catalogs](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoProducts.html)
 * [Promotions](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoPromotions.html)
-* [Best practices](https://unityads.unity3d.com/help/monetization/iapPromo)
+* [Best practices](https://unityads.unity3d.com/help/resources/iapPromo)
 * [How-to video: IAP catalogs](https://youtu.be/SGkzskwVMug)
 * [How-to video: Dashboard setup](https://youtu.be/Xbp38T6xis0)
 * [How-to video: Placements](https://youtu.be/OSXAl82Ov9g)
