@@ -45,9 +45,9 @@ Next, name your campaign. We recommend using a format that includes the app name
 ## Campaign status
 Upon creating a new campaign, its status appears at the top of the Campaign page. Each campaign requires three minimum components to activate: 
 
-* [Creative packs](...)
-* [Bids](...)
-* [Attribution links](...)
+* [Creative packs](https://unityads.unity3d.com/help/advertising/configuring-campaigns#creative-packs)
+* [Bids](https://unityads.unity3d.com/help/advertising/configuring-campaigns#bids)
+* [Attribution links](https://unityads.unity3d.com/help/advertising/configuring-campaigns#tracking-links)
 
 ![Campaign status.](https://github.com/Applifier/unity-ads/wiki/advertising/CampaignStatus.png)
 <p align="center"><i>Campaign status.</i></p> 
