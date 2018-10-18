@@ -96,7 +96,7 @@ For Additional questions, please contact us at **unityads-support@unity3d.com**
 [Finish States]: https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_finishstates
 [Placement States]: https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_android_api_placementstates
 [Mediation]: https://github.com/Unity-Technologies/unity-ads-android/wiki/sdk_metadata_mediation
-[s2s]: https://unityads.unity3d.com/help/monetization/s2s-redeem-callbacks
+[s2s]: https://unityads.unity3d.com/help/resources/s2s-redeem-callbacks
 
 <!--- Dashboards -->
 [50]: https://operate.dashboard.unity3d.com/
