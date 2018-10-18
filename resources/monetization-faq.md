@@ -20,9 +20,9 @@ Sort: 7
 #### [How often are monetization stats updated?](https://unityads.unity3d.com/help/resources/statistics#understanding-unity-ads-metrics)
 
 ## Revenue FAQs
-#### [Why am I not seeing any revenue, even with 100 impressions?](https://unityads.unity3d.com/help/resources/Revenue-and-payment#analyzing-revenue)
+#### [Why am I not seeing any revenue, even with 100 impressions?](https://unityads.unity3d.com/help/resources/revenue-and-payment#analyzing-revenue)
 #### [Is revenue earned by completed views, or based on installs?](https://unityads.unity3d.com/help/resources/best-practices#understanding-how-ads-generate-revenue)
-#### [How much money can I expect to make with my game?](https://unityads.unity3d.com/help/resources/Revenue-and-payment#monetization-factors)
+#### [How much money can I expect to make with my game?](https://unityads.unity3d.com/help/resources/revenue-and-payment#monetization-factors)
 
 ## Payment FAQs
 #### [How does the payment process work?](https://unityads.unity3d.com/help/resources/Revenue-and-payment#payment)
