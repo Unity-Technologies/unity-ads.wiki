@@ -7,7 +7,7 @@ Sort: 3
 **Note**: This legacy guide covers Unity Ads integration in C# using the ```Advertisement``` API, which is still fully supported. However, Unity recommends using the ```Monetization``` API available in [SDK versions 3.0+](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123), to take advantage of advanced optimization features. For more information, [click here](https://unityads.unity3d.com/help/unity/integration-guide-unity).  
 
 ## Setting build targets
-Configure your project for a supported platform using the [Build Settings window](BuildSettings).
+Configure your project for a supported platform using the [Build Settings window](https://docs.unity3d.com/2018.1/Documentation/Manual/BuildSettings.html).
 
 Set the platform to __iOS__ or __Android__, then click __Switch Platform__.
 
@@ -186,5 +186,4 @@ Use the [Developer Dashboard](https://unityads.unity3d.com/help/resources/dashbo
 2. Select an applicable platform (iOS or Android). <br/><br/> 
     ![Unity Ads Dashboard with platform selection highlighted](https://github.com/Applifier/unity-ads/wiki/unity/DashSelectStore.png)
 
-3. Select placement. (See [Unity Ads documentation](https://unityads.unity3d.com/help/monetization/placements-and-filters).) <br/><br/> 
-    ![Unity Ads Dashboard showing placement information](https://github.com/Applifier/unity-ads/wiki/unity/DashSelectPlacement.png)
+3. Select Placement (see documentation on [Placements](https://unityads.unity3d.com/help/monetization/placements).) <br/><br/> ![Unity Ads Dashboard showing placement information](https://github.com/Applifier/unity-ads/wiki/unity/DashSelectPlacement.png)
