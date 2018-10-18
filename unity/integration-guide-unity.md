@@ -63,7 +63,7 @@ public class UnityAdsScript : MonoBehaviour {
 ```
 
 ### Implementing basic (non-rewarded) ads
-[```PlacementContent```](#placementcontent) is an object representing monetization content that your Placement can display (for more information, see documentation on [Content types](https://unityads.unity3d.com/help/resources/content-types) and [Personalized Placements](https://unityads.unity3d.com/help/monetization/placements#personalized-placements)). Use the [```GetPlacementContent```](#getplacementcontent) function to retrieve content when it’s ready to display, and the [```Show```](#show) function to display it. For example:
+[```PlacementContent```](#placementcontent) is an object representing monetization content that your Placement can display (for more information, see documentation on [Content types](https://unityads.unity3d.com/help/monetization/content-types) and [Personalized Placements](https://unityads.unity3d.com/help/monetization/placements#personalized-placements)). Use the [```GetPlacementContent```](#getplacementcontent) function to retrieve content when it’s ready to display, and the [```Show```](#show) function to display it. For example:
 
 ```
 using UnityEngine.Monetization;
@@ -239,7 +239,7 @@ Congratulations on implementing Unity Ads! Our goal is to make it easy for you t
 
 * Does your game use in-app purchasing (IAP)?
     * If yes, implement [IAP Promo](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromo.html) to promote your in-app offers.
-    * If no, create an in-app store with [Unity IAP]((https://docs.unity3d.com/2018.1/Documentation/Manual/UnityIAP.html)).
+    * If no, create an in-app store with [Unity IAP](https://docs.unity3d.com/2018.1/Documentation/Manual/UnityIAP.html).
 * When you have Ads and IAP Promo set up, use [Personalized Placements](https://unityads.unity3d.com/help/monetization/placements#personalized-placements) to turbocharge your ads and IAP strategy and provide revenue lift for your entire game.
 * Review our [Best practices](https://unityads.unity3d.com/help/resources/best-practices) guide for insight on how to design effective ad mechanics.
 
@@ -347,7 +347,7 @@ public struct ShowAdCallbacks {
 ```
 
 #### ```PromoAdPlacementContent``` 
-Extends the ```ShowAdPlacementContent``` class, providing functionality for [IAP Promo](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromo.html) content. For more information, see documentation on [**Native Promo**](https://unityads.unity3d.com/help/resources/native-promo).
+Extends the ```ShowAdPlacementContent``` class, providing functionality for [IAP Promo](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromo.html) content. For more information, see documentation on [**Native Promo**](https://unityads.unity3d.com/help/beta/native-promo).
 
 ### ```Banner```
 #### ```Load```
@@ -356,7 +356,7 @@ The basic method for loading banner ad content. You can adjust this function wit
 | Method | Description |
 | ------ | ----------- |
 | ```public static void Load ()``` | Loads the banner ad with the default Placement ID and no callbacks. |
-| ```public static void Load (BannerLoadOptions options)``` | Loads the banner ad with the default Placement ID, but fires the [```loadCallback```](#bannerloadoptions) callback on successful load, and the [```errorCallback```]((#bannerloadoptions) callback on failure to load. |
+| ```public static void Load (BannerLoadOptions options)``` | Loads the banner ad with the default Placement ID, but fires the [```loadCallback```](#bannerloadoptions) callback on successful load, and the [```errorCallback```](#bannerloadoptions) callback on failure to load. |
 | ```public static void Load (string placementID)``` | Loads the banner ad with a specific Placement ID, with no callbacks. |
 | ```public static void Load (string placementID, BannerLoadOptions options)``` | Loads the banner ad with a specific Placement ID, but fires the [```loadCallback```](#bannerloadoptions) callback on successful load, and the [```errorCallback```](#bannerloadoptions) callback on failure to load. |
 | ```public static bool isLoaded ()``` | Checks to see if the content successfully loaded and is ready to display. |
