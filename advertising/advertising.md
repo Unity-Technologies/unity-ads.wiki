@@ -87,7 +87,7 @@ Our machine learning algorithm will always work to find the best users for you. 
 The key to success is high user engagement. For more tips, please see documentation on [Optimizing campaigns](https://unityads.unity3d.com/help/advertising/campaign-optimization). We will continue updating this article to help you get the most out of your advertisements!
 
 ### Can I configure Campaigns to promote my other games?
-Yes! Cross-Promotion is an open beta feature that allows publishers to backfill ad Placements with promotions for their own games. A Cross-Promotion works just like regular advertisements, but drives traffic to your own apps. For more information on setting up a cross-promotional Campaign, click [here](https://unityads.unity3d.com/help/monetization/cross-promotions).
+Yes! Cross-Promotion is an open beta feature that allows publishers to backfill ad Placements with promotions for their own games. A Cross-Promotion works just like regular advertisements, but drives traffic to your own apps. For more information on setting up a cross-promotional Campaign, click [here](https://unityads.unity3d.com/help/beta/cross-promotions).
 
 ### Can I block specific apps from showing my campaign?
 Yes. Please [contact the Ad Ops team](https://unityads.unity3d.com/help/help/contact) to inquire about blocking specific apps by their ID.
