@@ -41,7 +41,7 @@ Beyond implementation, Unity empowers you to fine-tune your strategy:
 * The [Unity Developer Dashboard](https://operate.dashboard.unity3d.com/) allows you to [manage your ads implementation](https://unityads.unity3d.com/help/resources/dashboard-guide). Use the dashboard's [robust metrics tools](https://unityads.unity3d.com/help/resources/statistics) to adopt a data-driven approach to fine-tuning your monetization strategy.
 * Learn how to [filter your ads](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-content-filters) to target your audience.
 * Don’t miss out on revenue; be sure to [add your Store Details](https://unityads.unity3d.com/help/resources/dashboard-guide#platforms) once your game is live.
-* Implement Standard Events to help Unity’s machine learning model optimize monetization based on your game’s economy. [Unity (C#)]() | [iOS (Objective-C)](https://unityads.unity3d.com/help/ios/purchasing-integration-ios#unityanalytics) | [Android (Java)](https://unityads.unity3d.com/help/android/purchasing-integration-android#unityanalytics)
+* Implement Standard Events to help Unity’s machine learning model optimize monetization based on your game’s economy. [Unity (C#)](https://docs.unity3d.com/2018.1/Documentation/Manual/UnityAnalyticsStandardEvents.html) | [iOS (Objective-C)](https://unityads.unity3d.com/help/ios/purchasing-integration-ios#unityanalytics) | [Android (Java)](https://unityads.unity3d.com/help/android/purchasing-integration-android#unityanalytics)
 * Sign up for [automated payouts](https://unityads.unity3d.com/help/resources/revenue-and-payment#automated-payouts).
 
 ## Support
@@ -49,4 +49,4 @@ Have questions? We're here to help! The following resources can assist in addres
 
 * Browse the Unity Ads [community forums](https://forum.unity.com/forums/unity-ads.67/).
 * Search the Unity Ads [monetization Knowledge Base](https://support.unity3d.com/hc/en-us/sections/201163835-Ads-Publishers).
-* [Contact Unity Ads support](mailto:ads-ar-support@unity3d.com) with your inquiry.
+* [Contact Unity Ads support](mailto:unityads-support@unity3d.com) with your inquiry.
