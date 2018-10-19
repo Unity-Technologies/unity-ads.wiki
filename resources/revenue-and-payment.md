@@ -96,7 +96,7 @@ You will temporarily leave the dashboard to process banking information through 
 
 The country of your bank dictates the type of transfer (local or international) and type of information Worldpay requests. 
 
-![Example banking information form for international transfers.](https://github.com/Applifier/unity-ads/wiki/resources/WorldpayInfo.png)
+![Example banking information form for international transfers.](https://github.com/Applifier/unity-ads/wiki/resources/WorldPayInfo.png)
 
 Once you’ve completed the Worldpay form, you will return to the **Add Payout Method** page. 
 
