@@ -4,7 +4,7 @@ Description: A guide to integrating the UnityAds API for iOS
 Sort: 3 
 */
 
-**Note**: This legacy guide covers Unity Ads integration in C# using the ```UnityAds``` API, which is still fully supported. However, Unity recommends using the ```UnityMonetization``` API available in SDK versions 3.0+ to take advantage of advanced optimization features. For more information, [click here](https://unityads.unity3d.com/help/ios/integration-guide-ios). 
+**Note**: This legacy guide covers Unity Ads integration in Objective-C using the ```UnityAds``` API, which is still fully supported. However, Unity recommends using the ```UnityMonetization``` API available in SDK versions 3.0+ to take advantage of advanced optimization features. For more information, [click here](https://unityads.unity3d.com/help/ios/integration-guide-ios). 
 
 This guide will show you how to integrate Unity Ads into a native iOS project in Objective-C or Swift.
 
