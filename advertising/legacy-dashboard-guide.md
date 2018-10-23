@@ -10,7 +10,7 @@ This article details how to create and manage campaigns for advertisers whose co
 # Adding an app
 To add an app for campaigns, follow these steps:
 
-1. From the [dashboard](https://advertiser.unityads.unity3d.com/), select **Games** from the left navigation bar.
+1. From the [dashboard](https://acquire.dashboard.unity3d.com/), select **Games** from the left navigation bar.
 2. Select Add New Game.
 
 ![Adding a new app.](https://cdn.applifier.com/files/add_game.png)
@@ -25,7 +25,7 @@ To add an app for campaigns, follow these steps:
 # Adding creative packs
 Once you've added your game, add creative assets for your campaigns: 
 
-1. From the [dashboard](https://advertiser.unityads.unity3d.com/), select **Games** from the left navigation bar.
+1. From the [dashboard](https://acquire.dashboard.unity3d.com/), select **Games** from the left navigation bar.
 2. Select the game you wish to add assets to. 
 3. Select the **Ad Creatives** tab. By default, there are two empty creative packs. Select **Video Creative Packs**.
 
@@ -38,7 +38,7 @@ Once you've added your game, add creative assets for your campaigns:
 # Setting up a campaign
 Now that you've added your game to the dashboard and creatives to your game, it’s time to set up a new campaign.
 
-1. From the [dashboard](https://advertiser.unityads.unity3d.com/), select **Games** from the left navigation bar.
+1. From the [dashboard](https://acquire.dashboard.unity3d.com/), select **Games** from the left navigation bar.
 2. Select the game you wish to add assets to. 
 3. Select the **Ad Campaigns** tab, then select **+ Create a Campaign Now** and configure the following:
 
