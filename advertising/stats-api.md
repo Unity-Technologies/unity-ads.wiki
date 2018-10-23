@@ -10,7 +10,7 @@ The Statistics API is an HTTP interface that allows advertisers to retrieve acqu
 
 # Authentication
 Using the Unity Ads Statistics API requires an API key token. You can generate an API key
-token from [dashboard](https://advertiser.unityads.unity3d.com/) by selecting **Settings** from the left navigation bar.
+token from [dashboard](https://acquire.dashboard.unity3d.com/) by selecting **Settings** from the left navigation bar.
 
 **Note**: The API key is generated for an specific username. If that username is removed
 from the organisation, that API key will be automatically revoked. Please be aware of this if you use the API key as part of an integration with a 3rd party or any other business intelligence solution.
