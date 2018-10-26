@@ -207,17 +207,33 @@ Banner ads require a specific type of dedicated banner Placement. Banners curren
 In your Placement script header, declare the [```UnityEngine.Advertisement```](https://docs.unity3d.com/2018.1/Documentation/ScriptReference/Advertisements.Advertisement.html) namespace, which contains the [```Banner```](#banner) class. Next, initialize the SDK and use ```Advertisement.Banner.Show ()``` to display a banner ad. For example:
 
 ```
-using UnityEngine.Advertisement;
+using System.Collections;
+using UnityEngine;
+using UnityEngine.Advertisements;
 
-public class UnityBannerAds : MonoBehaviour {
+public class BannerAds : MonoBehaviour {
 
-    Start () {
-        Advertisement.Initialize ("1234567", true);
-        ShowBannerAd ();
+    public string bannerPlacement = "banner";
+    public bool testMode = false;
+
+#if UNITY_IOS
+    public const string gameID = "1234567";
+#elif UNITY_ANDROID
+    public const string gameID = "1234568";
+#elif UNITY_EDITOR
+    public const string gameID = "1111111";
+#endif
+
+    void Start () {
+        Advertisement.Initialize (gameID, testMode);
+        StartCoroutine (ShowBannerWhenReady ());
     }
 
-    public void ShowBannerAd () {
-        Advertisement.Banner.Show ();
+    IEnumerator ShowBannerWhenReady () {
+        while (!Advertisement.IsReady ("banner")) {
+            yield return new WaitForSeconds (0.5f);
+        }
+        Advertisement.Banner.Show (bannerPlacement);
     }
 }
 ```
