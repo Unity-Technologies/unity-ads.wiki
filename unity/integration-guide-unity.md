@@ -169,6 +169,7 @@ public class UnityAdsButton : MonoBehaviour {
         if (Monetization.isSupported) {
             Monetization.Initialize (gameId, true);
         }
+    }
   
     void Update () {
         if (adButton) {
