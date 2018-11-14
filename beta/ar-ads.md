@@ -118,7 +118,7 @@ public class ARTest : MonoBehaviour {
     public void ShowAd () {
         if (MyPlacementContent != null) {
             ShowAdPlacementContent ad = MyPlacementContent as ShowAdPlacementContent;
-            ad.Show ();
+            ad.Show (myAdCallbackHandler); // See note on callback handlers, below
         }
     }
 
@@ -130,6 +130,8 @@ public class ARTest : MonoBehaviour {
     }
 }
 ```
+
+**Note**: For more information on implementing a callback handler, see [documentation](https://unityads.unity3d.com/help/unity/integration-guide-unity#adding-a-callback-method-to-your-script) on C# Ads integration.
 
 Alternatively, the following example uses the [```Advertisement```](https://docs.unity3d.com/2018.1/Documentation/ScriptReference/Advertisements.Advertisement.html) API to show an AR ad:
 
