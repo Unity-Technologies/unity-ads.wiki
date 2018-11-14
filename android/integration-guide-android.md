@@ -75,9 +75,11 @@ protected void onCreate (Bundle savedInstanceState) {
     super.onCreate (savedInstanceState);
     setContentView (R.layout.activity_main);
 
-     UnityServices.initialize (this, unityGameID, this);
+     UnityServices.initialize (myActivity, unityGameID, myListener, true);
 }
 ```
+
+In this example, the ```myActivity``` variable is the current Android Activity. The ```unityGameID``` variable is the Game ID for your Project [found on the Developer Dashboard](#initializing-the-sdk). The ```myListener``` variable is the listener for [```IUnityMonetizationListener```](#iunitymonetizationlistener) callbacks. The ```true``` boolean indicates that the game is in test mode, and will only show test ads.   
 
 ### Implementing basic (non-rewarded) ads
 [```PlacementContent```](#placementcontent) is an object representing monetization content that your Placement can display (for more information, see documentation on [Content types](https://unityads.unity3d.com/help/resources/content-types) and [Personalized Placements](https://unityads.unity3d.com/help/monetization/placements#personalized-placements)). Use the [```getPlacementContent```](#getplacementcontent) function to retrieve content when it’s ready to display, and the [```show```](#show) function to display it. For example:
