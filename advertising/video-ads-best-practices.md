@@ -6,7 +6,7 @@ Sort: 4
 These best practices are compiled from the Unity Ads network, based on proven success for rewarded video. We encourage you to review them and run multiple content types simultaneously to drive the best engagement and reach the widest possible audience. Additionally, once your videos are live, Unity Ads’ machine-learning algorithm evaluates which videos are most appropriate and engaging for each user and optimizes for them to drive the best results.
 
 ### Aim for authenticity  
-![](https://github.com/Applifier/unity-ads/wiki/advertising/AuthenticityIcon.png) Give the user an idea of the real app experience instead of focusing on cutscenes or marketing assets (although a balanced mix of these can be very effective). It helps user retention if the app experience is what was expected after seeing the trailer.
+<img align="left" width="25" height="25" src="https://github.com/Applifier/unity-ads/wiki/advertising/AuthenticityIcon.png"> Give the user an idea of the real app experience instead of focusing on cutscenes or marketing assets (although a balanced mix of these can be very effective). It helps user retention if the app experience is what was expected after seeing the trailer.
 
 ### Use eye-catching indicators  
 ![](https://github.com/Applifier/unity-ads/wiki/advertising/IndicatorIcon.png)  Adding hand interaction or touch indicators can help  make the content more understandable. Experiment  with different styles (live action hands, animated hands, hot spot indicator etc).
