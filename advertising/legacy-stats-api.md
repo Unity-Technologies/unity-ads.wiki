@@ -1,6 +1,6 @@
 /*
 Title: Legacy Stats API
-Sort: 8
+Sort: 9
 */
 
 This article details how to use the old Statistics API. If you're using the new Campaigns dashboard, please refer to the documentation on the new [Statistics API](https://unityads.unity3d.com/help/advertising/stats-api).
