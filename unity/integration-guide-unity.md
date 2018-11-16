@@ -366,6 +366,11 @@ public struct ShowAdCallbacks {
 #### ```PromoAdPlacementContent``` 
 Extends the ```ShowAdPlacementContent``` class, providing functionality for [IAP Promo](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromo.html) content. For more information, see documentation on [**Native Promo**](https://unityads.unity3d.com/help/beta/native-promo).
 
+#### ```gamerSid```
+A unique server identifier used in [server-to-server redeem callbacks](https://unityads.unity3d.com/help/resources/s2s-redeem-callbacks).
+
+```public string gamerSid```
+
 ### ```Banner```
 #### ```Load```
 The basic method for loading banner ad content. You can adjust this function with several parameters, depending on your needs.
