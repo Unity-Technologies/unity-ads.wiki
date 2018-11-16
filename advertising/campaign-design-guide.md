@@ -3,7 +3,9 @@ Title: Creative asset specs
 Sort: 3  
 */
 
-For more information on creative assets, see documentation on [**Creative Packs**](https://unityads.unity3d.com/help/advertising/configuring-campaigns#creative-packs) in the **Configuring campaigns** guide.
+For more information on creative assets, see documentation on [**Creative Packs**](https://unityads.unity3d.com/help/advertising/configuring-campaigns#creative-packs) in the **Configuring campaigns** guide. 
+
+Please review Unity's [advertising content policy](https://unity3d.com/legal/advertising-content-policy). 
 
 ## End cards
 End cards are creative assets displayed at the end of an ad with a call to action for users to download the advertised product. 
