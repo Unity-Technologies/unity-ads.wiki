@@ -58,7 +58,7 @@ Video ad assets marketing your app. While only one video is required, uploading 
 When finished uploading creative assets, click **CREATE**. Your new creative pack now appears in the campaign’s **Creative Packs** list with a **Processing** status. This status indicates that your creative pack is undergoing moderation (see section on **Moderation** below). Click **ASSIGN** to choose which creative packs to include with the campaign. Note that selecting the downward arrow expands the creative pack’s details.
 
 ## Moderation
-All new creative packs undergo a moderation process before running in a live campaign. The review automatically triggers when a new creative pack’s associated campaign goes live for the first time. No further action is required of you.
+All new creative packs undergo a moderation process to ensure they adhere to Unity's [advertising content policies](https://unity3d.com/legal/advertising-content-policy) before running in a live campaign. The review automatically triggers when a new creative pack’s associated campaign goes live for the first time. No further action is required of you.
 
 **Note:** Campaigns must contain at least one approved creative pack to go live. If your live campaign includes a mix of approved and pending creative packs, the pending ones will automatically run once approved. 
 
