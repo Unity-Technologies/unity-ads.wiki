@@ -143,7 +143,7 @@ If the *status* field is not present, any available errors are available in the 
 [1]: https://zencoder.com/en/formats
 [2]: https://unityads.unity3d.com/admin
 [3]: https://www.hasoffers.com/
-[4]: https://www.kochava.com/
+[4]: https://www.kochava.com/unity/
 [5]: https://www.tune.com/
 [6]: https://developer.apple.com/library/ios/#documentation/AdSupport/Reference/ASIdentifierManager_Ref/ASIdentifierManager.html
 [7]: https://developer.android.com/google/play-services/id.html
