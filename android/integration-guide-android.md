@@ -75,7 +75,7 @@ protected void onCreate (Bundle savedInstanceState) {
     super.onCreate (savedInstanceState);
     setContentView (R.layout.activity_main);
 
-     UnityServices.initialize (myActivity, unityGameID, myListener, true);
+    UnityMonetization.initialize (myActivity, unityGameID, myListener, true);
 }
 ```
 
@@ -142,7 +142,7 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
         super.onCreate (savedInstanceState);
         setContentView (R.layout.activity_main);
 
-        UnityServices.initialize (this, unityGameID, this);
+        UnityMonetization.initialize (this, unityGameID, this);
 
         rewardedAdsButton = findViewById (R.id.rewardedAdsButton);
         rewardedAdsButton.setOnClickListener (this);
@@ -291,54 +291,16 @@ Congratulations on implementing Unity Ads! Our goal is to make it easy for you t
 
 
 ## Android API reference
-### ```UnityServices```
-#### ```Initialize```
+### ```UnityMonetization```
+This is a static class that implements a delegate to deal with Placement statuses and content.
+
 Initializes Unity Ads in your game at run time. To avoid errors, initialization should occur early in the game’s run-time lifecycle, preferably at boot. Initialization must occur prior to showing ads.
 
 ```
-public static void initialize (final Activity activity, final String gameId, final IUnityMonetizationListener listener, final boolean testMode);
+public static void initialize (Activity activity, String gameId, IUnityMonetizationListener listener, boolean testMode);
 ```
 
 The ```activity``` parameter is the current Android Activity. The ```gameID``` parameter is the Game ID for your Project [found on the Developer Dashboard](#initializing-the-sdk). The ```listener``` parameter is the listener for [```IUnityMonetizationListener```](#iunitymonetizationlistener) callbacks. The ```testMode``` parameter indicates whether the game is in test mode. When ```testMode``` is ```true```, you will only see test ads. When ```testMode``` is ```false```, you will see live ads. It is important to use test mode prior to launching your game, to avoid being flagged for fraud.
-
-#### ```getDebugMode``` and ```setDebugMode```
-Methods for checking or setting whether the game is in test mode.
-
-```
-public static boolean getDebugMode ();
-
-public static void setDebugMode (boolean debugMode);
-```
-
-The ```getDebugMode``` function returns ```true``` if the game is in test mode, and ```false``` if it isn’t. Pass ```true``` through the ```setDebugMode``` method to enable test mode, or ```false``` to disable it.
-
-#### ```isSupported```
-Checks to see if the current device supports Unity Ads.
-
-```
-public static boolean isSupported ();
-```
-
-Returns ```true``` if the device supports Unity Ads, and ```false``` if it doesn’t.
-
-#### ```getVersion```
-Returns the string version of this Unity Ads SDK.
-
-```
-public static String getVersion ();
-```
-
-#### ```isInitialized```
-Check whether Unity Ads has been initialized. This may be useful for debugging initialization problems.
-
-``` 
-public static boolean isInitialized ();
-```
-
-Returns ```true``` if Unity Ads is initialized, and ```false``` if it isn’t.  
-
-### ```UnityMonetization```
-This is a static class that implements a delegate to deal with Placement statuses and content.
 
 #### ```setListener```
 Sets the ```IUnityMonetizationListener``` listener for ```PlacementContent``` callback events.
