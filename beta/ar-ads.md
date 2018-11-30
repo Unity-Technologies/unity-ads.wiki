@@ -29,7 +29,7 @@ This section details setting your Project up for Unity integration. If your game
 AR ads require access to the device’s camera. When configured, the Unity Ads SDK can handle this permission query.
 
 #### iOS
-1. In the Unity Editor, select **Edit** > **Project**** Settings** > **Player**. 
+1. In the Unity Editor, select **Edit** > **Project Settings** > **Player**. 
 2. Select the iOS icon in the platform tab menu and scroll to the **Other Settings **section**.**
 3. Find the **Camera Usage Description** field and enter a description of why the game needs to access the device’s camera. Unity recommends "For AR ads display". For more information on this setting, see the [iOS Player Settings](https://docs.unity3d.com/2018.2/Documentation/Manual/class-PlayerSettingsiOS.html) documentation. 
 
