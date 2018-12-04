@@ -8,7 +8,7 @@ Sort: 8
 Event parameters help refine Unity’s machine learning algorithm and improve campaign performance. [Audience Pinpointer campaigns](https://unityads.unity3d.com/help/advertising/audience-pinpointer) require session event data for retention optimization campaigns, and purchase event data for revenue optimization campaigns (for more information, see the Required Audience Pinpointer event parameters section below). Implement these post-install event callbacks through your third-party attribution partner.
 
 ### Required Audience Pinpointer event parameters
-The following components must be included with your event query for Audience Pinpointer campaigns.
+You must include the following components with your event query for Audience Pinpointer campaigns.
 
 | **Component** | **Parameter** |
 | ------------- | ------------- |
@@ -21,7 +21,7 @@ The following components must be included with your event query for Audience Pin
 | Original conversion attributed? | Indicate whether the original conversion of this user has been attributed to this network or not: <br><br> `was_conversion_attributed=1` |
 
 ### Optional event parameters
-The following components can optionally be included with your event query.
+Include the following optional components with your event query to help improve campaign performance.
 
 | **Component** | **Parameter** |
 | ------------- | ------------- |
