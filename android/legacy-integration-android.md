@@ -74,16 +74,7 @@ If you can't use the AAR packages with your build system, we also provide the sa
 * Manually merge manifest from **AndroidManifest.xml**. Make sure you include both `AdUnitActivity` and `AdUnitSoftwareActivity` activities. You also need to add `INTERNET` and `ACCESS_NETWORK_STATE` permissions.
 * If you are using ProGuard, add all lines from **proguard.txt** to your ProGuard configuration.
 
-## Unity Ads Android Advanced Guides
-
-- [API Reference][API ref]
-  - [Errors][Errors]
-  - [Finish States][Finish States]
-  - [Placement States][Placement States]
-- [Mediation network guide][Mediation]
-- [Server-to-Server callbacks][s2s]
-
-For Additional questions, please contact us at **unityads-support@unity3d.com**
+For Additional questions, please [contact us](mailto:unityads-support@unity3d.com).
 
 [1]:https://operate.dashboard.unity3d.com/
 [2]:https://github.com/Unity-Technologies/unity-ads-android/releases
