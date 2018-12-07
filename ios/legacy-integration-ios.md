@@ -210,23 +210,12 @@ func unityAdsDidFinish(_ placementId: String, with state: UnityAdsFinishState) {
 
 At this point, you should be able to show videos and reward the player.
 
-----
-## Unity Ads iOS Advanced Guides
-
-- [API Reference][API ref]
-  - [Errors][Errors]
-  - [Finish States][Finish States]
-  - [Placement States][Placement States]
-- [Mediation network guide][Mediation]
-- [Server-to-Server callbacks][s2s]
-
-For Additional questions, please contact us at **unityads-support@unity3d.com**
+For Additional questions, please [contact us](mailto:unityads-support@unity3d.com). 
 
 <!--- Internal links -->
 
 [10]: optimize-ad-revenue
 [12]: placements
-
 
 <!--- SDK 2.0 download links -->
 [31]: https://github.com/Unity-Technologies/unity-ads-ios
