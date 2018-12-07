@@ -7,6 +7,15 @@ For more information on creative assets, see documentation on [**Creative Packs*
 
 Please review Unity's [advertising content policy](https://unity3d.com/legal/advertising-content-policy). 
 
+## Videos
+Video ad assets marketing your app. While only one video is required, uploading a video for each orientation yields better optimization. When a creative contains both, Unity’s valuation algorithm selects the best orientation to display.
+
+- 30 seconds or less.
+- H.264-encoded MP4 format.
+- 16:9 pixel ratio for landscape videos, or 9:16 pixel ratio for portrait videos.
+- Recommended file size is 10MB. Maximum file size is 100MB. Videos are re-encoded to be suitable for various bitrates. The final video shown will be optimized for the user's available network speed and cache settings.
+- (Apple only) Due to Apple requirements, Unity recommends only depicting the Apple app store logo. See [Apple marketing guidelines](https://developer.apple.com/app-store/marketing/guidelines/#badges) for more information.
+
 ## End cards
 End cards are creative assets displayed at the end of an ad with a call to action for users to download the advertised product. 
  
@@ -18,14 +27,6 @@ End cards are creative assets displayed at the end of an ad with a call to actio
 
 **Note**: Dynamic cropping may occur when using landscape and portrait images, to account for different device sizes. To avoid losing critical information, allow a 100-pixel buffer from the top and bottom edges of landscape images, or left and right edges for portrait images.
 
-#### Videos
-Video ad assets marketing your app. While only one video is required, uploading a video for each orientation yields better optimization. When a creative contains both, Unity’s valuation algorithm selects the best orientation to display.
-
-- 30 seconds or less.
-- H.264-encoded MP4 format.
-- 16:9 pixel ratio for landscape videos, or 9:16 pixel ratio for portrait videos.
-- Recommended file size is 10MB. Maximum file size is 100MB. Videos are re-encoded to be suitable for various bitrates. The final video shown will be optimized for the user's available network speed and cache settings.
-- (Apple only) Due to Apple requirements, Unity recommends only depicting the Apple app store logo. See [Apple marketing guidelines](https://developer.apple.com/app-store/marketing/guidelines/#badges) for more information.
 
 
 <!--
