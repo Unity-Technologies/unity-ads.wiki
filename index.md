@@ -20,7 +20,7 @@ Acquire new users by advertising your game.
 
 [1]: https://github.com/unity-cn/unityads-help-cn/wiki
 [2]: https://github.com/unity3d-jp/unityads-help-jp/wiki
-[3]: https://www.unityads.co.kr/?p=1337
+[3]: https://github.com/unity-kr/unityads-help-kr/wiki
 
 [4]: monetization/getting-started
 [5]: advertising/getting-started
