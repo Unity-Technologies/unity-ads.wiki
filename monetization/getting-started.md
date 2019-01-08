@@ -8,16 +8,13 @@ Created by the leading mobile game engine, the Unity Ads SDK provides a comprehe
 
 This page illustrates the journey towards maximizing your revenue with Unity Ads. Follow step by step, or jump to the integration step that best fits your stage of development.
 
-## Requirements
-Unity recommends always using the latest [Ads SDK](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123). The APIs discussed in many of these articles are only available in SDK versions 3.0 and higher.
-
 ## Preparation
 New to Unity Ads? Take care of these basics before implementation:
 
-1. [Register](https://id.unity.com/) a Unity Developer (UDN) account on the Developer Dashboard.
-2. [Configure Placements](https://unityads.unity3d.com/help/monetization/placements) to receive monetization content. 
-3. Download and import the latest Unity Ads SDK: [Unity (C#)](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123) | [iOS (Objective-C)](https://github.com/Unity-Technologies/unity-ads-ios) | [Android (Java)](https://github.com/Unity-Technologies/unity-ads-android/releases)
-4. Review our [Best practices guide](https://unityads.unity3d.com/help/resources/best-practices), to better understand your implementation strategy before diving in.
+1. Download and import the latest Unity Ads Asset package or SDK: [Unity (C#)](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123) | [iOS (Objective-C)](https://github.com/Unity-Technologies/unity-ads-ios) | [Android (Java)](https://github.com/Unity-Technologies/unity-ads-android/releases)
+2. [Register](https://id.unity.com/) a Unity Developer (UDN) account on the Developer Dashboard.
+3. Use the [Developer Dashboard](https://operate.dashboard.unity3d.com) to [configure Placements](https://unityads.unity3d.com/help/monetization/placements) for monetization content. 
+4. Review our [Best practices guide](https://unityads.unity3d.com/help/resources/best-practices), complete with case studies, to better understand your monetization strategy before diving in.
 
 ## Implementation
 Integration may vary, depending on your development platform.
