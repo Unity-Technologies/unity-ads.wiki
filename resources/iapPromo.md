@@ -1,6 +1,6 @@
 /*  
 Title: IAP Promo monetization tips  
-Sort: 6 
+Sort: 7 
 */
 
 

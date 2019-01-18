@@ -1,6 +1,6 @@
 /*
 Title: Server-to-server redeem callbacks  
-Sort: 3
+Sort: 4
 */
 
 ![S2S callback illustration](https://github.com/Applifier/unity-ads/wiki/resources/s2sIllustration.png)

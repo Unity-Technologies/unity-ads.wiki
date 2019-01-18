@@ -1,6 +1,6 @@
 /*  
 Title: Monetization FAQs  
-Sort: 7  
+Sort: 8  
 */
 
 ## Integration FAQs
