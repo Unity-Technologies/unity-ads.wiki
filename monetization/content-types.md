@@ -75,7 +75,8 @@ Cross-Promotion is an open beta feature that allows publishers to backfill their
 
 See the [Cross-Promotion setup guide](#cross-promotion-guide) below for more information.
 
-## AR ads integration
+## Setup guides
+### AR ads integration
 AR (Augmented Reality) ads offer players a fully immersive and interactive experience by incorporating digital content directly into their physical world. Players have the opportunity to make new and memorable experiences and can feel a sense of ownership by creating their own narrative. To integrate AR Ads into your Project, follow the steps detailed below:
 
 1. Download and install the [latest SDK](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123) from the Asset Store.
@@ -83,7 +84,7 @@ AR (Augmented Reality) ads offer players a fully immersive and interactive exper
 3. [Create a Placement](#implementing-a-dedicated-placement) and associated script to receive and display AR content.
 4. [Contact the Unity Ads team](#enabling-ar-content-through-unity) to enable AR ads for your Project. 
 
-### Requirements
+#### Requirements
 Before implementing AR ads in your Unity Project, you must meet the following requirements:
 
 * iOS versions 11+, and iPhone versions 6s+ and Android versions 7+ ([ARCore supported devices](https://developers.google.com/ar/discover/supported-devices))
@@ -92,10 +93,10 @@ Before implementing AR ads in your Unity Project, you must meet the following re
 
 **Warning**: Games directed at children under 13 are currently not eligible to enable AR ads.
 
-### Configuring a Unity Project 
+#### Configuring a Unity Project 
 This section details setting your Project up for Unity integration. If your game already uses AR functionality, skip to the [**Implementation**](#implementation) section.
 
-#### Setting camera permissions
+##### Setting camera permissions
 AR ads require access to the device’s camera. When configured, the Unity Ads SDK can handle this permission query.
 
 **iOS**
@@ -116,10 +117,10 @@ AR ads require access to the device’s camera. When configured, the Unity Ads S
 
 **Important**: Google requires end-users to explicitly grant camera permissions. By default, Unity AR ads-enabled games on Android request that permission when the game starts. If you choose to postpone the permissions query, you may do so by changing the **unityplayer.SkipPermissionsDialog** value in the Android Manifest to true. However, this setting controls all of your game’s permission queries, not just the camera. While Unity Ads will handle the camera query, you must ensure that any other permission requests (for example, accessing the microphone) occur prior to accessing the relevant component. If one of your Project’s plugins does not support this, you may experience crashes. Unity recommends thoroughly testing your implementation if you enable this option.
 
-### Configuring a Non-Unity game
+#### Configuring a Non-Unity game
 This section details setting your game up for iOS or Android integration. If your game already uses AR functionality, skip to the [**Implementation**](#implementation) section.
 
-#### Setting camera permissions
+##### Setting camera permissions
 AR ads requires access to the device’s camera. Once configured, the Unity Ads SDK can handle this permission query. 
 
 **iOS**
@@ -157,11 +158,11 @@ allprojects {
 }
 ```
 
-### Implementation
-#### Implementing a dedicated Placement
+#### Implementation
+##### Implementing a dedicated Placement
 Implement a Placement that is dedicated for AR content. The Dashboard does not currently support enabling AR content. Instead, [configure a Placement](https://unityads.unity3d.com/help/monetization/placements) that you will not use for other content, using an easily identifiable Placement ID (Unity recommends ‘arPlacement’). In the final setup step, you will [contact Unity to enable AR content](#enabling-ar-content-through-unity) for that Placement.
 
-#### Modifying your Placement script
+##### Modifying your Placement script
 In the script for the dedicated AR Placement, configure your Placement logic as follows:
 
 * Check for available AR content to fill your dedicated AR Placement.
@@ -320,13 +321,13 @@ void MyARAdCallbackHandler (ShowResult result) {
 }
 ```
 
-#### Enabling AR content through Unity
+##### Enabling AR content through Unity
 [Contact](mailto:ads-ar-support@unity3d.com) Unity Ads to enable AR content, providing the following information:
 
 * Your Project ID
 * The ID for the dedicated Placement to display AR content 
 
-### Testing
+#### Testing
 Please note that because AR content is loaded directly from our servers, AR ads only work in production mode, not test mode. The AR campaigns for integration testing may not reflect the final quality of the AR content. 
 
 For testing purposes, use the following Game ID and Placement ID combinations:
@@ -338,22 +339,22 @@ For testing purposes, use the following Game ID and Placement ID combinations:
 
 Remember to revert the test Game ID and Placement IDs to real production IDs before publishing your game.
 
-## Cross-Promotion guide
+### Cross-Promotion guide
 Cross-Promotion is an open beta feature that allows publishers to backfill their ad Placements with promotions for their own games. A Cross-Promotion works just like regular advertisements, but drives traffic to your own apps. There are several advantages to using them:
 
 - Introduce users to your other apps.
 - There is no opportunity cost, because Cross-Promotions only appear when there are no other ads available to fill.
 - Boost your impressions and ad requests, which can lead to additional installs.
 
-### Implementation
+#### Implementation
 To get started, log in to the **Acquire** section of the [Developer Dashboard](https://acquire.dashboard.unity3d.com/) and select the Organization that owns the Projects you wish to promote your app in. 
 
 **Note**: If you wish to use Cross-Promotion but use more than one Organization for user acquisition and monetization, please [contact Ads support](mailto:ads-support@unity3d.com) for assistance.
 
-#### Starting a Campaign
+##### Starting a Campaign
 Each Organization may create up to two Campaigns.
 
-#### Selecting an app to cross-promote
+##### Selecting an app to cross-promote
 Select **Cross promotion** from the left navigation bar, then click **CROSS-PROMOTE APP** to choose a target Project. 
 
 ![Navigating to Cross-Promotions on the dashboard.](https://github.com/Applifier/unity-ads/wiki/monetization/xPromoHome.png)
@@ -364,7 +365,7 @@ Select a target app to promote using a store URL lookup. The target Project must
 
 Click **CROSS PROMOTE APP** to verify the selection. 
 
-#### Adding a promotional campaign
+##### Adding a promotional campaign
 Your selected app should now appear on the **Cross promotion** page. Click **ADD PROMOTION** to configure a new cross-promotion campaign.
 
 ![Creating a cross-promotional Campaign.](https://github.com/Applifier/unity-ads/wiki/monetization/AddPromotion.png)
@@ -373,7 +374,7 @@ Name the campaign (for naming convention guidelines, see the **Creating Campaign
 
 ![Creating a new Campaign.](https://github.com/Applifier/unity-ads/wiki/monetization/NewCampaign.png)
 
-#### Configuring cross-promotion campaigns 
+##### Configuring cross-promotion campaigns 
 The process for setting up cross-promotion campaigns is similar to [setting up normal ad campaigns](https://unityads.unity3d.com/help/advertising/configuring-campaigns). However, because cross-promotions use your own backfilled ad space, you do not enter [bids](https://unityads.unity3d.com/help/advertising/configuring-campaigns#bids) or draw from an advertising [budget](https://unityads.unity3d.com/help/advertising/configuring-campaigns#budgets). 
 
 The following four components are required for your cross-promotion to go live:
