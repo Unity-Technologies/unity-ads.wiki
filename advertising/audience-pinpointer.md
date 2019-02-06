@@ -27,7 +27,7 @@ Implement Audience Pinpointer in three basic steps:
 3. Contact Unity to set your campaign live.
 
 ## Implementation
-Dynamic Audience Pinpointer campaigns work very well well alongside standard ones, because they each look at different levels of data to optimize.
+Dynamic Audience Pinpointer campaigns work very well alongside standard ones, because they each look at different levels of data to optimize.
 
 Audience Pinpointer requires you to pass post-install session events (indicating retention) and in-app purchase events, which allows Unity to dynamically find the right users. The required information depends on your dynamic campaign strategy.  
 
