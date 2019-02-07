@@ -40,16 +40,18 @@ The AdOps team primarily handles questions related to running and optimizing cam
 
 #### Unity Ads Sales Team
 
-**Contact Email:** [unityads-sales@unity3d.com][4]
+**Contact Email:** [msales@unity3d.com][4]
 
-The Sales team can work with you to answer any prospective business questions or concerns you may have about Unity Ads.
+The Sales team will be happy to answer any of your business questions.
+
+If you have any questions related to [payments, invoicing](https://unityads.unity3d.com/help/resources/revenue-and-payment), [revenue reporting](https://unityads.unity3d.com/help/resources/statistics), the [developer dashboard](https://unityads.unity3d.com/help/resources/dashboard-guide), or any technical matters, please reach out to unityads-support@unity3d.com instead.
 
 We look forward in hearing from you!
 
 [1]: https://dashboard.unityads.unity3d.com
 [2]: mailto:adops@unity3d.com
 [3]: mailto:unityads-support@unity3d.com
-[4]: mailto:unityads-sales@unity3d.com
+[4]: mailto:msales@unity3d.com
 [5]: https://github.com/Unity-Technologies/unity-ads-android/releases
 [6]: https://www.assetstore.unity3d.com/en/#!/content/66123
 [7]: https://unity3d.com/get-unity/download/archive
