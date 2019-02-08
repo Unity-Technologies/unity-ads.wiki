@@ -55,7 +55,7 @@ The following dynamically replaced tokens are available in the Tracking URL:
 > * HTTP Redirections should be done via <a href="https://www.w3.org/Protocols/HTTP/HTRESP.html" target="_blank">HTTP 3XX codes</a> and not via HTML/Javascript
 > * URL does not redirect to the App Store or Google Play 
 > 
-> If you are using a tracking provider that does not support HTTPS, please contact us in adops@unity3d.com and we will help you. 
+> If you are using a tracking provider that does not support HTTPS, please contact us at adops-support@unity3d.com and we will help you. 
 
 For example for an AppsFlyer Tracking URL:
 
