@@ -34,7 +34,7 @@ To ensure the stability and reliability of your integration, please make sure yo
 
 #### Unity Ads AdOps Team
 
-**Contact Email:** [adops@unity3d.com][2]  
+**Contact Email:** [adops-support@unity3d.com][2]  
 
 The AdOps team primarily handles questions related to running and optimizing campaigns for your games.
 
@@ -49,7 +49,7 @@ If you have any questions related to [payments, invoicing](https://unityads.unit
 We look forward in hearing from you!
 
 [1]: https://dashboard.unityads.unity3d.com
-[2]: mailto:adops@unity3d.com
+[2]: mailto:adops-support@unity3d.com
 [3]: mailto:unityads-support@unity3d.com
 [4]: mailto:msales@unity3d.com
 [5]: https://github.com/Unity-Technologies/unity-ads-android/releases
