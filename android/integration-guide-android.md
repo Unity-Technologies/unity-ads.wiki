@@ -174,7 +174,7 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
 
 ### Implementing Banner ads
 #### Placement configuration
-Banner ads require a specific type of dedicated banner Placement. Banners currently display anchored on the bottom-center of the screen. 
+Banner ads require a specific type of dedicated banner Placement. Banners currently display anchored on the bottom-center of the screen, supporting 320 x 50 or 728 x 90 pixel resolution. 
 
 ![Example of a banner ad in-game](https://github.com/Applifier/unity-ads/wiki/android/BannerExample.png)
 
