@@ -199,7 +199,7 @@ Rewarded ads usually use a button that prompts players to opt in to watching the
 
 ### Implementing Banner ads
 #### Placement configuration
-Banner ads require a specific type of dedicated banner Placement. Banners currently display anchored on the bottom-center of the screen.
+Banner ads require a specific type of dedicated banner Placement. Banners currently display anchored on the bottom-center of the screen, supporting 320 x 50 or 728 x 90 pixel resolution.
 
 ![Example banner ad](https://github.com/Applifier/unity-ads/wiki/ios/BannerExample.png)
 
