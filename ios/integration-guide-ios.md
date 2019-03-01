@@ -224,6 +224,7 @@ Add your code to the **ViewController** implementation (**.m**). The following s
 // If the Placement is ready, load the banner:
 -(void) loadBanner {
     if ([UnityAds isReady: self.bannerPlacementId]) {
+        [UnityAdsBanner setDelegate: self];
         [UnityAdsBanner loadBanner: self.bannerPlacementId];
     }
 }
