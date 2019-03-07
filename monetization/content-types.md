@@ -88,7 +88,7 @@ AR (Augmented Reality) ads offer players a fully immersive and interactive exper
 Before implementing AR ads in your Unity Project, you must meet the following requirements:
 
 * iOS versions 11+, and iPhone versions 6s+ and Android versions 7+ ([ARCore supported devices](https://developers.google.com/ar/discover/supported-devices))
-* Unity Ads Monetization SDK version 3.01 or higher ([Unity](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123) | [iOS](https://github.com/Unity-Technologies/unity-ads-ios) | [Android](https://github.com/Unity-Technologies/unity-ads-android/releases)) 
+* Unity Ads Monetization SDK version 3.0.1 or higher ([Unity](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123) | [iOS](https://github.com/Unity-Technologies/unity-ads-ios) | [Android](https://github.com/Unity-Technologies/unity-ads-android/releases)) 
 
 **Warning**: Games directed at children under 13 are currently not eligible to enable AR ads.
 
