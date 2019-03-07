@@ -79,7 +79,7 @@ See the [Cross-Promotion setup guide](#cross-promotion-guide) below for more inf
 ### AR ads integration
 AR (Augmented Reality) ads offer players a fully immersive and interactive experience by incorporating digital content directly into their physical world. Players have the opportunity to make new and memorable experiences and can feel a sense of ownership by creating their own narrative. To integrate AR Ads into your Project, follow the steps detailed below:
 
-1. Download and install the [latest SDK](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123) from the Asset Store.
+1. Download and install the latest SDK ([Unity](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123) | [iOS](https://github.com/Unity-Technologies/unity-ads-ios) | [Android](https://github.com/Unity-Technologies/unity-ads-android/releases)).
 2. [Configure your Project](#configuring-a-unity-project) to access device camera permission settings.
 3. [Create a Placement](#implementing-a-dedicated-placement) and associated script to receive and display AR content.
 4. [Contact the Unity Ads team](#enabling-ar-content-through-unity) to enable AR ads for your Project. 
@@ -88,8 +88,7 @@ AR (Augmented Reality) ads offer players a fully immersive and interactive exper
 Before implementing AR ads in your Unity Project, you must meet the following requirements:
 
 * iOS versions 11+, and iPhone versions 6s+ and Android versions 7+ ([ARCore supported devices](https://developers.google.com/ar/discover/supported-devices))
-
-* Unity Ads 3.0+ SDK (via [Asset package](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123)). 
+* Unity Ads Monetization SDK version 3.01 or higher ([Unity](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123) | [iOS](https://github.com/Unity-Technologies/unity-ads-ios) | [Android](https://github.com/Unity-Technologies/unity-ads-android/releases)) 
 
 **Warning**: Games directed at children under 13 are currently not eligible to enable AR ads.
 
