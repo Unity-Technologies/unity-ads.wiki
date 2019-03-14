@@ -35,6 +35,7 @@ The following dynamically replaced tokens are available in the Tracking URL:
 |`{os}`| Operating system of the device, for example: "9.2.1" (iOS), "4.4.0" (Android)|
 |`{device_type}`| Device type, for example: "iPad4,1", "motorola XT1254", "samsung SM-G900F"|
 |`{creative_pack}`| Name of the creative pack, for example "Video Creatives Pack - EN - 15s"|
+|`{creative_pack_id}`| Unique identifier for the creative pack, for example “5beafbce74ed83001acb258c”.|
 |`{language}`| Device language, for example: "en-GB"|
 |`{user_agent}`| Device user agent, for example: "Mozilla/5.0 (iPhone; CPU iPhone OS 9_3_5 like Mac OS X) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/13G36" (iOS), "Mozilla/5.0 (Linux; Android 6.0.1; SM-G920V Build/MMB29K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/52.0.2743.98 Mobile Safari/537.36" (Android) |
 |`{device_make}`| Device maker, for example: "Apple" (iOS), "samsung" (Android)|
