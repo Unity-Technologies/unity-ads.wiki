@@ -7,6 +7,8 @@ For more information on creative assets, see documentation on [**Creative Packs*
 
 Please review Unity's [advertising content policy](https://unity3d.com/legal/advertising-content-policy). 
 
+**Important!** Due to the sensitive nature of gambling ads across many of our publishers, Unity requires gambling advertisers to be managed accounts. Gambling creatives from unmanaged partners will be rejected in moderation. To become a managed partner or learn more about Unity's gambling ad policies, please [contact us](mailto:adops-support@unity3d.com). 
+
 ## Videos
 Video ad assets marketing your app. While only one video is required, uploading a video for each orientation yields better optimization. When a creative contains both, Unity’s valuation algorithm selects the best orientation to display.
 
