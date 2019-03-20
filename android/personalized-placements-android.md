@@ -1,4 +1,3 @@
-
 /*
 Title: Personalized Placements guide (Android)  
 Sort: 2
