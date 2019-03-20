@@ -14,8 +14,6 @@ Manage Placements from the Developer Dashboard:
 2. Select **Monetization** from the left navigation bar to view a list of your Project's monetization options.
 3. Select __Placements__ to manage and create ad Placements.
 
-![Managing Placements in the Developer Dashboard](https://github.com/Applifier/unity-ads/wiki/monetization/AddNewPlacement.png)
-
 ## Creating new Placements
 To create a new __Placement__, click **ADD PLACEMENT** to open the **Add new placement** configuration window.
 
