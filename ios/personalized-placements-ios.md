@@ -1,9 +1,7 @@
-
 /*
 Title: Personalized Placements guide (iOS)  
 Sort: 2
 */
-
 
 ## Introduction to Personalized Placements  
 A __Personalized Placement__ is the decision engine that ties together ads and in-app purchase (__IAP__) promotions, determining which format to serve based on player experience and impact to lifetime value (__LTV__). Each player receives the most meaningful engagements to maximize retention and revenue. Simply add __IAP Promos__ to your rewarded or non-rewarded video ad __Placements__ to increase their performance.  
