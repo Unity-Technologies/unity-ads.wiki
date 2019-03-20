@@ -1,7 +1,7 @@
 /*
 Title: Purchasing integration (Android)
 Description: A guide to integrating IAP Promo in Java
-Sort: 2
+Sort: 3
 */
 
 ## Overview

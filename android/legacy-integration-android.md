@@ -1,7 +1,7 @@
 /*
 Title: (Legacy) Android integration guide
 Description: A guide to integrating the UnityAds API for Android
-Sort: 3
+Sort: 4
 */
 
 **Note**: This legacy guide covers Unity Ads integration in Java using the ```UnityAds``` API, which is still fully supported. However, Unity recommends using the ```UnityMonetization``` API available in SDK versions 3.0+ to take advantage of advanced optimization features. For more information, [click here](https://unityads.unity3d.com/help/android/integration-guide-android). 

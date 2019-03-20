@@ -1,7 +1,7 @@
 /*  
 Title: (Legacy) Ads integration
 Description: A guide to integrating the UnityEngine.Advertisement API  
-Sort: 3 
+Sort: 4 
 */
 
 **Note**: This legacy guide covers Unity Ads integration in C# using the ```Advertisement``` API, which is still fully supported. However, Unity recommends using the ```Monetization``` API available in [SDK versions 3.0+](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123), to take advantage of advanced optimization features. For more information, [click here](https://unityads.unity3d.com/help/unity/integration-guide-unity).  

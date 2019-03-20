@@ -1,7 +1,7 @@
 /*
 Title: Purchasing integration (iOS)
 Description: A guide to integrating IAP Promo in Objective-C  
-Sort: 2  
+Sort: 3  
 */
 
 ## Overview

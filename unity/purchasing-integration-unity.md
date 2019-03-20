@@ -1,7 +1,7 @@
 /*
 Title: Custom purchasing integration
 Description: A guide to integrating IAP Promo with custom purchasing
-Sort: 2
+Sort: 3
 */
 
 ## Overview
