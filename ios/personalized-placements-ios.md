@@ -116,6 +116,8 @@ How you choose to organize your Promos is up to you. In this example, the Promos
 
 For more ideas on how to design effective Promo campaigns, see the [IAP Promo monetization tips](https://unityads.unity3d.com/help/resources/iapPromo). 
 
+[Back to top](#in-this-guide)
+
 ## Implementing Personalized Placements
 With your monetization strategy set, you’re ready to implement __Personalized Placements__ in your game. 
 
@@ -267,6 +269,8 @@ Next, [follow the Promo configuration wizard](https://docs.unity3d.com/2019.1/Do
 #### Testing Promos 
 To verify that your __Placements__ are configured to receive __Promo__ content as well as ads, follow the [testing steps](https://unityads.unity3d.com/help/ios/integration-guide-ios#testing) detailed in the ads integration guide. If the Placement is configured properly, you will see a custom test ad indicating that Promos are enabled. 
 
+[Back to top](#in-this-guide)
+
 ## Scaling to maximize value 
 As every game is unique, Unity strives to ensure that you’re comfortable with the performance of __Personalized Placements__ in your game before optimizing the experience of your entire player base. This rollout consists of two phases: [observation](#what-to-expect-in-the-observation-phase) and [scaling](#what-to-expect-in-the-scaling-phase). 
 
@@ -293,3 +297,5 @@ This report lets you view how Personalized Placements impact your revenue and re
 During the beta, your account manager will work closely with you to handle the transition between phases. Your dashboards will change automatically, adjusting to the new optimization settings. 
 
 **Note**: If you use ads [mediation](https://unityads.unity3d.com/help/resources/mediation), Unity is working to allow your mediation platform (e.g. Admob and Mopub) to correctly utilize the additional revenue you receive from our optimization in their autoranking of your meditation waterfall. This will be available in the near future, and allow you to correctly rank Unity against other monetization partners automatically.
+
+[Back to top](#in-this-guide)
