@@ -142,7 +142,7 @@ The Monetization SDK allows you to take advantage of __Personalized Placements__
 ### Implementing Standard Events 
 [__Standard Events__](https://docs.unity3d.com/2019.1/Documentation/Manual/UnityAnalyticsStandardEvents.html) track user experience and player behavior across your game. Implement a subset of game economy events so that Unity’s machine learning engine can optimize your Placement content. Game economy events help the __Personalized Placements__ data model form a complete picture of each player’s preferences and actions in your game, then determine what actions to take accordingly.  
 
-The Monetization allows you to use Unity Analytics APIs in Android games that are not made with Unity. To instrument these events in your game and fire the event at the user level to Unity’s endpoint, invoke the ```UnityAnalytics``` namespace: 
+The Monetization SDK allows you to use Unity Analytics APIs in Android games that are not made with Unity. To instrument these events in your game and fire the event at the user level to Unity’s endpoint, invoke the ```UnityAnalytics``` namespace: 
 
 ```public class UnityAnalytics { }``` 
 
