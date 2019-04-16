@@ -90,9 +90,6 @@ Next Games used rewarded ads to increase player LTV.
 - [Read the Next Games case study](http://response.unity3d.com/ads-case-study-next-games)
 - [Watch the Unite Europe 2016 talk](https://www.youtube.com/watch?v=Hl3HJdfJ8vs)
 
-Cheetah Mobile achieved a 16% revenue increase and 10% 2nd day retention increase with Unity Ads.
-- [Read the Cheetah Mobile case study](https://create.unity3d.com/ads-case-study-cheetah)
-
 A hobbyist developing games in his spare time used Unity Ads to help grow to 10 million-plus downloads.
 - [Read the Twimler case study](http://response.unity3d.com/mobile-case-study-twimler)
 
@@ -106,7 +103,6 @@ Unity Ads helped Game Hive monetize an expanding user base without alienating pl
 - [Read the Game Hive case study](http://response.unity3d.com/ads-case-study-game-hive)
 
 Want to learn more? Unity Blogs has plenty of additional reading: 
-- [A Designer’s Guide to Using Video Ads](https://blogs.unity3d.com/2015/04/15/a-designers-guide-to-using-video-ads/)
 - [Best Practices for Rewarded Video Ads](https://blogs.unity3d.com/2016/04/20/best-practices-for-rewarded-video-ads-2/)
 - [Unity white-paper on strategic in-game advertising](https://drive.google.com/file/d/0B5trVLB_mEPWNDRDVmlzeUxfS2s/view)
 - [Zynga & Unity: Exclusive Rewarded Advertising](https://blogs.unity3d.com/2017/08/02/zynga-unity-exclusive-rewarded-ads/)
