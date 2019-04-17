@@ -173,7 +173,7 @@ Find the following properties for your Project here:
 #### Store IDs
 Optionally link your Project to live Store IDs for the game’s Apple or Google Play app page. Skipping this step does not prevent you from showing ads, however, some of Unity's advertising partners require this information. In order to maximize revenue opportunities, please make sure you include it when your game is live.
 
-![Linking your Project to live Store IDs.](https://github.com/Applifier/unity-ads/wiki/resources/StoreID.png)
+![Linking your Project to live Store IDs.](https://github.com/Applifier/unity-ads/wiki/resources/StoreIDs.png)
 
 Extract the **Apple App Store ID** from your game’s URL, as shown in the highlighted section of the following URL:
 
