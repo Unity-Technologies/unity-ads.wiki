@@ -103,64 +103,26 @@ Hover over any metric breakdown in the timeline to view the full data for that d
 ### Placements
 Select **Monetization** > **Placements** from the left navigation bar to create and manage Placements for your Project. For more information, see documentation on [**Placements**](https://unityads.unity3d.com/help/monetization/placements). 
 
-### Platforms
-Select **Monetization** > **Platforms** from the left navigation bar to retrieve platform-specific Game IDs, manage Store Details, configure ad filters, and configure platform settings.
+### Ad filters
+Select **Monetization** > **Ad Filters** to refine your ad strategy by targeting specific demographics with specific content. 
 
-![Platforms menu for an individual Project](https://github.com/Applifier/unity-ads/wiki/resources/Platforms.png)
-
-1. Select a platform store to access that platform’s filters and settings for your Project. 
-2. The Unity Ads SDK requires your Project’s **Game ID** to initialize in your game script.
-3. To link your game to its published retail product, click **ADD STORE DETAILS** for the respective storefront.
-
-#### Ad content filters
-Unity Ads provides tools to refine your ad strategy by targeting specific demographics with specific content. Select the **AD FILTERING** tab and use the following categories to exclude certain content:
+**Note**: While ad filters are often advantageous, blocking content categories or applying age limits can negatively impact your revenue by creating a smaller pool of bidders. For more information on this trade off, please read our [best practices guide](https://unityads.unity3d.com/help/resources/best-practices).
 
 ![Ad content filters](https://github.com/Applifier/unity-ads/wiki/resources/ContentFilters.png)
 
-1. **GAME CATEGORIES**: Check options to filter out ad content for games of a certain genre.
-2. **OTHER CATEGORIES**: Check options to filter out ad content for games containing certain content or themes.
-3. **EXCLUDE CONTENT**: Check options to filter out ad content for apps targeting specific age ratings.
+#### Category filtering
+Click the Edit icon to edit category exclusions for each platform. Check the categories you wish to include, then click **Save** to confirm your settings.
 
-Click **SAVE** to apply your selected filters.
-
-Using a combination of these filters is the best way to ensure certain content gets excluded. For example, if your game targets users under 13 years old, checking the following would safely reduce the possibility of them seeing ad content related to gambling:
-
-* [GAME CATEGORIES] Casino
-* [OTHER CATEGORIES] Lottery and Gambling
-* [EXCLUDE CONTENT] Do not show ads rated 13+
-
-**Note**: Filtering ad content is often advantageous, but it can negatively impact revenue by creating smaller ad pools to draw from. For more information on this trade off, please read our [**Best practices guide**](https://unityads.unity3d.com/help/resources/best-practices).
+#### Age limits
+Click the Edit icon to specify the appropriate age limit for your game on each platform. Advertisements targeting older audiences will not be allowed to bid on your impressions. Click **Save** to confirm your settings.
 
 If you have additional questions or unique requests regarding ad filtering, [contact Unity Ads support](mailto:unityads-support@unity3d.com).
 
-#### Platform settings
-Select the **SETTINGS** tab to access the following:
+### In-App Purchases
+Select **Monetization** > **In-App Purchases** from the left navigation bar to import and manage IAP Product Catalogs for your Project. For a complete guide, see documentation on [**Product Catalogs**](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoProducts.html). 
 
-![Platform-specific Project settings](https://github.com/Applifier/unity-ads/wiki/resources/PlatformSettings.png)
-
-1. **PLATFORM OVERVIEW** contains critical information about your Project, including **Game ID**, **Store Game ID**, and **Store game name**. Note that these settings are read-only, and cannot be changed from this menu.
-2. **VIDEO ORIENTATION** allows you to change the preferred screen orientation for videos displayed in your game. Ads default to landscape mode, unless you toggle **use video orientation according to the orientation of the device**.
-3. **TEST MODE** allows you to test your integration without serving live ads. Use this setting to override programmatic settings on a device, by toggling **override client test mode**, then checking **Force test mode (i.e. use test ads) for all devices**. It is important to enable test mode before testing integration to avoid getting flagged for fraud.
-4. **ADS DELIVERY STATUS** allows you to temporarily stop serving ads to your application.
-
-#### Adding store details
-Skipping this step does not prevent you from showing ads, however, some of Unity's advertising partners require this information. In order to maximize revenue opportunities, please make sure you include it.
-
-For the Google Play store, extract the **Google Play Store ID** from your game’s URL, as shown in the highlighted section of the following URL:
-
-![Locating your game's Google Store ID](https://github.com/Applifier/unity-ads/wiki/resources/GoogleStoreID.png)
-
-For the Apple App store, extract the **Apple App** **Store ID** from your game’s URL, as shown in the highlighted section of the following URL:
-
-![Locating your game's Apple Store ID](https://github.com/Applifier/unity-ads/wiki/resources/AppleStoreID.png)
-
-**Note**: If you recently published your app, Unity may be unable to look up its ID. Should you encounter this error, please try again 5-7 days after the publish date.
-
-### Define In-App Purchases
-Select **Monetization** > **Define In-App Purchases** from the left navigation bar to import and manage IAP Product Catalogs for your Project. For a complete guide, see documentation on [**Product Catalogs**](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoProducts.html). 
-
-### Configure IAP Promotions
-Select **Monetization** > **Configure IAP Promotions** from the left navigation bar to create and manage IAP Promos for your Project. For a complete guide, see documentation on [**Promotions**](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoPromotions.html). 
+### IAP Promotions
+Select **Monetization** > **IAP Promotions** from the left navigation bar to create and manage IAP Promos for your Project. For a complete guide, see documentation on [**Promotions**](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoPromotions.html). 
 
 ## Optimization
 Use unique features from [Unity Analytics](https://docs.unity3d.com/2018.1/Documentation/Manual/UnityAnalytics.html) to fine-tune your games. 
@@ -191,10 +153,47 @@ Use [Unity Analytics](https://docs.unity3d.com/2018.1/Documentation/Manual/Unity
 For a detailed breakdown, see documentation on the [Analytics dashboard](https://docs.unity3d.com/2018.1/Documentation/Manual/UnityAnalyticsDashboard.html).
 
 ## Settings
-### Operate Settings
-Find critical information about your Project here, including **Project name**, **Project ID**, **COPPA designation**, and app **store IDs**. One-click copy icons make it easy to copy and paste each property into your code or other areas of the dashboard where needed. 
+### Project Settings
+From the left navigation bar, select **Settings** > **Project Settings** to view and configure operational settings for your Project.
 
-![Project-specific Operate settings](https://github.com/Applifier/unity-ads/wiki/resources/ProjectSettings.png)
+#### Game IDs
+You need the __Game ID__ for each platform to [initialize the Unity Ads](https://unityads.unity3d.com/help/unity/integration-guide-unity#initializing-the-sdk) and [Unity IAP](https://docs.unity3d.com/2019.1/Documentation/Manual/UnityIAPInitialization.html) SDKs in your code. You cannot edit these IDs.
+
+![Locating your platform-specific Game IDs.](https://github.com/Applifier/unity-ads/wiki/resources/GameID.png)
+
+#### Project info
+Find the following properties for your Project here:
+
+- **Project name** is the name of your Project. Though you cannot edit this setting here, Organization __owners__ can do so by navigating to the [Develop dashboard tab](https://developer.cloud.unity3d.com/), then selecting **Settings** > **General**, and following the prompts to rename your Project. 
+- __Project ID__ is a unique identifier for your Project. 
+- **Age designation** indicates whether your Project is directed at children under the age of 13 in the United States (required for [COPPA](https://www.ftc.gov/enforcement/rules/rulemaking-regulatory-reform-proceedings/childrens-online-privacy-protection-rule) compliance). If you need to change your COPPA compliance designation, please [contact Unity Ads support](mailto:unityads-support@unity3d.com).
+
+![Locating your Project-specific information.](https://github.com/Applifier/unity-ads/wiki/resources/ProjectInfo.png)
+
+#### Store IDs
+Optionally link your Project to live Store IDs for the game’s Apple or Google Play app page. Skipping this step does not prevent you from showing ads, however, some of Unity's advertising partners require this information. In order to maximize revenue opportunities, please make sure you include it when your game is live.
+
+![Linking your Project to live Store IDs.](https://github.com/Applifier/unity-ads/wiki/resources/StoreID.png)
+
+Extract the **Apple App Store ID** from your game’s URL, as shown in the highlighted section of the following URL:
+
+![Locating your game's Apple Store ID](https://github.com/Applifier/unity-ads/wiki/resources/AppleStoreID.png)
+
+Extract the **Google Play Store ID** from your game’s URL, as shown in the highlighted section of the following URL:
+
+![Locating your game's Google Store ID](https://github.com/Applifier/unity-ads/wiki/resources/GoogleStoreID.png)
+
+**Note**: If you recently published your app, Unity may be unable to look up its ID. Should you encounter this error, please try again 5-7 days after the publish date.
+
+#### Test mode
+Test mode allows you to test your integration without serving live ads. Use this setting to override programmatic settings on a device, by toggling **Override client test mode**, then checking **Force test mode ON (i.e. use test ads) for all devices**. It is important to enable test mode before testing integration to avoid getting flagged for fraud.
+
+![Overriding test mode for your game.](https://github.com/Applifier/unity-ads/wiki/resources/TestMode.png)
+
+#### Ad delivery status
+The **Enable ad delivery** toggle allows you to temporarily stop serving ads to your application.
+
+![Temporarily suspending live ads to your game.](https://github.com/Applifier/unity-ads/wiki/resources/AdDeliveryStatus.png)
 
 ### Analytics Settings
 Access settings that are specific to managing your Unity Analytics data. 

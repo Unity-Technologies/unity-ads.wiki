@@ -63,9 +63,7 @@ If you can't use the *.aar* packages with your build system, Unity also provides
 3. If you are using ProGuard, add all lines from *proguard.txt* to your ProGuard configuration.
 
 ### Initializing the Unity Ads SDK
-To initialize the SDK, you must reference your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Monetization** > **Platforms** from the left navigation bar. 
-
-![Locating your Game ID in the Developer Dashboard](https://github.com/Applifier/unity-ads/wiki/android/GameID.png)
+To initialize the SDK, you must reference your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Settings** > **Project Settings** from the left navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details).
 
 In your game script, call the [```initialize```](#initialize) method to initialize the SDK early in your game’s run-time life cycle, before you need to show ads. For example:
 

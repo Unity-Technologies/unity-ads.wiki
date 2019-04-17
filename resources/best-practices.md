@@ -41,7 +41,7 @@ Encouraging players to voluntarily watch an ad requires a compelling incentive. 
 ![Example of implementing rewarded ads to provide unlock keys, courtesy of Zynga.](https://github.com/Applifier/unity-ads/wiki/resources/Zynga1.png)
 
 #### Identify the right placement
-Take the above tip a step further, by choosing the right incentive at the right time and place. When considering your ad [Placements](https://unityads.unity3d.com/help/monetization/placements-and-filters), think about stress points in your game that might be a good opportunity for an injection of resources. Consider the following examples to spur the creative process:
+Take the above tip a step further, by choosing the right incentive at the right time and place. When considering your ad [Placements](https://unityads.unity3d.com/help/monetization/placements), think about stress points in your game that might be a good opportunity for an injection of resources. Consider the following examples to spur the creative process:
 
 * Implement a special shop type that allows the player to purchase unique items in exchange for watching an ad. <br><br> ![Example of implementing rewarded ads as a specialty merchant, courtesy of Next Games.](https://github.com/Applifier/unity-ads/wiki/resources/NextGames.png)<br>
 * Augment retention mechanics by boosting their rewards in exchange for watching an ad. For example, double the rewards from a daily login bonus, or offer extra daily attempts to win in-game prizes. <br><br> ![Example of implementing rewarded ads to boost daily login bonuses, courtesy of Futureplay.](https://github.com/Applifier/unity-ads/wiki/resources/Futureplay1.png) <br><br> ![Example of implementing rewarded ads to provide extra chances at prizes, courtesy of Zynga.](https://github.com/Applifier/unity-ads/wiki/resources/Zynga2.png)<br>
@@ -69,7 +69,7 @@ Examples:
 - If a health potion costs 100 Gold, but players can get health potions free at any time for watching an ad, that can devalue health potions and potentially even Gold itself. 
 
 #### Take advantage of ad filters
-Unity Ads has robust tools for filtering the ad content you show. No one understands your game’s demographics better than you; targeting them with content that is relevant to their interests enhances the likelihood of interacting with that content and creating higher quality impressions. The [Ads Monetization Dashboard](https://operate.dashboard.unity3d.com) allows you to exclude content based on genre, age rating, and theme. For more information, see documentation on [ad content filters](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-content-filters).
+Unity Ads has robust tools for filtering the ad content you show. No one understands your game’s demographics better than you; targeting them with content that is relevant to their interests enhances the likelihood of interacting with that content and creating higher quality impressions. The [Ads Monetization Dashboard](https://operate.dashboard.unity3d.com) allows you to exclude content based on genre, age rating, and theme. For more information, see documentation on [ad content filters](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-filters).
 
 #### Preserve the user experience
 Design your ads to fit your game, with as little disruption to the user experience as possible. For example, if you choose to implement interstitial ads, use them strategically and strive to place them at natural pauses or breaks in gameplay, such as a load or level change. 

@@ -113,7 +113,7 @@ private class UnityPurchasingAdapter implements IPurchasingAdapter {
 ```
 
 #### Initializing the Purchasing Adapter and SDK
-After you’ve implemented the purchasing adapter, you must provide a reference to it using the ```setAdapter``` method. Finally, you must [initialize](https://unityads.unity3d.com/help/android/integration-guide-android#initialize) the SDK using your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting a Project, then selecting **Monetization** > **Platforms** from the left navigation bar. 
+After you’ve implemented the purchasing adapter, you must provide a reference to it using the ```setAdapter``` method. Finally, you must [initialize](https://unityads.unity3d.com/help/android/integration-guide-android#initialize) the SDK using your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Settings** > **Project Settings** from the left navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details). 
 
 To avoid errors, implement these calls as early as possible in your game’s run-time life cycle. For example:
 

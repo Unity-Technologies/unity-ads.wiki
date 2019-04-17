@@ -42,9 +42,7 @@ Click the **ADD PLACEMENT** button to bring up the Placement creation prompt. Na
 Every Unity Ads-enabled project has a (non-rewarded) ‘```video```’ and (rewarded) ‘```rewardedVideo```’ Placement by default. Feel free to use one of these for your first implementation if they suit your needs, or create your own.
 
 ### Initializing the SDK
-To initialize the SDK, you must reference your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Monetization** > **Platforms** from the left navigation bar. 
-
-![Locating your Game ID in the Developer Dashboard](https://github.com/Applifier/unity-ads/wiki/unity/GameID.png)
+To initialize the SDK, you must reference your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Settings** > **Project Settings** from the left navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details). 
 
 In your game script header, include the [```UnityEngine.Monetization```](#monetization) namespace. Initialize the SDK early in the game’s run-time life cycle, preferably at launch, using the [```Initialize```](#initialize) function. For example:
 

@@ -41,7 +41,7 @@ If you don't have a Unity Developer (UDN) account yet, create one [here](https:/
 2. Select **Projects** from the left navigation bar.
 3. Click the **NEW PROJECT** button in the top right corner.
 
-Locate your Project’s Game ID by selecting your Project, then selecting **Monetization** > **Platforms** from the left navigation bar. Copy the **Apple App Store** **Game ID**, because you need it to activate the Unity Ads service in your game.
+Locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Settings** > **Project Settings** from the left navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details). Copy the **Apple App Store ID**, because you need it to activate the Unity Ads service in your game.
 
 ### Configuring your Product Catalog on the Developer Dashboard
 Before implementing your Monetization purchasing delegate, navigate to the Operate tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com), then follow the manual configuration instructions for [populating a Product Catalog](https://docs.unity3d.com/2018.2/Documentation/Manual/IAPPromoProducts.html).  
@@ -116,7 +116,7 @@ Finally, set the delegate using ```[USRVUnityPurchasing setDelegate: [[MyPurchas
 ```
 
 #### Initializing the purchasing delegate and SDK
-After you’ve implemented the purchasing adapter, you must provide a reference to it using the ```setDelegate``` method. Finally, you must [```initialize```](https://unityads.unity3d.com/help/ios/integration-guide-ios#initializing-the-unity-ads-sdk) the SDK using your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting a Project, then selecting **Monetization** > **Platforms** from the left navigation bar. 
+After you’ve implemented the purchasing adapter, you must provide a reference to it using the ```setDelegate``` method. Finally, you must [```initialize```](https://unityads.unity3d.com/help/ios/integration-guide-ios#initializing-the-unity-ads-sdk) the SDK using your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Settings** > **Project Settings** from the left navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details). 
 
 To avoid errors, implement these calls as early as possible in your game’s run-time life cycle. For example:
 

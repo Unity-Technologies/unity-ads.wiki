@@ -56,9 +56,7 @@ Download the Unity Ads framework [here](https://github.com/Unity-Technologies/un
 ```
 
 #### Initializing the Unity Ads SDK
-To initialize the SDK, you must reference your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Monetization** > **Platforms** from the left navigation bar. 
-
-![Locating your Game ID in the Developer Dashboard](https://github.com/Applifier/unity-ads/wiki/ios/GameID.png)
+To initialize the SDK, you must reference your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Settings** > **Project Settings** from the left navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details).
 
 In your **ViewController** implementation (**.m**), use the [```setDelegate```](#unitymonetization) method to set the monetization delegate. Next, call the [```initialize```](#initialize) method to initialize the SDK early in your game’s runtime lifecycle, before you need to show ads. For example:
 
