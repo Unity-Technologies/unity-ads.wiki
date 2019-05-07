@@ -132,115 +132,111 @@ An object class that describes the device’s geographic location. For more info
 ## Example bid requests 
 ### VAST bid request 
 ```
- { 
-   "id": "bcaIDT1Nbv0zU8mn9tXQ6j", 
-   "at": 2, 
-   "tmax": 200, 
-   "imp": [ 
-   { 
-     "id": "1", 
-     "secure": 1, 
-     "instl": 1, 
-     "tagid": "15939-video", 
-     "video": { 
-       "mimes": [ 
-       "video/mp4" 
-       ], 
-       "minduration": 15, 
-       "maxduration": 30, 
-       "protocols": [2, 3, 5, 6], 
-       "pos": 7, 
-       "battr": [ 1, 3, 5, 6, 8, 9, 13], 
-       "w": 1024, 
-       "h": 600 
-     } 
-   } 
-   ], 
-   "app": { 
-   "id": "1", 
-   "bundle": "com.unity3d.ads.example", 
-   "name": "Unity Mobile Game", 
-   "storeurl": "https://itunes.apple.com/us/app/unitygame/id12345678?mt=8" 
-   }, 
-   "device": { 
-   "ifa": "ab12c456-78de-90f1-ghi2-j3kl4567890m", 
-   "make": "Apple", 
-   "model": "iPhone", 
-   "lmt": 0, 
-   "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_0 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Mobile/14A345", 
-   "os": "ios", 
-   "ip": "12.34.5.6", 
-   "devicetype": 4, 
-   "carrier": "Apple", 
-   "osv": "10.1", 
-   "hwv": "iphone6", 
-   "geo": { 
-     "lat": 55.5492, 
-     "lon": 59.0456, 
-     "country": "USA", 
-     "city": "San Francisco", 
-     "type": 2, 
-     "utcoffset": 180 
-   }, 
-   "connectiontype": 3, 
-   "language": "en", 
-   "h": 1184, 
-   "w": 768 
-   }, 
-   "regs": { 
-   "coppa": 0 
-   }, 
-   "ext": {} 
- }
- ``` 
+{ 
+    "id": "bcaIDT1Nbv0zU8mn9tXQ6j", 
+    "at": 2, 
+    "tmax": 200, 
+    "imp": [{ 
+        "id": "1", 
+        "secure": 1, 
+        "instl": 1, 
+        "tagid": "15939-video", 
+        "video": { 
+            "mimes": [
+                "video/mp4" 
+            ], 
+            "minduration": 15, 
+            "maxduration": 30, 
+            "protocols": [2, 3, 5, 6], 
+            "pos": 7, 
+            "battr": [1, 3, 5, 6, 8, 9, 13], 
+            "w": 1024, 
+            "h": 600 
+        } 
+    }], 
+    "app": { 
+        "id": "1", 
+        "bundle": "com.unity3d.ads.example", 
+        "name": "Unity Mobile Game", 
+        "storeurl": "https://itunes.apple.com/us/app/unitygame/id12345678?mt=8" 
+    }, 
+    "device": { 
+        "ifa": "ab12c456-78de-90f1-ghi2-j3kl4567890m", 
+        "make": "Apple", 
+        "model": "iPhone", 
+        "lmt": 0, 
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_0 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Mobile/14A345", 
+        "os": "ios", 
+        "ip": "12.34.5.6", 
+        "devicetype": 4, 
+        "carrier": "Apple", 
+        "osv": "10.1", 
+        "hwv": "iphone6", 
+        "geo": { 
+            "lat": 55.5492, 
+            "lon": 59.0456, 
+            "country": "USA", 
+            "city": "San Francisco", 
+            "type": 2, 
+            "utcoffset": 180 
+        }, 
+        "connectiontype": 3, 
+        "language": "en", 
+        "h": 1184, 
+        "w": 768 
+    }, 
+    "regs": { 
+        "coppa": 0 
+    }, 
+    "ext": {} 
+}
+``` 
 
 ### MRAID (playable) bid request 
 ```
 { 
     "id": "bcaIDT1Nbv0zU8mn9tXQ6j", 
-    "imp": [ 
-    { 
+    "imp": [{ 
         "id": "1", 
      	"banner": { 
-    	   	"w": 1024, 
-       		"h": 768, 
-       		"battr": [1, 3, 5, 6, 8, 9], 
-       		"pos": 7, 
-       		"api": [5] 
+    	    "w": 1024, 
+       	    "h": 768, 
+       	    "battr": [1, 3, 5, 6, 8, 9], 
+       	    "pos": 7, 
+       	    "api": [5] 
     	}, 
     	"instl": 1, 
     	"tagid": "com.unity-game.trashdash-m3-ios-display", 
     	"secure": 1 
-   	} 
-    ], 
-	"app": { 
-    	"id": "a1b2c3d4e5f6g7h8i9j0123456789abc", 
-   		"name": "Example Game", 
-   		"bundle": "com.unity.examplegame", 
-   		"storeurl": "https://itunes.apple.com/us/app/unitygame/id12345678?mt=8" 
-   	}, 
-	"device": { 
-   		"ifa": "ab12c456-78de-90f1-ghi2-j3kl4567890m", 
-   		"ua": "Mozilla/5.0 (iPad; CPU OS 11_2_2 like Mac OS X) AppleWebKit/604.4.7 (KHTML, like Gecko) Mobile/15C202", 
-   		"geo": { 
-     		"lat": 55.5492, 
-     		"lon": 59.0456, 
-     		"country": "USA", 
-     		"city": "San Francisco", 
-     		"type": 2, 
-     		"utcoffset": 180 
-   		}, 
-   		"lmt": 1, 
-   		"ip": "12.34.5.6", 
-   		"devicetype": 5, 
-   		"model": "iPad5,3", 
-   		"os": "ios", 
-   		"osv": "11.2.2", 
-   		"hwv": "iPad Air 2 (Wi-Fi)", 
-   		"h": 768, 
-   		"w": 1024, 
-   		"language": "en", 
-   		"connectiontype": 2 
+   }], 
+    "app": { 
+        "id": "a1b2c3d4e5f6g7h8i9j0123456789abc", 
+        "name": "Example Game", 
+        "bundle": "com.unity.examplegame", 
+        "storeurl": "https://itunes.apple.com/us/app/unitygame/id12345678?mt=8" 
+    }, 
+    "device": { 
+        "ifa": "ab12c456-78de-90f1-ghi2-j3kl4567890m", 
+   	"ua": "Mozilla/5.0 (iPad; CPU OS 11_2_2 like Mac OS X) AppleWebKit/604.4.7 (KHTML, like Gecko) Mobile/15C202", 
+   	"geo": { 
+     	    "lat": 55.5492, 
+     	    "lon": 59.0456, 
+     	    "country": "USA", 
+     	    "city": "San Francisco", 
+     	    "type": 2, 
+     	    "utcoffset": 180 
+        }, 
+   	"lmt": 1, 
+   	"ip": "12.34.5.6", 
+   	"devicetype": 5, 
+   	"model": "iPad5,3", 
+   	"os": "ios", 
+   	"osv": "11.2.2", 
+   	"hwv": "iPad Air 2 (Wi-Fi)", 
+   	"h": 768, 
+   	"w": 1024, 
+   	"language": "en", 
+   	"connectiontype": 2 
     }, 
     "at": 2, 
     "tmax": 200, 
@@ -254,17 +250,17 @@ An object class that describes the device’s geographic location. For more info
 { 
     "id": "ApJv9QAmN3FJjEcTtFDtW3", 
     "imp": [{ 
-	    "id": "1", 
+	"id": "1", 
     	"banner": { 
-       		"w": 480, 
-       		"h": 320, 
-       		"battr": [1, 3, 5, 6, 8, 9, 13], 
-       		"pos": 7 
+       	    "w": 480, 
+       	    "h": 320, 
+       	    "battr": [1, 3, 5, 6, 8, 9, 13], 
+       	    "pos": 7 
      	}, 
      	"instl": 1, 
      	"tagid": "com.pixel.gun3d-display", 
      	"secure": 1 
-   	}], 
+    }], 
     "app": { 
     	"id": "1", 
     	"bundle": "com.unity3d.ads.example", 
@@ -272,33 +268,33 @@ An object class that describes the device’s geographic location. For more info
     	"storeurl": "https://itunes.apple.com/us/app/unitygame/id12345678?mt=8" 
     }, 
     "device": { 
-   		"ua": "Mozilla/5.0 (Linux; Android 5.1.1; SM-J200H Build/LMY48B; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/64.0.3282.137 Mobile Safari/537.36", 
-   		"geo": { 
-     		"lat": 55.5492, 
-     		"lon": 59.0456, 
-     		"country": "USA", 
-     		"city": "San Francisco", 
-     		"type": 2, 
-     		"utcoffset": 180 
-   		}, 
-	    "ip": "12.34.5.6", 
-  	 	"devicetype": 4, 
-   		"make": "samsung", 
-   		"model": "SM-J200H", 
-   		"os": "android", 
-   		"osv": "5.1", 
-   		"hwv": "samsung SM-J200H", 
-   		"h": 540, 
-   		"w": 960, 
-   		"language": "ru", 
-   		"carrier": "Tele2", 
-   		"connectiontype": 2, 
-   		"ifa": "dd92e219-68ae-43b9-bcb7-e6fb7557806e" 
+        "ua": "Mozilla/5.0 (Linux; Android 5.1.1; SM-J200H Build/LMY48B; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/64.0.3282.137 Mobile Safari/537.36", 
+   	"geo": { 
+     	    "lat": 55.5492, 
+     	    "lon": 59.0456, 
+     	    "country": "USA", 
+     	    "city": "San Francisco", 
+     	    "type": 2, 
+     	    "utcoffset": 180 
    	}, 
-   	"at": 2, 
-   	"tmax": 200, 
-   	"regs": {}, 
-   	"ext": {} 
+	"ip": "12.34.5.6", 
+  	"devicetype": 4, 
+   	"make": "samsung", 
+   	"model": "SM-J200H", 
+   	"os": "android", 
+   	"osv": "5.1", 
+   	"hwv": "samsung SM-J200H", 
+   	"h": 540, 
+   	"w": 960, 
+   	"language": "ru", 
+   	"carrier": "Tele2", 
+   	"connectiontype": 2, 
+   	"ifa": "dd92e219-68ae-43b9-bcb7-e6fb7557806e" 
+    }, 
+    "at": 2, 
+    "tmax": 200, 
+    "regs": {}, 
+    "ext": {} 
 } 
 ```
 
