@@ -182,7 +182,6 @@ Example pseudocode:
 | key | ```"3P3n7ugdcTa4DTUdqSkxSeR7gTsv33Q576ug8QMdeLbVFQTC"``` |
 | plaintext | ```"10.20"``` |
 | encrypted, base64 URL encoded | ```"z1cWE6NzxBk="``` |
-```
 
 Note that Unity uses a different encryption key in live production. 
 
