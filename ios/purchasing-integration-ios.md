@@ -116,7 +116,7 @@ Finally, set the delegate using ```[USRVUnityPurchasing setDelegate: [[MyPurchas
 ```
 
 #### Initializing the purchasing delegate and SDK
-After you’ve implemented the purchasing adapter, you must provide a reference to it using the ```setDelegate``` method. Finally, you must [```initialize```](https://unityads.unity3d.com/help/ios/integration-guide-ios#initializing-the-unity-ads-sdk) the SDK using your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Settings** > **Project Settings** from the left navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details). 
+After you’ve implemented the purchasing adapter, you must provide a reference to it using the ```setDelegate``` method. Finally, you must [`initialize`](https://unityads.unity3d.com/help/ios/integration-guide-ios#initialization) the SDK using your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Settings** > **Project Settings** from the left navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details). 
 
 To avoid errors, implement these calls as early as possible in your game’s run-time life cycle. For example:
 

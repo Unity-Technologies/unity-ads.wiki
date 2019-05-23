@@ -10,7 +10,7 @@ Unity allows you to use its optimized monetization features without implementing
 1. [Install Unity Ads SDK 3.0+](#importing-the-unity-ads-framework) for your Project.
 2. Manually [configure your Product Catalog](https://www.google.com/url?q=https://docs.unity3d.com/Manual/IAPPromoProducts.html) on the [Developer Dashboard](https://operate.dashboard.unity3d.com). 
 3. [Configure an IAP Promo](https://docs.unity3d.com/2018.2/Documentation/Manual/IAPPromoPromotions.html) on the dashboard 
-4. Implement a purchasing adapter in your game code, using the [```UnityMonetization``` API](https://unityads.unity3d.com/help/android/integration-guide-android#unitymonetization).
+4. Implement a purchasing adapter in your game code, using the [`UnityMonetization` API](#unitymonetization).
 5. [Implement game logic and purchase events](#implementing-the-purchasing-adapter) within the purchasing adapter.
 6. [Initialize](#initializing-the-purchasing-adapter-and-sdk) the purchasing adapter and Monetization SDK.
 
@@ -21,7 +21,7 @@ The following instructions are for Android developers using Java.
 * If you are an iOS developer using Objective-C, [click here](https://unityads.unity3d.com/help/ios/purchasing-integration-ios). 
 
 ### Importing the Unity Ads framework
-Download the Unity Ads framework [here](https://github.com/Unity-Technologies/unity-ads-android/releases), specifically *unity-ads.aar*. The ```UnityMonetization``` API requires SDK 3.0 or later. 
+Download the Unity Ads framework [here](https://github.com/Unity-Technologies/unity-ads-android/releases), specifically *unity-ads.aar*. The `UnityMonetization` API requires SDK 3.0 or later. 
 
 #### Using Android Studio
 1. Create or open your existing Android project in Android Studio.
@@ -113,7 +113,7 @@ private class UnityPurchasingAdapter implements IPurchasingAdapter {
 ```
 
 #### Initializing the Purchasing Adapter and SDK
-After you’ve implemented the purchasing adapter, you must provide a reference to it using the ```setAdapter``` method. Finally, you must [initialize](https://unityads.unity3d.com/help/android/integration-guide-android#initialize) the SDK using your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Settings** > **Project Settings** from the left navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details). 
+After you’ve implemented the purchasing adapter, you must provide a reference to it using the ```setAdapter``` method. Finally, you must [initialize](https://unityads.unity3d.com/help/android/integration-guide-android#initialization) the SDK using your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Settings** > **Project Settings** from the left navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details). 
 
 To avoid errors, implement these calls as early as possible in your game’s run-time life cycle. For example:
 

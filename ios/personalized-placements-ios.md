@@ -116,16 +116,18 @@ How you choose to organize your Promos is up to you. In this example, the Promos
 
 For more ideas on how to design effective Promo campaigns, see the [IAP Promo monetization tips](https://unityads.unity3d.com/help/resources/iapPromo). 
 
+
 [Back to top](#in-this-guide)
+
 
 ## Implementing Personalized Placements
 With your monetization strategy set, you’re ready to implement __Personalized Placements__ in your game. 
 
 ### Importing the Unity Monetization framework 
-To get started, [download](https://github.com/Unity-Technologies/unity-ads-ios) the latest version of the Monetization framework for iOS. __Personalized Placements__ require the Monetization SDK 3.0 or later. For information on downloading and importing the SDK, see documentation on [iOS integration](https://unityads.unity3d.com/help/ios/integration-guide-ios#importing-the-unity-ads-framework). 
+To get started, [download](https://github.com/Unity-Technologies/unity-ads-ios/releases) the latest version of the Monetization framework for iOS. __Personalized Placements__ require the Monetization SDK 3.0 or later. For information on downloading and importing the SDK, see documentation on [iOS integration](https://unityads.unity3d.com/help/ios/integration-guide-ios#importing-the-monetization-framework). 
 
 ### Implementing Unity Ads 
-To implement rewarded or non-rewarded ads in your Unity Project, you must initialize the Unity Monetization SDK, then implement scripts at your surfacing points that access and display content through Placement IDs. For a comprehensive guide, see documentation on [Unity Ads integration](https://unityads.unity3d.com/help/ios/integration-guide-ios) for iOS. 
+To implement rewarded or non-rewarded ads in your Unity Project, you must initialize the Unity Monetization SDK, then implement scripts at your surfacing points that access and display content through Placement IDs. For a comprehensive guide, see documentation on [Unity Ads integration](https://unityads.unity3d.com/help/ios/integration-guide-ios#integration-for-personalized-placements) for iOS. 
 
 Unity also recommends reviewing the [rewarded ads best practices](https://unityads.unity3d.com/help/resources/best-practices) guide as part of your implementation strategy.  
 
@@ -297,5 +299,6 @@ This report lets you view how Personalized Placements impact your revenue and re
 During the beta, your account manager will work closely with you to handle the transition between phases. Your dashboards will change automatically, adjusting to the new optimization settings. 
 
 **Note**: If you use ads [mediation](https://unityads.unity3d.com/help/resources/mediation), Unity is working to allow your mediation platform (e.g. Admob and Mopub) to correctly utilize the additional revenue you receive from our optimization in their autoranking of your meditation waterfall. This will be available in the near future, and allow you to correctly rank Unity against other monetization partners automatically.
+
 
 [Back to top](#in-this-guide)

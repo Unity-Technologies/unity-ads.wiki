@@ -10,7 +10,7 @@ Unity allows you to use its optimized monetization features without implementing
 1. [Install Unity Ads SDK 3.0+](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123)) for your Project.
 2. Manually [configure your Product Catalog](https://www.google.com/url?q=https://docs.unity3d.com/Manual/IAPPromoProducts.html) on the [Developer Dashboard](https://operate.dashboard.unity3d.com). 
 3. [Configure an IAP Promo](https://docs.unity3d.com/2018.2/Documentation/Manual/IAPPromoPromotions.html) on the dashboard 
-4. Implement a purchasing adapter in your game code, using the [```UnityPurchasing``` API](#unitypurchasing).
+4. Implement a purchasing adapter in your game code, using the [`UnityPurchasing` API](#unitypurchasing).
 5. [Implement game logic and purchase events](#implementing-the-purchasing-adapter) within the purchasing adapter.
 6. [Initialize](#initializing-the-purchasing-adapter-and-sdk) the purchasing adapter and Monetization SDK.
 
@@ -106,7 +106,7 @@ public class IAPAdapter: MonoBehaviour, IPurchasingAdapter {
 ```
 
 #### Initializing the purchasing adapter and SDK
-After you’ve implemented the purchasing adapter, you must provide a reference to it using ```SetPurchasingAdapter```. Finally, you must [initialize](https://unityads.unity3d.com/help/unity/integration-guide-unity#initialize) the SDK using your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Settings** > **Project Settings** from the left navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details). 
+After you’ve implemented the purchasing adapter, you must provide a reference to it using ```SetPurchasingAdapter```. Finally, you must [initialize](https://unityads.unity3d.com/help/unity/integration-guide-unity#initialization) the SDK using your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Settings** > **Project Settings** from the left navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details). 
 
 To avoid errors, implement these calls as early as possible in your game’s run-time life cycle. For example:
 
