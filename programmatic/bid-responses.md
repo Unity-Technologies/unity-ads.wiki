@@ -179,9 +179,9 @@ Example pseudocode:
 
 | **Parameter** | **Example value** |
 |:---|:---| 
-| key | ```"3P3n7ugdcTa4DTUdqSkxSeR7gTsv33Q576ug8QMdeLbVFQTC"``` |
-| plaintext | ```"10.20"``` |
-| encrypted, base64 URL encoded | ```"z1cWE6NzxBk="``` |
+| key | `"encryption key"` |
+| plaintext | `"10.20"` |
+| encrypted, base64 URL encoded | `"z5eznndAkpE="` |
 
 Note that Unity uses a different encryption key in live production. 
 
