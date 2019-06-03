@@ -1,5 +1,5 @@
 /*  
-Title: Android integration guide
+Title: Integration guide for Android (Java)
 Description: A guide to integrating Unity Ads in Android (Java)  
 Sort: 1 
 */
