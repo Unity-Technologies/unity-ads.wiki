@@ -175,7 +175,9 @@ To obfuscate data, Unity uses Blowfish in ECB mode, with PKCS5 padding (PKCS7 pa
 
 Example pseudocode: 
 
-```base64_URLEncode(blowfish_ecb_encrypt_pkcs5_padding(plaintext))``` 
+```
+base64_URLEncode(blowfish_ecb_encrypt_pkcs5_padding(plaintext))
+``` 
 
 | **Parameter** | **Example value** |
 |:---|:---| 
