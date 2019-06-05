@@ -184,28 +184,29 @@ The following are loss reason codes Unity may return. Note that codes below ```1
 
 | **Code** | **Reason** | **Description** |
 |:---|:---|:---| 
-| ```1``` | Internal error | A Unity internal error. |
-| ```2``` | Impression opportunity expired | The impression took too long to show, such that the impression tracker was no longer valid. |
-| ```3``` | Invalid bid response | The partner responded with no fill, did not respond at all, or failed in Unity’s [OpenRTB validator](https://unityads.unity3d.com/help/programmatic/endpoint-test-tool). |
-| ```4``` | Invalid Deal ID | The [Deal ID](https://unityads.unity3d.com/help/programmatic/bid-requests#deal-objects) in the bid response does not match the deal(s) in the bid request. |
-| ```5``` | Invalid auction ID | The [ID](https://unityads.unity3d.com/help/programmatic/bid-requests#request-objects) in the bid request is not same as the ID in the bid response. |
-| ```6``` | Invalid (malformed) advertiser domain | The ```adomain``` (ad domain) [attribute field](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-objects) in the bid response is an invalid format. |
-| ```7``` | Missing ad markup | The ```adm``` (ad markup) [attribute field](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-objects) is empty. |
-| ```8``` | Missing creative ID | The ```crid``` (creative ID) [attribute field](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-objects) is empty. |
-| ```9``` | Missing bid price | The ```price``` (bid price) [attribute field](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-objects) is empty. |
-| ```101``` | Bid below deal floor | The bid price was below the [bid floor](https://unityads.unity3d.com/help/programmatic/bid-requests#deal-objects) set in the request.  |
-| ```102``` | Lost to higher bid | The bid lost the auction because to a higher bid price. |
-| ```104``` | Buyer seat blocked | The publisher has blocked the buyer or partner. |
-| ```200``` | Creative filtered (reason unknown) | A catch-all for creatives that were filtered when the reason is unknown. |
-| ```201``` | Creative filtered (pending approval) | The creative’s status is pending approval for the exchange. |
-| ```202``` | Creative filtered (approval denied) | The creative was disapproved by Unity’s exchange review. |
-| ```203``` | Creative filtered (invalid size) | The [width and height](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-objects) of the creative does not match the dimensions defined in the request. |
-| ```205``` | Creative filtered (advertiser exclusions) | The publisher has excluded the advertiser. |
-| ```206``` | Creative filtered (app bundle exclusions) | The publisher has blocked the app bundle. |
-| ```209``` | Creative filtered (category exclusions) | The publisher has blocked the advertising content category. |
-| ```212``` | Creative filtered (video length) | The [video length](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-ext-objects) exceeds 30 seconds. |
-| ```1000``` | Failed Unity validator | The bid failed validation due to compliance with Unity’s OpenRTB standards described in the request-response integration guides. |
-| ```1001``` | Invalid JSON format | The bid response is a malformed JSON. |
-| ```1002``` | General marketplace rule block | A catch-all error for marketplace blocks that occur in the Unity Auction. |
+| `1` | Internal error | A Unity internal error. |
+| `2` | Impression opportunity expired | The impression took too long to show, such that the impression tracker was no longer valid. |
+| `3` | Invalid bid response | The partner responded with no fill, did not respond at all, or failed in Unity’s [OpenRTB validator](https://unityads.unity3d.com/help/programmatic/endpoint-test-tool). |
+| `4` | Invalid Deal ID | The [Deal ID](https://unityads.unity3d.com/help/programmatic/bid-requests#deal-objects) in the bid response does not match the deal(s) in the bid request. |
+| `5` | Invalid auction ID | The [ID](https://unityads.unity3d.com/help/programmatic/bid-requests#request-objects) in the bid request is not same as the ID in the bid response. |
+| `6` | Invalid (malformed) advertiser domain | The ```adomain``` (ad domain) [attribute field](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-objects) in the bid response is an invalid format. |
+| `7` | Missing ad markup | The ```adm``` (ad markup) [attribute field](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-objects) is empty. |
+| `8` | Missing creative ID | The ```crid``` (creative ID) [attribute field](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-objects) is empty. |
+| `9` | Missing bid price | The ```price``` (bid price) [attribute field](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-objects) is empty. |
+| `101` | Bid below deal floor | The bid price was below the [bid floor](https://unityads.unity3d.com/help/programmatic/bid-requests#deal-objects) set in the request.  |
+| `102` | Lost to higher bid | The bid lost the auction because to a higher bid price. |
+| `104` | Buyer seat blocked | The publisher has blocked the buyer or partner. |
+| `200` | Creative filtered (reason unknown) | A catch-all for creatives that were filtered when the reason is unknown. |
+| `201` | Creative filtered (pending approval) | The creative’s status is pending approval for the exchange. |
+| `202` | Creative filtered (approval denied) | The creative was disapproved by Unity’s exchange review. |
+| `203` | Creative filtered (invalid size) | The [width and height](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-objects) of the creative does not match the dimensions defined in the request. |
+| `205` | Creative filtered (advertiser exclusions) | The publisher has excluded the advertiser. |
+| `206` | Creative filtered (app bundle exclusions) | The publisher has blocked the app bundle. |
+| `209` | Creative filtered (category exclusions) | The publisher has blocked the advertising content category. |
+| `212` | Creative filtered (video length) | The [video length](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-ext-objects) exceeds 30 seconds. |
+| `1000` | Failed Unity validator | The bid failed validation due to compliance with Unity’s OpenRTB standards described in the request-response integration guides. |
+| `1001` | Invalid JSON format | The bid response is a malformed JSON. |
+| `1002` | General marketplace rule block | A catch-all error for marketplace blocks that occur in the Unity Auction. |
+| `1003` | Max age rating exceeded | The publisher blocked the bid due to the advertised app's age rating. |
 
 [Back to top](#overview)
