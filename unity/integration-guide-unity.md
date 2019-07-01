@@ -28,8 +28,20 @@ Configure your Project for a supported platform using the [Build Settings window
 
 ![Setting build targets in the Unity Editor](https://github.com/Applifier/unity-ads/wiki/unity/BuildTargets.png)
 
-#### Installing Unity Ads
-To ensure the latest version of Unity Ads, [download](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123) it from the Asset store. The Monetization API requires SDK 3.0 or later. For information on downloading and installing Asset packages, see [Asset packages documentation](https://docs.unity3d.com/2018.1/Documentation/Manual/AssetPackages.html).
+### Installing Unity Ads
+To ensure the latest version of Unity Ads, download it through the Asset store, or through the Unity Package Manager in the Editor.
+
+**Important**: You must choose either the Asset or the package. Installing both may lead to build errors.
+
+#### Using the Asset package
+[Download](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123) the latest version of Unity Ads from the Asset store. For information on downloading and installing Asset packages, see [Asset packages documentation](https://docs.unity3d.com/2018.1/Documentation/Manual/AssetPackages.html). 
+
+#### Using Package Manager
+Install the latest version of Unity Ads through the [Unity Package Manager](https://docs.unity3d.com/Manual/upm-ui.html), by following these steps:
+
+1. In the Unity Editor, select **Window** > **Package Manager** to open the Package Manager.
+2. Select the **Advertisements** package from the list, then select the most recent verified version.
+3. Click the **Install** or **Update** button.
 
 ### Creating a Placement
 [Placements](https://unityads.unity3d.com/help/monetization/placements) are triggered events within your game that display monetization content. Manage Placements from the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting your Project, then selecting **Monetization** > **Placements** from the left navigation bar.
