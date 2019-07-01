@@ -166,7 +166,10 @@ Always use the most current [Unity IAP Asset package](https://assetstore.unity.c
 **Important**: Your game must initialize the Unity IAP SDK before initializing the Unity Monetization SDK for IAP Promo to work.  
 
 #### Using a purchasing adapter 
-If you use a custom IAP solution, see documentation on [Custom purchase integration](https://unityads.unity3d.com/help/unity/purchasing-integration-unity) for guidelines on implementing a __purchasing adapter__. This adapter is required for Unity to hook into the necessary machine learning data. 
+If you use a custom IAP solution, see documentation on [Custom purchase integration](https://unityads.unity3d.com/help/unity/purchasing-integration-unity) for guidelines on implementing a __purchasing adapter__. This adapter is required for Unity to hook into the necessary machine learning data.
+
+#### Using mediation
+If you implement Unity Ads through a third party mediator, please [contact](mailto:unityads-support@unity3d.com) Unity for additional assistance. 
 
 ### Implementing Standard Events 
 [__Standard Events__](https://docs.unity3d.com/2019.1/Documentation/Manual/UnityAnalyticsStandardEvents.html) track user experience and player behavior across your game. Implement a subset of game economy events so that Unity’s machine learning engine can optimize your Placement content. Game economy events help the __Personalized Placements__ data model form a complete picture of each player’s preferences and actions in your game, then determine what actions to take accordingly.  
