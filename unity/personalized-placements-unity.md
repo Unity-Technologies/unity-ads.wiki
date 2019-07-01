@@ -129,8 +129,20 @@ Unity recommends multiple Personalized Placements in your game, to give the play
 ## Implementing Personalized Placements 
 With your monetization strategy set, you’re ready to implement __Personalized Placements__ in your game. 
 
-### Integrating the Unity Monetization SDK 
-To ensure that you have the latest version of Unity Ads, [download](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123) it from the Asset Store. __Personalized Placements__ require the Monetization SDK 3.0 or higher. For information on downloading and installing Asset packages, read the [Asset packages](https://docs.unity3d.com/2018.1/Documentation/Manual/AssetPackages.html) documentation. 
+### Installing Unity Ads
+To ensure the latest version of Unity Ads, download it through the Asset store, or through the Unity Package Manager in the Editor. Personalized Placements require version 3.0 of the SDK or higher.
+
+**Important**: You must choose either the Asset or the package. Installing both may lead to build errors.
+
+#### Using the Asset package
+[Download](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123) the latest version of Unity Ads from the Asset store. For information on downloading and installing Asset packages, see [Asset packages documentation](https://docs.unity3d.com/2018.1/Documentation/Manual/AssetPackages.html). 
+
+#### Using Package Manager
+Install the latest version of Unity Ads through the [Unity Package Manager](https://docs.unity3d.com/Manual/upm-ui.html), by following these steps:
+
+1. In the Unity Editor, select **Window** > **Package Manager** to open the Package Manager.
+2. Select the **Advertisements** package from the list, then select the most recent verified version.
+3. Click the **Install** or **Update** button. 
 
 ### Implementing Unity Ads 
 To implement rewarded or non-rewarded ads in your Unity Project, you must initialize the Unity Monetization SDK, then implement scripts at your surfacing points that access and display content through Placement IDs. For a comprehensive guide, read the [Unity Ads integration](https://unityads.unity3d.com/help/unity/integration-guide-unity#integration-for-personalized-placements) documentation. 
