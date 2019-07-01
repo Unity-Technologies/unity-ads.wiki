@@ -21,10 +21,25 @@ The following instructions are for Unity developers using C#.
 * If you are an Android developer using Java, [click here](https://unityads.unity3d.com/help/android/purchasing-integration-android). 
 
 ### Installing Unity Ads
-To ensure the latest version of Unity Ads, [download](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123) it from the Asset store. Purchasing integration requires SDK 3.0 or newer to access the ```Monetization``` API.
+To ensure the latest version of Unity Ads, download it through the Asset store, or through the Unity Package Manager in the Editor.
+
+**Important**: You must choose either the Asset or the package. Installing both may lead to build errors. Custom purchase integration requires the Unity Ads SDK version 3.0 or higher.
+
+#### Using the Asset package
+[Download](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123) the latest version of Unity Ads from the Asset store. For information on downloading and installing Asset packages, see [Asset packages documentation](https://docs.unity3d.com/2018.1/Documentation/Manual/AssetPackages.html). 
+
+#### Using Package Manager
+Install the latest version of Unity Ads through the [Unity Package Manager](https://docs.unity3d.com/Manual/upm-ui.html), by following these steps:
+
+1. In the Unity Editor, select **Window** > **Package Manager** to open the Package Manager.
+2. Select the **Advertisements** package from the list, then select the most recent verified version.
+3. Click the **Install** or **Update** button.
+
+#### Using mediation
+If you implement Unity Ads through a third party mediator, please [contact](mailto:unityads-support@unity3d.com) Unity for additional assistance.
 
 ### Configuring your Product Catalog on the Developer Dashboard
-Before implementing your purchasing adapter, navigate to the **Operate** [tab of the Developer Dashboard](https://operate.dashboard.unity3d.com), then follow the manual configuration instructions for [populating a Product Catalog](https://docs.unity3d.com/2018.2/Documentation/Manual/IAPPromoProducts.html).  
+Before implementing your purchasing adapter, navigate to the **Operate** [tab of the Developer Dashboard](https://operate.dashboard.unity3d.com), then follow the manual configuration instructions for [populating a Product Catalog](https://docs.unity3d.com/2018.2/Documentation/Manual/IAPPromoProducts.html).
 
 ### Configuring your Promotion on the Developer Dashboard
 From the **Operate** [tab of the Developer Dashboard](https://operate.dashboard.unity3d.com), follow the instructions for [configuring an IAP Promo](https://docs.unity3d.com/2018.2/Documentation/Manual/IAPPromo.html). 
