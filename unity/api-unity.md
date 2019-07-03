@@ -187,7 +187,7 @@ public static bool isLoaded ()
 #### Show
 The basic method for displaying banner ad content. You can adjust this function with several parameters, depending on your needs.
 
- **Method** | **Description** |
+| **Method** | **Description** |
 | --------- | --------------- |
 | `public static void Show ()` | Shows the banner ad with the default Placement ID and no callbacks. |
 | `public static void Show (BannerOptions options)` | Shows the banner ad with the default Placement ID, but fires the `showCallback` callback when the content is visible, and the `hideCallback` callback when the content is hidden. |
