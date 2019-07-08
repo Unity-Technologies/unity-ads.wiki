@@ -35,9 +35,6 @@ Install the latest version of Unity Ads through the [Unity Package Manager](http
 2. Select the **Advertisements** package from the list, then select the most recent verified version.
 3. Click the **Install** or **Update** button.
 
-#### Using mediation
-If you implement Unity Ads through a third party mediator, please [contact](mailto:unityads-support@unity3d.com) Unity for additional assistance.
-
 ### Configuring your Product Catalog on the Developer Dashboard
 Before implementing your purchasing adapter, navigate to the **Operate** [tab of the Developer Dashboard](https://operate.dashboard.unity3d.com), then follow the manual configuration instructions for [populating a Product Catalog](https://docs.unity3d.com/2018.2/Documentation/Manual/IAPPromoProducts.html).
 
