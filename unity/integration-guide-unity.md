@@ -120,7 +120,7 @@ public class RewardedAdsScript : MonoBehaviour, IUnityAdsListener {
     }
 
     // Implement IUnityAdsListener interface methods:
-    void OnUnityAdsDidFinish (string placementId, ShowResult showResult) {
+    public void OnUnityAdsDidFinish (string placementId, ShowResult showResult) {
         // Define conditional logic for each ad completion status:
         if (showResult == ShowResult.Finished) {
             // Reward the user for watching the ad to completion.
