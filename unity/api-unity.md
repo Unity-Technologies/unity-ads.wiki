@@ -19,11 +19,26 @@ using UnityEngine.Advertisements;
 ```
 
 ### Initialize
-Initializes the ads service, with a specified Game ID and test mode status.
+Initializes the ads service, with a specified Game ID, test mode status, and Placement load setting.
 
 ```
-static void Initialize (string gameId, bool testMode)
+public static void Initialize(string gameId, bool testMode, bool enablePerPlacementLoad)
 ```
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `gameId` | The platform-specific Unity game identifier for your Project, found on the developer dashboard. |
+| `testMode` | Test mode allows you to test your integration without serving live ads. Use true to initialize in test mode. |
+| `enablePerPlacementLoad` | Enables the [`Load` API](load) lifecycle. |
+
+### Load
+Loads ad content for a specified Placement. If you initialized the SDK with `enablePerPlacementLoad` enabled, you must call `Load` before calling [`Show`](#show).
+
+```
+public static void Load (string placementId)
+```
+
+**Note**: The `Load` API is in closed beta and available upon invite only. If you would like to be considered for the beta, please [contact Unity Ads support](mailto:ads-support@unity3d.com).
 
 ### IsReady
 Returns whether an ad is ready to be shown for the specified Placement. 
