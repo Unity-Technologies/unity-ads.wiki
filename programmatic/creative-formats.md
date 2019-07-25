@@ -145,3 +145,19 @@ Example VAST in ```<Wrapper>```:
     </Ad>
 </VAST>
 ```
+
+### Unity VAST error codes
+| **Error code** | **Description** |
+| -------------- | --------------- |
+| `100` | XML parsing error. |
+| `202` | The video duration is too long or is not formatted properly (HH:MM:SS). |
+| `302` | The wrapper limit was reached. Unity tries a maximum of 5 routes to fetch VAST content through `VASTAdTagURI`. |
+| `401` | The supported video media file was not found in the media link. |
+| `403` | The received media files are unsupported. Make sure they are `'video/mp4'` type with a maximum file size of 20 MB. |
+| `404` | The media file url is not supported in iOS. Make sure it uses HTTPS protocol. |
+| `499` | The media file is missing a valid ClickThrough URL under `<VideoClicks>`. |
+| `601` | The Companion Ad (end card) size is unsupported. The minimum image size is 320 x 480 pixels (portrait) or 480 x 320 pixels (landscape). |
+| `604` | A valid Companion Ad resource URL was not found. |
+| `699` | The Companion Ad does not contain a valid ClickThrough URL. |
+| `998` | The VAST XML content contains an invalid URL. |
+| `999` | Unknown error. |
