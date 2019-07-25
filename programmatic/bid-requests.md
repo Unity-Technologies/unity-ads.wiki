@@ -29,9 +29,11 @@ An object class that describes a bid request.
 | ```app``` | object | For more information, see section on [```app``` objects](#app-objects). | The ```app``` object describing the game. |
 | ```device``` | object | For more information, see section on [```device``` objects](#device-objects). | The ```device``` object describing the user's device. |
 | ```tmax``` | int | ```"tmax": 200``` | Timeout value in milliseconds.<br><br>**Note**: We suggest partners respond within 200 ms to avoid the network connection dropping. |
+| `bapp` | string array | A list of blocked applications by their platform-specific exchange independent application identifiers. On Android, these should be bundle or package names (for example, `com.foo.mygame`). On iOS, these are numeric IDs.<br><br>**Note**: Please contact Unity if you would like this attribute passed. |
 | ```bcat``` | string array | ```"bcat": ["IAB9-9", "IAB8"]``` | Blocked advertiser categories, using [IAB taxonomy IDs](#appendix--iab-category-mapping).<br><br>**Note**: This attribute is supported but optional. |
 | ```badv``` | string array | ```"badv": ["blockedAdvertiser.com"]``` | Blocked list of advertisers, using their domains.<br><br>**Note**: This attribute is supported but optional. |
-| ```regs``` | object | For more information, see section on [user consent](#user-consent-classes). | A ```regs``` object that specifies any industry, legal, or governmental regulations enforced for this request. |
+| `regs` | object | For more information, see documentation on [data privacy classes](https://unityads.unity3d.com/help/programmatic/data-privacy#user-object-extension). | An object that specifies any industry, legal, or governmental regulations enforced for this request. |
+| `user` | object | For more information, see documentation on [data privacy classes](https://unityads.unity3d.com/help/programmatic/data-privacy#user-object-extension). | An object representing the human user of the device, or audience of the ad. |
 
 ## pmp objects 
 An object class that describes private marketplace attributes for direct deals between buyers and sellers that may pertain to the impression. For more information, see section **3.2.11 Object: Pmp** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).  
@@ -61,6 +63,8 @@ An object class that describes an ad impression.
 | ```instl``` | int | ```"instl": 1``` | Banner ad requests have a value of ```0```; all other Placements are interstitials, with a  value of ```1```. For more information, see documentation on [Placements](https://unityads.unity3d.com/help/monetization/placements). |
 | ```secure``` | int | ```"secure": 1``` | Unity requires impressions to have secure ```HTTPS URL``` creative assets and markup; the value is always ```1```. |
 | ```tagid``` | string | ```"tagid": "15939-video"``` | Unity passes ```<appID>-<adType>``` as the identifier. |
+| `displaymanager` | string | `"displaymanager": "unity sdk"` | The name of the ad mediation partner, SDK technology, or player responsible for rendering the ad. |
+| `displaymanagerver` | string | `3001` | The version of the ad mediation partner, SDK technology, or player responsible for rendering the ad. |
 
 ### video objects 
 A subset of the ```impression``` object class that describes a video ad impression. For more information, see section **3.2.7 Object: Video** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).  
@@ -68,7 +72,7 @@ A subset of the ```impression``` object class that describes a video ad impressi
 | **Attribute** | **Type** | **Example** | **Description** |
 |:---|:---|:---|:---| 
 | ```mimes``` | string array | ```"Mimes": ["video/mp4"]``` | Content mime types supported; this value is currently always ```["video/mp4"]```. |
-| ```minduration``` | int | ```"minduration": 15``` | Minimum video ad duration in seconds; this value is always ```15```. |
+| ```minduration``` | int | ```"minduration": 5``` | Minimum video ad duration in seconds; this value is always ```5```. |
 | ```maxduration``` | int | ```"maxduration": 30``` | Maximum video ad duration in seconds; this value is always ```30```. |
 | ```w``` | int | ```"w": 1024``` | Width of the video player in device independent pixels ([DIPS](https://en.wikipedia.org/wiki/Device-independent_pixel)). |
 | ```h``` | int | ```"h": 600``` | Height of the video player in device independent pixels ([DIPS](https://en.wikipedia.org/wiki/Device-independent_pixel)). |
