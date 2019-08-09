@@ -15,7 +15,7 @@ If you are unable to access the Unity Ads dashboard, or use the Contact form, pl
 
 #### Unity Ads Support Team
 
-**Contact Email:** [unityads-support@unity3d.com][3]
+**Contact Email**: [unityads-support@unity3d.com][3]
 
 The Support team handles general questions and any technical issues you may have integrating Unity Ads into your game.
 
@@ -34,13 +34,19 @@ To ensure the stability and reliability of your integration, please make sure yo
 
 #### Unity Ads AdOps Team
 
-**Contact Email:** [adops-support@unity3d.com][2]  
+**Contact Email**: [adops-support@unity3d.com][2]  
 
 The AdOps team primarily handles questions related to running and optimizing campaigns for your games.
 
+#### Unity Ads PubOps team
+
+**Contact Email**: [pubops@unity3d.com](mailto:Pubops@unity3d.com)
+
+The PubOps team primarily handles questions related to monetizing using the [Operate dashboard](https://operate.dashboard.unity3d.com/).
+
 #### Unity Ads Sales Team
 
-**Contact Email:** [msales@unity3d.com][4]
+**Contact Email**: [msales@unity3d.com][4]
 
 The Sales team will be happy to answer any of your business questions.
 
