@@ -427,9 +427,8 @@ public class UnityAdsButton : MonoBehaviour {
 Prior to publishing your game, enable test mode by following these steps: 
 
 1. From the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/), select your Project.
-2. Select **Monetization** > **Platforms** from the left navigation bar.
-3. Select the desired platform, then select the **SETTINGS** tab.
-4. Scroll down to the **TEST MODE** section and toggle override client test mode, then select the **Force test mode ON** radio button.
+2. Select **Settings** > **Project Settings** from the left navigation bar.
+3. Scroll down to the **Test mode** section and click the edit button on a platform(*Apple App Store* or *Google Play Store*), check **Override client test mode** box, then select the **Force test mode ON** radio button.
 
 In the Unity Editor, click the play button to run your Project and test your ads implementation.
 
