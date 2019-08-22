@@ -73,7 +73,7 @@ An object class that describes the end user’s device. For more information, se
 | `model` | string | `"model": "iPhone7,2"` | Device model. |
 | `os` | string | `"os": "ios"` | Device operating system. |
 | `osv` | string | `"osv": "3.1.2"` | Device operating system version. |
-| `ua` | string | `"ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_0 like Mac OS X)<br> AppleWebKit/602.1.50 (KHTML, like Gecko) Mobile/14A345"` | Web browser user agent string. |
+| `ua` | string | `"ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_0 like Mac OS X)  AppleWebKit/602.1.50 (KHTML, like Gecko) Mobile/14A345"` | Web browser user agent string. |
 
 ## impression objects 
 An object class that describes an ad impression. 
