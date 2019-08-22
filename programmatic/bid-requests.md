@@ -7,11 +7,11 @@ Sort: 3
 ## Overview
 When Unity receives an ad request, Unified Auction sends a bid request to all potential bidders, including data utilized for personalized ads in cases where the user does not restrict its use (see documentation on [data privacy](https://unityads.unity3d.com/help/programmatic/data-privacy)). 
 
-**Note**: Your endpoint must support ```HTTPS``` protocol in order to receive bid requests. 
+**Note**: Your endpoint must support `HTTPS` protocol in order to receive bid requests. 
 
-Unity supports JavaScript Object Notation (JSON) formats for bid request data. The mime type for the standard JSON representation is ```application/json``` and specified in an HTTP header field as: 
+Unity supports JavaScript Object Notation (JSON) formats for bid request data. The mime type for the standard JSON representation is `application/json` and specified in an HTTP header field as: 
 
-```contentType: application/json``` 
+`contentType: application/json`
  
 Unity sends Accept-Encoding gzip compression in the request, and highly recommends compressing the response. For more information, see section **2.4 Data Encoding** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).  
 
@@ -22,117 +22,115 @@ An object class that describes a bid request.
 
 | **Attribute** | **Type** | **Example** | **Description** |
 |:---|:---|:---|:---|
-| ```id``` | string | ```"id": "bcaIDT1Nbv0zU8mn9tXQ6j"``` | A Unity-generated ID. This ID must be returned in the [Bid Response object](#bid-responses). |
-| ```pmp``` | object | For more information, see section on [```pmp``` objects](#pmp-objects). | Private marketplace container for direct deals between buyers and sellers that may pertain to the impression. The actual deals are represented as a collection of [```deal``` objects](#deal-objects). |
-| ```imp``` | object | For more information, see section on [```impression``` objects](#impression-objects). | Unity supports one ```impression``` object per bid request. |
-| ```at``` | int | ```"at": 2``` | The auction type used; all Unified Auctions are second-price auctions, so the value is always ```2```. |
-| ```app``` | object | For more information, see section on [```app``` objects](#app-objects). | The ```app``` object describing the game. |
-| ```device``` | object | For more information, see section on [```device``` objects](#device-objects). | The ```device``` object describing the user's device. |
-| ```tmax``` | int | ```"tmax": 200``` | Timeout value in milliseconds.<br><br>**Note**: We suggest partners respond within 200 ms to avoid the network connection dropping. |
+| `app` | object | For more information, see section on [`app` objects](#app-objects). | The `app` object describing the game. |
+| `at` | int | `"at": 2` | The auction type used; all Unified Auctions are second-price auctions, so the value is always `2`. |
+| `badv` | string array | `"badv": ["blockedAdvertiser.com"]` | Blocked list of advertisers, using their domains.<br><br>**Note**: This attribute is supported but optional. |
 | `bapp` | string array | A list of blocked applications by their platform-specific exchange independent application identifiers. On Android, these should be bundle or package names (for example, `com.foo.mygame`). On iOS, these are numeric IDs.<br><br>**Note**: Please contact Unity if you would like this attribute passed. |
-| ```bcat``` | string array | ```"bcat": ["IAB9-9", "IAB8"]``` | Blocked advertiser categories, using [IAB taxonomy IDs](#appendix--iab-category-mapping).<br><br>**Note**: This attribute is supported but optional. |
-| ```badv``` | string array | ```"badv": ["blockedAdvertiser.com"]``` | Blocked list of advertisers, using their domains.<br><br>**Note**: This attribute is supported but optional. |
+| `bcat` | string array | `"bcat": ["IAB9-9", "IAB8"]` | Blocked advertiser categories, using [IAB taxonomy IDs](#appendix--iab-category-mapping).<br><br>**Note**: This attribute is supported but optional. |
+| `device` | object | For more information, see section on [`device` objects](#device-objects). | The `device` object describing the user's device. |
+| `id` | string | `"id": "bcaIDT1Nbv0zU8mn9tXQ6j"` | A Unity-generated ID. This ID must be returned in the [Bid Response object](#bid-responses). |
+| `imp` | object | For more information, see section on [`impression` objects](#impression-objects). | Unity supports one `impression` object per bid request. 
+| `pmp` | object | For more information, see section on [`pmp` objects](#pmp-objects). | Private marketplace container for direct deals between buyers and sellers that may pertain to the impression. The actual deals are represented as a collection of [`deal` objects](#deal-objects). |
 | `regs` | object | For more information, see documentation on [data privacy classes](https://unityads.unity3d.com/help/programmatic/data-privacy#user-object-extension). | An object that specifies any industry, legal, or governmental regulations enforced for this request. |
+| `source` | object | For more information, see section on [`source` objects](#source-objects). | A source object that provides data about the inventory source and which entity makes the final decision.|
+| `tmax` | int | `"tmax": 200` | Timeout value in milliseconds.<br><br>**Note**: We suggest partners respond within 200 ms to avoid the network connection dropping. |
 | `user` | object | For more information, see documentation on [data privacy classes](https://unityads.unity3d.com/help/programmatic/data-privacy#user-object-extension). | An object representing the human user of the device, or audience of the ad. |
-
-## pmp objects 
-An object class that describes private marketplace attributes for direct deals between buyers and sellers that may pertain to the impression. For more information, see section **3.2.11 Object: Pmp** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).  
-
-| **Attribute** | **Type** | **Example** | **Description** |
-|:---|:---|:---|:---| 
-| ```private_auction``` | int | ```"private_auction": 0``` | Indicator of auction eligibility to seats named in the [```deal``` objects](#deal-objects):<br><br><ul><li>```0``` (default; all bids are accepted)</li><li>```1``` (bids are restricted to the deals specified and the terms therein)</li></ul> |
-| ```deals``` | object array | For more information, see section on [```deal``` objects](#deal-objects). | An array of ```deal``` objects that convey the specific deals applicable to this impression. |
-
-## deal objects 
-An object class that describes a specific deal that was established a priori between a buyer and seller. Its presence indicates that the impression is available under the terms of that deal. For more information, see section **3.2.12 Object: Deal** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).  
-
-| **Attribute** | **Type** | **Example** | **Description** |
-|:---|:---|:---|:---| 
-| ```id``` | string | ```"id": "abcdef12345"``` | A unique identifier for the direct deal. |
-| ```at``` | int | ```"at": 3``` | Optional override of the auction type of the bid request:<br><br><ul><li>```1``` (first price)</li><li>```2``` (second price plus)</li><li>```3``` (the value passed in ```bidfloor``` is the agreed upon deal price).</li></ul> |
-| ```wadomain``` | string array | ```"wadomain": ["advertiser1.com", "advertiser2.com"]``` | Array of advertiser domains allowed to bid on this deal. Omission implies no advertiser restrictions. |
-
-## impression objects 
-An object class that describes an ad impression. 
-
-| **Attribute** | **Type** | **Example** | **Description** |
-|:---|:---|:---|:---| 
-| ```id``` | string | ```"id": "1"``` | Unity supports one ```impression``` object per bid request; the ```id``` value is always ```1```. |
-| ```video``` | object | For more information, see section on [```video``` objects](#video-objects). | The ```video``` object describes a video impression.<br><br>**Note**: This attribute is always passed for video ads only. |
-| ```banner``` | object | For more information, see section on [```banner``` objects](#banner-objects). | The ```banner``` object describes a banner display impression.<br><br>**Note**: This attribute is only passed for banner and display ads. |
-| ```instl``` | int | ```"instl": 1``` | Banner ad requests have a value of ```0```; all other Placements are interstitials, with a  value of ```1```. For more information, see documentation on [Placements](https://unityads.unity3d.com/help/monetization/placements). |
-| ```secure``` | int | ```"secure": 1``` | Unity requires impressions to have secure ```HTTPS URL``` creative assets and markup; the value is always ```1```. |
-| ```tagid``` | string | ```"tagid": "15939-video"``` | Unity passes ```<appID>-<adType>``` as the identifier. |
-| `displaymanager` | string | `"displaymanager": "unity sdk"` | The name of the ad mediation partner, SDK technology, or player responsible for rendering the ad. |
-| `displaymanagerver` | string | `3001` | The version of the ad mediation partner, SDK technology, or player responsible for rendering the ad. |
-
-### video objects 
-A subset of the ```impression``` object class that describes a video ad impression. For more information, see section **3.2.7 Object: Video** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).  
-
-| **Attribute** | **Type** | **Example** | **Description** |
-|:---|:---|:---|:---| 
-| ```mimes``` | string array | ```"Mimes": ["video/mp4"]``` | Content mime types supported; this value is currently always ```["video/mp4"]```. |
-| ```minduration``` | int | ```"minduration": 5``` | Minimum video ad duration in seconds; this value is always ```5```. |
-| ```maxduration``` | int | ```"maxduration": 30``` | Maximum video ad duration in seconds; this value is always ```30```. |
-| ```w``` | int | ```"w": 1024``` | Width of the video player in device independent pixels ([DIPS](https://en.wikipedia.org/wiki/Device-independent_pixel)). |
-| ```h``` | int | ```"h": 600``` | Height of the video player in device independent pixels ([DIPS](https://en.wikipedia.org/wiki/Device-independent_pixel)). |
-| ```pos``` | int | ```"pos": 7``` | Video position; Unity Ads inventory is always set to full screen (```7```). For a complete list of supported values, see table **5.4 Video Position** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf). |
-| ```protocols``` | int array | ```"protocols": [2, 3, 5, 6]``` | Array of supported video protocols. For a complete list of supported values, see table **5.8 Protocols** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).<br><br>**Note**: Unity fully supports VAST 2.0 (```2```) and VAST 2.0 Wrapper (```5```), and may support some features of VAST 3.0 (```3```) and VAST 3.0 Wrapper (```6```). Please check with your account manager for details. |
-| ```battr``` | int array | ```"battr": [ 1, 3, 5, 6, 8, 9, 13]``` | Blocked creative attributes. For a complete list of supported values, see table **5.3 Creative Attributes** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).<br><br>**Note**: Unity’s policy is to block the following by default:<br><br><ul><li>```[1]``` Audio Ad (auto-play)</li><li>```[3]``` Expandable (automatic)</li><li>```[5]``` Expandable (user initiated - rollover)</li><li>```[6]``` In-Banner video ad (auto-play)</li><li>```[8]``` Pop (e.g., Over, Under, or Upon Exit)</li><li>```[9]``` Provocative or Suggestive Imagery</li><li>```[13]``` User Interactive (e.g. embedded games)</li></ul> |
-
-### banner objects 
-A subset of the ```impression``` object class that describes a banner ad impression. For more information, see section **3.2.6 Object: Banner** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).  
-
-| **Attribute** | **Type** | **Example** | **Description** |
-|:---|:---|:---|:---| 
-| ```w``` | int | ```"w": 480``` | Width of the banner display in device independent pixels ([DIPS](https://en.wikipedia.org/wiki/Device-independent_pixel)). |
-| ```h``` | int | ```"h": 320```  | Height of the banner display in device independent pixels ([DIPS](https://en.wikipedia.org/wiki/Device-independent_pixel)). |
-| ```format``` | object array | ```"format": [{"w": 768, "h": 1024}]``` | Array of ```format``` objects representing the banner display sizes permitted. Supported sizes:<br><br><ul><li>250x300</li><li>300x250</li><li>320x480</li><li>480x320</li><li>768x1024</li><li>1024x768</li></ul>**Note**: If no banner format is specified, the dimensions default to the ```h``` and ```w``` values. If you have questions about supporting different dimensions, please contact Unity. |
-| ```pos``` | int | ```"pos": 7``` | Ad position. For a complete list of supported values, see table **5.4 Ad Position** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf). |
-| ```api``` | int array | ```"api": [5]``` | API frameworks supported by the publisher; Unity supports MRAID 2.0 (```5```). For a complete list of supported values, see table **5.6 API Frameworks** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf). |
-| ```battr``` | int array | ```"battr": [ 1, 3, 5, 6, 8, 9]``` | Blocked creative attributes. For a complete list of supported values, see table **5.3 Creative Attributes** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).<br><br>**Note**: Unity’s policy is to block the following by default:<br><br><ul><li>```[1]``` Audio Ad (auto-play)</li><li>```[3]``` Expandable (automatic)</li><li>```[5]``` Expandable (user initiated - rollover)</li><li>```[6]``` In-Banner video ad (auto-play)</li><li>```[8]``` Pop (e.g., Over, Under, or Upon Exit)</li><li>```[9]``` Provocative or Suggestive Imagery</li></ul> |
 
 ## app objects 
 An object class that describes the app making the ad request. For more information, see section **3.2.14 Object: App** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).  
 
 | **Attribute** | **Type** | **Example** | **Description** |
 |---|---|---|---| 
-| `id` | string | `"id": "a1b2c3d4e5f6g7h8i9j0123456789abc"` | Exchange-specific application ID. |
 | `bundle` | string | Google example:<br><br>`"bundle": "com.unityexample.game"`<br><br>Apple example:<br><br>`"1198634425"` | Application bundle or package name, intended to be unique across exchanges.<br><br><ul><li>**Android** apps pass the Bundle ID.</li><li>**iOS** apps pass the Bundle ID or Store ID.</li></ul>**Note**: This attribute may not be passed in circumstances where contractual agreements with the publisher prohibit it. |
+| `id` | string | `"id": "a1b2c3d4e5f6g7h8i9j0123456789abc"` | Exchange-specific application ID. |
 | `name` | string | `"name": "Trash Dash"` | App name.<br><br>**Note**: This attribute may not be passed in circumstances where contractual agreements with the publisher prohibit it. |
 | `publisher` | string | `"publisher": "ExamplePublisher"` | An exchange-specific publisher ID. |
 | `storeurl` | string | `"storeurl": "https://itunes.apple.com/us/app/trash-dash/id1198634425?mt=8"` | App store URL for an installed app (for [QAG](https://archive.iab.com/iab.atlasworks.com/QAGInitiative/overview.html) 1.5 compliance).<br><br>**Note**: This attribute is supported but optional. |
+
+## deal objects 
+An object class that describes a specific deal that was established a priori between a buyer and seller. Its presence indicates that the impression is available under the terms of that deal. For more information, see section **3.2.12 Object: Deal** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).  
+
+| **Attribute** | **Type** | **Example** | **Description** |
+|:---|:---|:---|:---| 
+| `at` | int | `"at": 3` | Optional override of the auction type of the bid request:<br><br><ul><li>`1` (first price)</li><li>`2` (second price plus)</li><li>`3` (the value passed in `bidfloor` is the agreed upon deal price).</li></ul> |
+| `id` | string | `"id": "abcdef12345"` | A unique identifier for the direct deal. |
+| `wadomain` | string array | `"wadomain": ["advertiser1.com", "advertiser2.com"]` | Array of advertiser domains allowed to bid on this deal. Omission implies no advertiser restrictions. |
 
 ## device objects 
 An object class that describes the end user’s device. For more information, see section **3.2.18 Object: Device** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).  
 
 | **Attribute** | **Type** | **Example** | **Description** |
 |:---|:---|:---|:---| 
-| ```ifa``` | string | ```"ifa": "ab12c456-78de-90f1-ghi2-j3kl4567890m"``` | The Android Advertising ID (AID) or iOS Identifier for Advertisers (IFA/IDFA) sanctioned for advertiser use in the clear (not hashed).<br><br>**Note**: This field is cleared where required by [COPPA or GDPR compliance](https://unityads.unity3d.com/help/programmatic/data-privacy). |
-| ```make``` | string | ```"make": "Apple"``` | Device make. |
-| ```model``` | string | ```"model": "iPhone7,2"``` | Device model. |
-| ```ua``` | string | ```"ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_0 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Mobile/14A345"``` | Web browser user agent string. |
-| ```lmt``` | int | ```"lmt": 0``` | "Limit Ad Tracking" signal commercially endorsed (e.g., iOS or Android).<br><br><ul><li>```0``` indicates tracking is unrestricted.</li><li>```1``` indicates tracking must be limited per commercial guidelines. This attribute is always passed when set to ```1```. |
-| ```ip``` | string | ```"ip": "12.34.5.6"``` | Device IP address.<br><br>**Note**: This field is masked where required by [COPPA or GDPR compliance](https://unityads.unity3d.com/help/programmatic/data-privacy). |
-| ```language``` | string | ```"language": "en"``` | Browser language, using [ISO-639-1-alpha-2](https://en.wikipedia.org/wiki/ISO_639-1) codes. |
-| ```connectiontype``` | int | ```"connectiontype": 1``` | Network connection type. For a complete list of supported values, see table **5.22 Connection Type** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).<br><br>**Note**: This attribute is supported but optional. |
-| ```geo``` | object | For more information, see section on [```geo``` objects](#geo-objects). | Location of the device (assumed to be the user’s current location). |
-| ```devicetype``` | int | ```"devicetype": 4``` | The general type of device. For a complete list of supported values, see table **5.21 Device Type** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).<br><br>Please note that separation between phone and tablet was introduced in in OpenRTB version 2.2:<br><br><ul><li>```1``` indicates a Mobile or Tablet device.</li><li>```4``` specifies a phone.</li><li>```5``` specifies a tablet.</li></ul>To enforce precision, Unity uses ```4``` and ```5``` whenever possible. When mixed device types do occur, please choose one or the other. |
-| ```os``` | string | ```"os": "ios"``` | Device operating system. |
-| ```osv``` | string | ```"osv": "3.1.2"``` | Device operating system version. |
-| ```hwv``` | string | ```"hwv": "samsung SM-J200H"``` | Hardware version of the device. |
+| `connectiontype` | int | `"connectiontype": 1` | Network connection type. For a complete list of supported values, see table **5.22 Connection Type** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).<br><br>**Note**: This attribute is supported but optional. |
+| `devicetype` | int | `"devicetype": 4` | The general type of device. For a complete list of supported values, see table **5.21 Device Type** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).<br><br>Please note that separation between phone and tablet was introduced in in OpenRTB version 2.2:<br><br><ul><li>`1` indicates a Mobile or Tablet device.</li><li>`4` specifies a phone.</li><li>`5` specifies a tablet.</li></ul>To enforce precision, Unity uses `4` and `5` whenever possible. When mixed device types do occur, please choose one or the other. |
+| `geo` | object | For more information, see section on [`geo` objects](#geo-objects). | Location of the device (assumed to be the user’s current location). |
+| `hwv` | string | `"hwv": "samsung SM-J200H"` | Hardware version of the device. |
+| `ifa` | string | `"ifa": "ab12c456-78de-90f1-ghi2-j3kl4567890m"` | The Android Advertising ID (AID) or iOS Identifier for Advertisers (IFA/IDFA) sanctioned for advertiser use in the clear (not hashed).<br><br>**Note**: This field is cleared where required by [COPPA or GDPR compliance](https://unityads.unity3d.com/help/programmatic/data-privacy). |
+| `ip` | string | `"ip": "12.34.5.6"` | Device IP address.<br><br>**Note**: This field is masked where required by [COPPA or GDPR compliance](https://unityads.unity3d.com/help/programmatic/data-privacy). |
+| `language` | string | `"language": "en"` | Browser language, using [ISO-639-1-alpha-2](https://en.wikipedia.org/wiki/ISO_639-1) codes. |
+| `lmt` | int | `"lmt": 0` | "Limit Ad Tracking" signal commercially endorsed (e.g., iOS or Android).<br><br><ul><li>`0` indicates tracking is unrestricted.</li><li>`1` indicates tracking must be limited per commercial guidelines. This attribute is always passed when set to `1`. |
+| `make` | string | `"make": "Apple"` | Device make. |
+| `model` | string | `"model": "iPhone7,2"` | Device model. |
+| `os` | string | `"os": "ios"` | Device operating system. |
+| `osv` | string | `"osv": "3.1.2"` | Device operating system version. |
+| `ua` | string | `"ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_0 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Mobile/14A345"` | Web browser user agent string. |
 
-## geo objects 
-An object class that describes the device’s geographic location. For more information, see section **3.2.19 Object: Geo** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf). 
+## impression objects 
+An object class that describes an ad impression. 
 
 | **Attribute** | **Type** | **Example** | **Description** |
 |:---|:---|:---|:---| 
-| ```lat``` | float | ```"lat": 50.2981``` | Latitude from ```-90.0``` (south) to ```90.0``` (north).<br><br>**Note**: This field is cleared where required by [COPPA or GDPR compliance](https://unityads.unity3d.com/help/programmatic/data-privacy). |
-| ```lon``` | float | ```"lon": 57.1814``` | Longitude from ```-90.0``` (west) to ```90.0``` (east).<br><br>**Note**: This field is cleared where required by [COPPA or GDPR compliance](https://unityads.unity3d.com/help/programmatic/data-privacy). |
-| ```type``` | int | ```"type": 2``` | Source of location data. Unity derives location information from the device’s IP Address (```2```).<br><br>**Note**: This field is cleared where required by [COPPA or GDPR compliance](https://unityads.unity3d.com/help/programmatic/data-privacy). |
-| ```country``` | string | ```"country": "USA"``` | Country, using [ISO-3166-1-alpha-3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3) codes. |
-| ```city``` | string | ```"city": "San Francisco"``` | City, using United Nations Code for Trade & Transport Locations. See **Appendix A** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf) for a link to the codes.<br><br>**Note**: This field is cleared where required by [COPPA or GDPR compliance](https://unityads.unity3d.com/help/programmatic/data-privacy).|
-| ```utcoffset``` | int | ```"utcoffset": -480``` | Local time, expressed as the number of +/- minutes from UTC.<br><br>**Note**: This field is cleared where required by [COPPA or GDPR compliance](https://unityads.unity3d.com/help/programmatic/data-privacy).|
+| `banner` | object | For more information, see section on [`banner` objects](#banner-objects). | The `banner` object describes a banner display impression.<br><br>**Note**: This attribute is only passed for banner and display ads. |
+| `displaymanager` | string | `"displaymanager": "unity sdk"` | The name of the ad mediation partner, SDK technology, or player responsible for rendering the ad. |
+| `displaymanagerver` | string | `3001` | The version of the ad mediation partner, SDK technology, or player responsible for rendering the ad. |
+| `id` | string | `"id": "1"` | Unity supports one `impression` object per bid request; the `id` value is always `1`. |
+| `instl` | int | `"instl": 1` | Banner ad requests have a value of `0`; all other Placements are interstitials, with a  value of `1`. For more information, see documentation on [Placements](https://unityads.unity3d.com/help/monetization/placements). |
+| `secure` | int | `"secure": 1` | Unity requires impressions to have secure `HTTPS URL` creative assets and markup; the value is always `1`. |
+| `tagid` | string | `"tagid": "15939-video"` | Unity passes `<appID>-<adType>` as the identifier. |
+| `video` | object | For more information, see section on [`video` objects](#video-objects). | The `video` object describes a video impression.<br><br>**Note**: This attribute is always passed for video ads only. |
+
+### video objects 
+A subset of the `impression` object class that describes a video ad impression. For more information, see section **3.2.7 Object: Video** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).  
+
+| **Attribute** | **Type** | **Example** | **Description** |
+|:---|:---|:---|:---| 
+| `battr` | int array | `"battr": [ 1, 3, 5, 6, 8, 9, 13]` | Blocked creative attributes. For a complete list of supported values, see table **5.3 Creative Attributes** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).<br><br>**Note**: Unity’s policy is to block the following by default:<br><br><ul><li>`[1]` Audio Ad (auto-play)</li><li>`[3]` Expandable (automatic)</li><li>`[5]` Expandable (user initiated - rollover)</li><li>`[6]` In-Banner video ad (auto-play)</li><li>`[8]` Pop (e.g., Over, Under, or Upon Exit)</li><li>`[9]` Provocative or Suggestive Imagery</li><li>`[13]` User Interactive (e.g. embedded games)</li></ul> |
+| `h` | int | `"h": 600` | Height of the video player in device independent pixels ([DIPS](https://en.wikipedia.org/wiki/Device-independent_pixel)). |
+| `maxduration` | int | `"maxduration": 30` | Maximum video ad duration in seconds; this value is always `30`. |
+| `mimes` | string array | `"Mimes": ["video/mp4"]` | Content mime types supported; this value is currently always `["video/mp4"]`. |
+| `minduration` | int | `"minduration": 5` | Minimum video ad duration in seconds; this value is always `5`. |
+| `pos` | int | `"pos": 7` | Video position; Unity Ads inventory is always set to full screen (`7`). For a complete list of supported values, see table **5.4 Video Position** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf). |
+| `protocols` | int array | `"protocols": [2, 3, 5, 6]` | Array of supported video protocols. For a complete list of supported values, see table **5.8 Protocols** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).<br><br>**Note**: Unity fully supports VAST 2.0 (`2`) and VAST 2.0 Wrapper (`5`), and may support some features of VAST 3.0 (`3`) and VAST 3.0 Wrapper (`6`). Please check with your account manager for details. |
+| `w` | int | `"w": 1024` | Width of the video player in device independent pixels ([DIPS](https://en.wikipedia.org/wiki/Device-independent_pixel)). |
+
+### banner objects 
+A subset of the `impression` object class that describes a banner ad impression. For more information, see section **3.2.6 Object: Banner** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).  
+
+| **Attribute** | **Type** | **Example** | **Description** |
+|:---|:---|:---|:---| 
+| `api` | int array | `"api": [5]` | API frameworks supported by the publisher; Unity supports MRAID 2.0 (`5`). For a complete list of supported values, see table **5.6 API Frameworks** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf). |
+| `battr` | int array | `"battr": [ 1, 3, 5, 6, 8, 9]` | Blocked creative attributes. For a complete list of supported values, see table **5.3 Creative Attributes** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).<br><br>**Note**: Unity’s policy is to block the following by default:<br><br><ul><li>`[1]` Audio Ad (auto-play)</li><li>`[3]` Expandable (automatic)</li><li>`[5]` Expandable (user initiated - rollover)</li><li>`[6]` In-Banner video ad (auto-play)</li><li>`[8]` Pop (e.g., Over, Under, or Upon Exit)</li><li>`[9]` Provocative or Suggestive Imagery</li></ul> |
+| `format` | object array | `"format": [{"w": 768, "h": 1024}]` | Array of `format` objects representing the banner display sizes permitted. Supported sizes:<br><br><ul><li>250x300</li><li>300x250</li><li>320x480</li><li>480x320</li><li>768x1024</li><li>1024x768</li></ul>**Note**: If no banner format is specified, the dimensions default to the `h` and `w` values. If you have questions about supporting different dimensions, please contact Unity. |
+| `h` | int | `"h": 320`  | Height of the banner display in device independent pixels ([DIPS](https://en.wikipedia.org/wiki/Device-independent_pixel)). |
+| `pos` | int | `"pos": 7` | Ad position. For a complete list of supported values, see table **5.4 Ad Position** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf). |
+| `w` | int | `"w": 480` | Width of the banner display in device independent pixels ([DIPS](https://en.wikipedia.org/wiki/Device-independent_pixel)). |
+
+
+## pmp objects 
+An object class that describes private marketplace attributes for direct deals between buyers and sellers that may pertain to the impression. For more information, see section **3.2.11 Object: Pmp** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).  
+
+| **Attribute** | **Type** | **Example** | **Description** |
+|:---|:---|:---|:---| 
+| `deals`| object array | For more information, see section on [`deal` objects](#deal-objects). | An array of `deal` objects that convey the specific deals applicable to this impression. |
+| `private_auction` | int | `"private_auction": 0` | Indicator of auction eligibility to seats named in the [`deal` objects](#deal-objects):<br><br><ul><li>`0` (default; all bids are accepted)</li><li>`1` (bids are restricted to the deals specified and the terms therein)</li></ul> |
+
+## source objects 
+An object class that describes the nature and behavior of the entity that is the source of the bid request upstream from the exchange. The primary purpose of this object is to define post-auction or upstream decision-making when the exchange itself does not control the final decision. For more information, see the **Object: source** section of the [OpenRTB guidelines|(https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf)].
+
+| **Attribute** | **Type** | **Example** | **Description** |
+|:---|:---|:---|:---| 
+| `pchain ` | string | `"pchain": "12abcd3456789:12345"` | A payment ID chain string containing embedded syntax described in the TAG Payment ID Protocol v1.0.|
+
 
 ## Example bid requests 
 ### VAST bid request 
@@ -141,6 +139,9 @@ An object class that describes the device’s geographic location. For more info
     "id": "bcaIDT1Nbv0zU8mn9tXQ6j", 
     "at": 2, 
     "tmax": 200, 
+    "source": {
+        "pchain": "12abcd3456789:12345"
+        },
     "imp": [{ 
         "id": "1", 
         "secure": 1, 
@@ -201,6 +202,9 @@ An object class that describes the device’s geographic location. For more info
 ```
 { 
     "id": "bcaIDT1Nbv0zU8mn9tXQ6j", 
+    "source": {
+        "pchain": "12abcd3456789:12345"
+        },
     "imp": [{ 
         "id": "1", 
      	"banner": { 
@@ -282,6 +286,9 @@ An object class that describes the device’s geographic location. For more info
      	    "type": 2, 
      	    "utcoffset": 180 
    	}, 
+	"source": {
+     	    "pchain": "12abcd3456789:12345"
+   	},
 	"ip": "12.34.5.6", 
   	"devicetype": 4, 
    	"make": "samsung", 
@@ -306,7 +313,7 @@ An object class that describes the device’s geographic location. For more info
 [Back to top](#overview)
 
 ### Appendix: IAB category mapping 
-This table shows official IAB content categories and their RTB IDs, which are passed in the ```request.bcat``` (blocked categories) bid request field. It also maps each IAB category to the content category publishers can filter from Unity’s [Developer Dashboard](https://operate.dashboard.unity3d.com/). 
+This table shows official IAB content categories and their RTB IDs, which are passed in `therequest.bcat` (blocked categories) bid request field. It also maps each IAB category to the content category publishers can filter from Unity’s [Developer Dashboard](https://operate.dashboard.unity3d.com/). 
 
 | **Unity category**| **IAB category** | **RTB ID** |
 |:---|:---|:---| 
@@ -415,98 +422,99 @@ This table shows official IAB content categories and their RTB IDs, which are pa
 | Religion and Spirituality | Hinduism | IAB23-6 |
 | Religion and Spirituality | Alternative Religions | IAB23-1 |
 | Religion and Spirituality | Christianity | IAB23-5 |
-|  | Camping | IAB20-9 |
-|  | Geology | IAB15-4 |
-|  | Business Travel | IAB20-7 |
-|  | Europe | IAB20-14 |
-|  | Car Culture | IAB2-4 |
-|  | Climbing | IAB17-8 |
-|  | Surfing/Bodyboarding | IAB17-37 |
-|  | Education | IAB5 |
-|  | Humor | IAB1-4 |
-|  | Caribbean | IAB20-11 |
-|  | Greece | IAB20-16 |
-|  | Parenting Teens | IAB6-6 |
-|  | Boxing | IAB17-5 |
-|  | Job Fairs | IAB4-4 |
-|  | Mexico & Central America | IAB20-21 |
+|  | 3-d Graphics | IAB19-1 |
+|  | Advertising | IAB3-1 |
+|  | Africa | IAB20-2 |
+|  | Apartments | IAB21-1 |
+|  | Art/Technology | IAB9-1 |
 |  | Arts & Crafts | IAB9-2 |
-|  | Guitar | IAB9-16 |
+|  | Auto Repair | IAB2-2 |
+|  | Beadwork | IAB9-3 |
+|  | Boxing | IAB17-5 |
+|  | Business | IAB3 |
+|  | Business Travel | IAB20-7 |
+|  | Cameras & Camcorders | IAB19-5 |
+|  | Camping | IAB20-9 |
+|  | Candle & Soap Making | IAB9-6 |
 |  | Canoeing/Kayaking | IAB17-6 |
-|  | Home Video/Dvd | IAB19-17 |
-|  | Wagon | IAB2-23 |
-|  | Jewelry Making | IAB9-19 |
-|  | Freelance Writing | IAB9-13 |
-|  | Home Theater | IAB10-6 |
-|  | Japan | IAB20-20 |
-|  | Coupe | IAB2-7 |
-|  | Entertaining | IAB10-2 |
+|  | Car Culture | IAB2-4 |
+|  | Card Games | IAB9-7 |
 |  | Career Advice | IAB4-11 |
+|  | Careers | IAB4 |
+|  | Caribbean | IAB20-11 |
+|  | Cheerleading | IAB17-7 |
+|  | Cigars | IAB9-9 |
+|  | Climbing | IAB17-8 |
+|  | Clothing | IAB18-5 |
+|  | Clothing | IAB18-5 |
+|  | Clothing | IAB18-5 |
+|  | Clothing | IAB18-5 |
+|  | Computer Networking | IAB19-8 |
+|  | Convertible | IAB2-6 |
+|  | Coupe | IAB2-7 |
+|  | Crossover | IAB2-8 |
+|  | Cruises | IAB20-12 |
+|  | Databases | IAB19-12 |
+|  | Divorce Support | IAB14-2 |
+|  | Eldercare | IAB6-9 |
+|  | Email | IAB19-15 |
+|  | Entertaining | IAB10-2 |
+|  | Europe | IAB20-14 |
+|  | Education | IAB5 |
+|  | Family & Parenting | IAB6 |
+|  | Financial Aid | IAB4-3 |
+|  | France | IAB20-15 |
+|  | Freelance Writing | IAB9-13 |
+|  | Genealogy | IAB9-14 |
+|  | Geology | IAB15-4 |
+|  | Getting Published | IAB9-15 |
+|  | Greece | IAB20-16 |
+|  | Green Solutions | IAB3-8 |
+|  | Guitar | IAB9-16 |
+|  | Hatchback | IAB2-11 |
+|  | Home Theater | IAB10-6 |
+|  | Home Video/Dvd | IAB19-17 |
 |  | Honeymoons/Getaways | IAB20-17 |
 |  | Horse Racing | IAB17-16 |
-|  | Walking | IAB17-42 |
-|  | Nascar Racing | IAB17-22 |
-|  | Table Tennis/Ping-pong | IAB17-39 |
-|  | Databases | IAB19-12 |
-|  | Mountain Biking | IAB17-21 |
-|  | Olympics | IAB17-23 |
-|  | Running/Jogging | IAB17-30 |
-|  | Waterski/Wakeboard | IAB17-43 |
-|  | Cameras & Camcorders | IAB19-5 |
-|  | Large Animals | IAB16-5 |
-|  | 3-d Graphics | IAB19-1 |
-|  | Crossover | IAB2-8 |
-|  | Art/Technology | IAB9-1 |
-|  | Eldercare | IAB6-9 |
-|  | France | IAB20-15 |
-|  | Careers | IAB4 |
-|  | Marketing | IAB3-11 |
-|  | Scholarships | IAB4-8 |
-|  | Volleyball | IAB17-41 |
-|  | Clothing | IAB18-5 |
-|  | Clothing | IAB18-5 |
-|  | Clothing | IAB18-5 |
-|  | Clothing | IAB18-5 |
-|  | Minivan | IAB2-14 |
-|  | Card Games | IAB9-7 |
-|  | Genealogy | IAB9-14 |
-|  | Beadwork | IAB9-3 |
-|  | Interior Decorating | IAB10-7 |
-|  | Real Estate | IAB21 |
-|  | Veterinary Medicine | IAB16-7 |
-|  | Getting Published | IAB9-15 |
-|  | Power & Motorcycles | IAB17-25 |
-|  | Cruises | IAB20-12 |
-|  | Apartments | IAB21-1 |
-|  | Convertible | IAB2-6 |
-|  | Advertising | IAB3-1 |
-|  | Financial Aid | IAB4-3 |
-|  | Job Search | IAB4-5 |
+|  | Humor | IAB1-4 |
 |  | Inline Skating | IAB17-19 |
-|  | Music | IAB1-6 |
-|  | Performance Vehicles | IAB2-17 |
-|  | Sedan | IAB2-20 |
-|  | Divorce Support | IAB14-2 |
-|  | Visual Basic | IAB19-32 |
-|  | Family & Parenting | IAB6 |
-|  | Auto Repair | IAB2-2 |
-|  | Language Learning | IAB5-8 |
+|  | Interior Decorating | IAB10-7 |
 |  | Italy | IAB20-19 |
-|  | Theme Parks | IAB20-25 |
-|  | Business | IAB3 |
-|  | Computer Networking | IAB19-8 |
-|  | Cigars | IAB9-9 |
-|  | Stamps & Coins | IAB9-29 |
-|  | Africa | IAB20-2 |
-|  | Telecommuting | IAB4-9 |
+|  | Japan | IAB20-20 |
+|  | Jewelry Making | IAB9-19 |
+|  | Job Fairs | IAB4-4 |
+|  | Job Search | IAB4-5 |
+|  | Language Learning | IAB5-8 |
+|  | Large Animals | IAB16-5 |
+|  | Marketing | IAB3-11 |
+|  | Mexico & Central America | IAB20-21 |
+|  | Minivan | IAB2-14 |
+|  | Mountain Biking | IAB17-21 |
+|  | Music | IAB1-6 |
+|  | Nascar Racing | IAB17-22 |
+|  | Olympics | IAB17-23 |
+|  | Parenting Teens | IAB6-6 |
+|  | Performance Vehicles | IAB2-17 |
+|  | Power & Motorcycles | IAB17-25 |
+|  | Real Estate | IAB21 |
+|  | Running/Jogging | IAB17-30 |
+|  | Scholarships | IAB4-8 |
 |  | Screenwriting | IAB9-28 |
-|  | Cheerleading | IAB17-7 |
-|  | Tennis | IAB17-40 |
-|  | Television | IAB1-7 |
-|  | Hatchback | IAB2-11 |
-|  | Green Solutions | IAB3-8 |
+|  | Sedan | IAB2-20 |
 |  | Shareware/Freeware | IAB19-30 |
-|  | Candle & Soap Making | IAB9-6 |
-|  | Email | IAB19-15 |
+|  | Stamps & Coins | IAB9-29 |
+|  | Surfing/Bodyboarding | IAB17-37 |
+|  | Table Tennis/Ping-pong | IAB17-39 |
+|  | Telecommuting | IAB4-9 |
+|  | Television | IAB1-7 |
+|  | Tennis | IAB17-40 |
+|  | Theme Parks | IAB20-25 |
+|  | Veterinary Medicine | IAB16-7 |
+|  | Visual Basic | IAB19-32 |
+|  | Volleyball | IAB17-41 |
+|  | Wagon | IAB2-23 |
+|  | Walking | IAB17-42 |
+|  | Waterski/Wakeboard | IAB17-43 |
+
 
 [Back to top](#overview)
