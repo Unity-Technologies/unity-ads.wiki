@@ -125,7 +125,7 @@ An object class that describes private marketplace attributes for direct deals b
 | `private_auction` | int | `"private_auction": 0` | Indicator of auction eligibility to seats named in the [`deal` objects](#deal-objects):<br><br><ul><li>`0` (default; all bids are accepted)</li><li>`1` (bids are restricted to the deals specified and the terms therein)</li></ul> |
 
 ## source objects 
-An object class that describes the nature and behavior of the entity that is the source of the bid request upstream from the exchange. The primary purpose of this object is to define post-auction or upstream decision-making when the exchange itself does not control the final decision. For more information, see the **Object: source** section of the [OpenRTB guidelines|(https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf)].
+An object class that describes the nature and behavior of the entity that is the source of the bid request upstream from the exchange. The primary purpose of this object is to define post-auction or upstream decision-making when the exchange itself does not control the final decision. For more information, see the **Object: source** section of the [OpenRTB guidelines](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).
 
 | **Attribute** | **Type** | **Example** | **Description** |
 |:---|:---|:---|:---| 
