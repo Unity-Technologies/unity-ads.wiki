@@ -22,58 +22,27 @@ An object class that describes a bid request.
 
 | **Attribute** | **Type** | **Example** | **Description** |
 |:---|:---|:---|:---|
+| `id` | string | `"id": "bcaIDT1Nbv0zU8mn9tXQ6j"` | A Unity-generated ID. This ID must be returned in the [Bid Response object](#bid-responses). |
+| `imp` | object | For more information, see section on [`impression` objects](#impression-objects). | Unity supports one `impression` object per bid request. |
+| `pmp` | object | For more information, see section on [`pmp` objects](#pmp-objects). | Private marketplace container for direct deals between buyers and sellers that may pertain to the impression. The actual deals are represented as a collection of [`deal` objects](#deal-objects). |
 | `app` | object | For more information, see section on [`app` objects](#app-objects). | The `app` object describing the game. |
+| `device` | object | For more information, see section on [`device` objects](#device-objects). | The `device` object describing the user's device. |
+| `user` | object | For more information, see documentation on [data privacy classes](https://unityads.unity3d.com/help/programmatic/data-privacy#user-object-extension). | An object representing the human user of the device, or audience of the ad. |
 | `at` | int | `"at": 2` | The auction type used; all Unified Auctions are second-price auctions, so the value is always `2`. |
+| `tmax` | int | `"tmax": 200` | Timeout value in milliseconds.<br><br>**Note**: We suggest partners respond within 200 ms to avoid the network connection dropping. |
+| `bcat` | string array | `"bcat": ["IAB9-9", "IAB8"]` | Blocked advertiser categories, using [IAB taxonomy IDs](#appendix--iab-category-mapping).<br><br>**Note**: This attribute is supported but optional. |
 | `badv` | string array | `"badv": ["blockedAdvertiser.com"]` | Blocked list of advertisers, using their domains.<br><br>**Note**: This attribute is supported but optional. |
 | `bapp` | string array | A list of blocked applications by their platform-specific exchange independent application identifiers. On Android, these should be bundle or package names (for example, `com.foo.mygame`). On iOS, these are numeric IDs.<br><br>**Note**: Please contact Unity if you would like this attribute passed. |
-| `bcat` | string array | `"bcat": ["IAB9-9", "IAB8"]` | Blocked advertiser categories, using [IAB taxonomy IDs](#appendix--iab-category-mapping).<br><br>**Note**: This attribute is supported but optional. |
-| `device` | object | For more information, see section on [`device` objects](#device-objects). | The `device` object describing the user's device. |
-| `id` | string | `"id": "bcaIDT1Nbv0zU8mn9tXQ6j"` | A Unity-generated ID. This ID must be returned in the [Bid Response object](#bid-responses). |
-| `imp` | object | For more information, see section on [`impression` objects](#impression-objects). | Unity supports one `impression` object per bid request. 
-| `pmp` | object | For more information, see section on [`pmp` objects](#pmp-objects). | Private marketplace container for direct deals between buyers and sellers that may pertain to the impression. The actual deals are represented as a collection of [`deal` objects](#deal-objects). |
-| `regs` | object | For more information, see documentation on [data privacy classes](https://unityads.unity3d.com/help/programmatic/data-privacy#user-object-extension). | An object that specifies any industry, legal, or governmental regulations enforced for this request. |
 | `source` | object | For more information, see section on [`source` objects](#source-objects). | A source object that provides data about the inventory source and which entity makes the final decision.|
-| `tmax` | int | `"tmax": 200` | Timeout value in milliseconds.<br><br>**Note**: We suggest partners respond within 200 ms to avoid the network connection dropping. |
-| `user` | object | For more information, see documentation on [data privacy classes](https://unityads.unity3d.com/help/programmatic/data-privacy#user-object-extension). | An object representing the human user of the device, or audience of the ad. |
+| `regs` | object | For more information, see documentation on [data privacy classes](https://unityads.unity3d.com/help/programmatic/data-privacy#user-object-extension). | An object that specifies any industry, legal, or governmental regulations enforced for this request. |
 
-## app objects 
-An object class that describes the app making the ad request. For more information, see section **3.2.14 Object: App** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).  
 
-| **Attribute** | **Type** | **Example** | **Description** |
-|:---|:---|:---|:---| 
-| `bundle` | string | Google example:<br><br>`"bundle": "com.unityexample.game"`<br><br>Apple example:<br><br>`"1198634425"` | Application bundle or package name, intended to be unique across exchanges.<br><br><ul><li>**Android** apps pass the Bundle ID.</li><li>**iOS** apps pass the Bundle ID or Store ID.</li></ul>**Note**: This attribute may not be passed in circumstances where contractual agreements with the publisher prohibit it. |
-| `id` | string | `"id": "a1b2c3d4e5f6g7h8i9j0123456789abc"` | Exchange-specific application ID. |
-| `name` | string | `"name": "Trash Dash"` | App name.<br><br>**Note**: This attribute may not be passed in circumstances where contractual agreements with the publisher prohibit it. |
-| `publisher` | string | `"publisher": "ExamplePublisher"` | An exchange-specific publisher ID. |
-| `storeurl` | string | `"storeurl":` `"https://itunes.apple.com/us/app/trash-dash/id1198634425?mt=8"` | App store URL for an installed app (for [QAG](https://archive.iab.com/iab.atlasworks.com/QAGInitiative/overview.html) 1.5 compliance).<br><br>**Note**: This attribute is supported but optional. |
-
-## deal objects 
-An object class that describes a specific deal that was established a priori between a buyer and seller. Its presence indicates that the impression is available under the terms of that deal. For more information, see section **3.2.12 Object: Deal** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).  
+## source objects 
+An object class that describes the nature and behavior of the entity that is the source of the bid request upstream from the exchange. The primary purpose of this object is to define post-auction or upstream decision-making when the exchange itself does not control the final decision. For more information, see the **Object: source** section of the [OpenRTB guidelines](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).
 
 | **Attribute** | **Type** | **Example** | **Description** |
 |:---|:---|:---|:---| 
-| `at` | int | `"at": 3` | Optional override of the auction type of the bid request:<br><br><ul><li>`1` (first price)</li><li>`2` (second price plus)</li><li>`3` (the value passed in `bidfloor` is the agreed upon deal price).</li></ul> |
-| `id` | string | `"id": "abcdef12345"` | A unique identifier for the direct deal. |
-| `wadomain` | string array | `"wadomain": ["advertiser1.com", "advertiser2.com"]` | Array of advertiser domains allowed to bid on this deal. Omission implies no advertiser restrictions. |
-
-## device objects 
-An object class that describes the end user’s device. For more information, see section **3.2.18 Object: Device** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).  
-
-| **Attribute** | **Type** | **Example** | **Description** |
-|:---|:---|:---|:---| 
-| `connectiontype` | int | `"connectiontype": 1` | Network connection type. For a complete list of supported values, see table **5.22 Connection Type** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).<br><br>**Note**: This attribute is supported but optional. |
-| `devicetype` | int | `"devicetype": 4` | The general type of device. For a complete list of supported values, see table **5.21 Device Type** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).<br><br>Please note that separation between phone and tablet was introduced in in OpenRTB version 2.2:<br><br><ul><li>`1` indicates a Mobile or Tablet device.</li><li>`4` specifies a phone.</li><li>`5` specifies a tablet.</li></ul>To enforce precision, Unity uses `4` and `5` whenever possible. When mixed device types do occur, please choose one or the other. |
-| `geo` | object | For more information, see section on [`geo` objects](#geo-objects). | Location of the device (assumed to be the user’s current location). |
-| `hwv` | string | `"hwv": "samsung SM-J200H"` | Hardware version of the device. |
-| `ifa` | string | `"ifa": "ab12c456-78de-90f1-ghi2-j3kl4567890m"` | The Android Advertising ID (AID) or iOS Identifier for Advertisers (IFA/IDFA) sanctioned for advertiser use in the clear (not hashed).<br><br>**Note**: This field is cleared where required by [COPPA or GDPR compliance](https://unityads.unity3d.com/help/programmatic/data-privacy). |
-| `ip` | string | `"ip": "12.34.5.6"` | Device IP address.<br><br>**Note**: This field is masked where required by [COPPA or GDPR compliance](https://unityads.unity3d.com/help/programmatic/data-privacy). |
-| `language` | string | `"language": "en"` | Browser language, using [ISO-639-1-alpha-2](https://en.wikipedia.org/wiki/ISO_639-1) codes. |
-| `lmt` | int | `"lmt": 0` | "Limit Ad Tracking" signal commercially endorsed (e.g., iOS or Android).<br><br><ul><li>`0` indicates tracking is unrestricted.</li><li>`1` indicates tracking must be limited per commercial guidelines. This attribute is always passed when set to `1`. |
-| `make` | string | `"make": "Apple"` | Device make. |
-| `model` | string | `"model": "iPhone7,2"` | Device model. |
-| `os` | string | `"os": "ios"` | Device operating system. |
-| `osv` | string | `"osv": "3.1.2"` | Device operating system version. |
-| `ua` | string | `"ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_0 like Mac OS X)  AppleWebKit/602.1.50 (KHTML, like Gecko) Mobile/14A345"` | Web browser user agent string. |
+| `pchain ` | string | `"pchain": "12abcd3456789:12345"` | A payment ID chain string containing embedded syntax described in the TAG Payment ID Protocol v1.0.|
 
 ## impression objects 
 An object class that describes an ad impression. 
@@ -115,7 +84,6 @@ A subset of the `impression` object class that describes a banner ad impression.
 | `pos` | int | `"pos": 7` | Ad position. For a complete list of supported values, see table **5.4 Ad Position** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf). |
 | `w` | int | `"w": 480` | Width of the banner display in device independent pixels ([DIPS](https://en.wikipedia.org/wiki/Device-independent_pixel)). |
 
-
 ## pmp objects 
 An object class that describes private marketplace attributes for direct deals between buyers and sellers that may pertain to the impression. For more information, see section **3.2.11 Object: Pmp** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).  
 
@@ -124,12 +92,44 @@ An object class that describes private marketplace attributes for direct deals b
 | `deals`| object array | For more information, see section on [`deal` objects](#deal-objects). | An array of `deal` objects that convey the specific deals applicable to this impression. |
 | `private_auction` | int | `"private_auction": 0` | Indicator of auction eligibility to seats named in the [`deal` objects](#deal-objects):<br><br><ul><li>`0` (default; all bids are accepted)</li><li>`1` (bids are restricted to the deals specified and the terms therein)</li></ul> |
 
-## source objects 
-An object class that describes the nature and behavior of the entity that is the source of the bid request upstream from the exchange. The primary purpose of this object is to define post-auction or upstream decision-making when the exchange itself does not control the final decision. For more information, see the **Object: source** section of the [OpenRTB guidelines](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).
+## deal objects 
+An object class that describes a specific deal that was established a priori between a buyer and seller. Its presence indicates that the impression is available under the terms of that deal. For more information, see section **3.2.12 Object: Deal** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).  
 
 | **Attribute** | **Type** | **Example** | **Description** |
 |:---|:---|:---|:---| 
-| `pchain ` | string | `"pchain": "12abcd3456789:12345"` | A payment ID chain string containing embedded syntax described in the TAG Payment ID Protocol v1.0.|
+| `at` | int | `"at": 3` | Optional override of the auction type of the bid request:<br><br><ul><li>`1` (first price)</li><li>`2` (second price plus)</li><li>`3` (the value passed in `bidfloor` is the agreed upon deal price).</li></ul> |
+| `id` | string | `"id": "abcdef12345"` | A unique identifier for the direct deal. |
+| `wadomain` | string array | `"wadomain": ["advertiser1.com", "advertiser2.com"]` | Array of advertiser domains allowed to bid on this deal. Omission implies no advertiser restrictions. |
+
+## app objects 
+An object class that describes the app making the ad request. For more information, see section **3.2.14 Object: App** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).  
+
+| **Attribute** | **Type** | **Example** | **Description** |
+|:---|:---|:---|:---| 
+| `bundle` | string | Google example:<br><br>`"bundle": "com.unityexample.game"`<br><br>Apple example:<br><br>`"1198634425"` | Application bundle or package name, intended to be unique across exchanges.<br><br><ul><li>**Android** apps pass the Bundle ID.</li><li>**iOS** apps pass the Bundle ID or Store ID.</li></ul>**Note**: This attribute may not be passed in circumstances where contractual agreements with the publisher prohibit it. |
+| `id` | string | `"id": "a1b2c3d4e5f6g7h8i9j0123456789abc"` | Exchange-specific application ID. |
+| `name` | string | `"name": "Trash Dash"` | App name.<br><br>**Note**: This attribute may not be passed in circumstances where contractual agreements with the publisher prohibit it. |
+| `publisher` | string | `"publisher": "ExamplePublisher"` | An exchange-specific publisher ID. |
+| `storeurl` | string | `"storeurl":` `"https://itunes.apple.com/us/app/trash-dash/id1198634425?mt=8"` | App store URL for an installed app (for [QAG](https://archive.iab.com/iab.atlasworks.com/QAGInitiative/overview.html) 1.5 compliance).<br><br>**Note**: This attribute is supported but optional. |
+
+## device objects 
+An object class that describes the end user’s device. For more information, see section **3.2.18 Object: Device** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).  
+
+| **Attribute** | **Type** | **Example** | **Description** |
+|:---|:---|:---|:---| 
+| `connectiontype` | int | `"connectiontype": 1` | Network connection type. For a complete list of supported values, see table **5.22 Connection Type** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).<br><br>**Note**: This attribute is supported but optional. |
+| `devicetype` | int | `"devicetype": 4` | The general type of device. For a complete list of supported values, see table **5.21 Device Type** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).<br><br>Please note that separation between phone and tablet was introduced in in OpenRTB version 2.2:<br><br><ul><li>`1` indicates a Mobile or Tablet device.</li><li>`4` specifies a phone.</li><li>`5` specifies a tablet.</li></ul>To enforce precision, Unity uses `4` and `5` whenever possible. When mixed device types do occur, please choose one or the other. |
+| `geo` | object | For more information, see section on [`geo` objects](#geo-objects). | Location of the device (assumed to be the user’s current location). |
+| `hwv` | string | `"hwv": "samsung SM-J200H"` | Hardware version of the device. |
+| `ifa` | string | `"ifa": "ab12c456-78de-90f1-ghi2-j3kl4567890m"` | The Android Advertising ID (AID) or iOS Identifier for Advertisers (IFA/IDFA) sanctioned for advertiser use in the clear (not hashed).<br><br>**Note**: This field is cleared where required by [COPPA or GDPR compliance](https://unityads.unity3d.com/help/programmatic/data-privacy). |
+| `ip` | string | `"ip": "12.34.5.6"` | Device IP address.<br><br>**Note**: This field is masked where required by [COPPA or GDPR compliance](https://unityads.unity3d.com/help/programmatic/data-privacy). |
+| `language` | string | `"language": "en"` | Browser language, using [ISO-639-1-alpha-2](https://en.wikipedia.org/wiki/ISO_639-1) codes. |
+| `lmt` | int | `"lmt": 0` | "Limit Ad Tracking" signal commercially endorsed (e.g., iOS or Android).<br><br><ul><li>`0` indicates tracking is unrestricted.</li><li>`1` indicates tracking must be limited per commercial guidelines. This attribute is always passed when set to `1`. |
+| `make` | string | `"make": "Apple"` | Device make. |
+| `model` | string | `"model": "iPhone7,2"` | Device model. |
+| `os` | string | `"os": "ios"` | Device operating system. |
+| `osv` | string | `"osv": "3.1.2"` | Device operating system version. |
+| `ua` | string | `"ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_0 like Mac OS X)` `AppleWebKit/602.1.50 (KHTML, like Gecko) Mobile/14A345"` | Web browser user agent string. |
 
 
 ## Example bid requests 
