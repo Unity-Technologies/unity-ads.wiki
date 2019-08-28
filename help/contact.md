@@ -52,7 +52,7 @@ The Sales team will be happy to answer any of your business questions.
 
 If you have any questions related to [payments, invoicing](https://unityads.unity3d.com/help/resources/revenue-and-payment), [revenue reporting](https://unityads.unity3d.com/help/resources/statistics), the [developer dashboard](https://unityads.unity3d.com/help/resources/dashboard-guide), or any technical matters, please reach out to unityads-support@unity3d.com instead.
 
-We look forward in hearing from you!
+If you're looking to propose strategic opportunities to Unity Monetization, or to reach us for vendor opportunities, please email us directly at [ms-bizdev@unity3d.com](ms-bizdev@unity3d.com). We look forward in hearing from you!
 
 [1]: https://dashboard.unityads.unity3d.com
 [2]: mailto:adops-support@unity3d.com
