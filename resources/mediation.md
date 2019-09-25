@@ -64,6 +64,8 @@ Yes. For your mediation partner to call Unity’s network, you need to install t
 #### Can I run Unity Ads in parallel with my mediation stack?
 You can run Unity ads separately from your mediation stack. If your game is made with Unity, you can download the Asset package from the [Unity Asset Store](https://assetstore.unity.com/packages/add-ons/services/unity-monetization-3-0-66123). If your game is not made with Unity, you can download the SDK for [iOS](https://github.com/Unity-Technologies/unity-ads-ios) or [Android](https://github.com/Unity-Technologies/unity-ads-android/releases) and access all the same features. To discover what’s included with the Unity Monetization SDK 3.0, read this [Unity Blog post](https://blogs.unity3d.com/2018/10/19/revolutionizing-how-game-developers-monetize-with-unity-monetization-sdk-3-0/).
 
+**Note**: When doing this, you should not use the [mediation purchasing adapter](#using-iap-promo-in-mediation), as it will create a conflict. 
+
 #### If I run Unity Ads through a mediation partner, can I still leverage all of the Unity Monetization SDK features?
 Nearly all of the Monetization SDK features are compatible with mediation. However, its most advanced monetization feature, [Personalized Placements](https://unity.com/solutions/mobile-business/monetize-your-game/personalized-placements), performs best when all advertising touchpoints run through Unity. This is because Personalized Placements combine your ads and in-app purchasing revenue systems by making automated decisions about which to serve, based on Unity’s machine learning algorithm’s highest predictive player LTV.    
 
