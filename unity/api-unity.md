@@ -29,7 +29,7 @@ public static void Initialize(string gameId, bool testMode, bool enablePerPlacem
 | ------------- | --------------- |
 | `gameId` | The platform-specific Unity game identifier for your Project, found on the developer dashboard. |
 | `testMode` | Test mode allows you to test your integration without serving live ads. Use true to initialize in test mode. |
-| `enablePerPlacementLoad` | Enables the [`Load` API](load) lifecycle. |
+| `enablePerPlacementLoad` | Enables the [`Load` API](#load) lifecycle. |
 
 ### Load
 Loads ad content for a specified Placement. If you initialized the SDK with `enablePerPlacementLoad` enabled, you must call `Load` before calling [`Show`](#show).
