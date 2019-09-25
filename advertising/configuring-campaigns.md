@@ -25,7 +25,7 @@ In the Creative packs section of the campaign page, select **CREATE** (or **CREA
 
 Enter a **creative pack name**, then upload **end card** and **video** assets (detailed below).
 
-For more information on creative pack assets, see documentation on [creative asset specs](AdvertisingResourcesCreativeSpecs.md).
+For more information on creative pack assets, see documentation on [creative asset specs](https://unityads.unity3d.com/help/advertising/campaign-design-guide).
 
 When finished uploading creative assets, click **CREATE**. Your new creative pack now appears in the campaign’s **Creative Packs** list with a **Processing** status. This status indicates that your creative pack is undergoing moderation (see section on **Moderation** below). Click **ASSIGN** to choose which creative packs to include with the campaign. Note that selecting the downward arrow expands the creative pack’s details.
 
