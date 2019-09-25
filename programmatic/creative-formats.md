@@ -9,9 +9,9 @@ Unified Auction supports mobile static [display ad](#static-display-ads) (HTML) 
 ## Static display ads 
 Static display, display interstitial, and display ads refer to the same ad format in Unity, as these are commonly used for interstitial [Placements](https://unityads.unity3d.com/help/monetization/placements) with static graphic assets. This format typically uses an image with a hyperlink or click event to a destination URL from the advertiser. For example: 
 
-```<a href="https://click-destination.com"><img src="https://ad-image.jpg"></a>``` 
+`<a href="https://click-destination.com"><img src="https://ad-image.jpg"></a>` 
 
-### Specifications 
+### Static display ad specs 
 The following are requirements for display ad formats:
 
 * Content must be formatted as a snippet of HTML (or JS) code, not as a full HTML document or web page. 
@@ -20,7 +20,7 @@ The following are requirements for display ad formats:
 
 Unity highly recommends taking advantage of information available in the Unified Auction [bid request](https://unityads.unity3d.com/help/programmatic/bid-requests) to send assets that are optimized for the device, platform, and network connection represented in the request. 
 
-#### Example Display Ad 
+#### Example display ad 
 Example of HTML with hyperlink: 
 ```
 <style>html, body { margin: 0; padding: 0; width: 100%; height: 100%; vertical-align: middle; } html { display: table; } body { display: table-cell; vertical-align: middle; text-align: center; -webkit-text-size-adjust: none; } </style><a href="https://click-link-with-tracking.com/click?with-click-information"><img src="https://host-url.com/display/ad_image.fig" width="320" height="480"></a><img height="1" width="1" src="https://impression-tracking.com/pixel?id=1234">
@@ -45,47 +45,78 @@ A typical VAST XML template contains:
 
 **Important**: The Unity SDK parses VAST XML to retrieve video media files and fire relevant tracking URLs. Properly formatted XML with the correct media assets is critical, otherwise the SDK will fail to render the ad despite receiving the VAST bid response. 
 
-### Specifications
+### Video ad specs
 The following are requirements for video ads:
 
 * Unity supports VAST 2.0 and 3.0 for linear video with an optional companion ad. 
 * VAST InLine contains all the required elements to render a video ad. 
 * VAST Wrapper points to another VAST XML, with a max wrapper depth of 5. 
 * Supported video media files include: 
-    * MIME type only ```'video/mp4'``` for both iOS and Android. 
-    * Video duration under 40 seconds. The video duration tag is required, in ```HH:MM:SS``` format. 
+    * MIME type only `'video/mp4'` for both iOS and Android. 
+    * Video duration under 40 seconds. The video duration tag is required, in `HH:MM:SS` format. 
     * Video file sizes less than 20 MB. 
 * Unity supports companion ads that appear after the initial video ad completes:  
-    * ```<StaticResource>``` as an image/jpeg, image/jpg, image/gif, or image/png. 
+    * `<StaticResource>` as an image/jpeg, image/jpg, image/gif, or image/png. 
 * For click events, the click-through URL should be a single item, while the click-tracking URL may be multiple items.  
-    * ```<CompanionClickTracking>``` is not currently supported, but may be in the future.
+    * `<CompanionClickTracking>` is not currently supported, but may be in the future.
     * Landscape dimensions are 480 x 320 pixels. 
     * Portrait dimensions are 320 x 480 pixels.
-*  For error reporting, Unity fires an ```<Error>``` tracking URL with an associated error code: 
-    * ```100```: XML parsing error 
-    * ```20x```: Duration or size unsupported  
-    * ```30x```: Wrapper-related errors 
-    * ```40x```: Media file-related errors 
-    * ```60x```: Companion ad-related errors 
-    * ```90x```: Any other undefined error 
+*  For error reporting, Unity fires an `<Error>` tracking URL with an associated error code: 
+    * `100`: XML parsing error 
+    * `20x`: Duration or size unsupported  
+    * `30x`: Wrapper-related errors 
+    * `40x`: Media file-related errors 
+    * `60x`: Companion ad-related errors 
+    * `90x`: Any other undefined error 
 *  Unity does **not** support ad pods, non-linear ads, or industry icons from 3.0. 
 
-### Best Practices 
+### Best practices 
 * For an example VAST XML schema, please see the [example XML format](#example-xml-formats) below. 
 * Limit VAST wrapper redirection to 2-3. Check the final URL points for the appropriate VAST XML file.  
-* Include ```'bitrate'```, ```'delivery'```, ```'type'```, ```'width'```, and ```'height'``` as tag attributes. 
-* Recommended video file size is under 5 MB for users with WiFi connections, and 2 MB for users with cellular connections, with bitrates of 512 kbps or lower. The Unity SDK calculates video file size from bitrate and duration.  
+* Include `'bitrate'`, `'delivery'`, `'type'`, `'width'`, and `'height'` as tag attributes. 
+* Recommended video file size is under 5 MB for users with WiFi connections, and 2 MB for users with cellular connections, with bitrates of 512 kbps or lower. The Unity SDK calculates video file size from bitrate and duration. 
 
-### Common Issues 
+### Open Measurement specs
+Unity Ads [supports Open Measurement-capable creatives](https://unityads.unity3d.com/help/programmatic/optimization#open-measurement-extensions). To format your creatives for OM in VAST:
+
+* For VAST versions 4.1 and higher, include `<AdVerifications>` in the VAST tag. For VAST versions 4.0 or lower, include `AdVerifications>` as an `<Extension>` under `<Extensions>`.
+* In the `<Verification>` tag, include the following:
+    * Your `vendor` key, which is used to identify whether your verification script must receive any additional parameters.
+    * Your [verification script](#om-verification-script-guidelines) inside the `<JavaScriptResource>` tag.
+    * `<VerificationParameters>` are optional.
+
+For example:
+
+```
+<AdVerifications>
+    <Verification vendor="company.com-omid">
+        <JavaScriptResource apiFramework="omid" browserOptional="true">
+            <![CDATA[https://verification.com/omid_verification.js]]>
+        </JavaScriptResource>
+        <VerificationParameters>
+            <!CDATA[verification params key value pairs]]>
+        </VerificationParameters>
+    </Verification>
+</AdVerifications>
+```
+
+For more information, see the [IAB documentation](https://iabtechlab.com/blog/vast-4-1-open-measurement-the-long-awaited-video-verification-solution/) on VAST 4.1 Open Measurement support.
+
+#### OM verification script guidelines
+* Register session observers, video, and ad events as soon as the script runs (this simplifies event management and ensures that all events are called in order).
+* When registering the session observer, always include a vendor key that matches the `vendor='key'` attribute in your `<Verifications>` node.
+* See this [example](https://github.com/InteractiveAdvertisingBureau/Open-Measurement-JSClients/blob/master/src/validation-verification-script/validation-verification-client.js) of a simple verification script.
+
+### Common issues 
 If your bid response wins an auction but your creatives don’t show an impression or send tracking events, here are some possible reasons to investigate:
 
-* Blank XML: The returned XML from Wrapper ```VASTTagURI``` is blank or malformed. 
-* XML parsing error: Missing required tag elements like ```<VAST>```, ```<Duration>```, or ```<MediaFile>```. 
-* Video file size too large: The available ```<MediaFile>``` in video/mp4 is over 20 MB. 
+* Blank XML: The returned XML from Wrapper `VASTTagURI` is blank or malformed. 
+* XML parsing error: Missing required tag elements like `<VAST>`, `<Duration>`, or `<MediaFile>`. 
+* Video file size too large: The available `<MediaFile>` in video/mp4 is over 20 MB. 
 * Video duration too long: Duration exceeds 40 seconds.  
 
 ### Example XML formats
-Example VAST Linear ad with Companion in ```<InLine>```: 
+Example VAST Linear ad with Companion in `<InLine>`: 
 ```
 <VAST version="3.0">
     <Error id="to-track-error"><![CDATA[http://error-tracking-url]]></Error>
@@ -133,7 +164,7 @@ Example VAST Linear ad with Companion in ```<InLine>```:
     </Ad>
 </VAST>
 ```
-Example VAST in ```<Wrapper>```: 
+Example VAST in `<Wrapper>`: 
 ```
 <VAST version="2.0">
     <Ad id="1234">

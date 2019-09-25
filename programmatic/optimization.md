@@ -8,7 +8,7 @@ Sort: 7
 Unified Auction offers additional features that empower partners to optimize their buying strategies on the exchange. This article covers the following:
 
 * [Contextual data extensions](#contextual-data-extensions)
-* [Viewability (MRC) data extensions](#viewability-data-extensions)
+* [Open Measurement (OM) extensions](#open-measurement-extensions)
 * [Loss notifications](#loss-notifications)
 
 ## Contextual data extensions
@@ -16,18 +16,18 @@ Unity offers additional metric signals on the app or user providing the impressi
 
 | **Attribute** | **Data Type** | **Example** | **Description** |
 |:---|:---|:---|:---| 
-| ```mediationOrdinal``` | int | ```"mediationOrdinal": 1``` | The developer implements Mediation Ordinal. It signifies how many ads have been in the game session across other ad networks. |
-| ```mute``` | bool | ```"mute": true``` | The current state of mute on the device when the request is made. |
-| ```gameCategory``` | string | ```"gameCategory": "Games"``` | Google Play and Apple App Store category definitions |
-| ```subGameCategory``` | string | ```"subGameCategory": "Simulation"``` | Google Play and Apple App Store Sub-game category definitions. |
-| ```sessionDepth``` | int | ```"sessionDepth": 1``` | The number of times an ad has been delivered for the current session. |
+| `mediationOrdinal` | int | `"mediationOrdinal": 1` | The developer implements Mediation Ordinal. It signifies how many ads have been in the game session across other ad networks. |
+| `mute` | bool | `"mute": true` | The current state of mute on the device when the request is made. |
+| `gameCategory` | string | `"gameCategory": "Games"` | Google Play and Apple App Store category definitions |
+| `subGameCategory` | string | `"subGameCategory": "Simulation"` | Google Play and Apple App Store Sub-game category definitions. |
+| `sessionDepth` | int | `"sessionDepth": 1` | The number of times an ad has been delivered for the current session. |
 
 **Note**: Unity will not pass any of these data signals if they are not present in the request. 
 
 ### Bid request example with contextual data 
 ```
 { 
-    "id": "ueBgFDxOdJ1Y9uairdIkVB", 
+    "id": "ABCDEfghijkLMNOPqrstUV", 
         "imp": [{ 
             "id": "1", 
                 "banner": { 
@@ -84,84 +84,91 @@ Unity offers additional metric signals on the app or user providing the impressi
 
 [Back to top](#overview)
 
-## Viewability data extensions 
-Unified Auction provides specific viewability metrics within the [bid request](https://unityads.unity3d.com/help/programmatic/bid-requests). Through select viewability partnerships ([MOAT Analytics](https://moat.com/analytics)), Unity can pass historical viewability measurements based on the Media Rating Council ([MRC](http://mediaratingcouncil.org/)) and [GroupM](https://www.groupm.com/about-groupm) definition within each bid request.  
+## Open Measurement extensions 
+Unity Ads supports Open Measurement-capable creatives. [IAB’s Open Measurement SDK](https://s3-us-west-2.amazonaws.com/omsdk-files/docs/Open+Measurement+SDK+Onboarding_version_1.2.pdf) (OM SDK) offers common code and libraries for facilitating third-party access to measurement data. Sites and apps that integrate the OM SDK can send measurement signals to an Open Measurement Interface Definition (OMID) API. Measurement providers can place tags that collect these signals. In order to ingest and act on bid requests that support OM creatives, Unity has updated its OpenRTB specs to reflect related changes to the bid request and response fields.
 
-### Viewability standard definition 
-The [MRC viewability requirement](http://www.mediaratingcouncil.org/063014%20Viewable%20Ad%20Impression%20Guideline_Final.pdf) states that at least 50% of a video ad must be in view on-screen for 2 seconds before it counts as viewable. 
+| **Parent object** | **Attribute** | **Type** | **Example** | **Description** |
+|:---|:---|:---|:---|:---| 
+| [`bid.source`](https://unityads.unity3d.com/help/programmatic/bid-requests#source-objects) | `omidpn` | string | `"omidpn": "Unity3d"` | An identifier for the Open Measurement SDK integration. This is the same as the `name` parameter of the OMID Partner object. |
+| [`bid.source`](https://unityads.unity3d.com/help/programmatic/bid-requests#source-objects) | `omidpv` | string | `"omidpv": "1.2.10"` | The version of the Open Measurement SDK integration. This is the same as the `versionString` parameter of the OMID Partner object. |
+[`bid.imp.video`](https://unityads.unity3d.com/help/programmatic/bid-requests#video-objects) | `api` | int array | `"api": [7]` | Supported API frameworks for this impression. A value of `7` signifies Open Measurement support. |  
+| [`response.seatbid.bid`](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-objects) | `api` | int | `"api":7` | The API framework supported for this impression. A value of `7` signifies Open Measurement (OM) support. For more information, see the **API Frameworks** section of the [IAB Open Measurement SDK manual](https://s3-us-west-2.amazonaws.com/omsdk-files/docs/Open+Measurement+SDK+Onboarding_version_1.2.pdf).<br><br>**Note**: Unity expects the OMID-1 API Framework value (`7`) for each bid inside the response. This allows the SDK to properly handle the OM creative. |
 
-### metrics object 
-Based on [OpenRTB specification 2.5](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf) section 3.2.5, Unity sends viewability data through the ```metrics``` object in the bid request. 
+See also [OM specs for creative formats](https://unityads.unity3d.com/help/programmatic/creative-formats#open-measurement-specs).
 
-| **Attribute** | **Data Type** | **Example** | **Description** |
-|:---|:---|:---|:---| 
-| ```type``` | string | ```valid_and_viewable_perc``` | The specific metric measured by viewability partner (in this case, the MOAT Valid and Viewable Rate, defined as the number of valid impressions that were viewable under the MRC standard). |
-| ```value``` | float | ```0.995``` | Value of the metric in numeric format (precision-3). |
-| ```vendor``` | string | ```MOAT``` | Viewabilty measurement partner. |
-
-### Example bid request 
+#### Example bid request
 ```
-{ 
-    "id": "abCdEFgOdJ1Y9abcdeIkZB", 
-    "imp": [{ 
-        "id": "1", 
-        "video": { 
-            "mimes": [ 
-                "video/mp4" 
-            ], 
-            "minduration": 15, 
-            "maxduration": 30, 
-            "protocols": [2, 3, 5, 6], 
-            "w": 375, 
-            "h": 667, 
-            "linearity": 1, 
-            "sequence": 1, 
-            "battr": [1, 3, 5, 6, 8, 9, 13], 
-            "pos": 7 
-        }, 
-        "instl": 1, 
-        "tagid": "com.unity.example-vast", 
-        "secure": 1, 
-        "metrics": [{ 
-            "type": "valid_and_viewable_perc", 
-            "value": 0.994, 
-            "vendor": "MOAT" 
-        }], 
-        "app": { 
-            "id": "123abc4d5e6fg7890a80e9e1f43528d8", 
-            "name": "Example Game", 
-            "bundle": "123456789", 
-            "storeurl": "https://itunes.apple.com/us/app/ExampleGame/id123456789?mt=8" 
-        }, 
-        "device": { 
-            "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 11_2_5 like Mac OS X) AppleWebKit/604.5.6 (KHTML, like Gecko) Mobile/15D60", 
-            "geo": { 
-                "lat": 50.0144, 
-                "lon": -50.2772, 
-                "type": 2, 
-                "country": "USA", 
-                "city": "San Francisco", 
-                "utcoffset": -480 
-            }, 
-            "ip": "123.123.12.123", 
-            "devicetype": 4, 
-            "model": "iPhone7,2", 
-            "os": "ios", 
-            "osv": "11.2.5", 
-            "hwv": "iPhone 6", 
-            "h": 667, 
-            "w": 375, 
-            "language": "en", 
-            "carrier": "ATT", 
-            "connectiontype": 2, 
-            "ifa": "12345AB-C6789-DEFG-1234" 
-        }, 
-        "at": 2, 
-        "tmax": 200, 
-        "regs": { 
-            "ext": {} 
-        } 
-    }] 
+{
+    "id": "ABCDEfghijkLMNOPqrstUV",
+    "imp": [{
+        "id": "1",
+        "video": {
+            "mimes": ["video/mp4"],
+            "minduration": 5,
+            "maxduration": 30,
+            "protocols": [2, 3, 5, 6],
+            "w": 320,
+            "h": 480,
+            "linearity": 1,
+            "sequence": 1,
+            "battr": [1, 3, 5, 6, 8, 9, 13],
+            "pos": 7,
+            "api": [7]
+        },
+        "pmp": {},
+        "displaymanager": "unity sdk",
+        "displaymanagerver": "3200",
+        "instl": 1,
+        "tagid": "com.example.enterprise-vast",
+        "secure": 1
+    }],
+    "app": {
+        "id": "1",
+        "publisher": {
+            "id": "12345"
+        }
+    },
+    "device": {
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 11_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E302",
+        "geo": {
+            "lat": 55.5555,
+            "lon": 11.1111,
+            "type": 2,
+            "country": "DNK",
+            "region": "84",
+            "metro": "0",
+            "city": "Copenhagen",
+            "utcoffset": 60
+        },
+        "ip": "111.222.111.222",
+        "devicetype": 4,
+        "model": "iPhone10,1",
+        "os": "ios",
+        "osv": "11.3.1",
+        "hwv": "iPhone10,1",
+        "h": 647,
+        "w": 375,
+        "language": "en",
+        "carrier": "Sprint",
+        "connectiontype": 2,
+        "ifa": "A123456B-7C89-01D2-3456-E7F890123GH4"
+    },
+    "at": 2,
+    "tmax": 500,
+    "source": {
+        "pchain": "11111:12345",
+        "omidpn": "Unity3d",
+        "omidpv": "1.2.10"
+    },
+    "regs": {
+        "ext": {}
+    },
+    "ext": {
+        "placementType": "",
+        "gameCategory": "Games",
+        "subGameCategory": "Casual",
+        "sessionDepth": 0
+    }
 }
 ```
 
@@ -175,12 +182,12 @@ To receive loss notifications, include an optional ```lurl``` (loss URL) attribu
 
 | **Attribute** | **Type** | **Example** | **Description** |
 |:---|:---|:---|:---| 
-| ```lurl``` | string | ```"lurl": "http://example.com/?bid=123456&loss=${AUCTION_LOSS}"``` | Loss notice URL called by the exchange when a bid loses in auction.  |
+| `lurl` | string | `"lurl": "http://example.com/?bid=123456&loss=${AUCTION_LOSS}"` | Loss notice URL called by the exchange when a bid loses in auction.  |
 
-Unity will return the loss reason code within the ```${AUCTION_LOSS}``` macro. 
+Unity will return the loss reason code within the `${AUCTION_LOSS}` macro. 
 
 #### Loss reason codes 
-The following are loss reason codes Unity may return. Note that codes below ```1001``` are custom loss reasons that are not defined in the OpenRTB 2.5 spec. 
+The following are loss reason codes Unity may return. Note that codes below `1001` are custom loss reasons that are not defined in the OpenRTB 2.5 spec. 
 
 | **Code** | **Reason** | **Description** |
 |:---|:---|:---| 
@@ -189,10 +196,10 @@ The following are loss reason codes Unity may return. Note that codes below ```1
 | `3` | Invalid bid response | The partner responded with no fill, did not respond at all, or failed in Unity’s [OpenRTB validator](https://unityads.unity3d.com/help/programmatic/endpoint-test-tool). |
 | `4` | Invalid Deal ID | The [Deal ID](https://unityads.unity3d.com/help/programmatic/bid-requests#deal-objects) in the bid response does not match the deal(s) in the bid request. |
 | `5` | Invalid auction ID | The [ID](https://unityads.unity3d.com/help/programmatic/bid-requests#request-objects) in the bid request is not same as the ID in the bid response. |
-| `6` | Invalid (malformed) advertiser domain | The ```adomain``` (ad domain) [attribute field](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-objects) in the bid response is an invalid format. |
-| `7` | Missing ad markup | The ```adm``` (ad markup) [attribute field](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-objects) is empty. |
-| `8` | Missing creative ID | The ```crid``` (creative ID) [attribute field](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-objects) is empty. |
-| `9` | Missing bid price | The ```price``` (bid price) [attribute field](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-objects) is empty. |
+| `6` | Invalid (malformed) advertiser domain | The `adomain` (ad domain) [attribute field](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-objects) in the bid response is an invalid format. |
+| `7` | Missing ad markup | The `adm` (ad markup) [attribute field](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-objects) is empty. |
+| `8` | Missing creative ID | The `crid` (creative ID) [attribute field](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-objects) is empty. |
+| `9` | Missing bid price | The `price` (bid price) [attribute field](https://unityads.unity3d.com/help/programmatic/bid-responses#bid-objects) is empty. |
 | `101` | Bid below deal floor | The bid price was below the [bid floor](https://unityads.unity3d.com/help/programmatic/bid-requests#deal-objects) set in the request.  |
 | `102` | Lost to higher bid | The bid lost the auction because to a higher bid price. |
 | `104` | Buyer seat blocked | The publisher has blocked the buyer or partner. |

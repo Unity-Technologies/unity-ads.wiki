@@ -25,33 +25,8 @@ In the Creative packs section of the campaign page, select **CREATE** (or **CREA
 
 Enter a **creative pack name**, then upload **end card** and **video** assets (detailed below).
 
-### Creative asset specs
-#### End cards
-End cards are creative assets displayed at the end of an ad with a call to action for users to download the advertised product. 
+For more information on creative pack assets, see documentation on [creative asset specs](AdvertisingResourcesCreativeSpecs.md).
 
-Select **Square** end cards from the dropdown menu to upload one creative format that will work on any device, in any orientation, and any aspect ratio (recommended to prevent cropping and maximize compatibility).
-
-Select **Portrait & landscape** end cards from the dropdown menu to upload one creative for each device orientation.
- 
-* Use JPG or PNG format.
-* Use one of the following dimension formats: 
-  * For square end cards, use 800 x 800 (1:1) pixel resolution.
-  * Otherwise, use 800 x 600 (4:3) pixel resolution for landscape images and 600 x 800 (3:4) pixel resolution for portrait images.
-* (Apple only) Due to Apple requirements, Unity recommends only depicting the Apple app store logo on end cards for iOS videos. See [Apple marketing guidelines](https://developer.apple.com/app-store/marketing/guidelines/#badges) for more information.
-
-**Note**: Dynamic cropping may occur when using landscape and portrait images, to account for different device sizes. To avoid losing critical information, allow a 100-pixel buffer from the top and bottom edges of landscape images, or left and right edges for portrait images.
-
-#### Videos
-Video ad assets marketing your app. While only one video is required, uploading a video for each orientation yields better optimization. When a creative contains both, Unity’s valuation algorithm selects the best orientation to display.
-
-- 30 seconds or less.
-- H.264-encoded MP4 format.
-- 16:9 pixel ratio for landscape videos, or 9:16 pixel ratio for portrait videos.
-- Recommended file size is 10MB. Maximum file size is 100MB. Videos are re-encoded to be suitable for various bitrates. The final video shown will be optimized for the user's available network speed and cache settings.
-- (Apple only) Due to Apple requirements, Unity recommends only depicting the Apple app store logo. See [Apple marketing guidelines](https://developer.apple.com/app-store/marketing/guidelines/#badges) for more information.
-
-![Uploading creative assets for your campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/UploadCreatives.png)
- 
 When finished uploading creative assets, click **CREATE**. Your new creative pack now appears in the campaign’s **Creative Packs** list with a **Processing** status. This status indicates that your creative pack is undergoing moderation (see section on **Moderation** below). Click **ASSIGN** to choose which creative packs to include with the campaign. Note that selecting the downward arrow expands the creative pack’s details.
 
 ### Moderation
@@ -189,7 +164,7 @@ For additional validation, an alert will appear if a bid changed by a substantia
 ![Example of a new bid that has changed significantly.](https://github.com/Applifier/unity-ads/wiki/advertising/SourceBidsChangeWarning.png) 
 
 #### App targeting and source bidding 
-App targeting (whitelisting) and source bidding are separate campaign targeting tactics. You must clear any whitelisted apps from a campaign in order to use source bids in that campaign. You can still use app blocking (blacklisting) in tandem with source bidding.
+[Whitelisting](#whitelisting) and source bidding are separate campaign targeting tactics. You must clear any whitelisted apps from a campaign in order to use source bids in that campaign. You can still use app blocking ([blacklisting](#blacklisting)) in tandem with source bidding.
 
 ## Campaign details
 Edit the campaign **Name** and **Bid type**. Currently the only supported bid type is **CPI** (cost per install). 
@@ -226,7 +201,16 @@ Defines the end date of the campaign. The default value is Not set (the campaign
 
 ![Scheduling the run period for a campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/Scheduling.png)
 
-## Targeting
+## App Targeting
+Use Source IDs to whitelist or blacklist apps to bid on. For more information on acquiring Source IDs, see section on [creating source bids](#creating-source-bids).
+
+### Whitelisting
+Adding Source IDs to your whitelist restricts bidding to those specified apps. Not that limiting sources limits the scale of your campaign, so restricting your whitelist too much can negatively impact the campaign's performance.
+
+### Blacklisting
+Adding Source IDs to your blacklist excludes those specified apps from receiving bids.
+
+## Device Targeting
 Use this section to refine your targeted devices. You only bid for users that fit specified criteria.
 
 ### Internet Connection

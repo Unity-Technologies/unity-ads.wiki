@@ -35,25 +35,147 @@ To create automated reports on a specified cadence:
 ![Ad content filters](https://github.com/Applifier/unity-ads/wiki/resources/ConfigureAutomatedReport.png)
 
 ## Using the Monetization Stats API
-### Overview
-Many developers may prefer the customization of the **Monetization Stats API**, which allows you to retrieve monetization data directly in CSV format. The monetization API fetches the same statistics that are available on the Developer Dashboard, however you can use it to programmatically pull data for your own uses.
+The Monetization Stats API allows you to retrieve monetization data directly in CSV format. The API fetches the same statistics that are available on the developer dashboard, however you can use it to programmatically pull data for your own uses.
 
-The statistics API works in two stages:
+**Note**: The [Applifier Statistics API](#using-the-applifier-stats-api) is supported, but will be depricated in the future. If you use the Applifier API, Unity recommends [migrating](#migrating-from-the-applifier-api) to the new API.
 
-1. The user performs a [```GET``` request](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) to an authentication server. After successful authentication, the server responds with a 302 HTTP redirect message, which contains the final URL to the statistics server.
-2. When the user performs a ```GET``` request to the signed URL, the server responds with the requested data in the body of the message in CSV format.
+### Authentication
+The endpoint uses an API key from the [Operate dashboard](https://operate.dashboard.unity3d.com/). To find it:
+
+1. From the **Operate** tab of the developer dashboard, select **Ads Data Export** > **API Access** on the left navigation bar.
+2. In the **Monetization API Access** section, copy the provided API key, or select **Create api key** if none exists.
+
+You must include the API key as the `"apikey=<token>"` query parameter, or using the authentication header `"Authorization: Token <token>"`.
+
+The redirect URL fetches the data. This is standard HTTP behavior that is supported by all HTTP clients. 
+
+If the authentication fails, the authentication server responds with an `HTTP/2` error code, and a  message in the body. For example:
+
+`400 {"errors":[{"msg":"access token required"}]}`
+
+### Request Format
+To retrieve statistics data from the Unity Ads service, use the following [GET request](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods), where `organizationId` is the ID of your Unity [Organization](https://docs.unity3d.com/Manual/OrgsUnityOrganizations.html):
+
+```
+GET 
+https://monetization.api.unity.com/stats/v1/operate/organizations/:organizationId
+```
+
+#### Query parameters
+The API supports various ways to split your data. Some are required for a successful request. 
+
+**Note**: Some of the following parameters were updated from the [Applifier API](#using-the-applifier-stats-api). To see a list of changes, see the section on [migration](#migrating-from-the-applifier-api).
+
+| **Parameter** | **Description** | **Required** |
+| :------------ | :-------------- | :----------- |
+| `apikey` | The API authentication key retrieved from the Acquire dashboard. | No (you may use the Authentication header instead) |
+| `fields` | A comma-separated list that defines the columns of available fields:<br><br><ul><li>`adrequest_count`</li><li>`start_count`</li><li>`view_count`</li><li>`available_sum`</li><li>`revenue_sum`</li></ul> | Yes |
+| `groupBy` | A comma-separated list that expands the rows, splitting data by the following fields:<br><br><ul><li>`placement`</li><li>`country`</li><li>`source`</li><li>`platform`</li></ul> | No |
+| `scale` | A value that splits data by time resolution. Each day splits at 00:00 UTC. Supported options include:<br><br><ul><li>`hour`</li><li>`day`</li><li>`week`</li><li>`month`</li><li>`year`</li><li>`all`</li></ul> | Yes |
+| `start` | The start time of data set, in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format. | Yes |
+| `end` | The end time of data set, in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format. | Yes |
+| `sourceIds` | A comma-separated list of source game IDs by which to filter results.<br><br>**Note**: To obtain source IDs, you can make a request using `groupBy=source`. | No |
+
+This API supports returning CSV or JSON files. Specify the output format in the `"Accept"` header as follows:
+
+*   For CSV, use `"Accept: text/csv"` 
+*   For JSON, use `"Accept: application/json"`
+
+Following is an example request, complete with parameters:
+
+```
+curl 
+https://monetization.api.unity.com/stats/v1/operate/organizations/1234567890abcdefghijkjlmn?groupBy=country,placement,platform,source&fields=adrequest_count,available_sum,revenue_sum,start_count,view_count&scale=hour&start=2019-05-01T00:00:00Z&end=2019-06-12T23:59:00Z&apikey=abcdefghijklmn1234567890 -H "Accept: text/csv" --output stats.csv
+```
+
+**Note**: Splitting data across multiple dimensions causes the CSV to grow exponentially, which might cause some large data sets to time-out. The request times out if the server takes more than 60 seconds to process the request.
+
+#### Request status codes
+The endpoint returns the following status codes indicating the result of the request:
+
+| **Code** | **Description** |
+| :------- | :-------------- |
+| `200` | The request succeeded. |
+| `400` | The `organizationId`, or another required parameter was omitted from the query. |
+| `401` | The API key is missing from the request or invalid. | 
+| `404` | Organization not found. |
+| `429` | Request rate limit exceeded. |
+| `500` | The request failed for an unknown reason. |
+| `503` | The service is unavailable. |
+
+### Migrating from the Applifier API
+Many changes from the [Applifier API](#using-the-applifier-stats-api) are not backwards compatible. However, they are not time consuming, and only require minor modifications. The following section highlights those changes, and guidance on how to adapt to the new API.
+
+The following main differences apply:
+
+* The endpoint URL
+* The API key
+* Using Organization IDs instead of Developer IDs
+* Query parameters
+
+#### Endpoint URL
+The new API URL is:
+
+`https://monetization.api.unity.com/stats/v1/operate/organizations/:coreOrganizationId` 
+
+`coreOrganizationId` is your **Organization ID** (see section below).
+
+#### API key
+The old API uses a legacy API key that is not supported by the new API. The new API key is located in the [Operate dashboard](https://operate.dashboard.unity3d.com/) (see section on [Authentication](#authentication)).
+
+#### Organization ID
+The new API requires an Organization ID as part of the URL. To locate it, open the [Operate Dashboard](https://operate.dashboard.unity3d.com/), select **Settings**, and copy the **Organization core ID** field from the **Organization info** section.
+
+#### Changed query parameters
+The following table maps parameters from the old API to their equivalents in the new API. These changes apply to CSV column names as well.
+
+The `fields` parameter is the same, however, note that it is now **required**. Omitting it won’t default to `all`, as with the Applifier API. The following parameter options have changed:
+
+| **Applifier API parameter** | **Monetization API equivalent** |
+| :-------------------------- | :------------------------------ |
+| `adrequests` | `adrequest_count` |
+| `available` | `available_sum` |
+| `started` | `start_count` |
+| `views` | `view_count` |
+| `revenue` | `revenue_sum` |
+| `platform` | Not supported (use `groupBy`) |
+| `all` | Not supported |
+
+The `splitBy` parameter is now `groupBy`. Note that it is now **optional**. Omitting the parameter defaults to `groupBy=none`. The following parameters have changed:
+
+| **Applifier API parameter** | **Monetization API equivalent** |
+| :-------------------------- | :------------------------------ |
+| `zone` | `placement` |
+| Not supported | `platform` |
+
+The `scale` parameter is the same, however, note that it is now **required**. Omitting it won’t default to `day`, as with the Applifier API. The following parameter option has changed:
+
+| **Applifier API parameter** | **Monetization API equivalent** |
+| :-------------------------- | :------------------------------ |
+| `quarter` | Not supported |
+
+The `start` and `end` parameters are the same. However, while the Applifier API allowed you to define a time frame relative to the current date (for example, `start=7`), that is no longer supported. Both `start` and `end` are now **required** parameters.
+
+### Help
+For additional questions regarding the Monetization Statistics API, please [contact support](mailto:unityads-support@unity3d.com).
+
+## Using the Applifier Stats API
+**Note**: The Applifier API is supported, but will be deprecated in the future. Unity recommends [migrating](#migrating-from-the-applifier-api) to the new API.
+
+The Applifier API works in two stages:
+
+1. The user performs a [`GET` request](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) to an authentication server. After successful authentication, the server responds with a 302 HTTP redirect message, which contains the final URL to the statistics server.
+2. When the user performs a `GET` request to the signed URL, the server responds with the requested data in the body of the message in CSV format.
 
 ### Authentication
 The API uses a key from the Developer Dashboard. To find it:
 
-1. From the [**Operate** tab](https://operate.dashboard.unity3d.com) of the Developer Dashboard, ensure that you are viewing you Organization dashboard (in other words, no specific Project is selected).
+1. From the [Operate dashboard](https://operate.dashboard.unity3d.com), ensure that you are viewing you Organization dashboard (in other words, no specific Project is selected).
 2. Select **Ad Data Export** on the left navigation bar to expand its options, then select **API Access**.
 
-![Locating your API Key in the Developer Dashboard](https://github.com/Applifier/unity-ads/wiki/resources/APIkey.png)
- 
-You must include the API Key in the authentication GET request, as the ```apikey``` parameter.
+You must include the API Key in the authentication GET request, as the `apikey` parameter.
 
-After successful authentication, the server responds with a 302 HTTP redirect message. Obtain the redirect URL from the ```Location``` HTTP header.
+After successful authentication, the server responds with a 302 HTTP redirect message. Obtain the redirect URL from the `Location` HTTP header.
  
 The redirect URL fetches the data. This is standard HTTP behavior that is supported by all HTTP clients. For example, the following request directly outputs the file to the console: 
  
@@ -85,45 +207,45 @@ curl -L
 ### Splitting data
 To split your data, specify the following parameters:
 
-| Parameter  | Description |
-| :---       | :---        |
-|```<apikey>```|The API authentication key retrieved from the Developer Dashboard.|
-|```<fields>```|A comma-separated list that defines the columns of available fields:<br><br><ul><li>```adrequests```</li> <li>```available```</li> <li>```started```</li> <li>```views```</li> <li>```revenue```</li> <li>```platform```</li> <li>```all```</li></ul><br>**Note**: If you leave the value empty, the parameter defaults to ```all```. For detailed descriptions of each metric, see section on [Understanding Unity Ads metrics](#understanding-unity-ads-metrics) below. |
-|```<splitbyfields>```|A comma-separated list that expands the rows, splitting data by the following fields:<br><br><ul><li>```source```</li> <li>```zone```</li>	<li>```country```</li></ul><br>**Note**: zone refers to Placement. If you leave the value empty, the parameter defaults to ```country```. Use ```splitBy=none``` if you do not want to split your data.|
-|```<scale>```|A value that splits data by time resolution. Each day splits at 00:00 UTC.<br><br><ul><li>```hour```</li> <li>```day```</li> <li>```week```</li> <li>```month```</li> <li>```quarter```</li> <li>```year```</li> <li>```all```</li></ul><br>**Note**: ```all``` removes time resolution splitting, returning the total values within the specified time period. If you leave the value empty, the parameter defaults to ```day```.| 
-|```<start>``` & ```<end>```|The start and end times of each data set.<br><br>**Note**: Negative numbers indicate days relative to the current date (for example, ```“start=-7”``` denotes 7 days ago). The date string uses [ISO format](https://en.wikipedia.org/wiki/ISO_8601) (for example, ```2017-12-17T14:00:00.000Z```). Start and end dates round to the next full hour (for example, ```14:00:05.000Z``` rounds to ```15:00:00.000Z```).|
-|```<sourceIds>```|A comma-separated list of Game IDs by which to filter results.<br><br>**Note**: By default, this parameter returns all relevant IDs. For example, ```sourceIds=1003843``` filters results to only show data associated with this Game ID.| 
+| **Parameter** | **Description** |
+| :------------ | :-------------- |
+|`<apikey>`|The API authentication key retrieved from the Developer Dashboard.|
+|`<fields>`|A comma-separated list that defines the columns of available fields:<br><br><ul><li>`adrequests`</li> <li>`available`</li> <li>`started`</li> <li>`views`</li> <li>`revenue`</li> <li>`platform`</li> <li>`all`</li></ul><br>**Note**: If you leave the value empty, the parameter defaults to `all`. For detailed descriptions of each metric, see section on [Understanding Unity Ads metrics](#understanding-unity-ads-metrics) below. |
+|`<splitbyfields>`|A comma-separated list that expands the rows, splitting data by the following fields:<br><br><ul><li>`source`</li> <li>`zone`</li>	<li>`country`</li></ul><br>**Note**: zone refers to Placement. If you leave the value empty, the parameter defaults to `country`. Use `splitBy=none` if you do not want to split your data.|
+|`<scale>`|A value that splits data by time resolution. Each day splits at 00:00 UTC.<br><br><ul><li>`hour`</li> <li>`day`</li> <li>`week`</li> <li>`month`</li> <li>`quarter`</li> <li>`year`</li> <li>`all`</li></ul><br>**Note**: `all` removes time resolution splitting, returning the total values within the specified time period. If you leave the value empty, the parameter defaults to `day`.| 
+|`<start>` & `<end>`|The start and end times of each data set.<br><br>**Note**: Negative numbers indicate days relative to the current date (for example, `“start=-7”` denotes 7 days ago). The date string uses [ISO format](https://en.wikipedia.org/wiki/ISO_8601) (for example, `2017-12-17T14:00:00.000Z`). Start and end dates round to the next full hour (for example, `14:00:05.000Z` rounds to `15:00:00.000Z`).|
+|`<sourceIds>`|A comma-separated list of Game IDs by which to filter results.<br><br>**Note**: By default, this parameter returns all relevant IDs. For example, `sourceIds=1003843` filters results to only show data associated with this Game ID.| 
 
 **Note**: Splitting data across multiple dimensions causes the CSV to grow exponentially, which might cause some large data sets to time-out. The request times out if the server takes more than 60 seconds to process the request.
 
-For additional questions regarding the Monetization Statistics API, please [contact support](mailto:unityads-support@unity3d.com).
+For additional questions regarding the Applifier API, please [contact support](mailto:unityads-support@unity3d.com).
 
 ## Understanding Unity Ads metrics
 ### Terminology
 #### Ad request
-The game client makes an **_ad request_** to the Unity Ads network during SDK initialization. If an ad is **_available_**, the ad caches and the server tallies a received request. When a player views the cached ad, the game client sends a new request.
+The game client makes an _ad request_ to the Unity Ads network during SDK initialization. If an ad is available, the ad caches and the server tallies a received request. When a player views the cached ad, the game client sends a new request.
 
 #### Ad start (see also, Impressions)
-An **_ad start_** counts when a video begins playing. This is more commonly called an **_impression_**. The quality of impressions generated by your game dictates how much revenue you earn.
+An _ad start_ counts when a video begins playing. This is more commonly called an _impression_. The quality of impressions generated by your game dictates how much revenue you earn.
 
 #### Available
-An **_available_** ad refers to a successful response to an ad request.
+An _available_ ad refers to a successful response to an ad request.
 
 #### eCPM (Effective Cost per Mile)
-**_eCPM_** is the average revenue your game earns per 1000 **_impressions_**. This value depends on the bids of the ads shown in your game and their overall performance; you can think of it as a general representation of how valuable your ad space is to advertisers. 
+_eCPM_ is the average revenue your game earns per 1000 _impressions_. This value depends on the bids of the ads shown in your game and their overall performance; you can think of it as a general representation of how valuable your ad space is to advertisers. 
 
 #### Fill rate
-**_Fill rate_** is the rate of **_available_** ads served divided by the number of **_ad requests_**. Unity Ads generally has a 95%+ fill rate, though several factors such as region and player base may mitigate this.
+_Fill rate_ is the rate of _available_ ads served divided by the number of _ad requests_. Unity Ads generally has a 95%+ fill rate, though several factors such as region and player base may mitigate this.
 
 Unity Ads has a global fill rate of greater than 95%, but some regions outside of America and Europe that might have smaller ad pools won't always have ads available. It's important to check whether ads are available before showing ads to your users.
 
-For more tips on maximizing impressions, see the [**Best practices guide**](https://unityads.unity3d.com/help/resources/best-practices). If you are interested in further restricting the maximum number of ads users can view, please contact Unity Ads support. 
+For more tips on maximizing impressions, see the [best practices guide](https://unityads.unity3d.com/help/resources/best-practices). If you are interested in further restricting the maximum number of ads users can view, please contact Unity Ads support. 
 
 #### Impressions (see also, Ad start)
-**_Impressions_** indicate the number of times an ad is fetched from the server, and tally every time a video begins playing. Impressions earn revenue, however, the quality of impressions vary (see section on **_Interpreting the data_**, below). 
+_Impressions_ indicate the number of times an ad is fetched from the server, and tally every time a video begins playing. Impressions earn revenue, however, the quality of impressions vary (see section on _interpreting the data_, below). 
 
 #### Views
-A **_view_** counts when a player watches a video ad to completion.
+A _view_ counts when a player watches a video ad to completion.
 
 ### Interpreting the data
 The following section details some useful relationships between data points to consider.
@@ -139,7 +261,7 @@ This number reflects a blend of the volume and quality of impressions your game 
 3. Click (the player clicks the ad, leading to an external product link)
 4. Install (the player clicks out to the external product page and installs the product) 
 
-Keep this in mind as you consider your monetization strategy. Please review our [**Best practices guide**](https://unityads.unity3d.com/help/resources/best-practices) for more integration tips.
+Keep this in mind as you consider your monetization strategy. Please review our [best practices guide](https://unityads.unity3d.com/help/resources/best-practices) for more integration tips.
 
 #### Low impressions : ad requests ratio
 A low ad requests ratio can indicate that the Ads SDK is initializing more often than users are viewing ads in your game. An ad request counts when the SDK initializes using your Game ID and requests an ad from the network, which returns an ad for caching. If those ads are never viewed, consider the following tweaks to your integration design: 

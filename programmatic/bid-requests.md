@@ -36,17 +36,14 @@ An object class that describes a bid request.
 | `source` | object | For more information, see section on [`source` objects](#source-objects). | A source object that provides data about the inventory source and which entity makes the final decision.|
 | `regs` | object | For more information, see documentation on [data privacy classes](https://unityads.unity3d.com/help/programmatic/data-privacy#user-object-extension). | An object that specifies any industry, legal, or governmental regulations enforced for this request. |
 
-
 ## source objects 
 An object class that describes the nature and behavior of the entity that is the source of the bid request upstream from the exchange. The primary purpose of this object is to define post-auction or upstream decision-making when the exchange itself does not control the final decision. For more information, see the **Object: source** section of the [OpenRTB guidelines](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).
-
-**Note**: Unity supports Open Measurement-capable creatives. [IAB’s Open Measurement SDK](https://s3-us-west-2.amazonaws.com/omsdk-files/docs/Open+Measurement+SDK+Onboarding_version_1.2.pdf) (OM SDK) offers common code and libraries for facilitating third-party access to measurement data. Sites and apps that integrate the OM SDK can send measurement signals to an Open Measurement Interface Definition (OMID) API. Measurement providers can place tags that collect these signals. In order to ingest and act on bid requests that support OM creatives, Unity has updated its OpenRTB specs to reflect the related changes to the bid request fields (see also the [`imp.video.api`](#video-objects) field).
 
 | **Attribute** | **Type** | **Example** | **Description** |
 |:---|:---|:---|:---| 
 | `pchain ` | string | `"pchain": "12abcd3456789:12345"` | A payment ID chain string containing embedded syntax described in the TAG Payment ID Protocol v1.0.|
-| `omidpn` | string | `"omidpn": "Unity3d"` | An identifier for the Open Measurement SDK integration. This is the same as the `name` parameter of the OMID Partner object. |
-| `omidpv` | string | `"omidpv": "1.2.10"` | The version of the Open Measurement SDK integration. This is the same as the `versionString` parameter of the OMID Partner object. |
+| `omidpn` | string | `"omidpn": "Unity3d"` | An identifier for the Open Measurement SDK integration. This is the same as the `name` parameter of the OMID Partner object. For more information, see documentation on [OM extensions](https://unityads.unity3d.com/help/programmatic/optimization#open-measurement-extensions). |
+| `omidpv` | string | `"omidpv": "1.2.10"` | The version of the Open Measurement SDK integration. This is the same as the `versionString` parameter of the OMID Partner object. For more information, see documentation on [OM extensions](https://unityads.unity3d.com/help/programmatic/optimization#open-measurement-extensions). |
 
 ## imp objects 
 An object class that describes an ad impression. 
@@ -67,7 +64,7 @@ A subset of the `impression` object class that describes a video ad impression. 
 
 | **Attribute** | **Type** | **Example** | **Description** |
 |:---|:---|:---|:---| 
-| `api` | int array | `"api": [7]` | Supported API frameworks for this impression. A value of `7` signifies Open Measurement support. | 
+| `api` | int array | `"api": [7]` | Supported API frameworks for this impression. A value of `7` signifies Open Measurement support. For more information, see documentation on [OM extensions](https://unityads.unity3d.com/help/programmatic/optimization#open-measurement-extensions). | 
 | `battr` | int array | `"battr": [ 1, 3, 5, 6, 8, 9, 13]` | Blocked creative attributes. For a complete list of supported values, see table **5.3 Creative Attributes** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).<br><br>**Note**: Unity’s policy is to block the following by default:<br><br><ul><li>`[1]` Audio Ad (auto-play)</li><li>`[3]` Expandable (automatic)</li><li>`[5]` Expandable (user initiated - rollover)</li><li>`[6]` In-Banner video ad (auto-play)</li><li>`[8]` Pop (e.g., Over, Under, or Upon Exit)</li><li>`[9]` Provocative or Suggestive Imagery</li><li>`[13]` User Interactive (e.g. embedded games)</li></ul> |
 | `h` | int | `"h": 600` | Height of the video player in device independent pixels ([DIPS](https://en.wikipedia.org/wiki/Device-independent_pixel)). |
 | `maxduration` | int | `"maxduration": 30` | Maximum video ad duration in seconds; this value is always `30`. |

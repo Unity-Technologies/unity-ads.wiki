@@ -14,6 +14,39 @@ Your mediation partner dictates the integration process for Unity Ads. You can f
 * [IronSource](https://developers.ironsrc.com/ironsource-mobile/unity/unityads-mediation-guide/#step-1)
 * [Fyber](https://unity.fyber.com/docs/)
 
+### Using IAP Promo in mediation
+If you use mediated ads with [Unity IAP](https://docs.unity3d.com/Manual/UnityIAP.html) and wish to use [IAP Promos](https://docs.unity3d.com/Manual/IAPPromo.html) or [Personalized Placements](https://unityads.unity3d.com/help/unity/personalized-placements-unity), you will need an adaptor that allows the Unity Ads SDK to receive purchase and conversion events while in mediation. 
+
+#### Installation
+Download the [Unity Ads Mediation Purchasing Adapter](https://assetstore.unity.com/packages/add-ons/services/unity-ads-mediation-purchasing-adaptor-151050) from the Asset store, then install it to your Project in the Unity Editor. For more information, see documentation on [Asset packages](https://docs.unity3d.com/Manual/AssetPackages.html).
+
+This package provides a purchase adapter for Unity developers that connects Unity Ads and Unity IAP to enable purchasing to work in mediation.
+
+#### Requirements
+The Promo Mediation Adapter requires the following:
+
+* Your game is built in Unity, using version 2017.1 or higher.
+* Your game uses Unity Ads in a mediation stack (verified compatible with AdMob, MoPub, and ironSource; see section on **Compatibility**, below).
+* Your game uses Unity IAP version 1.16 or higher.
+
+#### Using the adapter
+Integrate Unity Ads as specified by your mediation partner, but initialize the SDK with the adapter’s new method signature:
+
+`public static void Initialize (IStoreListener listener, ConfigurationBuilder builder)`
+
+To use this method, you must implement an [`IStoreListener`](https://docs.unity3d.com/2017.3/Documentation/ScriptReference/Purchasing.IStoreListener.html) interface, and create a [`ConfigurationBuilder`](https://docs.unity3d.com/2017.3/Documentation/ScriptReference/Purchasing.ConfigurationBuilder.html) object. Both are requirements for Unity IAP, and covered in the [Unity IAP initialization documentation](https://docs.unity3d.com/Manual/UnityIAP.html).
+
+#### Compatibility
+The Promo Mediation Adapter is verified as compatible with AdMob, MoPub, and ironSource. However, as ironSource repackages Unity’s native binaries and renames the files, ironSource customers building to iOS must follow these additional steps:
+
+1. Open the _UnityAdsPurchasingWrapper.mm_ file via your Project’s file folder, or the Unity Editor’s **Project** window (_Plugins/UnityAdsMediationAdapter/UnityAdsPurchaseWrapper.mm_).
+2. Edit the top two imports as follows:
+    * Change `#import "UnityAds/UADSPurchasing.h"` to `#import <ISUnityAdsAdaptor/UASDPurchasing.h>.`
+    * Change `#import "UnityAds/UADSMetaData.h"` to `#import <ISUnityAdsAdaptor/UADSMetaData.h>`. 
+
+#### Known issues
+Importing the Unity Ads C# code in your Project will result in duplicate definition errors. Any use of this adapter in a custom manner is not supported, and could result in errors or bugs in your integration.
+
 ## Frequently asked questions
 #### Does Unity Ads integrate with all mediation vendors?
 Unity Ads integrates with most trusted mediation partners. Unity highly recommends using one of the partners listed above to ensure success, as they offer full integration guides specific to Unity. If you choose a different partner, Unity recommends confirming that they have integration resources to ensure compatibility with Unity Ads. 

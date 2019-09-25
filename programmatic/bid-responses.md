@@ -7,7 +7,7 @@ Sort: 4
 ## Overview
 Unity supports JavaScript Object Notation (JSON) formats for bid response data. The mime type for the standard JSON representation is "application/json" and specified in an ```HTTP``` header field as: 
 
-```ContentType: application/json```
+`ContentType: application/json`
 
 After your application receives the bid request to the Unity dedicated endpoint, your application must return a bid response or indicate a no-bid within a maximum of 200ms. 
 
@@ -20,53 +20,54 @@ An object class describing the bidder’s response to the [bid request](https://
 
 | **Attribute** | **Type** | **Example** | **Description** |
 |:---|:---|:---|:---| 
-| ```id``` | string | ```"id":"7jrUifdKuw3HDIR9dbqDVJ"``` | A Unity-generated ID passed with the bid request and returned with the bid response.<br><br>**Note**: This attribute is **required** in the response. |
+| `id` | string | `"id":"7jrUifdKuw3HDIR9dbqDVJ"` | A Unity-generated ID passed with the bid request and returned with the bid response.<br><br>**Note**: This attribute is **required** in the response. |
 | `cur` | string | `"cur": "USD"` | The currency type, using [ISO currency codes](https://en.wikipedia.org/wiki/ISO_4217#Active_codes). Unity supports U.S. dollars (`"USD"`), as well as other currencies such as `"CNY"`. Make sure this field matches the currency field defined in the adsource configuration, and `exchange_rate` is not empty, or else Unity will ignore the bid response. If this field is ommitted, Unity will use `"USD"`. |
-| ```bidid``` | string | ```"bidid": “CHYr9b0ODI8OGLpedtfCpuCH”``` | Bidder-generated response ID to assist with logging and tracking. |
-| ```nbr``` | int | ```"nbr": 6``` | Reason for declining to bid. For a complete list of supported values, see table **5.24 No-Bid Reason Codes** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf). Also see section on [No-bid responses](#no-bid-responses) below. |
+| `bidid` | string | `"bidid": “CHYr9b0ODI8OGLpedtfCpuCH”` | Bidder-generated response ID to assist with logging and tracking. |
+| `nbr` | int | `"nbr": 6` | Reason for declining to bid. For a complete list of supported values, see table **5.24 No-Bid Reason Codes** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf). Also see section on [No-bid responses](#no-bid-responses) below. |
 | `seatbid` | object array | For more information, see section on [`seatbid` objects](#seatbid-objects). | Unity Auction allows multiple `seatbid` objects in a response, however it currently only uses one `seatbid` object array.<br><br>The seatbid object chosen contains a `bid.id` equal to the `impression.id`.<br><br>If multiple `seatbid` objects meet this criterion, Unity Auction selects one randomly.<br><br>**Note**: This attribute is **required** in the response. |
 
 ## seatbid objects 
-An object class containing a [```bid``` object](#bid-objects) array that allows the partner to bid on behalf of multiple accounts. 
+An object class containing a [`bid` object](#bid-objects) array that allows the partner to bid on behalf of multiple accounts. 
 
 | **Attribute** | **Type** | **Example** | **Description** |
 |:---|:---|:---|:---| 
-| ```bid``` | object array | For more information, see section on [```bid``` objects](#bid-objects). | One or more bids. When making multiple bids, include your highest offer to maximize chances of winning the auction (Unity then applies the second highest bid price to the winning bid).<br><br>**Note**: This attribute is **required** in the response. |
-| ```seat``` | string | ```"seat": "1234"``` | ID of the buyer seat (e.g., advertiser or agency on whose behalf you are making the bid).<br><br>**Note**: This attribute is **required** in the response. |
-| ```group``` | int | ```"group": 0``` | Indicates whether the impression must be won or lost as a group:<br><br><ul><li>```0``` (default; impressions can be won individually)</li><li>```1``` (impressions must be won or lost as a group)</li></ul> |
+| `bid` | object array | For more information, see section on [`bid` objects](#bid-objects). | One or more bids. When making multiple bids, include your highest offer to maximize chances of winning the auction (Unity then applies the second highest bid price to the winning bid).<br><br>**Note**: This attribute is **required** in the response. |
+| `seat` | string | `"seat": "1234"` | ID of the buyer seat (e.g., advertiser or agency on whose behalf you are making the bid).<br><br>**Note**: This attribute is **required** in the response. |
+| `group` | int | `"group": 0` | Indicates whether the impression must be won or lost as a group:<br><br><ul><li>`0` (default; impressions can be won individually)</li><li>`1` (impressions must be won or lost as a group)</li></ul> |
 
 ## bid objects 
 An object class containing information about the buyer’s bid. 
 
 | **Attribute** | **Type** | **Example** | **Description** |
 |:---|:---|:---|:---| 
-| ```id``` | string | ```"bidid": "1234567890123456789"``` | Bidder-generated bid ID to assist with logging and tracking.<br><br>**Note**: This attribute is **required** in the response. |
-| ```impid``` | string | ```"impid": "1"``` | ID of the impression associated with this bid. This value matches the impression ID provided in the bid request.<br><br>**Note**: This attribute is **required** in the response. |
-| ```price``` | float | ```"price": 0.78``` | Bid price in cost per thousand impressions ([CPM](https://en.wikipedia.org/wiki/Cost_per_mille)). Unity Auction ignores values equal to or less than zero, or encrypted values.<br><br>**Note**: This attribute is **required** in the response. |
-| ```adid``` | string | ```"adid": "12345678"``` | Bidder-generated ID of a pre-loaded ad to be served if the bid wins.<br><br>**Note**: This attribute is **required** in the response. |
-| ```nurl``` | string | For more examples, see section on [Example bid responses](#example-bid-responses). | The win notice URL that Unity pings when an ad displays. This attribute also serves as the billable impression counter.<br><br>**Note**: Unity pings the ```nURL``` at the time of delivery and replaces the bid price macro (```${AUCTION_PRICE}```) with the actual price that the bid cleared (the second-highest bid value).<br><br>**Note**: This attribute is a **unique Unified Auction requirement**. |
-| ```iurl``` | string | ```"iurl": "https://secure-datacenter.dsp.com/cr?id=12345678"``` | URL without cache-busting to an image that is representative of the content of the campaign (for ad quality and safety checks). |
-| ```cid``` | string | ```"cid": "1234"``` | Bidder-generated campaign ID, to assist with ad quality checks. The iURL image should be representative of this collection of content. |
-| ```crid``` | string | ```"crid": "12345678"``` | Creative ID provided by the partner, to assist with ad quality checks. |
-| ```dealid``` | string | ```"dealid": "Unity-MM-0034"``` | A unique identifier for the direct deal (if applicable).<br><br>**Note**: This ID must match the [deal ID](https://unityads.unity3d.com/help/programmatic/bid-requests#deal-objects) sent in the bid request.
-| ```cat``` | string array | ```"cat": ["IAB3-12", "IAB21-2", "IAB10-9" "NEX3-102"]``` | IAB content categories that apply to the creative. For a complete list of supported values, see table **5.1 Content Categories** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).<br><br>**Note**: This attribute is **required** in the response. |
-| ```adm``` | string | For more examples, see the **VAST response** example in the [Example bid responses](#example-bid-responses) section. | Means of conveying ad markup in case the bid wins (supersedes the win notice if markup is included in both).<br><br>**Note**: This attribute is **required** in the response. |
-| ```adomain``` | string array | Correct:<br><br><ul><li>```"adomain": ["yourgame.com"]```</li><li>```"adomain": ["studio.yourgame.com"]```</li></ul>Incorrect:<br><br><ul><li>```"adomain": ["yourgame.com/something"]```</li><li>```"adomain": ["www.yourgame.com"]```</li></ul> | Advertiser domain for blacklist checks. Creatives may not be rotated, and only one domain is allowed.<br><br>The format must be the root domain only, with no protocol (note that you may include subdomains if they are not "www"; see example).<br><br>**Note**: This attribute is **required** in the response. |
-| ```bundle``` | string | Google example:<br><br>```"bundle": "com.unityexample.game"```<br><br>Apple example:<br><br>```"1198634425"``` | A platform-specific application identifier (store ID for the Apple App Store or Google Play) that is unique to the app and independent of the exchange.<br><br>**Note**: This attribute is a **unique Unified Auction requirement** for app advertisements. |
-| ```attr``` | int array | ```"attr": [1, 13]``` | An array of attributes describing the creative. For a complete list of supported values, see table **5.3 Creative Attributes** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf). |
+| `id` | string | `"bidid": "1234567890123456789"` | Bidder-generated bid ID to assist with logging and tracking.<br><br>**Note**: This attribute is **required** in the response. |
+| `impid` | string | `"impid": "1"` | ID of the impression associated with this bid. This value matches the impression ID provided in the bid request.<br><br>**Note**: This attribute is **required** in the response. |
+| `price` | float | `"price": 0.78` | Bid price in cost per thousand impressions ([CPM](https://en.wikipedia.org/wiki/Cost_per_mille)). Unity Auction ignores values equal to or less than zero, or encrypted values.<br><br>**Note**: This attribute is **required** in the response. |
+| `adid` | string | `"adid": "12345678"` | Bidder-generated ID of a pre-loaded ad to be served if the bid wins.<br><br>**Note**: This attribute is **required** in the response. |
+| `nurl` | string | For more examples, see section on [Example bid responses](#example-bid-responses). | The win notice URL that Unity pings when an ad displays. This attribute also serves as the billable impression counter.<br><br>**Note**: Unity pings the `nURL` at the time of delivery and replaces the bid price macro (`${AUCTION_PRICE}`) with the actual price that the bid cleared (the second-highest bid value).<br><br>**Note**: This attribute is a **unique Unified Auction requirement**. |
+| `iurl` | string | `"iurl": "https://secure-datacenter.dsp.com/cr?id=12345678"` | URL without cache-busting to an image that is representative of the content of the campaign (for ad quality and safety checks). |
+| `cid` | string | `"cid": "1234"` | Bidder-generated campaign ID, to assist with ad quality checks. The iURL image should be representative of this collection of content. |
+| `crid` | string | `"crid": "12345678"` | Creative ID provided by the partner, to assist with ad quality checks. |
+| `dealid` | string | `"dealid": "Unity-MM-0034"` | A unique identifier for the direct deal (if applicable).<br><br>**Note**: This ID must match the [deal ID](https://unityads.unity3d.com/help/programmatic/bid-requests#deal-objects) sent in the bid request.
+| `cat` | string array | `"cat": ["IAB3-12", "IAB21-2", "IAB10-9" "NEX3-102"]` | IAB content categories that apply to the creative. For a complete list of supported values, see table **5.1 Content Categories** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf).<br><br>**Note**: This attribute is **required** in the response. |
+| `adm` | string | For more examples, see the **VAST response** example in the [Example bid responses](#example-bid-responses) section. | Means of conveying ad markup in case the bid wins (supersedes the win notice if markup is included in both).<br><br>**Note**: This attribute is **required** in the response. |
+| `adomain` | string array | Correct:<br><br><ul><li>`"adomain": ["yourgame.com"]`</li><li>`"adomain": ["studio.yourgame.com"]`</li></ul>Incorrect:<br><br><ul><li>`"adomain": ["yourgame.com/something"]`</li><li>`"adomain": ["www.yourgame.com"]`</li></ul> | Advertiser domain for blacklist checks. Creatives may not be rotated, and only one domain is allowed.<br><br>The format must be the root domain only, with no protocol (note that you may include subdomains if they are not "www"; see example).<br><br>**Note**: This attribute is **required** in the response. |
+| `bundle` | string | Google example:<br><br>`"bundle": "com.unityexample.game"`<br><br>Apple example:<br><br>`"1198634425"` | A platform-specific application identifier (store ID for the Apple App Store or Google Play) that is unique to the app and independent of the exchange.<br><br>**Note**: This attribute is a **unique Unified Auction requirement** for app advertisements. |
+| `attr` | int array | `"attr": [1, 13]` | An array of attributes describing the creative. For a complete list of supported values, see table **5.3 Creative Attributes** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf). |
 | `w` | int | `"h": 568` | Width of the creative in device independent pixels ([DIPS](https://en.wikipedia.org/wiki/Device-independent_pixel)).<br><br>**Note**: This field is **required for banner ads**, and recommended for all formats. |
 | `h` | int | `"w": 320` | Height of the creative in device independent pixels ([DIPS](https://en.wikipedia.org/wiki/Device-independent_pixel)).<br><br>**Note**: This field is **required for banner ads**, and recommended for all formats. |
 | `crtype` | string | `"crtype": "VAST` | The creative type of the ad asset. The following types are valid:<br><br><ul><li>`VAST`</li><li>`MRAID playable`</li><li>`MRAID video`</li><li>`MRAID AR`</li><li>`HTML`</li></ul>**Note**: This attribute is **required** in the response. |
+| `api` | int | `"api":7` | The API framework supported for this impression. A value of `7` signifies Open Measurement (OM) support. For more information, see documentation on [OM extensions](https://unityads.unity3d.com/help/programmatic/optimization#open-measurement-extensions). |
 
 ### bid.ext objects 
-An object subclass extending the ```bid``` object. 
+An object subclass extending the `bid` object. 
 
 | **Attribute** | **Type** | **Example** | **Description** |
 |:---|:---|:---|:---| 
-| ```appid``` | string | ```"appid": "1234567890123"``` | App store ID for the app being advertised, if applicable. For more information on locating the App store ID, see Unity’s dashboard documentation on [Store IDs](https://unityads.unity3d.com/help/resources/dashboard-guide#store-ids). |
-| ```appname``` | string | ```"appname": "Example Game"``` | App name of the app being advertised, if applicable. |
-| ```storeurl``` | string | ```"storeurl": "https://itunes.apple.com/us/app/trash-dash/id1198634425?mt=8"``` | App store URL of the app being advertised, if applicable.<br><br>**Note**: This attribute is a **unique Unified Auction requirement** for app advertisements. |
-| ```length``` | int | ```"length": 15``` | Length of the video in seconds, if applicable. |
+| `appid` | string | `"appid": "1234567890123"` | App store ID for the app being advertised, if applicable. For more information on locating the App store ID, see Unity’s dashboard documentation on [Store IDs](https://unityads.unity3d.com/help/resources/dashboard-guide#store-ids). |
+| `appname` | string | `"appname": "Example Game"` | App name of the app being advertised, if applicable. |
+| `storeurl` | string | `"storeurl": "https://itunes.apple.com/us/app/trash-dash/id1198634425?mt=8"` | App store URL of the app being advertised, if applicable.<br><br>**Note**: This attribute is a **unique Unified Auction requirement** for app advertisements. |
+| `length` | int | `"length": 15` | Length of the video in seconds, if applicable. |
  
 ## Example bid responses 
 ### MRAID response 

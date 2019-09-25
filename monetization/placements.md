@@ -83,7 +83,10 @@ Click the Edit icon to change the Placement name. Changing this setting does not
 * [Cross-Promotion guide](https://unityads.unity3d.com/help/monetization/content-types#cross-promotion-guide)
 
 #### 7. Muting
-By default, ads for a new Placement are not muted. If you want ads in this Placement to default to muted audio, click the Edit icon, then check **Mute audio** .
+By default, ads for a new Placement are not muted. If you want ads in this Placement to default to muted audio, click the Edit icon, then check **Mute audio**.
+
+#### Refresh rate (Banner Placements only)
+The number of seconds between refresh attempts for banner ad content.
 
 ## Implementing Placements in-game
 Implementing Placements in your game is a 3-step process:

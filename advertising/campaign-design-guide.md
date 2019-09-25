@@ -29,8 +29,92 @@ End cards are creative assets displayed at the end of an ad with a call to actio
 
 **Note**: Dynamic cropping may occur when using landscape and portrait images, to account for different device sizes. To avoid losing critical information, allow a 100-pixel buffer from the top and bottom edges of landscape images, or left and right edges for portrait images.
 
+## Playable ads 
+Playable ads allow users to play a quick interactive demo of the game. 
 
+### Requirements
+Playable ads have the following required specifications:
 
-<!--
-<script type="text/javascript">window.location = "https://unityads.unity3d.com/help/advertising/configuring-campaigns#creative-asset-specs"</script>
--->
+* Use a single *HTML.index* file.
+* The *index.html* file must be inlined, with no links to other files or folders.
+* The file must be minified (optimized for machine-reading by removing empty spaces). 
+* The file must be under 5MB.
+* The ad must comply with Mobile Rich Media Ad Interface Definitions (MRAID) [2.0 guidelines]((https://www.iab.com/guidelines/mobile-rich-media-ad-interface-definitions-mraid/). 
+
+In addition, Unity requires the following specifications outside of MRAID:
+
+* Android games must use Android version 4.4 or higher.
+* iOS games must use iOS version 8.0 or higher.
+* Ads should support both portrait and landscape orientations. 
+* Ads should not need any network requests (XHR).
+* Ads should link directly to the app store using [`mraid.open`](#linking-to-app-store-pages). 
+* Wait for the MRAID `viewableChange` event before starting the playable content.
+
+#### Additional notes
+* The Unity Ads SDK controls the skippability of the ad.
+* Any start/view/click attribution is handled server-side.
+* A Unity Ads loading screen overlay will appear when the ad starts, and display for a minimum of 2 seconds. This allows for SDK initialization and prepares the player for the playable ad.
+
+### MRAID methods
+MRAID is the common API for mobile rich media ads running in mobile apps. MRAID is injected by the Unity Ads webview, so you can use MRAID methods detailed in the guidelines.
+
+* View the complete [MRAID 2.0 guidelines]((https://www.iab.com/guidelines/mobile-rich-media-ad-interface-definitions-mraid/) for detailed information on MRAID methods.
+* Learn more about [MRAID best practices](https://www.iab.com/guidelines/mobile-rich-media-ad-interface-definitions-mraid/) and standards. 
+
+The following methods are particularly useful for working with playable ads.
+
+#### Linking to app store pages
+Use the `mraid.open` method to link to the game's app store page.
+
+`case "Android":mraid.open("https://play.google.com/store/apps/details?id=yourgame"); break;` 
+
+`case "iOS":mraid.open("https://itunes.apple.com/us/yourgame?mt=8");`
+
+#### Bootstrapping
+Use this method to wait for the SDK to become ready:
+
+```
+// Wait for the SDK to become ready: 
+if (mraid.getState() === 'loading') {
+	// If the SDK is still loading, add a listener for the 'ready' event:
+    mraid.addEventListener('ready', onSdkReady); 
+} else {
+	// Otherwise, if the SDK is ready, execute your function:
+    onSdkReady(); 
+}
+
+// Implement a function that shows the ad when it first renders:
+function onSdkReady() {
+    // The viewableChange event fires if the ad container's viewability status changes.
+    // Add a listener for the viewabilityChange event, to handle pausing and resuming: 
+    mraid.addEventListener('viewableChange', viewableChangeHandler);
+    // The isViewable method returns whether the ad container is viewable on the screen.
+    if (mraid.isViewable()) {
+        // If the ad container is visible, play the ad:
+        showMyAd(); 
+    }
+}
+
+// Implement a function for executing the ad:
+function showMyAd() {
+    // Insert code for showing your playable ad. 
+}
+
+// Implement a function that handles pausing and resuming the ad based on visibility:
+function viewableChangeHandler(viewable) {
+    if(viewable) {
+    	// If the ad is viewable, show the ad:
+        showMyAd(); 
+    } else {
+        // If not, pause the ad.
+    }
+}
+```
+
+### Testing playable ad implementation
+Unity provides an app for testing and debugging playables in a real ad unit, instead of a desktop browser or simulator.
+					
+To get started, download the test app for the appropriate platform, then follow the provided instructions.
+
+* [iOS](https://apps.apple.com/us/app/ad-testing/id1463016906)
+* [Android](https://play.google.com/store/apps/details?id=com.unity3d.auicreativetestapp)
