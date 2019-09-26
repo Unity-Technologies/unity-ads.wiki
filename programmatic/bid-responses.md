@@ -57,9 +57,7 @@ An object class containing information about the buyer’s bid.
 | `w` | int | `"h": 568` | Width of the creative in device independent pixels ([DIPS](https://en.wikipedia.org/wiki/Device-independent_pixel)).<br><br>**Note**: This field is **required for banner ads**, and recommended for all formats. |
 | `h` | int | `"w": 320` | Height of the creative in device independent pixels ([DIPS](https://en.wikipedia.org/wiki/Device-independent_pixel)).<br><br>**Note**: This field is **required for banner ads**, and recommended for all formats. |
 | `crtype` | string | `"crtype": "VAST` | The creative type of the ad asset. The following types are valid:<br><br><ul><li>`VAST`</li><li>`MRAID playable`</li><li>`MRAID video`</li><li>`MRAID AR`</li><li>`HTML`</li></ul>**Note**: This attribute is **required** in the response. |
-<<<<<<< HEAD
 | `api` | int | `"api":7` | The API framework supported for this impression. A value of `7` signifies Open Measurement (OM) support. For more information, see documentation on [OM extensions](https://unityads.unity3d.com/help/programmatic/optimization#open-measurement-extensions). |
-| `api` | int | `"api":7` | The API framework supported for this impression. A value of `7` signifies Open Measurement (OM) support. For more information, see the **API Frameworks** section of the [IAB Open Measurement SDK manual](https://s3-us-west-2.amazonaws.com/omsdk-files/docs/Open+Measurement+SDK+Onboarding_version_1.2.pdf). |
 
 ### bid.ext objects 
 An object subclass extending the `bid` object. 
