@@ -59,9 +59,7 @@ An object class containing information about the buyer’s bid.
 | `crtype` | string | `"crtype": "VAST` | The creative type of the ad asset. The following types are valid:<br><br><ul><li>`VAST`</li><li>`MRAID playable`</li><li>`MRAID video`</li><li>`MRAID AR`</li><li>`HTML`</li></ul>**Note**: This attribute is **required** in the response. |
 <<<<<<< HEAD
 | `api` | int | `"api":7` | The API framework supported for this impression. A value of `7` signifies Open Measurement (OM) support. For more information, see documentation on [OM extensions](https://unityads.unity3d.com/help/programmatic/optimization#open-measurement-extensions). |
-=======
 | `api` | int | `"api":7` | The API framework supported for this impression. A value of `7` signifies Open Measurement (OM) support. For more information, see the **API Frameworks** section of the [IAB Open Measurement SDK manual](https://s3-us-west-2.amazonaws.com/omsdk-files/docs/Open+Measurement+SDK+Onboarding_version_1.2.pdf). |
->>>>>>> 9fdacb549a44b3bc59603dd22089e83f7f618a3b
 
 ### bid.ext objects 
 An object subclass extending the `bid` object. 
