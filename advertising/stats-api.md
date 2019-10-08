@@ -45,29 +45,30 @@ s,spend&apikey=<token>
 ### Parameters
 The following parameters define the period and scope of requested data:
 
-| Parameter | Description | Example | 
+| **Parameter** | **Description** | **Example** | 
 | :---      | :---        |:---     |
-| **Start** | Start time of the data; required | `start={ISO 8601 timestamp}` |
-| **End** | End time of the data; required | `end={ISO 8601 timestamp}` |
-| **Scale** | Time resolution of the data (default is `all`) | `scale={all}`<br>`scale={hour}`<br>`scale={day}`<br>`scale={week}`<br>`scale={month}`<br>`scale={quarter}`<br>`scale={year}` |
+| `start` | Start time of the data query; required. | `start={ISO 8601 timestamp}` |
+| `end` | End time of the data query; required. | `end={ISO 8601 timestamp}` |
+| `scale` | Time resolution of the data (default is `all`). | <ul><li>`scale={all}`</li><li>`scale={hour}`</li><li>`scale={day}`</li><li>`scale={week}`</li><li>`scale={month}`</li><li>`scale={quarter}`</li><li>`scale={year}`</li></ul> |
 
 Example time format: `2017-06-01T00:00:00.000Z`
 
 ## Filters
 You can apply the following list of filters to your request:
 
-| Filter | Description | Example |
+| **Filter** | **Description** | **Example** |
 | :---   | :---        |:---     |
-| **Campaign set** | A comma-separated list of campaign set IDs to filter | `campaignSets=[:campaign_set_id]` |
-| **Campaign** | A comma-separated list of campaign IDs to filter | `campaigns=[:campaign_id]` |
-| **Target game** | A comma-separated list of target game IDs to filter | `targets=[:target_id]` |
-| **Source game** | A comma-separated list of source game IDs to filter | `sources=[:source_id]` |
-| **Ad type** | A comma-separated list of ad type IDs to filter. | `adTypes=[(video)]`<br>`adTypes=[(playable)]`<br>`adTypes=[(graphic)]` |
-| **Country** | A comma-separated list of country IDs to filter (ex: US, FI, RU) | `countries=[:country_code]` |
-| **Store** | A comma-separated list of stores to filter | `stores=[(apple)]`<br>`stores=[(google)]`<br>`stores=[(xiaomi)]` |
-| **Platform** | A comma-separated list of platforms to filter | `platforms=[(ios)]`<br>`platforms=[(android)]` |
-| **OS version** | A comma-separated list of operating system versions to filter (for example `1.0.0`, `2.1.0`) | `osVersions=[:os_version]` |
-| **Creative pack** | A comma-separated list of creative packs to filter | `creativePack=[:creativePack_id]` |
+| `campaignSets` | A comma-separated list of campaign set IDs to filter. | `campaignSets=[:campaign_set_id]` |
+| `campaigns` | A comma-separated list of campaign IDs to filter. | `campaigns=[:campaign_id]` |
+| `targets` | A comma-separated list of target game IDs to filter. | `targets=[:target_id]` |
+| `sources` | A comma-separated list of source Game IDs to filter. The Game ID is a Unity-generated identifier. | `sources=[:source_id]` |
+| `adTypes` | A comma-separated list of ad types to filter. | `adTypes=[(video)]` |
+| `countries` | A comma-separated list of country codes to filter (for example, `US`, `FI`, `RU`). | `countries=[:country_code]` |
+| `stores` | A comma-separated list of app stores to filter. | `stores=[(apple)]` |
+| `platforms` | A comma-separated list of platforms to filter. | `platforms=[(ios)]` |
+| `osVersions` | A comma-separated list of operating system versions to filter (for example, `1.0.0`, `2.1.0`). | `osVersions=[:os_version]` |
+| `creativePacks` | A comma-separated list of creative packs to filter. | `creativePack=[:creativePack_id]` |
+| `sourceAppId` | A comma-separated list of source app IDs to filter. The app ID is an identifier derived from the game's app store page. | `sourceAppIds=[:sourdce_app_id]` |
 
 In addition, you can specify a comma-separated list of dimensions by which to split data:
 
