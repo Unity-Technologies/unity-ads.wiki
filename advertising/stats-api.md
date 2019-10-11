@@ -73,14 +73,14 @@ You can apply the following list of filters to your request:
 In addition, you can specify a comma-separated list of dimensions by which to split data:
 
 ```
-splitBy=[(campaignSet|creativePack|adType|campaign|target|source|store|country|
+splitBy=[(campaignSet|creativePack|adType|campaign|target|source|sourceAppId|store|country|
 platform|osVersion)]
 ```
 
 The following allows you to specify comma-separated fields to display in your report:
 
 ```
-fields=[(timestamp|campaignSet|creativePack|adType|campaign|target|source|store
+fields=[(timestamp|campaignSet|creativePack|adType|campaign|target|source|sourceAppId|store
 |country|platform|osVersion|starts|views|clicks|installs|spend)] (default:all)
 ```
 
@@ -116,7 +116,7 @@ Split `target` data results in three fields:
 * `target store id`
 * `target name`
 
-**Note**: Splitting data by too many dimensions may impact response times for querying the API. To avoid lagging or timeouts, we recommend querying 1 day of data at a time when splitting by `source` and `country`.
+**Note**: Splitting data by too many dimensions may impact response times for querying the API. To avoid lagging or timeouts, we recommend querying 1 day of data at a time when splitting by `source`, `sourceAppId`, and `country`.
 
 ### Example response
 ```
