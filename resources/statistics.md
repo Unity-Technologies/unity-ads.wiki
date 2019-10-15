@@ -74,7 +74,7 @@ The API supports various ways to split your data. Some are required for a succes
 | `scale` | A value that splits data by time resolution. Each day splits at 00:00 UTC. Supported options include:<br><br><ul><li>`hour`</li><li>`day`</li><li>`week`</li><li>`month`</li><li>`year`</li><li>`all`</li></ul> | Yes |
 | `start` | The start time of data set, in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format. | Yes |
 | `end` | The end time of data set, in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format. | Yes |
-| `sourceIds` | A comma-separated list of source game IDs by which to filter results.<br><br>**Note**: To obtain source IDs, you can make a request using `groupBy=source`. | No |
+| `sourceIds` | A comma-separated list of source store IDs by which to filter results.<br><br>**Note**: To obtain source IDs, you can make a request using `groupBy=sourceIds`. | No |
 
 This API supports returning CSV or JSON files. Specify the output format in the `"Accept"` header as follows:
 
@@ -155,6 +155,8 @@ The `scale` parameter is the same, however, note that it is now **required**. Om
 | `quarter` | Not supported |
 
 The `start` and `end` parameters are the same. However, while the Applifier API allowed you to define a time frame relative to the current date (for example, `start=7`), that is no longer supported. Both `start` and `end` are now **required** parameters.
+
+The `sourceIDs` parameter is new to the Monetization API, and represents a source's store-specific ID. This is different from `gameID`, which refers to a source's internal Unity ID.
 
 ### Help
 For additional questions regarding the Monetization Statistics API, please [contact support](mailto:unityads-support@unity3d.com).
