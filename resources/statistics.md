@@ -233,7 +233,7 @@ An _ad start_ counts when a video begins playing. This is more commonly called a
 #### Available
 An _available_ ad refers to a successful response to an ad request.
 
-#### eCPM (Effective Cost per Mile)
+#### eCPM (Effective Cost per Mille)
 _eCPM_ is the average revenue your game earns per 1000 _impressions_. This value depends on the bids of the ads shown in your game and their overall performance; you can think of it as a general representation of how valuable your ad space is to advertisers. 
 
 #### Fill rate
