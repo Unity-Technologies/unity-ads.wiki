@@ -44,6 +44,12 @@ The AdOps team primarily handles questions related to running and optimizing cam
 
 The PubOps team primarily handles questions related to monetizing using the [Operate dashboard](https://operate.dashboard.unity3d.com/).
 
+#### Programmatic Ads support team
+
+**Contact Email**: [exchange-support@unity3d.com](mailto:exchange-support@unity3d.com)
+
+Contact us with questions about your [programmatic ads](https://unityads.unity3d.com/help/programmatic/exchange-partners) integration.
+
 #### Unity Ads Sales Team
 
 **Contact Email**: [msales@unity3d.com][4]
