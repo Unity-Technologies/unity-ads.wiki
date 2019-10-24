@@ -120,7 +120,7 @@ If the *status* field is not present, any available errors are available in the 
 #### AppsFlyer
 [AppsFlyer][10] documentation:
 - <a href="https://support.appsflyer.com" target="_blank">AppsFlyer support</a>
-- <a href="https://support.appsflyer.com/hc/en-us/sections/201695093-AppsFlyer-Ad-Network-Integration" target="_blank">UnityAds (former Applifier) integration</a>
+- <a href="https://support.appsflyer.com/hc/en-us/articles/208005086-Unity-Ads-campaign-configuration" target="_blank">UnityAds (former Applifier) integration</a>
 
 
 #### Adjust
