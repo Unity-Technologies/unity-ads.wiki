@@ -58,7 +58,7 @@ In addition, Unity requires the following specifications outside of MRAID:
 ### MRAID methods
 MRAID is the common API for mobile rich media ads running in mobile apps. MRAID is injected by the Unity Ads webview, so you can use MRAID methods detailed in the guidelines.
 
-* View the complete [MRAID 2.0 guidelines]((https://www.iab.com/guidelines/mobile-rich-media-ad-interface-definitions-mraid/) for detailed information on MRAID methods.
+* View the complete [MRAID 2.0 guidelines](https://www.iab.com/guidelines/mobile-rich-media-ad-interface-definitions-mraid/) for detailed information on MRAID methods.
 * Learn more about [MRAID best practices](https://www.iab.com/guidelines/mobile-rich-media-ad-interface-definitions-mraid/) and standards. 
 
 The following methods are particularly useful for working with playable ads.
