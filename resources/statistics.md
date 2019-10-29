@@ -99,6 +99,7 @@ The endpoint returns the following status codes indicating the result of the req
 | `400` | The `organizationId`, or another required parameter was omitted from the query. |
 | `401` | The API key is missing from the request or invalid. | 
 | `404` | Organization not found. |
+| `408` | The request timed out. |
 | `429` | Request rate limit exceeded. |
 | `500` | The request failed for an unknown reason. |
 | `503` | The service is unavailable. |
