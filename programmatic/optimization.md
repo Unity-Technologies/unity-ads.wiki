@@ -21,6 +21,7 @@ Unity offers additional metric signals on the app or user providing the impressi
 | `gameCategory` | string | `"gameCategory": "Games"` | Google Play and Apple App Store category definitions |
 | `subGameCategory` | string | `"subGameCategory": "Simulation"` | Google Play and Apple App Store Sub-game category definitions. |
 | `sessionDepth` | int | `"sessionDepth": 1` | The number of times an ad has been delivered for the current session. |
+| `bAge` | string | `"bAge": "17+"` | Content age ratings that are blocked by the publisher. If your app's age rating (as defined on its store page) exceeds this value, your bid will be filtered out. |
 
 **Note**: Unity will not pass any of these data signals if they are not present in the request. 
 
@@ -76,8 +77,9 @@ Unity offers additional metric signals on the app or user providing the impressi
         "mediationOrdinal": 1, 
         "mute": true, 
         "gameCategory": "Games", 
-        "subGameCategory": "Simulation" 
-        "sessionDepth": 1 
+        "subGameCategory": "Simulation", 
+        "sessionDepth": 1,
+        "bAge": "17+" 
     } 
 } 
 ```
