@@ -11,7 +11,7 @@ Sort: 7
 To help launch CPI campaigns in Unity Ads, we allow developers to send install tracking information via a server-to-server integration, so the advertised applications do not need to be updated to include install tracking specifically for Unity Ads. This document instructs you to integrate a third party install tracking service or your own application servers to notify Unity Ads of new installs in your iOS and Android games.
 
 ### Winner-only Transmission Install Tracking
-If you already use an external mobile install tracking service, such as [Kochava][4] (a preferred Unity [Asset store partner](https://assetstore.unity.com/packages/add-ons/services/analytics/kochava-attribution-analytics-130522)), [AppsFlyer][10], [Adjust][11], or [Mobile App Tracking by Tune][5], you can easily configure a Tracking URL in Unity Ads to notify your install tracking service the views (or clicks) and then configure an Unity Ads Postback URL in your install tracking service to notify Unity Ads about the install conversions.
+If you already use an external mobile install tracking service, such as [Kochava][4] (a preferred Unity [Asset store partner](https://assetstore.unity.com/packages/add-ons/services/analytics/kochava-attribution-analytics-130522)), [AppsFlyer][10], [Adjust][11], or [Branch](https://branch.io) (formerly Tune), you can easily configure a Tracking URL in Unity Ads to notify your install tracking service the views (or clicks) and then configure an Unity Ads Postback URL in your install tracking service to notify Unity Ads about the install conversions.
 
 ### Tracking URL
 The [Unity Ads Admin Panel][2] lets you define a Custom Tracking URL for your campaigns. This URL reports the user’s identification at impressions (or clicks) of the campaign to your install tracking service. This information is then used by the service to attribute any subsequent installs to the correct ad network and make a callback to that network with the proper user details.
@@ -116,24 +116,19 @@ If the *status* field is not present, any available errors are available in the 
 
 ### Instructions for 3rd party install tracking services
 
-
 #### AppsFlyer
 [AppsFlyer][10] documentation:
 - <a href="https://support.appsflyer.com" target="_blank">AppsFlyer support</a>
 - <a href="https://support.appsflyer.com/hc/en-us/articles/208005086-Unity-Ads-campaign-configuration" target="_blank">UnityAds (formerly Applifier) integration</a>
-
 
 #### Adjust
 [Adjust][11] documentation:
 - <a href="https://docs.adjust.com/en/tracker-generation/" target="_blank">Adjust tracker generation</a>
 - <a href="https://docs.adjust.com/en/special-partners/unity-ads/" target="_blank">UnityAds integration</a>
 
-
-#### MobileAppTracking by Tune (previously HasOffers)
-[MAT][5] documentation:
-- <a href="https://help.tune.com/marketing-console/setting-up-an-integrated-advertising-partner/" target="_blank">Setting up an integrated advertising partner</a>
-- <a href="https://help.tune.com/marketing-console/attribution-analytics-getting-started-guide/" target="_blank">TUNE starting guide</a>
-
+#### Branch (formerly Tune)
+[Branch](https://branch.io) documentation:
+- [Unity install tracking guide](https://docs.branch.io/deep-linked-ads/unity-mobile-tracking/)
 
 #### Kochava
 [Kochava][12] documentation:
@@ -145,7 +140,6 @@ If the *status* field is not present, any available errors are available in the 
 [2]: https://unityads.unity3d.com/admin
 [3]: https://www.hasoffers.com/
 [4]: https://www.kochava.com/unity/
-[5]: https://www.tune.com/
 [6]: https://developer.apple.com/library/ios/#documentation/AdSupport/Reference/ASIdentifierManager_Ref/ASIdentifierManager.html
 [7]: https://developer.android.com/google/play-services/id.html
 [8]: https://developer.android.com/reference/android/provider/Settings.Secure.html#ANDROID_ID
