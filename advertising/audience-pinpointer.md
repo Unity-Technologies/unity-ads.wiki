@@ -69,7 +69,9 @@ To create a new Audience Pinpointer campaign:
 Scroll to the **Countries and Bids** section of the campaign configuration menu to view eligible countries to target for retention. Click **Adjust** to edit the parameters of each geo. 
 
 #### Retention campaigns
-Specify **Base** and **Max** bids for each geo you want to target. The **Base** bid is the baseline CPI you are willing to pay for the average user, while the **Max** bid is the most you are willing to pay to acquire a high-quality user. The bidding algorithm uses this information to dynamically set your bid for each individual based on their predicted retention. You can edit these values individually, or check multiple geos to execute bulk changes (increase or decrease by value, increase or decrease by percent, or set to a value).  
+Specify **Base** and **Max** bids for each geo you want to target. The base bid is the CPI you are willing to pay for the average user eligible for this campaign, and the max bid is the highest CPI you are willing to pay for a user who is likely to stay in your game. The bidding algorithm uses this information to dynamically set your bid for each user based on their predicted retention. While the bid may fluctuate slightly above our below the base bid, it will never exceed the max bid. 
+
+You can edit these values individually, or check multiple geos to execute bulk changes (increase or decrease by value, increase or decrease by percent, or set to a value).  
 
 ![Configuring a retention campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/APPRetentionCampaign.png)
 
