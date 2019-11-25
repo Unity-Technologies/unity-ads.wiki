@@ -69,7 +69,7 @@ To create a new Audience Pinpointer campaign:
 Scroll to the **Countries and Bids** section of the campaign configuration menu to view eligible countries to target for retention. Click **Adjust** to edit the parameters of each geo. 
 
 #### Retention campaigns
-Specify **Min** and **Max** bids for each geo you want to target. The **Min** (baseline) bid acts as your floor for dynamic bidding, while the **Max** bid is the absolute most you are willing to spend to acquire a high-quality user. You can edit these values individually, or check multiple geos to execute bulk changes (increase or decrease by value, increase or decrease by percent, or set to a value). 
+Specify **Base** and **Max** bids for each geo you want to target. The **Base** bid is the baseline CPI you are willing to pay for the average user, while the **Max** bid is the most you are willing to pay to acquire a high-quality user. The bidding algorithm uses this information to dynamically set your bid for each individual based on their predicted retention. You can edit these values individually, or check multiple geos to execute bulk changes (increase or decrease by value, increase or decrease by percent, or set to a value).  
 
 ![Configuring a retention campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/APPRetentionCampaign.png)
 
@@ -79,6 +79,8 @@ For more information, see section on [optimizing for retention](#optimizing-for-
 Specify the **D7 ROAS goal** and your **Max** bid for each geo you want to target. The **D7 ROAS goal** is a realistic return on ad spend (%) you’d like to see for a new user after 7 days in your game, while the **Max** bid is the absolute most you are willing to spend to acquire a high-quality user. You can edit these values individually, or check multiple geos to execute bulk changes (increase or decrease by value, increase or decrease by percent, or set to a value).
 
 ![Configuring a revenue campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/APPRevenueCampaign.png)
+
+**Tip**: Base your D7 ROAS goal on a gross revenue figure to achieve realistic RAS performance with Audience Pinpointer. 
 
 Audience Pinpointer calculates bids based on estimated user value and your day-7 ROAS goal. Nothing changes on the reporting side, as you still get the CPI value per user for each install. You will not pay for the install until it takes place. 
 
