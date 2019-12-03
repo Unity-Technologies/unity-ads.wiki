@@ -12,7 +12,7 @@ Your mediation partner dictates the integration process for Unity Ads. You can f
 * [MoPub](https://developers.mopub.com/docs/mediation/networks/unityads/)
 * [AdMob](https://developers.google.com/admob/unity/mediation/unity)
 * [IronSource](https://developers.ironsrc.com/ironsource-mobile/unity/unityads-mediation-guide/#step-1)
-* [Fyber](https://unity.fyber.com/docs/)
+* [Fyber](https://dev-unity.fyber.com/docs)
 
 ### Using IAP Promo in mediation
 If you use mediated ads with [Unity IAP](https://docs.unity3d.com/Manual/UnityIAP.html) and wish to use [IAP Promos](https://docs.unity3d.com/Manual/IAPPromo.html) or [Personalized Placements](https://unityads.unity3d.com/help/unity/personalized-placements-unity), you will need an adaptor that allows the Unity Ads SDK to receive purchase and conversion events while in mediation. 
