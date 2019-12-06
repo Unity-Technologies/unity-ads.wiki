@@ -68,7 +68,7 @@ You can apply the following list of filters to your request:
 | `platforms` | A comma-separated list of platforms to filter. | `platforms=[(ios)]` |
 | `osVersions` | A comma-separated list of operating system versions to filter (for example, `1.0.0`, `2.1.0`). | `osVersions=[:os_version]` |
 | `creativePacks` | A comma-separated list of creative packs to filter. | `creativePack=[:creativePack_id]` |
-| `sourceAppId` | A comma-separated list of source app IDs to filter. The app ID is an identifier derived from the game's app store page. | `sourceAppIds=[:sourdce_app_id]` |
+| `sourceAppId` | A comma-separated list of source app IDs to filter. The app ID is an identifier derived from the game's app store page. | `sourceAppIds=[:source_app_id]` |
 
 In addition, you can specify a comma-separated list of dimensions by which to split data:
 
