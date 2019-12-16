@@ -82,3 +82,29 @@ MetaData privacyMetaData = new MetaData("privacy");
 privacyMetaData.Set("consent", "false");
 Advertisement.SetMetaData(privacyMetaData);
 ```
+
+#### iOS (Objective-C)
+```
+// If the user opts in to targeted advertising:
+UADSMetaData *privacyConsentMetaData = [[UADSMetaData alloc] init];
+[privacyConsentMetaData set:@"privacy.consent" value:@YES];
+[privacyConsentMetaData commit];
+
+// If the user opts out of targeted advertising:
+UADSMetaData *privacyConsentMetaData = [[UADSMetaData alloc] init];
+[privacyConsentMetaData set:@"privacy.consent" value:@NO];
+[privacyConsentMetaData commit];
+```
+
+#### Android (Java)
+```
+// If the user opts in to targeted advertising:
+MetaData privacyMetaData = new MetaData(this);
+privacyMetaData.set("privacy.consent", true);
+privacyMetaData.commit();
+
+// If the user opts out of targeted advertising:
+MetaData privacyMetaData = new MetaData(this);
+privacyMetaData.set("privacy.consent", false);
+privacyMetaData.commit();
+```
