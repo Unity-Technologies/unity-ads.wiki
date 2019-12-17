@@ -69,12 +69,13 @@ You can apply the following list of filters to your request:
 | `osVersions` | A comma-separated list of operating system versions to filter (for example, `1.0.0`, `2.1.0`). | `osVersions=[:os_version]` |
 | `creativePacks` | A comma-separated list of creative packs to filter. | `creativePack=[:creativePack_id]` |
 | `sourceAppId` | A comma-separated list of source app IDs to filter. The app ID is an identifier derived from the game's app store page. | `sourceAppIds=[:source_app_id]` |
+| `exchange` | A comma-seperated list of ad exchanges to filter. | `exchange=[unity]` |
 
 In addition, you can specify a comma-separated list of dimensions by which to split data:
 
 ```
 splitBy=[(campaignSet|creativePack|adType|campaign|target|source|sourceAppId|store|country|
-platform|osVersion)]
+platform|osVersion|exchange)]
 ```
 
 The following allows you to specify comma-separated fields to display in your report:
