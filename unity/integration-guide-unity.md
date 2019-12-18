@@ -110,7 +110,7 @@ using UnityEngine.Advertisements;
 public class RewardedAdsScript : MonoBehaviour, IUnityAdsListener { 
 
     string gameId = "1234567";
-    string myPlacementId = “rewardedVideo”;
+    string myPlacementId = "rewardedVideo";
     bool testMode = true;
 
     // Initialize the Ads listener and service:
