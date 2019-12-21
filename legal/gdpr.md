@@ -108,3 +108,5 @@ MetaData privacyMetaData = new MetaData(this);
 privacyMetaData.set("privacy.consent", false);
 privacyMetaData.commit();
 ```
+
+**Note**: If you've already implemented the `gdpr` API to solicit consent, you can also use it for CCPA compliance by extending your implementation to CCPA-affected users. Similarly, the `privacy` API can apply to GDPR when extended to affected users. 
