@@ -87,9 +87,8 @@ public class InterstitialAdsScript : MonoBehaviour {
     string gameId = "1234567";
     bool testMode = true;
 
-    // Initialize the Ads service:
     void Start () {
-        // Initialize the service:
+        // Initialize the Ads service:
         Advertisement.Initialize (gameId, testMode);
         // Show an ad:
         Advertisement.Show ();
