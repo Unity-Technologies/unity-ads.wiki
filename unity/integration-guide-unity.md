@@ -89,11 +89,11 @@ public class InterstitialAdsScript : MonoBehaviour {
 
     // Initialize the Ads service:
     void Start () {
+        // Initialize the service:
         Advertisement.Initialize (gameId, testMode);
+        // Show an ad:
+        Advertisement.Show ();
     }
-
-    // Show an ad:
-    Advertisement.Show ();
 }
 ```
 
@@ -127,7 +127,7 @@ public class RewardedAdsScript : MonoBehaviour, IUnityAdsListener {
         } else if (showResult == ShowResult.Skipped) {
             // Do not reward the user for skipping the ad.
         } else if (showResult == ShowResult.Failed) {
-            Debug.LogWarning (“The ad did not finish due to an error.);
+            Debug.LogWarning (“The ad did not finish due to an error.");
         }
     }
     
