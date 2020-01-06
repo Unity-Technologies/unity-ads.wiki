@@ -40,7 +40,7 @@ Select **Ads Data Export** > **Test Devices** from the left navigation bar to re
 
 ![Registering a test device](https://github.com/Applifier/unity-ads/wiki/resources/RegisterDevice.png)
 
-Enter your device's name in the first input field, and your IDFA (ID for advertising) in the second input field. For more information on locating your device's IDFA, see documentation on [How to find your mobile device identifiers](http://blog.mparticle.com/how-to-find-your-mobile-device-identifiers/).
+Enter your device's name in the first input field, and your IDFA (ID for advertising) in the second input field. For more information on locating your device's IDFA, see documentation on [How to find your mobile device identifiers](https://www.mparticle.com/resources/how-to-find-your-mobile-device-identifiers).
 
 ### API Access
 Select **Ads Data Export** > **API Access** from the left navigation bar to locate your Organization’s API key. This key is required for generating reports through the [Monetization statistics API](https://unityads.unity3d.com/help/resources/statistics#using-the-monetization-stats-api).
