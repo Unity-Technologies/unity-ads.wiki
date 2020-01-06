@@ -126,7 +126,7 @@ public class RewardedAdsScript : MonoBehaviour, IUnityAdsListener {
         } else if (showResult == ShowResult.Skipped) {
             // Do not reward the user for skipping the ad.
         } else if (showResult == ShowResult.Failed) {
-            Debug.LogWarning (“The ad did not finish due to an error.");
+            Debug.LogWarning ("The ad did not finish due to an error.");
         }
     }
     
