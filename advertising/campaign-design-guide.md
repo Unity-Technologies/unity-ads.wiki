@@ -21,7 +21,7 @@ Video ad assets marketing your app. While only one video is required, uploading 
 ## End cards
 End cards are creative assets displayed at the end of an ad with a call to action for users to download the advertised product. 
  
-* Use JPG or PNG format.
+* Use JPG, PNG, or GIF format.
 * Use one of the following dimension formats: 
   * For square end cards, use 800 x 800 (1:1) pixel resolution.
   * Otherwise, use 800 x 600 (4:3) pixel resolution for landscape images and 600 x 800 (3:4) pixel resolution for portrait images.
