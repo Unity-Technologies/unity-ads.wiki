@@ -39,7 +39,7 @@ Playable ads have the following required specifications:
 * The *index.html* file must be inlined, with no links to other files or folders.
 * The file must be minified (optimized for machine-reading by removing empty spaces). 
 * The file must be under 5MB.
-* The ad must comply with Mobile Rich Media Ad Interface Definitions (MRAID) [2.0 guidelines]((https://www.iab.com/guidelines/mobile-rich-media-ad-interface-definitions-mraid/). 
+* The ad must comply with Mobile Rich Media Ad Interface Definitions (MRAID) [2.0 guidelines](https://www.iab.com/guidelines/mobile-rich-media-ad-interface-definitions-mraid/). 
 
 In addition, Unity requires the following specifications outside of MRAID:
 
