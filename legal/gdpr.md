@@ -110,3 +110,5 @@ privacyMetaData.commit();
 ```
 
 **Note**: If you've already implemented the `gdpr` API to solicit consent, you can also use it for CCPA compliance by extending your implementation to CCPA-affected users. Similarly, the `privacy` API can apply to GDPR when extended to affected users. 
+
+Please visit our legal site for more information on [Unity's approach to CCPA](https://unity3d.com/legal/ccpa).
