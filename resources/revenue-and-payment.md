@@ -3,21 +3,21 @@ Title: Revenue and payment
 Sort: 5
 */
 
-# Earning revenue
+## Earning revenue
 Unity Ads generates revenue by displaying paid advertisements in your game. The more traffic and [impressions](https://unityads.unity3d.com/help/resources/statistics#terminology) your game creates, the more money you can earn.
  
 Unity Ads facilitates different campaign types with different billing points (for example, completed views, clicks, or installs), and always selects the highest-earning campaign to display to your users. 
 
-## Monetization factors
+### Monetization factors
 The average [eCPM](https://en.wikipedia.org/wiki/Cost_per_mille) for Unity Ads depends on many factors, such as platform, region, player demographics, and in-game placements. The biggest factor is the number of players engaging in your game. The Ads monetization [**Best practices guide**](https://unityads.unity3d.com/help/resources/best-practices) provides advice on maximizing revenue through strategic implementation.
 
-## Analyzing revenue
+### Analyzing revenue
 You can view statistics on your Ads monetization on the [Ads Monetization Developer Dashboard](https://operate.dashboard.unity3d.com/). If your revenue displays as $0.00, you may need to be patient. Each time a video is started, it creates an impression. However, it may take around 5000 impressions for our targeting algorithms to determine the quality of users provided and start showing consistent revenue. 
 
 For more information on using the Developer Dashboard to analyze revenue metrics, see documentation on [**Monetization statistics**](https://unityads.unity3d.com/help/resources/statistics).
 
-# Payment
-## Automated payouts
+## Payment
+### Automated payouts
 Publishers can now receive automated payouts for their Unity Ads earnings every month. This article provides a step-by-step guide to configuring automated payouts for your Organization. To get started, log in to the [Unity ID](https://id.unity.com) portal.
 
 **Note**: Unity Ads currently only supports payouts in USD.
@@ -25,7 +25,7 @@ Publishers can now receive automated payouts for their Unity Ads earnings every 
 ### Payout profiles
 In order to receive payment, you must configure a payout profile. Payout profiles are associated with Organizations. Each Organization has one profile per service, so you can only create one profile for your Unity Ads earnings.
 
-**Note**: You must be the Organization’s **Owner** to see, create, or update its payout profile. For more information on Organizations and roles, see the **Members and Groups** section of the [**Managing your Organization**](https://docs.unity3d.com/2018.1/Documentation/Manual/OrgsManagingyourOrganization.html) documentation.
+**Note**: You must be the Organization’s **Owner** to see, create, or update its payout profile. For more information on Organizations and roles, see the **Members and Groups** section of the [**Managing your Organization**](https://docs.unity3d.com/Manual/OrgsManagingyourOrganization.html) documentation.
 
 To navigate to the desired Organization’s payout profile interface:
 
@@ -117,6 +117,18 @@ In the same scenario, if you earn $50 in March, then $50 in April, the accumulat
 #### Finalizing your settings
 When you’ve finished specifying your payment method and minimum amount, click the **Create** button to save your selections.
 
+### Revenue transfers
+Unity allows you to allocate a portion of your ad revenue into an advertising budget on the [Acquire dashboard](https://acquire.dashboard.unity3d.com/). To set up a revenue transfer:
+
+1. On the [Operate dashboard](https://operate.dashboard.unity3d.com/), select **Finance** from the left navigation bar. 
+2. Under **Transaction history**, click **Request transfer**.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/OrgRevenueTransfer.png)
+3. In the revenue transfer dialogue, add the amount you want to transfer, then choose the advertiser org you want to transfer to from the dropdown menu.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/OrgRequestTransfer.png)<br>**Important**: You must be the Owner of the publisher Organization to request a revenue transfer. However, you may transfer funds to any Organization you belong to, regardless of role. For more information, see documentation on [managing your Organization](https://docs.unity3d.com/Manual/OrgsManagingyourOrganization.html).<br><br>
+4. Click **Request**.
+
+The minimum transfer amount is currently 1000 USD. The maximum transfer amount is limited to the funds available in your payout balance. Transfers may take up to 5 business days to finalize. For questions, please [contact](mailto:unityads-support@unity3d.com) Unity Ads support.
+
+[Learn more](https://blogs.unity3d.com/2020/01/08/7-steps-to-grow-your-game-with-paid-user-acquisition/) about driving user acquisition with Unity advertising.
+
 ### Tax information
 #### Validation
 Unity must collect your relevant tax information in order to withhold taxes when applicable, as required by tax authorities. To validate your tax information, navigate to the **Payout Tax info** section of the **Payout Profile** page, then click the **Create** button. 
@@ -143,14 +155,13 @@ Unity will not deduct taxes from your payment. Handling taxes for your revenue i
 The European Union (EU) requires members to have a [VAT](https://en.wikipedia.org/wiki/VAT_identification_number) number. The local legislation in each country specifies when you need to apply for a VAT number. If you do not have one, state ”No VAT” or “None” in the corresponding invoice field.
 
 ### Payout history
-You can view records of your Unity Ads payouts at any time:
+You can view records of your Unity Ads payouts from the [Operate dashboard](https://operate.dashboard.unity3d.com/) at any time, by selecting **Finance** from the left navigation bar. You can also view a comprehensive transaction history from the [Unity ID](https://id.unity.com) portal:
 
-1. Log in to the [Unity ID](https://id.unity.com) portal.
-2. Select **Organizations** from the left navigation bar.
-3. Select the desired Organization from the list.
-4. Select **Transaction History** from the left navigation bar sub-menu.
-5. Select the **Payouts** tab.
-6. Select the date range you wish to query, then click the **Apply** button to view a list of invoices.
+1. Select **Organizations** from the left navigation bar.
+2. Select the desired Organization from the list.
+3. Select **Transaction History** from the left navigation bar sub-menu.
+4. Select the **Payouts** tab.
+5. Select the date range you wish to query, then click the **Apply** button to view a list of invoices.
 
 ### Making changes to your profile, payout method, or tax info 
 You can edit your information at any time from the **Payout Profile** page:

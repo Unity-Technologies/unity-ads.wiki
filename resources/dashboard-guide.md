@@ -4,21 +4,50 @@ Sort: 1
 */
 
 
-The **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) provides tools to manage monetization across your Unity Projects. From the dashboard, you can configure [Placements](https://unityads.unity3d.com/help/monetization/placements), filters, test devices, IAP Promotions, and revenue reports to maximize your earning potential.
+The **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) provides tools to manage monetization across your Unity Projects. From the dashboard, you can configure [Placements](https://unityads.unity3d.com/help/monetization/placements), filters, test devices, IAP Product Catalogs, and revenue reports to maximize your earning potential.
 
-# Organization-level navigation
+## Organization-level navigation
 By default, you enter the dashboard at the Organization level (for more information, see [Unity Organizations](https://docs.unity3d.com/2018.1/Documentation/Manual/OrgsUnityOrganizations.html)). The information on the **Operate** landing page applies to your entire Organization, rather than a specific Project. 
 
-![Org-level navigation for the Operate dashboard](https://github.com/Applifier/unity-ads/wiki/resources/OperateNav.png)
+![Org-level navigation for the Operate dashboard](https://github.com/Applifier/unity-ads/wiki/resources/OrgNav.png)
 
 Use the left navigation bar to select your desired option.
 
-## Dashboard
-Select **Dashboard** from the left navigation bar to display your Organization’s at-a-glance revenue report. You can view statistics on **Total Revenue**, **Total [DAU](https://en.wikipedia.org/wiki/Daily_active_users)**, or **Total New Users** across all the Organization’s Projects. You can also filter the data by platform or date range.
+### Dashboard
+Select Dashboard from the left navigation bar to display your Organization’s at-a-glance revenue report. The overview shows the following performance metrics across your Organization’s entire Project portfolio:
 
-![An overview of your Organization's monetization](https://github.com/Applifier/unity-ads/wiki/resources/OrgOverview.png)
+* Ad revenue over the last 24 hours
+* Ad revenue over the last 30 days
+* Average daily active users (DAU)
+* Total unpaid earnings (see documentation on [automated payouts](http://unityads.unity3d.com/help/resources/revenue-and-payment#automated-payouts))
 
-## Projects
+![An overview of the Organization's performance metrics.](https://github.com/Applifier/unity-ads/wiki/resources/OrgDashOverview.png)
+
+A more detailed dashboard appears below the overview. Here you can filter metrics for favorite Projects, ad revenue, and total revenue by date range and platform.
+
+![A detailed view of the Organization's performance metrics.](https://github.com/Applifier/unity-ads/wiki/resources/OrgDashDetails.png)
+
+#### Favorite projects
+Specify Projects to highlight in your Organization dashboard by clicking **Add favorites** (or navigating to the **Projects** menu), then clicking the star icon next to desired Projects.
+
+#### Ads performance
+Ads performance tracks the following ad revenue metrics across your Organization’s portfolio:
+
+* Ads Revenue 
+* eCPM (effective cost per mille)
+* Impressions
+* Fill Rate 
+
+Each metric displays the performance delta over the previous reporting period. Positive improvements appear green, while negative changes appear red. 
+
+For more information on each metric, see documentation on [Monetization statistics](http://unityads.unity3d.com/help/resources/statistics#terminology). To view a more detailed report, click **See more** or navigate to the **Ad Revenue** menu.
+
+**Note**: Metrics in this section do not include revenue from IAP or Promotions.
+
+#### Total Revenue
+This chart displays your Organization’s total revenue over the course of the specified period, broken down into top performing Projects.
+
+### Projects
 Select **Projects** from the left navigation bar to view a list of your Organization’s Projects. The list view provides at-a-glance information about each Project’s **Total Revenue**, **Ad Revenue**, **New Users**, **DAU** (daily active users), and **ARPDAU** (average revenue per daily active user).
 
 ![List view of your Organization's Projects](https://github.com/Applifier/unity-ads/wiki/resources/ProjectsList.png)
@@ -27,64 +56,82 @@ Select any Project from the list to manage that Project’s operations settings 
 
 For more information, also see section on [**Managing Projects**](#managing-projects).
 
-## Ads Data Export
-### Email & CSV
+### Ad Revenue
+The Ad Revenue report gives you detailed ad performance metrics for your Organization. 
+
+![Detailed performance metrics for your Organization](https://github.com/Applifier/unity-ads/wiki/resources/OrgAdRevenue.png)
+
+Use the filters to isolate data by date range, platform, country, Project, or [content type](http://unityads.unity3d.com/help/monetization/content-types). 
+
+The chart (top) provides a visualization of each performance metric. Use the dropdown menu to plot results by date, platform, country, Placement, or Project. Click the chart icons to toggle between bar and line graphs.
+
+The table (bottom) provides performance metric data as an exportable CSV file. Click the tabs to parse results by date, Project, platform, country, Placement, or [content type](http://unityads.unity3d.com/help/monetization/content-types). Click the download icon to export the data into a CSV file.
+
+### Ads Data Export
+#### Email & CSV
 Select **Ads Data Export** > **Email & CSV** from the left navigation bar to export a monetization report for your Organization. 
 
 ![Export monetization data for your Organization](https://github.com/Applifier/unity-ads/wiki/resources/ExportCSV.png)
 
 For more information on configuring reports, see documentation on [**Monetization statistics**](https://unityads.unity3d.com/help/resources/statistics).
 
-### Test Devices
-Select **Ads Data Export** > **Test Devices** from the left navigation bar to register an iOS or Android device for testing your Unity Ads or IAP integration without monetizing the device. This is important for testing integration in unpublished games, to avoid being flagged for fraud. 
+#### Test Devices
+Select **Ads Data Export** > **Test Devices** from the left navigation bar to register an iOS or Android device for testing your Unity Ads or IAP integration without monetizing the device. This is important for testing integration in unpublished games, to avoid being flagged for fraud.  Click **Add New Device** to register a new test device.
 
-![Registering a test device](https://github.com/Applifier/unity-ads/wiki/resources/RegisterDevice.png)
+![Registering a test device](https://github.com/Applifier/unity-ads/wiki/resources/OrgTestDevices.png)
 
 Enter your device's name in the first input field, and your IDFA (ID for advertising) in the second input field. For more information on locating your device's IDFA, see documentation on [How to find your mobile device identifiers](https://www.mparticle.com/resources/how-to-find-your-mobile-device-identifiers).
 
-### API Access
+#### API Access
 Select **Ads Data Export** > **API Access** from the left navigation bar to locate your Organization’s API key. This key is required for generating reports through the [Monetization statistics API](https://unityads.unity3d.com/help/resources/statistics#using-the-monetization-stats-api).
 
-## Invoicing
-Select **Invoicing** from the left navigation bar to configure [automated payouts](https://unityads.unity3d.com/help/resources/revenue-and-payment#automated-payouts). For more information, see documentation on [**Revenue and payment**](https://unityads.unity3d.com/help/resources/revenue-and-payment).
+### Finance
+Select **Finance** from the left navigation bar to configure [automated payouts](https://unityads.unity3d.com/help/resources/revenue-and-payment#automated-payouts) and view payout transaction history. For more information, see documentation on [revenue and payment](https://unityads.unity3d.com/help/resources/revenue-and-payment).
 
-# Project-level navigation
+#### Revenue transfers
+Unity allows you to allocate a portion of your ad revenue into an advertising budget on the [Acquire dashboard](https://acquire.dashboard.unity3d.com/). For more information, see documentation on [transferring revenue](https://unityads.unity3d.com/help/resources/revenue-and-payment#revenue-transfers).   
+
+[Learn more](https://blogs.unity3d.com/2020/01/08/7-steps-to-grow-your-game-with-paid-user-acquisition/) about driving user acquisition with Unity advertising.
+
+### Settings
+The Settings menu contains information pertinent to your Organization and related services.
+
+* **Organization name** is your Organization’s identifier on the developer dashboard.
+* **Organization Core ID** is required to pull data from the [Monetization Statistics API](http://unityads.unity3d.com/help/resources/statistics#using-the-monetization-stats-api).
+* **Developer ID** is required for implementing the `app-ads.txt` spec for Unified Auction Exchange’s [Authorized Sellers for Ads](https://unityads.unity3d.com/help/resources/monetization-faq#authorized-sellers-for-apps-faqs) certification. 
+
+## Project-level navigation
 Select a Project to drill down into that Project’s dashboard settings. 
 
 ![Project-level navigation in the Operate dashboard](https://github.com/Applifier/unity-ads/wiki/resources/ProjectNav.png)
 
 Use the left navigation bar to select your desired option.
 
-## Overview
-Select **Overview** from the left navigation bar to display your Project’s at-a-glance revenue report. You can view statistics on **Total Revenue**, **Average [DAU](https://en.wikipedia.org/wiki/Daily_active_users)**, or **Day 1 Retention** across all the Organization’s Projects. You can also filter the data by platform or date range.
+### Overview
+Select **Overview** from the left navigation bar to display your Project’s at-a-glance revenue report. You can view statistics on **Total Revenue**, **Average DAU** (daily active users), or **Day 1 Retention** across all the Organization’s Projects. You can also filter the data by platform or date range.
 
-## Reporting
-### Ad Revenue Report
-Select **Reporting** > **Ad Revenue** from the left navigation bar to view a breakdown of ad revenue for your Project. 
+![Project-level navigation in the Operate dashboard](https://github.com/Applifier/unity-ads/wiki/resources/ProjectOverview.png)
 
-![Revenue report for an individual Project](https://github.com/Applifier/unity-ads/wiki/resources/ProjectRevenueReport.png)
+### Reporting
+#### Ad Revenue Report
+Select **Reporting** > **Ad Revenue** from the left navigation bar to view a breakdown of ad revenue for the selected Project. 
 
-There are several ways to refine your report:
+![Ad revenue report for an individual Project](https://github.com/Applifier/unity-ads/wiki/resources/ProjectAdRevenue.png)
 
-1. Filter data by platform, or date range.
-2. Select the desired metric to visualize the data as a chart.
-3. Change the comparison field to split data across different categories and compare the splits:
-    * **Compare Date** plots ad revenue for each day from the selected date range.
-    * **Compare Platform** plots ad revenue for each platform (**Google Play Store**, **Apple App Store**, and **Others**) against each other.
-    * **Compare Country** plots ad revenue for each country (**Australia**, **Canada**, **China**, **Germany**, **France**, **United Kingdom**, **Japan**, **South Korea**, **Russia**, **Taiwan**, **United States**, and **Others**) against each other.
-    * **Compare to previous period** plots ad revenue for the current date range against ad revenue from the preceding equivalent date range.
-    * **Compare Placements** plots ad revenue for each [Placement](https://unityads.unity3d.com/help/monetization/placements) against each other.
-    * **Compare All Projects** plots ad revenue for the current Project against your Organization’s other Unity Ads-enabled Projects.
-4. Choose whether to view data as a spline chart, bar chart, or to export data as a CSV file. 
+Use the filters to isolate data by date range, platform, country, [Placement](http://unityads.unity3d.com/help/monetization/placements), or [content type](http://unityads.unity3d.com/help/monetization/content-types). 
 
-### IAP Purchases
+The chart (top) provides a visualization of each performance metric. Use the dropdown menu to plot results by date, platform, country, Placement, or Project. Click the chart icons to toggle between bar and line graphs.
+
+The table (bottom) provides performance metric data as an exportable CSV file. Click the tabs to parse results by date, Project, platform, country, Placement, or [content type](http://unityads.unity3d.com/help/monetization/content-types). Click the download icon to export the data into a CSV file.
+
+#### IAP Purchases
 Select **Reporting** > **IAP Purchases** from the left navigation bar to view a breakdown of In-App Purchasing ([IAP](https://docs.unity3d.com/2018.1/Documentation/Manual/UnityIAP.html)) revenue for your Project. 
 
 ![IAP revenue report for an individual Project](https://github.com/Applifier/unity-ads/wiki/resources/IAPRevenue.png)
 
 You can filter data by date range, and display it as a spline chart, bar chart, or stacked chart.
 
-### IAP Promotions
+#### IAP Promotions
 Select **Reporting** > **IAP Promotions** from the left navigation bar to view analytic insights for your Project’s [IAP Promo](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromo.html) performance. For more information on configuring Promos, see documentation on  [**IAP Promo integration**](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoIntegration.html).
 
 ![IAP Promo revenue for an individual Project](https://github.com/Applifier/unity-ads/wiki/resources/PromoRevenue.png)
@@ -99,60 +146,70 @@ You can filter the following metrics by Promotion and date range:
 
 Hover over any metric breakdown in the timeline to view the full data for that day.
 
-## Monetization
-### Placements
-Select **Monetization** > **Placements** from the left navigation bar to create and manage Placements for your Project. For more information, see documentation on [**Placements**](https://unityads.unity3d.com/help/monetization/placements). 
+### Monetization
+#### Placements
+Select **Monetization** > **Placements** from the left navigation bar to create and manage Placements for your Project. For more information, see documentation on [Placements](https://unityads.unity3d.com/help/monetization/placements).
 
-### Ad filters
+You can also find your Project’s [Game IDs](#game-ids) for iOS and Android here. 
+
+#### eCPM Pricing
+[eCPM](https://en.wikipedia.org/wiki/Cost_per_mille) (effective cost per mille) is the average amount your game earns from advertisers per thousand impressions. Your game’s eCPM affects how advertisers bid on your ad space. The eCPM pricing tool allows you to set desired eCPM thresholds for ads to be served. Unity will target that price and optimize to deliver the desired CPM. 
+
+**Important**: While this can help drive your desired eCPM, implementing these restrictions will limit delivery and potentially impact your overall revenue. Higher targets have higher risks of lowering potential revenue.
+
+![IAP Promo revenue for an individual Project](https://github.com/Applifier/unity-ads/wiki/resources/ProjectECPM.png)
+
+Use the dashboard interface to set eCPM targets by app store, region, and Placement. To set a new target, click **Add**.
+
+![IAP Promo revenue for an individual Project](https://github.com/Applifier/unity-ads/wiki/resources/ProjectNewECPM.png) 
+
+You can also update targets by uploading a CSV file. You can download the template from the dashboard, or export your existing targets by clicking **Download**. Click **Upload** to import your updated file.
+
+#### Ad filters
 Select **Monetization** > **Ad Filters** to refine your ad strategy by targeting specific demographics with specific content. 
 
 **Note**: While ad filters are often advantageous, blocking content categories or applying age limits can negatively impact your revenue by creating a smaller pool of bidders. For more information on this trade off, please read our [best practices guide](https://unityads.unity3d.com/help/resources/best-practices).
 
 ![Ad content filters](https://github.com/Applifier/unity-ads/wiki/resources/ContentFilters.png)
 
-#### Category filtering
-Click the Edit icon to edit category exclusions for each platform. Check the categories you wish to include, then click **Save** to confirm your settings.
-
-#### Age limits
-Click the Edit icon to specify the appropriate age limit for your game on each platform. Advertisements targeting older audiences will not be allowed to bid on your impressions. Click **Save** to confirm your settings.
+* **Category filtering**: Click the edit icon to edit category exclusions for each platform. Check the categories you wish to include, then click **Save** to confirm your settings.
+* **Age limits**: Click the edit icon to specify the appropriate age limit for your game on each platform. Advertisements targeting older audiences will not be allowed to bid on your impressions. Click **Save** to confirm your settings. 
 
 If you have additional questions or unique requests regarding ad filtering, [contact Unity Ads support](mailto:unityads-support@unity3d.com).
 
-### In-App Purchases
+#### In-App Purchases
 Select **Monetization** > **In-App Purchases** from the left navigation bar to import and manage IAP Product Catalogs for your Project. For a complete guide, see documentation on [**Product Catalogs**](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoProducts.html). 
 
-### IAP Promotions
+#### IAP Promotions
 Select **Monetization** > **IAP Promotions** from the left navigation bar to create and manage IAP Promos for your Project. For a complete guide, see documentation on [**Promotions**](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoPromotions.html). 
 
-## Optimization
-Use unique features from [Unity Analytics](https://docs.unity3d.com/2018.1/Documentation/Manual/UnityAnalytics.html) to fine-tune your games. 
+**Note**: IAP Promo is a deprecated feature that is no longer available. However, if you've already implemented it in your Project, resulting revenue statistics will appear here.  
 
-### Tutorial Manager (Beta)
-Tutorial Manager adapts your game’s tutorial to individual players. Whether they're seasoned veterans or brand new, Unity serves an experience that's right for the player – leading to better retention for your game.
+### Optimization
+Use unique analytics and machine learning features to fine-tune your games. 
 
-For more information on using Tutorial Manager, click **CONTACT US TO LEARN MORE** and fill out the web form.
-
-### LiveTune (Beta)
-LiveTune allows you to deliver optimal quality and frame rate performance on any device by dynamically adjusting your content’s complexity. In LiveTune, you group your performance and quality settings into scalable tiers and LiveTune automatically finds the optimal quality level for every device, enabling performance and quality optimization at scale for thousands of devices.
-
-For more information, see beta documentation on [LiveTune](https://unitytech.github.io/livetune-plugin/).
-
-### A/B Testing (Beta)
+#### A/B Testing (Beta)
 Conduct A/B tests to improve your game. Choose the best settings based on data. Gain the insight you need to make superior decisions.
 
-For more information, see documentation on [**A/B testing**](https://docs.unity3d.com/2018.1/Documentation/Manual/UnityAnalyticsABTesting.html).
+For more information, see documentation on [A/B testing](https://docs.unity3d.com/2018.1/Documentation/Manual/UnityAnalyticsABTesting.html).
 
-### Remote Settings
+**Note**: This feature differs from [Unity Remote Config](https://docs.unity3d.com/Packages/com.unity.remote-config@latest/index.html), which can also be used for A/B testing.
+
+#### Remote Settings
 Use Remote Settings to control properties in your game from the dashboard. You can change game appearance and behavior without needing to release an application update.
 
 For more information, see documentation on [**Remote Settings**](https://docs.unity3d.com/2018.1/Documentation/Manual/UnityAnalyticsRemoteSettings.html).
 
-## Analytics
+**Note**: This feature differs from [Unity Remote Config](https://docs.unity3d.com/Packages/com.unity.remote-config@latest/index.html), which can also be used to dynamically change game settings without requiring an application update.
+
+#### GameTune
+[GameTune](https://unity.com/unity/features/gametune) leverages machine learning to automatically optimize and improve elements like game progression speed or monetization opportunities. Read the [documentation](http://docs.gametune.unity3d.com/) to learn more about the beta. 
+
+### Analytics
 Use [Unity Analytics](https://docs.unity3d.com/2018.1/Documentation/Manual/UnityAnalytics.html) to evaluate and improve your game through data.
 
 For a detailed breakdown, see documentation on the [Analytics dashboard](https://docs.unity3d.com/2018.1/Documentation/Manual/UnityAnalyticsDashboard.html).
 
-## Settings
 ### Project Settings
 From the left navigation bar, select **Settings** > **Project Settings** to view and configure operational settings for your Project.
 
@@ -190,20 +247,23 @@ Test mode allows you to test your integration without serving live ads. Use this
 
 ![Overriding test mode for your game.](https://github.com/Applifier/unity-ads/wiki/resources/TestMode.png)
 
+#### Unity Analytics Optimization
+Toggle whether Unity can collect revenue-optimizing data, including time that users spend in your application, application updates, and transaction events.
+
 #### Ad delivery status
 The **Enable ad delivery** toggle allows you to temporarily stop serving ads to your application.
 
 ![Temporarily suspending live ads to your game.](https://github.com/Applifier/unity-ads/wiki/resources/AdDeliveryStatus.png)
 
 ### Analytics Settings
-Access settings that are specific to managing your Unity Analytics data. 
+From the left navigation bar, select **Settings** > **Analytics Settings** to view and configure settings that are specific to managing your Unity Analytics data. 
 
-For more information, see documentation on [Analytics settings](https://docs.unity3d.com/2018.1/Documentation/Manual/UnityAnalyticsDashboardConfigure.html). 
+For more information, see documentation on [Analytics settings](https://docs.unity3d.com/2018.1/Documentation/Manual/UnityAnalyticsDashboardConfigure.html).
 
-# Managing Projects
+## Managing Projects
 To manage Projects, navigate to the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/organizations), and ensure no Projects are selected. Select **Projects** from the left navigation bar to view a list of your Organization’s Projects.
 
-## Adding Projects
+### Adding Projects
 Click **NEW PROJECT** to create a Project under your selected Organization.
 
 ![Creating a new Project in the dashboard](https://github.com/Applifier/unity-ads/wiki/resources/NewProject.png)
@@ -219,15 +279,15 @@ Enter the following information in the **Add new project** prompt:
 
 Click **ADD PROJECT** to create your Project. Projects created in the Developer Dashboard automatically enable the Operate services.
 
-## Enabling an existing Project
+### Enabling an existing Project
 Projects created in the Unity Editor do not enable Operate services by default. If a Project’s Operate services are not enabled, selecting them on the dashboard Projects list will prompt you to do so. 
 
 ![Enabling Operate services for an existing Project](https://github.com/Applifier/unity-ads/wiki/resources/EnableServices.png)
 
 Click **TURN ON OPERATE**, then set the app store IDs and COPPA compliance designation appropriately to enable services.  
 
-## Editing Projects
+### Editing Projects
 To edit your Project name or [transfer it to a different organization](https://support.unity3d.com/hc/en-us/articles/213524303-How-do-I-transfer-my-Project-to-a-different-Unity-Organization-), navigate to the **Develop** tab of the [Developer Dashboard](https://developer.cloud.unity3d.com/), then select **Settings** > **General** from the left navigation bar.
 
-## Archiving Projects
+### Archiving Projects
 This [help article](https://support.unity3d.com/hc/en-us/articles/115000075126-How-do-I-archive-a-Project-) details how to archive old Projects that are cluttering your dashboard, and how to view or change the status of archived Projects.

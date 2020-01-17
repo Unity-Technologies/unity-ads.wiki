@@ -8,7 +8,7 @@ Sort: 5
 This article documents API classes for the following namespaces:
 
 * [`UnityAds`](#unityads)
-* [`UnityAdsBanner`](#unityadsbanner)
+* [`UADSBannerView`](#uadsbannerview)
 * [`UnityMonetization`](#unitymonetization)
 * [`USRVUnityPurchasing`](#usrvunitypurchasing)
 
@@ -187,11 +187,87 @@ The enumerated causes of a Unity Ads error.
 | `kUnityAdsErrorShowError` | An error occurred when attempting to show an ad. |
 | `kUnityAdsErrorInternalError` | An internal Unity Ads service error occurred. |
 
-## UnityAdsBanner
-Use this namespace to [implement banner ads](https://unityads.unity3d.com/help/ios/integration-guide-ios#banner-ads).
+
+## UADSBannerView
+Use this namespace to [implement banner ads](https://unityads.unity3d.com/help/ios/integration-guide-ios#banner-ads). Unity Ads version 3.3 and above supports multiple banner instances through a single Placement.
+
+```
+@interface UADSBannerView : UIView
+```
 
 ### Methods
-#### loadBanner
+#### initWithPlacementId 
+Implements a banner view using a Placement ID and banner size. Call `initWithPlacementId` to initialize the object, then `load` to load ad content. Note that the banner object accesses lifecycle events through its [`UADSBannerViewDelegate` listener](#uadsbannerviewdelegate). 
+
+```
+-(instancetype)initWithPlacementId:(NSString *)placementId size:(CGSize)size;
+```
+
+| **Parameter** | **Type** | **Description** |
+| ------------ | -------- | --------------- |
+| `placementId` | NSString | The banner's [Placement ID](https://unityads.unity3d.com/help/monetization/placements#placement-settings) (located on the [developer dashboard](https://operate.dashboard.unity3d.com/)). |
+| `size` | [`CGSize`](https://developer.apple.com/documentation/coregraphics/cgsize?language=objc) | The size of the banner object. The minimum supported size is 320 pixels by 50 pixels. |
+
+**Note**: Using `UADSBannerView` to call a banner ad attempts to load content once, with no refreshing. If the banner returns no fill, you may destroy it and create a new one to try again. Unity recommends this method for mediated partners.
+
+#### load
+The basic method for requesting an ad for the banner.
+
+```
+-(void)load;
+```
+
+### Delegates
+#### UADSBannerViewDelegate
+A `UADSBannerView` delegate that grants access to banner lifecycle events.
+
+```
+@protocol UADSBannerViewDelegate <NSObject>
+
+@optional
+-(void)bannerViewDidLoad:(UADSBannerView *)bannerView; 
+-(void)bannerViewDidClick:(UADSBannerView *)bannerView;
+- (void)bannerViewDidLeaveApplication:(UADSBannerView *)bannerView;
+- (void)bannerViewDidError:(UADSBannerView *)bannerView error:(UADSBannerError *)error;
+@end
+```
+
+| **Delegate method** | **Description** | 
+| -------------------- | --------------- |
+| `bannerViewDidLoad` | Called when the Unity banner finishes loading an ad. The view parameter references the banner that should be inserted into the view hierarchy. |
+| `bannerViewDidClick` | Called when the Unity banner is clicked. |
+| `bannerViewDidLeaveApplication` | Called when the banner links outside the application. |
+| `bannerViewDidError` | Called when an error occurs showing the banner. |
+
+### Classes
+#### UADSBannerError
+An object extending NSError containing an error code and message.
+
+```
+@interface UADSBannerError : NSError
+- (instancetype)initWithCode:(UADSBannerErrorCode)code userInfo:(nullable NSDictionary<NSErrorUserInfoKey, id> *)dict;
+@end
+```
+
+#### UADSBannerErrorCode
+An enum representing an error encountered during the banner lifecycle.
+
+```
+typedef NS_ENUM(NSInteger, UADSBannerErrorCode) {
+    UADSBannerErrorCodeUnknown = 0,
+    UADSBannerErrorCodeNativeError = 1,
+    UADSBannerErrorCodeWebViewError = 2,
+    UADSBannerErrorCodeNoFillError = 3
+};
+```
+
+## UnityAdsBanner (deprecated)
+Use this namespace to [implement banner ads](https://unityads.unity3d.com/help/ios/integration-guide-ios#banner-ads).
+
+**Note**: This API, along with all its methods and classes, has been deprecated in favor of [`UADSBannerView`](#uadsbannerview).
+
+### Methods
+#### loadBanner (deprecated)
 The basic method for loading banner ad content. You can adjust this function with several parameters, depending on your needs.
 
 | **Method** | **Description** |
@@ -209,14 +285,14 @@ For example:
 }
 ```
 
-#### setBannerPosition
+#### setBannerPosition (deprecated)
 Sets the position of the banner ad, using the [`UnityAdsBannerPosition`](#unityadsbannerposition) enum.
 
 ```
 + (void)setBannerPosition:(UnityAdsBannerPosition)bannerPosition;
 ```
 
-#### destroy
+#### destroy (deprecated)
 Destroys the banner ad, removing it from the view hierarchy and hiding it from the player.
 
 ```
@@ -224,7 +300,7 @@ Destroys the banner ad, removing it from the view hierarchy and hiding it from t
 ```
 
 ### Interfaces
-#### UnityAdsBannerDelegate
+#### UnityAdsBannerDelegate (deprecated)
 Implement this interface to handle various banner states. The listener delegate includes the following methods:
 
 ```
@@ -242,7 +318,7 @@ Implement this interface to handle various banner states. The listener delegate 
 
 | **Interface method** | **Description** | 
 | -------------------- | --------------- |
-| `unityAdsBannerDidLoad` | Called when the Unity banner finishes loading an ad. The view parameter references the banner that should be inserted into the view hierarchy. For example:<br><br><pre>- (void)unityAdsBannerDidLoad:(NSString *)placementId view:(UIView *view {<br>&nbsp;&nbsp;// Store the bannerView for later:<br>&nbsp;&nbsp;self.bannerView = view;<br>&nbsp;&nbsp;// Add the banner into your view hierarchy:<br>&nbsp;&nbsp;[self.view addSubview:self.bannerView];<br>}</pre>|
+| `unityAdsBannerDidLoad` | Called when the Unity banner finishes loading an ad. The view parameter references the banner that should be inserted into the view hierarchy. For example:<br><br><pre>- (void)unityAdsBannerDidLoad:(NSString *)placementId view:(UIView *view {<br>&nbsp;&nbsp;// Store the bannerView for later:<br>&nbsp;&nbsp;self.bannerView = view;<br>&nbsp;&nbsp;// Add the banner into your view hierarchy:<br>&nbsp;&nbsp;[self.view addSubview:self.bannerView];<br>}</pre> |
 | `unityAdsBannerDidUnload` | Called when ad content is unloaded from the banner, and references to its view should be removed. |
 | `unityAdsBannerDidShow` | Called when the Unity banner is shown for the first time and visible to the user. |
 | `unityAdsBannerDidClick` | Called when the Unity banner is clicked. |
@@ -260,7 +336,7 @@ You can set or retrieves the assigned `UnityAdsBannerDelegate` for Unity Ads to 
 ```
 
 ### Enums
-#### UnityAdsBannerPosition
+#### UnityAdsBannerPosition (deprecated)
 The enumerated positions you can set as an anchor for banner ads.
 
 ```

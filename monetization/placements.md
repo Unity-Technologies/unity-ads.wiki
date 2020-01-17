@@ -31,62 +31,41 @@ When creating a new Placement, you must define its type:
 
 **Note**: Each Unity Ads-enabled Project includes two default __Placements__ for your convenience:
 
-* ‘```video```’ is a non-rewarded Placement that serves __Video ad__ and __Playable ad__ formats, and allows users to skip the ad after 5 seconds.
-* ‘```rewardedVideo```’ is a rewarded Placement that serves __Video ad__ and __Playable ad__ formats, but does not allow skipping.
+* ‘`video`’ is a non-rewarded Placement that serves __Video ad__ and __Playable ad__ formats, and allows users to skip the ad after 5 seconds.
+* ‘`rewardedVideo`’ is a rewarded Placement that serves __Video ad__ and __Playable ad__ formats, but does not allow skipping.
 
 Our [best practices guide](https://unityads.unity3d.com/help/resources/best-practices) provides examples of effective implementation of ad placements. 
 
 Click **CREATE NEW PLACEMENT** to configure the Placement’s settings.
 
 ### Placement settings
-You can edit Placement settings at any time by selecting the desired Placement from the **Placements** menu on the dashboard.
+You can edit Placement settings at any time by selecting the desired Placement from the **Placements** menu on the dashboard. Use the Platform dropdown in the top-right corner to specify the following Placement settings for each individual platform.
 
-![Placement configuration menu](https://github.com/Applifier/unity-ads/wiki/monetization/PlacementSettings.png)
+#### Content settings
+These settings apply to the content you surface in your Placements.
 
-The available settings are defined below.
+![Placement configuration menu](https://github.com/Applifier/unity-ads/wiki/monetization/PlacementsContentSettings.png)
 
-#### 1. Platform-specific settings
-To configure settings specific to each platform (iOS and Android), click the Options icon in the upper-right corner of the settings menu, then click **Platform specific settings**.
+| **Setting** | **Description** |
+| :---------- | :-------------- |
+| Content Types | Choose **Ads**, **IAP Promo**, or both.<br><br>With **Ads** enabled, you may select the following formats to display:<br><br><ul><li>__Video ads__ are full-screen video advertisements.</li><li>__Display ads__ are full-screen static images.</li><li>__Playable ads__ are full-screen interactive advertisements.</li></ul><br>With __IAP Promo__ enabled, you can link Promos to the Placement<br>**Note**: IAP Promo is a deprecated feature that will not be supported in the future. |
+| Allow Skip | Click the Edit icon to specify the number of seconds after which users can skip ads in this Placement.<br><br>**Tip**: To run [__rewarded ads__](https://unityads.unity3d.com/help/resources/best-practices#rewarded-ads) in your Placement, set this option to **No** so that the video is not skippable. |
 
-![Platform-specific settings prompt](https://github.com/Applifier/unity-ads/wiki/monetization/PlatformSettings.png)
+#### General Settings
+These settings apply to the behavior of the Placement itself.
 
-Once you enable platform-specific settings, you must configure separate settings for each platform.
+![Placement configuration menu](https://github.com/Applifier/unity-ads/wiki/monetization/PlacementsGeneralSettings.png)
 
-#### 2. Allow Skip
-Click the Edit icon to specify the number of seconds after which users can skip ads in this Placement. 
-
-**Tip**: To run [__rewarded ads__](https://unityads.unity3d.com/help/resources/best-practices#rewarded-ads) in your Placement, set this option to **No** so that the video is not skippable.
-
-#### 3. Content Types
-Choose **Ads**, **IAP Promo**, or both. 
-
-With **Ads** enabled, you may select the following formats to display:
-
-* __Video ads__ are full screen video advertisements.
-* __Display ads__ are full screen static images.
-* __Playable ads__ are full screen interactive advertisements.
-
-With __IAP Promo__ enabled, you can link Promos to the Placement, or click **Create IAP Promo** (for more information, see documentation on [IAP Promo integration](https://docs.unity3d.com/2019.1/Documentation/Manual/IAPPromo.html)). Note that IAP Promos must be enabled and linked in order to activate Personalized Placements.
-
-#### 4. Placement ID
-__Placement ID__ is a unique identifier to reference in your code implementation. Once you create the Placement, you cannot change its corresponding ID.
-
-#### 5. Status
-By default, a new Placement's status is **Live**. Click the Edit icon, then uncheck **Enable Placement** and click **SAVE** to change its status to **Disabled**. Disabled Placements will not show monetization content.
-
-#### 6. Placement Name
-Click the Edit icon to change the Placement name. Changing this setting does not impact the __Placement ID__.
-
-**Note**: The Developer Dashboard does not currently support self-serve __AR ads__ or __Cross-Promotion ads__ in Placements. If you'd like to serve either content types, see the following documentation: 
-
-* [AR ad implementation](https://unityads.unity3d.com/help/monetization/content-types#ar-ads-integration)
-* [Cross-Promotion guide](https://unityads.unity3d.com/help/monetization/content-types#cross-promotion-guide)
-
-#### 7. Muting
-By default, ads for a new Placement are not muted. If you want ads in this Placement to default to muted audio, click the Edit icon, then check **Mute audio**.
-
-#### Refresh rate (Banner Placements only)
-The number of seconds between refresh attempts for banner ad content.
+| **Setting** | **Description** |
+| :---------- | :-------------- |
+| **Placement ID** | A unique identifier to reference in your code implementation. Once you create the Placement, you cannot change its corresponding ID. |
+| **Status** | By default, a new Placement's status is **Enabled**. Click the edit icon, then uncheck **Enable Placement** and click **SAVE** to change its status to **Disabled**. Disabled Placements will not show monetization content. | 
+| **Placement name** | Click the edit icon to change the Placement name. Changing this setting does not impact the Placement ID.<br><br>**Note**: The Developer Dashboard does not currently support self-serve [AR ads](https://unityads.unity3d.com/help/monetization/content-types#ar-ads-integration) or [Cross-Promotion ads](https://unityads.unity3d.com/help/monetization/content-types#cross-promotion-guide) in Placements.
+| **Muting** | By default, ads for a new Placement are not muted. If you want ads in this Placement to default to muted audio, click the Edit icon, then check **Mute audio**. |
+| **Refresh rate** | (Banner Placements only) The number of seconds between refresh attempts for banner ad content. |
+| **UI fade** | (Does not apply to Banner Placements) When enabled, this option fades out the timer, close, and volume UI elements while the ad plays. Check **Disable UI fade** if you want those UI elements to persist while the ad plays.<br><br>**Note**: Historical data shows that disabling this option has a minor negative impact to revenue. |
+| **End card** | (Does not apply to Banner Placements) Check **Skip end-card on close** to bypass the end card when the user closes the ad. The user can still install the app by interacting with the video, but will not get a call to action at the end of the video.<br><br>**Note**: Historical data shows that disabling this option has a significant negative impact to revenue. |
+| **Close instead of skip** | (Does not apply to Banner Placements) Check **Close instead of skip** to displays a close icon instead of a skip icon. |
 
 ## Implementing Placements in-game
 Implementing Placements in your game is a 3-step process:

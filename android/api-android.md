@@ -8,7 +8,7 @@ Sort: 5
 This article documents API classes for the following namespaces:
 
 * [`UnityAds`](#unityads)
-* [`UnityBanners`](#unitybanners)
+* [`BannerView`](#bannerview)
 * [`UnityMonetization`](#unitymonetization)
 * [`UnityPurchasing`](#unitypurchasing)
 
@@ -200,7 +200,161 @@ The enumerated causes of a Unity Ads error.
 | `SHOW_ERROR` | An error occurred when attempting to show an ad. |
 | `INTERNAL_ERROR` | An internal Unity Ads service error occurred. |
 
-## UnityBanners
+
+## BannerView
+Use this namespace to [implement banner ads](https://unityads.unity3d.com/help/android/integration-guide-android#banner-ads). Unity Ads version 3.3 and above supports multiple banner instances through a single Placement. 
+
+### Methods
+#### BannerView
+Constructor used to instantiate a banner object using a Placement ID and banner size. Note that the banner object accesses lifecycle events through its [`IListener` interface](#ilistener).
+
+```
+public BannerView(Context context, String placementId, BannerSize size)
+```
+
+| **Parameter** | **Type** | **Description** |
+| ------------ | -------- | --------------- |
+| `placementId` | String | The banner's [Placement ID](http://unityads.unity3d.com/help/monetization/placements#placement-settings) (located on the [developer dashboard](https://operate.dashboard.unity3d.com/)). |
+| `size` | [`BannerSize`](#bannersize) | The size of the banner object. The minimum support size is 320 pixels by 50 pixels. |
+
+**Note**: Using `BannerView` to call a banner ad attempts to load content once, with no refreshing. If the banner returns no fill, you may [destroy](#destroy) it and create a new one to try again. Unity recommends this method for mediated partners.
+
+#### getPlacementId
+Returns the Placement ID called in the banner instance.
+
+```
+public String getPlacementId();
+```
+
+#### getSize
+Returns a banner's [size](#bannersize).
+
+```
+public BannerSize getSize();
+```
+
+#### setListener
+Sets the active listener for the banner.
+
+```
+public void setListener(IListener listener);
+```
+
+#### getListener
+Retrieves the active listener for the banner.
+
+```
+public IListener getListener();
+```
+
+#### load
+The basic method for requesting an ad for the banner.
+
+```
+public void load();
+```
+
+#### destroy
+Call this method to remove the banner from the view hierarchy when you’re no longer using it.
+
+```
+public void destroy();
+```
+
+### Interfaces
+#### IListener
+A `BannerView` interface that grants access to banner lifecycle events.
+
+```
+public interface IListener {
+    void onBannerLoaded(BannerView bannerAdView);
+    void onBannerClick(BannerView bannerAdView);
+    void onBannerFailedToLoad(BannerView bannerAdView, BannerErrorInfo errorInfo);
+    void onBannerLeftApplication(BannerView bannerView);
+}
+```
+
+| **Interface method** | **Description** | 
+| -------------------- | --------------- |
+| `onBannerLoaded` | Called when the  banner finishes loading an ad. The view parameter references the banner that should be inserted into the view hierarchy. |
+| `onBannerClick` | Called when the  banner is clicked. |
+| `onBannerError` | Called when an error occurs showing the banner. |
+| `onBannerLeftApplication` | Called when the banner links outside the application. |
+
+In addition, you can implement the following override methods:
+
+```
+public static abstract class Listener implements IListener {
+    @Override
+    public void onBannerLoaded(BannerView bannerAdView) {
+    }
+
+    @Override
+    public void onBannerFailedToLoad(BannerView bannerAdView, BannerErrorInfo errorInfo) {
+    }
+
+    @Override
+    public void onBannerClick(BannerView bannerAdView) {
+    }
+
+    @Override
+    public void onBannerLeftApplication(BannerView bannerAdView) {
+    }
+}
+```
+
+### Classes
+#### BannerSize
+Specifies the height and width of a banner object. Unity delivers content that best fits the supplied dimensions. The minimum supported size is 320 pixels by 50 pixels.
+
+```
+public class UnityBannerSize {
+
+    private int width;
+    private int height;
+
+    public BannerSize(int width, int height) {
+        this.width = width;
+        this.height = height;
+    }
+
+    public int getWidth() {
+        return width;
+    }
+
+    public int getHeight() {
+        return height;
+    }
+}
+```
+
+#### BannerErrorInfo
+An object for returning an error code and message.
+
+```
+public class BannerErrorInfo {
+    public BannerErrorCode errorCode;
+    public String errorMessage;
+    public BannerErrorInfo (String errorMessage, BannerErrorCode errorCode) {
+        this.errorCode = errorCode;
+        this.errorMessage = errorMessage;
+    }
+}
+```
+
+#### BannerErrorCode
+An enum for the type of error encountered during the banner lifecycle.
+
+```
+public enum  BannerErrorCode {
+    UNKNOWN,
+    NATIVE_ERROR,
+    WEBVIEW_ERROR,
+    NO_FILL
+}
+```
+
+## UnityBanners (deprecated)
 Use this namespace to [implement banner ads](https://unityads.unity3d.com/help/android/integration-guide-android#banner-ads).
 
 ```
@@ -208,21 +362,21 @@ import com.unity3d.services.banners.UnityBanners;
 ```
 
 ### Methods
-#### loadBanner
+#### loadBanner (deprecated)
 The basic method for requesting an ad for the banner. 
 
 ```
 public static void loadBanner (final Activity activity, final String placementId)
 ```
 
-#### destroy
+#### destroy (deprecated)
 Call this method to remove the banner from the view hierarchy when you’re no longer using it.
 
 ```
 public static void destroy ()
 ```
 
-#### setBannerPosition
+#### setBannerPosition (deprecated)
 Sets the position of the banner ad, using the [`BannerPosition`](#bannerposition) enum.
 
 ```
@@ -230,7 +384,7 @@ public static void setBannerPosition (BannerPosition position)
 ```
 
 ### Interfaces
-#### IUnityBannerListener
+#### IUnityBannerListener (deprecated)
 Implement this interface to handle various banner states. The listener includes the following methods:
 
 ```
@@ -257,7 +411,7 @@ public interface IUnityBannerListener {
 
 
 ### Enums
-#### BannerPosition
+#### BannerPosition (deprecated)
 The enumerated positions you can set as an anchor for banner ads.
 
 ```
