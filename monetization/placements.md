@@ -62,10 +62,6 @@ These settings apply to the behavior of the Placement itself.
 | **Status** | By default, a new Placement's status is **Enabled**. Click the edit icon, then uncheck **Enable Placement** and click **SAVE** to change its status to **Disabled**. Disabled Placements will not show monetization content. | 
 | **Placement name** | Click the edit icon to change the Placement name. Changing this setting does not impact the Placement ID.<br><br>**Note**: The Developer Dashboard does not currently support self-serve [AR ads](https://unityads.unity3d.com/help/monetization/content-types#ar-ads-integration) or [Cross-Promotion ads](https://unityads.unity3d.com/help/monetization/content-types#cross-promotion-guide) in Placements.
 | **Muting** | By default, ads for a new Placement are not muted. If you want ads in this Placement to default to muted audio, click the Edit icon, then check **Mute audio**. |
-| **Refresh rate** | (Banner Placements only) The number of seconds between refresh attempts for banner ad content. |
-| **UI fade** | (Does not apply to Banner Placements) When enabled, this option fades out the timer, close, and volume UI elements while the ad plays. Check **Disable UI fade** if you want those UI elements to persist while the ad plays.<br><br>**Note**: Historical data shows that disabling this option has a minor negative impact to revenue. |
-| **End card** | (Does not apply to Banner Placements) Check **Skip end-card on close** to bypass the end card when the user closes the ad. The user can still install the app by interacting with the video, but will not get a call to action at the end of the video.<br><br>**Note**: Historical data shows that disabling this option has a significant negative impact to revenue. |
-| **Close instead of skip** | (Does not apply to Banner Placements) Check **Close instead of skip** to displays a close icon instead of a skip icon. |
 
 ## Implementing Placements in-game
 Implementing Placements in your game is a 3-step process:
