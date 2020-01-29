@@ -19,18 +19,21 @@ New to Unity Ads? Take care of these basics before implementation:
 ## Implementation
 Integration may vary, depending on your development platform.
 
-1. Integrate Unity Ads using the Monetization API: [Unity (C#)](https://unityads.unity3d.com/help/unity/integration-guide-unity#basic-implementation) | [iOS (Objective-C)](https://unityads.unity3d.com/help/ios/integration-guide-ios#basic-implementation) | [Android (Java)](https://unityads.unity3d.com/help/android/integration-guide-android#basic-implementation)
-2. Expand your basic ads integration: 
-  * Reward players for watching ads: [Unity (C#)](https://unityads.unity3d.com/help/unity/integration-guide-unity#implementing-rewarded-ads) | [iOS (Objective-C)](https://unityads.unity3d.com/help/ios/integration-guide-ios#implementing-rewarded-ads) | [Android (Java)](https://unityads.unity3d.com/help/android/integration-guide-android#implementing-rewarded-ads)
-  * Incorporate banner ads: [Unity (C#)](https://unityads.unity3d.com/help/unity/integration-guide-unity#implementing-banner-ads) | [iOS (Objective-C)](https://unityads.unity3d.com/help/ios/integration-guide-ios#implementing-banner-ads) | [Android (Java)](https://unityads.unity3d.com/help/android/integration-guide-android#implementing-banner-ads)
-  * Incorporate [Augmented Reality](https://unityads.unity3d.com/help/beta/ar-ads) (AR) ads.
-3. If your game uses in-app purchasing, integrate [IAP Promo](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromo.html).
-  * If you use Unity IAP: [Unity (C#) ](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoIntegration.html)
-  * If you use a custom IAP implementation: [Unity (C#)](https://unityads.unity3d.com/help/unity/purchasing-integration-unity) | [iOS (Objective-C)](https://unityads.unity3d.com/help/ios/purchasing-integration-ios) | [Android (Java)](https://unityads.unity3d.com/help/android/purchasing-integration-android)
-  * (Optional) Customize your Promos with [Native Promo](https://unityads.unity3d.com/help/beta/native-promo) assets.
-4. Convert your Ads and Promo Placements into [Personalized Placements](https://unityads.unity3d.com/help/monetization/placements#personalized-placements) to take advantage of Unity's revenue optimization features.
+#### Integrate Unity Ads using the Monetization API
+* [Unity (C#)](https://unityads.unity3d.com/help/unity/integration-guide-unity#basic-implementation) 
+* [iOS (Objective-C)](https://unityads.unity3d.com/help/ios/integration-guide-ios#basic-implementation)
+* [Android (Java)](https://unityads.unity3d.com/help/android/integration-guide-android#basic-implementation)
 
-![Flow chart for optimizing revenue](https://github.com/Applifier/unity-ads/wiki/monetization/OptimizingRevenue.png)
+#### Expand your basic ads integration 
+* Reward players for watching ads:
+  * [Unity (C#)](https://unityads.unity3d.com/help/unity/integration-guide-unity#implementing-rewarded-ads)
+  * [iOS (Objective-C)](https://unityads.unity3d.com/help/ios/integration-guide-ios#implementing-rewarded-ads)
+  * [Android (Java)](https://unityads.unity3d.com/help/android/integration-guide-android#implementing-rewarded-ads)
+* Incorporate banner ads:
+  * [Unity (C#)](https://unityads.unity3d.com/help/unity/integration-guide-unity#implementing-banner-ads)
+  * [iOS (Objective-C)](https://unityads.unity3d.com/help/ios/integration-guide-ios#implementing-banner-ads)
+  * [Android (Java)](https://unityads.unity3d.com/help/android/integration-guide-android#implementing-banner-ads)
+* Incorporate [Augmented Reality](https://unityads.unity3d.com/help/beta/ar-ads) (AR) ads.
 
 ## Manage, analyze, optimize
 Beyond implementation, Unity empowers you to fine-tune your strategy:

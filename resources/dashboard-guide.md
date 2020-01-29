@@ -144,7 +144,7 @@ You can filter the following metrics by Promotion and date range:
 * **Conversions**: The percent of exposed users that purchased the offer.
 * **Return Rate (7 days)**: The 7-day retention of users after exposure to a Promo offer.
 
-Hover over any metric breakdown in the timeline to view the full data for that day.
+**Note**: The IAP Promo feature is deprecated. However, if you have implemented Promotions in your game, the dashboard will continue reporting revenue until March 31, 2020. For more information, see the [FAQ](https://unityads.unity3d.com/help/resources/monetization-faq#why-are-personalized-placements-and-iap-promo-being-deprecated-).
 
 ### Monetization
 #### Placements
@@ -181,9 +181,7 @@ If you have additional questions or unique requests regarding ad filtering, [con
 Select **Monetization** > **In-App Purchases** from the left navigation bar to import and manage IAP Product Catalogs for your Project. For a complete guide, see documentation on [**Product Catalogs**](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoProducts.html). 
 
 #### IAP Promotions
-Select **Monetization** > **IAP Promotions** from the left navigation bar to create and manage IAP Promos for your Project. For a complete guide, see documentation on [**Promotions**](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoPromotions.html). 
-
-**Note**: IAP Promo is a deprecated feature that is no longer available. However, if you've already implemented it in your Project, resulting revenue statistics will appear here.  
+The IAP Promo feature is deprecated. For more information, see the [FAQ](https://unityads.unity3d.com/help/resources/monetization-faq#why-are-personalized-placements-and-iap-promo-being-deprecated-).
 
 ### Optimization
 Use unique analytics and machine learning features to fine-tune your games. 

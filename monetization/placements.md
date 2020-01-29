@@ -22,15 +22,13 @@ The **Placement name** you specify auto-generates a __Placement ID__, which you 
 ### Placement types
 When creating a new Placement, you must define its type:
 
-* Select __Personalized Placements__ to display both ads and in-app purchasing promotions, using machine learning-driven decisions about which to serve based on each player’s preferences and predictive __LTV__. 
 * Select **Non-rewarded** to show basic __interstitial__ ads or promotional content. Non-rewarded Placements allow players to skip the ad after a specified period of time.
 * Select **Rewarded** to allow players to opt-in to viewing ads or promotions in exchange for incentives. Rewarded Placements do not allow the player to skip the ad.
 * Select __Banner__ to create a dedicated Banner ad Placement. 
 
-![Creating a new Placement](https://github.com/Applifier/unity-ads/wiki/monetization/AddNewPlacement.png)
+**Note**: The Personalized Placement type is deprecated. For more information, see the [FAQ](https://unityads.unity3d.com/help/resources/monetization-faq#why-are-personalized-placements-and-iap-promo-being-deprecated-).
 
-**Note**: Each Unity Ads-enabled Project includes two default __Placements__ for your convenience:
-
+Each Unity Ads-enabled Project includes two default __Placements__ for your convenience:
 * ‘`video`’ is a non-rewarded Placement that serves __Video ad__ and __Playable ad__ formats, and allows users to skip the ad after 5 seconds.
 * ‘`rewardedVideo`’ is a rewarded Placement that serves __Video ad__ and __Playable ad__ formats, but does not allow skipping.
 
@@ -75,14 +73,3 @@ For comprehensive code integration instructions, read the documentation for your
 * [Unity developers (C#)](https://unityads.unity3d.com/help/unity/integration-guide-unity)
 * [iOS developers (Objective-C)](https://unityads.unity3d.com/help/ios/integration-guide-ios)
 * [Android developers (Java)](https://unityads.unity3d.com/help/android/integration-guide-android)
-
-## Personalized Placements
-__Personalized Placements__ optimize player experiences and lifetime value on an individual basis. Each player receives the most meaningful engagements to maximize player retention and revenue. Add high value in-game __IAP__ promotions into your rewarded or non-rewarded __Placement__ to supercharge your monetization performance. Unity’s machine learning algorithms show either your IAP offer or a video advertisement based on the highest predicted player __LTV__.
-
-[Watch an example video](https://www.youtube.com/watch?v=6FfwECid9Yg) that showcases rewarded Personalised Placements.
-
-For a comprehensive guide to implementing effective Personalized Placements, review the integration guide for your development platform:
-
-* [Personalized Placements for games made with Unity (C#)](https://unityads.unity3d.com/help/unity/personalized-placements-unity)
-* [Personalized Placements for iOS developers (Objective-C)](https://unityads.unity3d.com/help/ios/personalized-placements-ios)
-* [Personalized Placements for Android developers (Java)](https://unityads.unity3d.com/help/android/personalized-placements-android)

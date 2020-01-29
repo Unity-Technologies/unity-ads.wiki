@@ -34,18 +34,6 @@ Display ads are the basic full-screen interstitials that persist until the playe
 
 ![Example of a Display ad](https://github.com/Applifier/unity-ads/wiki/monetization/DisplayAd.png)
 
-### IAP Promos
-IAP Promos surface promotional assets for in-app purchase opportunities throughout your game. They generate revenue by driving traffic to your in-game store, and calling attention to attractive offers. Simply set up your Placements and configure your Product Catalog, then let Unity’s machine learning data model do the heavy lifting of delivering the right offer to the right player at the right time. 
-
-* [Learn about Promo](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromo.html)
-* [Integrate Promo (Unity IAP developers)](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoIntegration.html)
-* [Integrate Promo (Unity developers using a custom IAP solution)](https://unityads.unity3d.com/help/unity/purchasing-integration-unity)
-* [Integrate Promo (native iOS developers)](https://unityads.unity3d.com/help/ios/purchasing-integration-ios)
-* [Integrate Promo (native Android developers)](https://unityads.unity3d.com/help/android/purchasing-integration-android)
-* [Promo tips and tricks](https://unityads.unity3d.com/help/resources/iapPromo)
-
-![Example of an IAP Promo ad in-game](https://github.com/Applifier/unity-ads/wiki/monetization/SeasonalPromo.png)
-
 ### Playable ads
 Playable ads are ad units that enable the player to engage with the ad content through interaction. You can implement Playable ads through both rewarded and non-rewarded Placements.
 
