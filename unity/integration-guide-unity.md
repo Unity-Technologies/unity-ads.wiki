@@ -80,7 +80,7 @@ To display a full-screen interstitial ad using the [`Advertisements` API](https:
 #### Interstitial example
 ```
 using UnityEngine;
-using UnityEngine.Advertisement;
+using UnityEngine.Advertisements;
 
 public class InterstitialAdsScript : MonoBehaviour { 
 
