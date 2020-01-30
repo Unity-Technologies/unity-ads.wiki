@@ -63,7 +63,6 @@ As with `ads.txt` on the web, this file gives advertisers greater assurance that
 1. Under **Organization Settings** find **app-ads.txt**. The right panel displays a list of authorized sellers. 
 1. Open the file `app-ads.txt` if you have created it earlier, or create a blank file. 
 1. Copy and paste the list of sellers from the dashboard into this file. 
-1. Replace any fields shown in brackets with your personal information. 
 1. Save the file with the name `app-ads.txt`.
 1. Copy `app-ads.txt` to the root of your developer website.
 1. Define a "developer website" field on all store pages that host your apps. This field indicates the location of the `app-ads.txt` file so that advertising systems can find it.  
