@@ -59,13 +59,9 @@ As with `ads.txt` on the web, this file gives advertisers greater assurance that
 #### As a publisher, how do I adopt app-ads.txt for Unity monetization?
 
 1. Navigate to the [Operate dashboard](https://operate.dashboard.unity3d.com). 
-1. Select **Settings**. 
-1. Under **Organization Settings** find **app-ads.txt**. The right panel displays a list of authorized sellers. 
-1. Open the file `app-ads.txt` if you have created it earlier, or create a blank file. 
-1. Copy and paste the list of sellers from the dashboard into this file. 
-1. Save the file with the name `app-ads.txt`.
-1. Copy `app-ads.txt` to the root of your developer website.
-1. Define a "developer website" field on all store pages that host your apps. This field indicates the location of the `app-ads.txt` file so that advertising systems can find it.  
+1. Select **Settings** then scroll to the **app-ads.txt** section. 
+1. Copy and paste the list of sellers from the dashboard into your `app-ads.txt` file. If you don't already have one, create a new file and save it with the name `app-ads.txt`.
+1. Copy the `app-ads.txt` file to the root of your developer website. This is the website you defined in the "developer website" field on the store pages that host your apps.
 
 This list may change over time. Please check the settings page monthly, or whenever you are notified. 
 
