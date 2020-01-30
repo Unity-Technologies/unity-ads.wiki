@@ -54,7 +54,7 @@ Unity strongly supports implementing `app-ads.txt`. While it doesn’t solve all
 Over time, Unity expects mobile DSPs to enable advertisers to buy authorized inventory differently from unauthorized inventory. As this occurs, advertisers might also expect to pay a premium for this inventory, creating a strong incentive for publishers to adopt `app-ads.txt`. 
 
 #### Why should advertisers adopt app-ads.txt? 
-As with `ads.txt` on web, this file gives advertisers greater assurance that they are buying legitimate impressions from authorized re-sellers.
+As with `ads.txt` on the web, this file gives advertisers greater assurance that they are buying legitimate impressions from authorized re-sellers.
 
 #### As a publisher, how do I adopt app-ads.txt for Unity monetization?
 
