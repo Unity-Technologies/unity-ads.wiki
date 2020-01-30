@@ -65,10 +65,10 @@ As with `ads.txt` on the web, this file gives advertisers greater assurance that
 
 This list may change over time. Please check the settings page monthly, or whenever you are notified. 
 
-**Note:** To find your Unity Developer ID, select **Invoicing** from [Operate dashboard](https://operate.dashboard.unity3d.com).
-
 #### Are there additional resources? 
 
 For additional details, follow the step-by-step process documented in the [IAB app-ads.txt Publisher Advisory](https://iabtechlab.com/wp-content/uploads/2018/11/IABTechLab_-App-ads.txt_publisher_advisory.pdf). 
 
 For further reading, see [Implementation and FAQ](https://iabtechlab.com/ads-txt/).
+
+For more about `ads-app.txt` see this [blog](https://blogs.unity3d.com/2019/09/06/elevating-inventory-quality-app-ads-txt-and-open-measurement/).
