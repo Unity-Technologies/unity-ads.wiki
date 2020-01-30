@@ -37,47 +37,45 @@ We encourage you to read about deltaDNA’s robust [CRM and messaging tool](http
 
 ## Authorized Sellers for Apps FAQs
 #### What is Authorized Sellers for Apps? 
-In November 2018, the [IAB](https://www.iab.com/) Technology Laboratory released the Authorized Sellers for Apps (`app-ads.txt`) specifications, an extension of the original [Authorized Digital Sellers](https://iabtechlab.com/ads-txt-about/) (`ads.txt`) standard for protecting web ad inventory. `app-ads.txt` applies this functionality to ads in mobile apps, as well as over-the-top (OTT) video apps, allowing you to increase your pool of authorized digital advertising inventory while reducing fraud. For demand-side platforms (DSPs), it allows buyers to confidently purchase through approved seller accounts. 
+In November 2018, the [IAB](https://www.iab.com/) Technology Laboratory released the Authorized Sellers for Apps (`app-ads.txt`) specifications, an extension of the original [Authorized Digital Sellers](https://iabtechlab.com/ads-txt-about/) (`ads.txt`) standard for protecting web ad inventory. `app-ads.txt` applies this functionality to ads in mobile apps, as well as over-the-top (OTT) video apps, allowing you to increase your pool of authorized digital advertising inventory while reducing fraud. For demand-side platforms (DSPs), this file allows buyers to confidently purchase through approved seller accounts, because it defines seller relationships with the developers who host the file on their website. 
 
-#### Is this new? How does it differ from `ads.txt` on web or mobile web? 
-`app-ads.txt` provides the same functionality as `ads.txt`, but with a pointer from apps. The `ads.txt` file, which lists exchanges and other content owners that are authorized to sell space on a given site, normally resides in the root folder of a website. The `app-ads.txt` file for a given app also often resides on an associated website, with the app referencing that file location. 
+DSPs will use this file to learn the supply chain of inventory they are buying. Some DSPs will only buy from developers that have correctly implemented this file. Therefore, Unity recommends that developers host `ads-app.txt` on their Developer Website as described below.
 
-#### What problems are `app-ads.txt` intended to solve? 
+#### Is this new? How does it differ from ads.txt? 
+`app-ads.txt` provides the same functionality as `ads.txt`, but is found on the developer's website.
+
+#### What problems are this file intended to solve? 
 `app-ads.txt` is intended to protect advertisers from buying invalid or suspicious traffic, and to protect publishers from losing revenue to malicious sources intercepting their demand. 
 
-#### What is Unity’s position on `app-ads.txt`? 
-Unity strongly supports `app-ads.txt`. While it doesn’t solve all instances of wrongdoing in mobile exchanges, it does create a healthier ecosystem with greater accountability and transparency across the supply chain. 
+#### What is Unity’s position on app-ads.txt? 
+Unity strongly supports implementing `app-ads.txt`. While it doesn’t solve all instances of wrongdoing in mobile exchanges, it provides greater accountability and transparency across the supply chain. 
 
-#### What is the publisher benefit of adopting `app-ads.txt`?
+#### Why should publishers adopt app-ads.txt?
 Over time, Unity expects mobile DSPs to enable advertisers to buy authorized inventory differently from unauthorized inventory. As this occurs, advertisers might also expect to pay a premium for this inventory, creating a strong incentive for publishers to adopt `app-ads.txt`. 
 
-#### What is the advertiser benefit of adopting `app-ads.txt`? 
-As with `ads.txt` on web, advertisers will have greater assurance that they are buying legitimate impressions from authorized re-sellers.
+#### Why should advertisers adopt app-ads.txt? 
+As with `ads.txt` on web, this file gives advertisers greater assurance that they are buying legitimate impressions from authorized re-sellers.
 
-#### As a publisher, how do I adopt `app-ads.txt` for Unity monetization?
-Follow the step-by-step process documented in the [IAB app-ads.txt Publisher Advisory](https://iabtechlab.com/wp-content/uploads/2018/11/IABTechLab_-App-ads.txt_publisher_advisory.pdf). The key steps are detailed below for your convenience:
+#### As a publisher, how do I adopt app-ads.txt for Unity monetization?
 
-1. If you haven’t done so already, make sure the `"developer website"` field is current in the store pages hosting your apps. Advertising systems use such websites to retrieve the `app-ads.txt` file. 
-2. Upload a file named `app-ads.txt` to your website (please see the above specs for full details on file location), containing the list of authorized sellers of your app’s ad inventory per the official guidance. The content of the `app-ads.txt` file follows the same rules as `ads.txt` for web, with the only exception of subdomain directive (see the [spec](https://iabtechlab.com/ads-txt/) for details).
-3. Enter the following fields in your hosted `app-ads.txt` file: 
+3. Navigate to the [Operate dashboard](https://operate.dashboard.unity3d.com). 
+4. Select **Settings**. 
+5. Under **Organization Settings** find **app-ads.txt**. 
+5. The right panel displays a list of authorized sellers. 
+6. Open the file 'app-ads.txt' if you have created it earlier, or create a blank file. 
+3. Copy & paste the list of sellers from the dashboard into this file. 
+4. Modify the items shown in brackets (such as your Unity Developer ID). 
+5. Save the file with the name `app-ads.txt`.
+2. Copy 'app-ads.txt' to the root of your developer website.
+3. Define a "developer website" field on all store pages that host your apps. This field indicates the location of the `app-ads.txt` file so that advertising systems can find it.  
 
-```
-unity3d.com, [Developer ID], DIRECT, 96cabb5fbdde37a7
-telaria.com, rwd19-[Developer ID], RESELLER, 1a4e959a1b50034a
-tremorhub.com, rwd19-[Developer ID], RESELLER, 1a4e959a1b50034a
-loopme.com, 9621, RESELLER, 6c8d5f95897a5a3b
-```
+This list may change over time. Please check the settings page monthly, or whenever you are notified. 
 
-**Note**: The Developer ID can be found in the [Operate Dashboard](https://operate.dashboard.unity3d.com/), by selecting **Invoicing** for the left navigation menu. For example, if your Developer ID is `12345`, the fields would be entered as follows:
+**Note:** To find your Unity Developer ID, select **Invoicing** from [Operate dashboard](https://operate.dashboard.unity3d.com).
 
-```
-unity3d.com, 12345, DIRECT, 96cabb5fbdde37a7
-telaria.com, rwd19-12345, RESELLER, 1a4e959a1b50034a
-tremorhub.com, rwd19-12345, RESELLER, 1a4e959a1b50034a
-loopme.com, 9621, RESELLER, 6c8d5f95897a5a3b
-```
 
-**Important**: This list may change over time, but updates will always be reflected in this document.
+#### Are there additional resources? 
 
-#### Are there additional resources from the IAB that I can refer to?
-Yes. For further reading, see the [Implementation and FAQ](https://iabtechlab.com/ads-txt/) resources from the IAB. 
+For additional details, follow the step-by-step process documented in the [IAB app-ads.txt Publisher Advisory](https://iabtechlab.com/wp-content/uploads/2018/11/IABTechLab_-App-ads.txt_publisher_advisory.pdf). 
+
+For further reading, see [Implementation and FAQ](https://iabtechlab.com/ads-txt/).
