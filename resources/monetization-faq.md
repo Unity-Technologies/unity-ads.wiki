@@ -60,8 +60,7 @@ As with `ads.txt` on web, this file gives advertisers greater assurance that the
 
 1. Navigate to the [Operate dashboard](https://operate.dashboard.unity3d.com). 
 1. Select **Settings**. 
-1. Under **Organization Settings** find **app-ads.txt**. 
-1. The right panel displays a list of authorized sellers. 
+1. Under **Organization Settings** find **app-ads.txt**. The right panel displays a list of authorized sellers. 
 1. Open the file `app-ads.txt` if you have created it earlier, or create a blank file. 
 1. Copy and paste the list of sellers from the dashboard into this file. 
 1. Modify the items shown in brackets (such as your Unity Developer ID). 
@@ -72,7 +71,6 @@ As with `ads.txt` on web, this file gives advertisers greater assurance that the
 This list may change over time. Please check the settings page monthly, or whenever you are notified. 
 
 **Note:** To find your Unity Developer ID, select **Invoicing** from [Operate dashboard](https://operate.dashboard.unity3d.com).
-
 
 #### Are there additional resources? 
 
