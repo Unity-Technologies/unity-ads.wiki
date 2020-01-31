@@ -96,9 +96,15 @@ Unity allows you to allocate a portion of your ad revenue into an advertising bu
 ### Settings
 The Settings menu contains information pertinent to your Organization and related services.
 
+#### Organization info
+
 * **Organization name** is your Organization’s identifier on the developer dashboard.
 * **Organization Core ID** is required to pull data from the [Monetization Statistics API](http://unityads.unity3d.com/help/resources/statistics#using-the-monetization-stats-api).
 * **Developer ID** is required for implementing the `app-ads.txt` spec for Unified Auction Exchange’s [Authorized Sellers for Ads](https://unityads.unity3d.com/help/resources/monetization-faq#authorized-sellers-for-apps-faqs) certification. 
+
+#### app-ads.txt
+
+Game Developers should implement `app-ads.txt` as directed in order to optimize potential for revenue from Brand advertising. By the first half of 2020, many DSPs will start to only buy inventory properly authorized in the app-ads.txt. For more information about how to implement `app-ads.txt`, please see this [FAQ](https://unityads.unity3d.com/help/resources/monetization-faq?#authorized-sellers-for-apps-faqs). 
 
 ## Project-level navigation
 Select a Project to drill down into that Project’s dashboard settings. 
