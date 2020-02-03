@@ -43,7 +43,7 @@ An object class containing information about the buyer’s bid.
 | `id` | string | `"bidid": "1234567890123456789"` | Bidder-generated bid ID to assist with logging and tracking.<br><br>**Note**: This attribute is **required** in the response. |
 | `impid` | string | `"impid": "1"` | ID of the impression associated with this bid. This value matches the impression ID provided in the bid request.<br><br>**Note**: This attribute is **required** in the response. |
 | `price` | float | `"price": 0.78` | Bid price in cost per thousand impressions ([CPM](https://en.wikipedia.org/wiki/Cost_per_mille)). Unity Auction ignores values equal to or less than zero, or encrypted values.<br><br>**Note**: This attribute is **required** in the response. |
-| `adid` | string | `"adid": "12345678"` | Bidder-generated ID of a pre-loaded ad to be served if the bid wins.<br><br>**Note**: This attribute is **required** in the response. |
+| `adid` | string | `"adid": "12345678"` | Bidder-generated ID of a pre-loaded ad to be served if the bid wins. |
 | `nurl` | string | For more examples, see section on [Example bid responses](#example-bid-responses). | The win notice URL that Unity pings when an ad displays. This attribute also serves as the billable impression counter.<br><br>**Note**: Unity pings the `nURL` at the time of delivery and replaces the bid price macro (`${AUCTION_PRICE}`) with the actual price that the bid cleared (the second-highest bid value).<br><br>**Note**: This attribute is a **unique Unified Auction requirement**. |
 | `iurl` | string | `"iurl": "https://secure-datacenter.dsp.com/cr?id=12345678"` | URL without cache-busting to an image that is representative of the content of the campaign (for ad quality and safety checks). |
 | `cid` | string | `"cid": "1234"` | Bidder-generated campaign ID, to assist with ad quality checks. The iURL image should be representative of this collection of content. |
@@ -56,7 +56,6 @@ An object class containing information about the buyer’s bid.
 | `attr` | int array | `"attr": [1, 13]` | An array of attributes describing the creative. For a complete list of supported values, see table **5.3 Creative Attributes** in the [OpenRTB API guide](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf). |
 | `w` | int | `"h": 568` | Width of the creative in device independent pixels ([DIPS](https://en.wikipedia.org/wiki/Device-independent_pixel)).<br><br>**Note**: This field is **required for banner ads**, and recommended for all formats. |
 | `h` | int | `"w": 320` | Height of the creative in device independent pixels ([DIPS](https://en.wikipedia.org/wiki/Device-independent_pixel)).<br><br>**Note**: This field is **required for banner ads**, and recommended for all formats. |
-| `crtype` | string | `"crtype": "VAST` | The creative type of the ad asset. The following types are valid:<br><br><ul><li>`VAST`</li><li>`MRAID playable`</li><li>`MRAID video`</li><li>`MRAID AR`</li><li>`HTML`</li></ul>**Note**: This attribute is **required** in the response. |
 | `api` | int | `"api":7` | The API framework supported for this impression. A value of `7` signifies Open Measurement (OM) support. For more information, see documentation on [OM extensions](https://unityads.unity3d.com/help/programmatic/optimization#open-measurement-extensions). |
 
 ### bid.ext objects 
@@ -68,6 +67,7 @@ An object subclass extending the `bid` object.
 | `appname` | string | `"appname": "Example Game"` | App name of the app being advertised, if applicable. |
 | `storeurl` | string | `"storeurl": "https://itunes.apple.com/us/app/trash-dash/id1198634425?mt=8"` | App store URL of the app being advertised, if applicable.<br><br>**Note**: This attribute is a **unique Unified Auction requirement** for app advertisements. |
 | `length` | int | `"length": 15` | Length of the video in seconds, if applicable. |
+| `crtype` | string | `"crtype": "VAST"` | The creative type of the ad asset. The following types are valid:<br><br><ul><li>`VAST`</li><li>`VAST 2.0`</li><li>`VAST 3.0`</li><li>`VAST 4.0`</li><li>`VAST VPAID`</li><li>`VAST url`</li><li>`VAST VPAID url`</li><li>`MRAID playable`</li><li>`MRAID url`</li><li>`MRAID 2.0`</li><li>`BANNER`</li><li>`HTML`</li><li>`JS`</li></ul>**Note**: This attribute is **required** in the response. |
  
 ## Example bid responses 
 ### MRAID response 
@@ -96,7 +96,8 @@ An object subclass extending the `bid` object.
             "appsubcategory":["Adventure", "Action"] 
             "ext": { 
                 "unity": { 
-                    "mraidUrl": "" 
+                    "mraidUrl": "",
+                    "crtype": "MRAID display" 
                 } 
             } 
         }], 
@@ -137,7 +138,7 @@ An object subclass extending the `bid` object.
  			    "appname": "Example Game", 
  			    "storeurl": "https://itunes.apple.com/us/app/trash-dash/id1198634425?mt=8", 
  			    "length": 15, 
- 			    "creativetype": "VAST 2.0" 
+ 			    "crtype": "VAST" 
  		    } 
  		}] 
  	}] 
