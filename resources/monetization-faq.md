@@ -57,16 +57,16 @@ Over time, Unity expects mobile DSPs to enable advertisers to buy authorized inv
 As with `ads.txt` on the web, this file gives advertisers greater assurance that they are buying legitimate impressions from authorized re-sellers.
 
 #### As a publisher, how do I adopt app-ads.txt for Unity monetization?
+You will soon be able to easily configure an authorized sellers list from the Operate dashboard:
 
 1. Navigate to the [Operate dashboard](https://operate.dashboard.unity3d.com). 
-1. Select **Settings** then scroll to the **app-ads.txt** section. 
-1. Copy and paste the list of sellers from the dashboard into your `app-ads.txt` file. If you don't already have one, create a new file and save it with the name `app-ads.txt`.
-1. Copy the `app-ads.txt` file to the root of your developer website. This is the website you defined in the "developer website" field on the store pages that host your apps.
+2. Select **Settings** then scroll to the **app-ads.txt** section. 
+3. Copy and paste the list of sellers from the dashboard into your `app-ads.txt` file. If you don't already have one, create a new file and save it with the name `app-ads.txt`.
+4. Copy the `app-ads.txt` file to the root of your developer website. This is the website you defined in the "developer website" field on the store pages that host your apps.
 
 This list may change over time. Please check the settings page monthly, or whenever you are notified. 
 
 #### Are there additional resources? 
-
 For additional details, follow the step-by-step process documented in the [IAB app-ads.txt Publisher Advisory](https://iabtechlab.com/wp-content/uploads/2018/11/IABTechLab_-App-ads.txt_publisher_advisory.pdf). 
 
 For further reading, see [Implementation and FAQ](https://iabtechlab.com/ads-txt/).
