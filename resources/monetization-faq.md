@@ -27,6 +27,8 @@ We encourage you to read about deltaDNA’s robust [CRM and messaging tool](http
 #### [Why am I not seeing any revenue, even with 100 impressions?](https://unityads.unity3d.com/help/resources/revenue-and-payment#analyzing-revenue)
 #### [Is revenue earned by completed views, or based on installs?](https://unityads.unity3d.com/help/resources/best-practices#understanding-how-ads-generate-revenue)
 #### [How much money can I expect to make with my game?](https://unityads.unity3d.com/help/resources/revenue-and-payment#monetization-factors)
+#### What is Authorized Sellers for Apps? 
+Authorized Sellers for Apps (app-ads.txt) is an [IAB](https://www.iab.com/) initiative to combat fraud and create transparency in the advertising ecosystem. While implementing app-ads.txt is not manadatory, failing to do so will cause developers to lose significant revenue. For more information, see documentation on [app-ads.txt support](https://unityads.unity3d.com/help/resources/app-ads-txt-support).
 
 ## Payment FAQs
 #### [How does the payment process work?](https://unityads.unity3d.com/help/resources/revenue-and-payment#payment)
@@ -35,40 +37,4 @@ We encourage you to read about deltaDNA’s robust [CRM and messaging tool](http
 #### [When can I expect to be paid?](https://unityads.unity3d.com/help/resources/revenue-and-payment#minimum-payout-amount-and-fulfillment)
 #### [My earnings balance was deducted by the amount invoiced, but I have yet to receive payment. What is the reason for this?](https://unityads.unity3d.com/help/resources/revenue-and-payment#minimum-payout-amount-and-fulfillment)
 
-## Authorized Sellers for Apps FAQs
-#### What is Authorized Sellers for Apps? 
-In November 2018, the [IAB](https://www.iab.com/) Technology Laboratory released the Authorized Sellers for Apps (`app-ads.txt`) specifications, an extension of the original [Authorized Digital Sellers](https://iabtechlab.com/ads-txt-about/) (`ads.txt`) standard for protecting web ad inventory. `app-ads.txt` applies this functionality to ads in mobile apps, as well as over-the-top (OTT) video apps, allowing you to increase your pool of authorized digital advertising inventory while reducing fraud. For demand-side platforms (DSPs), this file allows buyers to confidently purchase through approved seller accounts, because it defines seller relationships with the developers who host the file on their website. 
 
-DSPs will use this file to learn the supply chain of inventory they are buying. Some DSPs will only buy from developers that have correctly implemented this file. Therefore, Unity recommends that developers host `ads-app.txt` on their Developer Website as described below.
-
-#### Is this new? How does it differ from ads.txt? 
-`app-ads.txt` provides the same functionality as `ads.txt`, but is found on the developer's website.
-
-#### What problems are this file intended to solve? 
-`app-ads.txt` is intended to protect advertisers from buying invalid or suspicious traffic, and to protect publishers from losing revenue to malicious sources intercepting their demand. 
-
-#### What is Unity’s position on app-ads.txt? 
-Unity strongly supports implementing `app-ads.txt`. While it doesn’t solve all instances of wrongdoing in mobile exchanges, it provides greater accountability and transparency across the supply chain. 
-
-#### Why should publishers adopt app-ads.txt?
-Over time, Unity expects mobile DSPs to enable advertisers to buy authorized inventory differently from unauthorized inventory. As this occurs, advertisers might also expect to pay a premium for this inventory, creating a strong incentive for publishers to adopt `app-ads.txt`. 
-
-#### Why should advertisers adopt app-ads.txt? 
-As with `ads.txt` on the web, this file gives advertisers greater assurance that they are buying legitimate impressions from authorized re-sellers.
-
-#### As a publisher, how do I adopt app-ads.txt for Unity monetization?
-You will soon be able to easily configure an authorized sellers list from the Operate dashboard:
-
-1. Navigate to the [Operate dashboard](https://operate.dashboard.unity3d.com). 
-2. Select **Settings** then scroll to the **app-ads.txt** section. 
-3. Copy and paste the list of sellers from the dashboard into your `app-ads.txt` file. If you don't already have one, create a new file and save it with the name `app-ads.txt`.
-4. Copy the `app-ads.txt` file to the root of your developer website. This is the website you defined in the "developer website" field on the store pages that host your apps.
-
-This list may change over time. Please check the settings page monthly, or whenever you are notified. 
-
-#### Are there additional resources? 
-For additional details, follow the step-by-step process documented in the [IAB app-ads.txt Publisher Advisory](https://iabtechlab.com/wp-content/uploads/2018/11/IABTechLab_-App-ads.txt_publisher_advisory.pdf). 
-
-For further reading, see [Implementation and FAQ](https://iabtechlab.com/ads-txt/).
-
-For more about `ads-app.txt` see this [blog](https://blogs.unity3d.com/2019/09/06/elevating-inventory-quality-app-ads-txt-and-open-measurement/).
