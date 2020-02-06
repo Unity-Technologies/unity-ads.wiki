@@ -63,7 +63,7 @@ For example for an AppsFlyer Tracking URL:
 ```
 https://app.appsflyer.com/id1063631875?idfa={ifa}&c={campaign_name}&af_sub2={source_game_id}&redirect=false
 ```
-will be appear as:
+will appear as:
 
 ```
 https://app.appsflyer.com/id1063631875?idfa=9C528B70-E96D-4590-8766-2A40ED2B3573&c=Unity_Android_USA_Target&af_sub2=33333&redirect=false
