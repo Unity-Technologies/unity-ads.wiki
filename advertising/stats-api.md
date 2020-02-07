@@ -1,6 +1,6 @@
 /*
 Title: Advertising Statistics API
-Sort: 9
+Sort: 10
 */
 
 ## Overview
