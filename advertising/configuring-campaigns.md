@@ -291,11 +291,11 @@ When you save the attribution link, the dashboard checks for errors to validate 
 
 #### Troubleshooting
 
-**Symptoms:**
+**Symptoms**
 
 You see a zero conversion rate, because Unity stops delivering a campaign, or the attribution partner reporting doesn’t show starts, views, or installs.
 
-**Cause:** 
+**Cause** 
 
 Even if a URL passes the validation it might still be incorrect due to a typographical error or other issue. 
 
