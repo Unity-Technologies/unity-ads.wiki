@@ -246,21 +246,65 @@ Select the edit icon, then check all desired options:
  
 Select **SAVE** to apply your preferences.
 
-## Tracking Links
-Specify URLs with which to track impression engagement. These URLs help gauge campaign performance by tracking when users interact with your ad video through this campaign:
+## Attribution tracking links
 
-### Start 
-The attribution event executes before a video begins.
+Three events can be measured to count user interactions with your video ad campaign:
 
-### View 
-The attribution event executes when the video ends.
+* Starts (Impressions)
+* Completed views
+* Clicks
 
-### Click 
-The attribution event executes when a user clicks the download button.
+To accurately report these events, you must obtain **attribution tracking links** from a 3rd-party or in-house attribution service. This section explains how to use the Aquire dashboard to tie these links to campaigns. 
 
-**Note:** Campaigns require a **Click** attribution link. However, we recommend assigning **Start** or **View** impression attribution links as well, in order to support higher conversion rate.
+### Where do I get attribution tracking links? 
 
-For more information on attribution links, see documentation on **[Server-to-server install tracking](https://unityads.unity3d.com/help/advertising/s2s-install-tracking)**.
+See  **[Server-to-server install tracking](https://unityads.unity3d.com/help/advertising/s2s-install-tracking)** to learn where to get the attribution tracking links you need for this step. 
+
+### Setting the links
+
+Once you have obtained your links:
+
+1. Navigate to the [Acquire dashboard](http://acquire.dashboard.unity3d.com/)
+2. Click **Campaigns**, then select the app and campaign name that you want to track. 
+3. Scroll to **Attribution links**.
+4. Click the edit icon, then copy the appropriate URLs to the appropriate matching fields. 
 
 
+| **Setting** | **Description** | **Requirements** |
+| ---------- | --------------- | ------------------ |
+| `Start (Impression)` | Fired when players start viewing the video. The start link executes right before the ad begins to play. This will help you measure reach. |  `Recommended`|
+| `Completed view` |Fired when players finish watching the video. <br><br>**Note**: To set this, click **Show advanced**.| `Optional` |
+| `Click` | Fired when players download the advertised game.<br> | `Required`|
+
+**Note:** Campaigns require a **Click** attribution link. However, we recommend assigning **Start** or **View** impression attribution links as well. Collecting these settings will help you compare campaigns. 
+
+##### URL formatting requirements
+
+IMPORTANT: Make sure ALL your links comply with the following requirements otherwise the attribution will not work correctly:
+
+* URL and any redirection uses HTTPS
+* URL contains at least the (ifa) dynamic custom token
+* HTTP redirections should be done via HTTP 3XX codes and not via HTML/Javascript
+* URL cannot redirect to the App Store or Google Play
+
+When you save the attribution link, the dashboard checks for errors to validate  that the URL is syntactically correct. 
+
+#### Troubleshooting
+
+**Symptoms:**
+
+You see a zero conversion rate, because Unity stops delivering a campaign, or the attribution partner reporting doesn’t show starts, views, or installs.
+
+**Cause:** 
+
+Even if a URL passes the validation it might still be incorrect due to a typographical error or other issue. 
+
+**Solution**
+
+* Check the attributions links carefully and correct typographical errors.
+* Ensure that the attribution links follow the URL formatting rules listed above. 
+* Be certain you have the appropriate attribution link in the appropriate field. (For example, do not put a **Completed view** link in the **Click** field.) 
+
+### Where to learn more
+To learn more about attribution links, see **[Server-to-server install tracking](https://unityads.unity3d.com/help/advertising/s2s-install-tracking)**.
 [⇧ Back to top](#overview)
