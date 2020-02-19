@@ -289,7 +289,7 @@ IMPORTANT: Make sure ALL your links comply with the following requirements other
 
 When you save the attribution link, the dashboard checks for errors to validate  that the URL is syntactically correct. 
 
-#### Troubleshooting
+### Troubleshooting
 
 **Symptoms**
 
@@ -307,4 +307,5 @@ Even if a URL passes the validation it might still be incorrect due to a typogra
 
 ### Where to learn more
 To learn more about attribution links, see **[Server-to-server install tracking](https://unityads.unity3d.com/help/advertising/s2s-install-tracking)**.
+
 [⇧ Back to top](#overview)
