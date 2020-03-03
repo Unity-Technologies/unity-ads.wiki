@@ -172,14 +172,20 @@ Use the dashboard interface to set eCPM targets by app store, region, and Placem
 You can also update targets by uploading a CSV file. You can download the template from the dashboard, or export your existing targets by clicking **Download**. Click **Upload** to import your updated file.
 
 #### Ad filters
-Select **Monetization** > **Ad Filters** to refine your ad strategy by targeting specific demographics with specific content. 
+Select **Monetization** > **Ad Filters** to refine your ad strategy by choosing your specific content preferences. 
 
 **Note**: While ad filters are often advantageous, blocking content categories or applying age limits can negatively impact your revenue by creating a smaller pool of bidders. For more information on this trade off, please read our [best practices guide](https://unityads.unity3d.com/help/resources/best-practices).
 
 ![Ad content filters](https://github.com/Applifier/unity-ads/wiki/resources/ContentFilters.png)
 
 * **Category filtering**: Click the edit icon to edit category exclusions for each platform. Check the categories you wish to include, then click **Save** to confirm your settings.
-* **Age limits**: Click the edit icon to specify the appropriate age limit for your game on each platform. Advertisements targeting older audiences will not be allowed to bid on your impressions. Click **Save** to confirm your settings. 
+* **Age limits**: Click the edit icon to specify the appropriate age limit for your game on each platform. Unity rates ad creatives as part of its [moderation](https://unityads.unity3d.com/help/advertising/configuring-campaigns#moderation) process. Advertisements targeting older audiences will not be allowed to bid on your impressions. Click **Save** to confirm your settings.
+
+Both Google and Apple introduced requirements to ensure that apps that are directed at children and serve ads are safe to use. If you serve ads in your app and wish to participate in Google’s [Designed for Families](https://developer.android.com/google-play/guides/families) program or the [Apple Kids Category](https://developer.apple.com/app-store/review/guidelines/#kids-category), you must configure the [**Age designation** setting](https://unityads.unity3d.com/help/resources/dashboard-guide#project-info) to **This app is directed to children under the age of 13**, and set your **Age limits** filter to **Do not show ads rated 13+** or stricter.
+
+**Note**: Configuring the **Age designation** setting to **This app is directed to children under the age of 13** does not automatically set your age filters accordingly. If you wish to participate in these categories, you must also set the age filter manually. 
+
+**Important**: Unity does not provide legal advice. Therefore the information on this page is not a substitute for reading the Apple App Store or Google Play guidelines, applicable publisher terms, or seeking your own legal counsel to determine the legal requirements of your business and processes, and how to address them.
 
 If you have additional questions or unique requests regarding ad filtering, [contact Unity Ads support](mailto:unityads-support@unity3d.com).
 
@@ -227,7 +233,7 @@ Find the following properties for your Project here:
 
 - **Project name** is the name of your Project. Though you cannot edit this setting here, Organization __owners__ can do so by navigating to the [Develop dashboard tab](https://developer.cloud.unity3d.com/), then selecting **Settings** > **General**, and following the prompts to rename your Project. 
 - __Project ID__ is a unique identifier for your Project. 
-- **Age designation** indicates whether your Project is directed at children under the age of 13 in the United States (required for [COPPA](https://www.ftc.gov/enforcement/rules/rulemaking-regulatory-reform-proceedings/childrens-online-privacy-protection-rule) compliance). If you need to change your COPPA compliance designation, please [contact Unity Ads support](mailto:unityads-support@unity3d.com).
+- **Age designation** indicates whether your Project is directed at children under the age of 13 in the United States (required for [COPPA](https://www.ftc.gov/enforcement/rules/rulemaking-regulatory-reform-proceedings/childrens-online-privacy-protection-rule) compliance).
 
 ![Locating your Project-specific information.](https://github.com/Applifier/unity-ads/wiki/resources/ProjectInfo.png)
 
