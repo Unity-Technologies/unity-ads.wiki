@@ -30,7 +30,9 @@ For more information on creative pack assets, see documentation on [creative ass
 When finished uploading creative assets, click **CREATE**. Your new creative pack now appears in the campaign’s **Creative Packs** list with a **Processing** status. This status indicates that your creative pack is undergoing moderation (see section on **Moderation** below). Click **ASSIGN** to choose which creative packs to include with the campaign. Note that selecting the downward arrow expands the creative pack’s details.
 
 ### Moderation
-All new creative packs undergo a moderation process to ensure they adhere to Unity's [advertising content policies](https://unity3d.com/legal/advertising-content-policy) before running in a live campaign. The review automatically triggers when a new creative pack’s associated campaign goes live for the first time. No further action is required of you.
+All new creative packs undergo a moderation process when their associated campaigns go live for the first time. Moderation ensures that creatives adhere to Unity's advertising [content policies](https://unity3d.com/legal/advertising-content-policy). During moderation, Unity also age rates content according to app store publisher guidelines. Publishers can [filter the ads](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-filters) that show in their apps based on these ratings. 
+
+You must set a campaign with new creatives to **Live** in order to trigger moderation. If a creative has already been approved for use in other campaigns, it does not need to be moderated again.
 
 **Note:** Campaigns must contain at least one approved creative pack to go live. If your live campaign includes a mix of approved and pending creative packs, the pending ones will automatically run once approved. 
 
