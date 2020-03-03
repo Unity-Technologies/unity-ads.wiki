@@ -13,6 +13,8 @@ Sort: 8
 #### [Is it possible to block ads from certain developers?](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-content-filters)
 #### [Can the daily number of available ads be limited?](https://unityads.unity3d.com/help/resources/statistics#fill-rate)
 #### [Can Unity Ads be implemented through mediation?](https://unityads.unity3d.com/help/monetization/getting-started)
+#### What are the requirements for participating in the Google Designed for Families program or the Apple Kids Category?
+You must onfigure your [**Age designation** setting](https://unityads.unity3d.com/help/resources/dashboard-guide#project-info) to **This app is directed to children under the age of 13**, and your [age limit filters](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-filters) to **Do not show ads rated 13+** or stricter.
 #### Why are Personalized Placements and IAP Promo being deprecated?
 Unity has deprecated Personalized Placements and IAP Promo in order to reallocate resources for two recent live ops acquisitions, deltaDNA and ChilliConnect. Incorporating these companies will provide a holistic platform with which to engage players, improve user experiences, increase retention, and build robust, profitable businesses. If you've already implemented IAP Promo or Personalized Placements, they will continue to function normally until March 31, 2020. This allows ample time to remove them from your game. After March 31st, these features will be removed from the developer dashboard.
 
