@@ -76,7 +76,7 @@ import com.unity3d.ads.UnityAds;
 public class InitializeAdsScript extends AppCompatActivity implements View.OnClickListener, IUnityAdsListener {
 
     private String unityGameID = "1234567";
-    private Bool testMode = true;
+    private Boolean testMode = true;
 
     @Override
     protected void onCreate (Bundle savedInstanceState) {
@@ -129,7 +129,7 @@ import com.unity3d.ads.UnityAds;
 public class ShowInterstitialAds extends AppCompatActivity implements View.OnClickListener, IUnityAdsListener {
 
     private String unityGameID = "1234567";
-    private Bool testMode = true;
+    private Boolean testMode = true;
     private String placementId = “interstitial”;
 
     @Override
@@ -191,7 +191,7 @@ import com.unity3d.ads.UnityAds;
 public class ShowRewardedAds extends AppCompatActivity implements View.OnClickListener, IUnityAdsListener {
 
     private String unityGameID = "1234567";
-    private Bool testMode = true;
+    private Boolean testMode = true;
     private String placementId = “rewarded”;
 
     @Override
@@ -260,7 +260,7 @@ import android.widget.Button;
 public class RewardedAdsButton extends AppCompatActivity implements View.OnClickListener, IUnityAdsListener {
 
     private String unityGameID = "1234567";
-    private Bool testMode = true;
+    private Boolean testMode = true;
     private String placementId = “rewardedButton”;
     private Button rewardedAdsButton;
 
@@ -343,7 +343,7 @@ import android.view.View;
 
 public class UnityBannerExample extends Activity {
     private String unityGameId = “1234567”;
-    private Bool testMode = true;
+    private Boolean testMode = true;
     private String placementId = “banner”;
     private View bannerView;
 
