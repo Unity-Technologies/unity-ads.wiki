@@ -7,14 +7,14 @@ Sort: 1
 This documentation suite helps advertisers acquire users through Unity’s self-serve ad [Campaigns dashboard](https://acquire.dashboard.unity3d.com). Use the dashboard to quickly and easily create high-performing advertising campaigns for your apps. 
 
 ### Quick links
-* [Creating a Unity Developer Network account](#creating-a-unity-developer-network-account)
+* [Creating a Unity Developer ID](#creating-a-unity-developer-id)
 * [Adding apps to the Campaigns dashboard](#adding-apps-to-the-campaigns-dashboard)
 * [Creating campaigns](#creating-campaigns)
 * [Configuring campaigns](#configuring-campaigns)
 * [Optimizing campaigns](#optimizing-campaigns)
 
-## Creating a Unity Developer Network account
-To get started, create a Unity Developer Network (UDN) account. If you already have one, skip this step.
+## Creating a Unity Developer ID
+To get started, create a Unity Developer ID. If you already have one, skip this step.
 
 1. Click [here](http://id.unity.com) to access the Unity ID login page and choose to create an account.
 2. Follow the instructions to create a user ID and password.
