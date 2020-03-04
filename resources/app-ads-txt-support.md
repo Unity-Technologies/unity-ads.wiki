@@ -6,7 +6,7 @@ Sort: 6
 ## Overview
 app-ads.txt is an [IAB](https://www.iab.com/) initiative to combat fraud and create transparency in the advertising ecosystem. App developers host the _app-ads.txt_ file on their site, which lists the developer’s authorized sellers. Brand advertisers and demand-side platforms (DSPs) scrape the file and cross-reference it when they buy ad inventory programmatically via exchanges, supply-side platforms (SSPs), and ad networks to verify the legitimacy of the sellers they bought the app inventory from. 
 
-While implementing app-ads.txt is not manadatory, failing to do so will cause developers to lose significant revenue. DSPs use this file to understand the supply chain of inventory they are buying. Some DSPs will only buy from developers that have correctly implemented this file. Developers that properly declare their authorized sellers help advertisers greatly reduce the risk of counterfeit inventory, which over time funnels more advertising dollars to quality developers. 
+While implementing app-ads.txt is not mandatory, failing to do so will cause developers to lose significant revenue. DSPs use this file to understand the supply chain of inventory they are buying. Some DSPs will only buy from developers that have correctly implemented this file. Developers that properly declare their authorized sellers help advertisers greatly reduce the risk of counterfeit inventory, which over time funnels more advertising dollars to quality developers. 
 
 For more information, read the [IAB Teach Lab spec](https://iabtechlab.com/wp-content/uploads/2019/03/app-ads.txt-v1.0-final-.pdf) and Unity's blog on [elevating inventory quality](https://blogs.unity3d.com/2019/09/06/elevating-inventory-quality-app-ads-txt-and-open-measurement/).
 
