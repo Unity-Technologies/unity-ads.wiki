@@ -17,12 +17,11 @@ This guide covers integration for implementing Unity Ads in your made-with-Unity
 * [Banner ads](#banner-ads)
 * [Integration for Personalized Placements](#integration-for-personalized-placements)
 * [Testing your implementation](#testing)
-* [Advanced monetization suggestions](#optimizing-your-revenue)
 
 ## Basic ads implementation
 ### Configuring your Project
 #### Setting build targets
-Configure your Project for a supported platform using the [Build Settings window](https://docs.unity3d.com/2018.1/Documentation/Manual/BuildSettings.html). Set the platform to **iOS** or **Android**, then click **Switch Platform**.
+Configure your Project for a supported platform using the [Build Settings window](https://docs.unity3d.com/Manual/BuildSettings.html). Set the platform to **iOS** or **Android**, then click **Switch Platform**.
 
 ![Setting build targets in the Unity Editor](https://github.com/Applifier/unity-ads/wiki/unity/BuildTargets.png)
 
@@ -272,14 +271,3 @@ Prior to publishing your game, enable test mode by following these steps:
 In the Unity Editor, click the play button to run your Project and test your ads implementation.
 
 **Note**: You must enable test mode before testing ads integration, to avoid getting flagged for fraud.
-
-## Optimizing your revenue
-Congratulations on implementing Unity Ads! Our goal is to make it easy for you to maximize your revenue. With that in mind, consider these next steps:
-
-* Does your game use in-app purchasing (IAP)?
-    * If yes, implement [IAP Promo](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromo.html) to promote your in-app offers.
-    * If no, create an in-app store with [Unity IAP](https://docs.unity3d.com/2018.1/Documentation/Manual/UnityIAP.html).
-* When you have Ads and IAP Promo set up, use [Personalized Placements](https://unityads.unity3d.com/help/monetization/placements#personalized-placements) to turbocharge your ads and IAP strategy and provide revenue lift for your entire game.
-* Review our [Best practices](https://unityads.unity3d.com/help/resources/best-practices) guide for insight on how to design effective ad mechanics.
-
-[Back to top](#overview)
