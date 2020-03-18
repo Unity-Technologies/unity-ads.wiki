@@ -118,14 +118,18 @@ In the same scenario, if you earn $50 in March, then $50 in April, the accumulat
 When you’ve finished specifying your payment method and minimum amount, click the **Create** button to save your selections.
 
 ### Revenue transfers
-Unity allows you to allocate a portion of your ad revenue into an advertising budget on the [Acquire dashboard](https://acquire.dashboard.unity3d.com/). To set up a revenue transfer:
+Unity allows you to allocate a portion of your ad revenue into an advertising budget on the [Acquire dashboard](https://acquire.dashboard.unity3d.com/). 
+
+**Note**: The minimum transfer amount is currently 10,000 USD. The option to transfer revenue only appears if you have at least that much in your available payout balance. The maximum transfer amount is limited to the funds available in your payout balance.   
+
+To set up a revenue transfer:
 
 1. On the [Operate dashboard](https://operate.dashboard.unity3d.com/), select **Finance** from the left navigation bar. 
-2. Under **Transaction history**, click **Request transfer**.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/OrgRevenueTransfer.png)
+2. Under **Transaction history**, click **Request transfer**.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/OrgRevenueTransfer.png)<br>
 3. In the revenue transfer dialogue, add the amount you want to transfer, then choose the advertiser org you want to transfer to from the dropdown menu.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/OrgRequestTransfer.png)<br>**Important**: You must be the Owner of the publisher Organization to request a revenue transfer. However, you may transfer funds to any Organization you belong to, regardless of role. For more information, see documentation on [managing your Organization](https://docs.unity3d.com/Manual/OrgsManagingyourOrganization.html).<br><br>
 4. Click **Request**.
 
-The minimum transfer amount is currently 10,000 USD. The maximum transfer amount is limited to the funds available in your payout balance. Transfers may take up to 5 business days to finalize. For questions, please [contact](mailto:unityads-support@unity3d.com) Unity Ads support.
+Transfers may take up to 5 business days to finalize. For questions, please [contact](mailto:unityads-support@unity3d.com) Unity Ads support.
 
 [Learn more](https://blogs.unity3d.com/2020/01/08/7-steps-to-grow-your-game-with-paid-user-acquisition/) about driving user acquisition with Unity advertising.
 
