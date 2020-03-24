@@ -37,13 +37,12 @@ To create automated reports on a specified cadence:
 ## Using the Monetization Stats API
 The Monetization Stats API allows you to retrieve monetization data directly in CSV format. The API fetches the same statistics that are available on the developer dashboard, however you can use it to programmatically pull data for your own uses.
 
-**Note**: The [Applifier Statistics API](#using-the-applifier-stats-api) is supported, but will be depricated in the future. If you use the Applifier API, Unity recommends [migrating](#migrating-from-the-applifier-api) to the new API.
+**Important**: Mediation partners need a Unity API key in order to gather accurate reporting for the Unity Ads network. If you already use the deprecated [Applifier Statistics API](#using-the-applifier-stats-api) in your mediated integration, please consult your mediation partner before [migrating](#migrating-from-the-applifier-api) to the Monetization Statistics API. Note that you can still use the Monetization Statistics API to ping Unity's network for reporting data directly. All unmediated customers can safely migrate to the new API.   
 
 ### Authentication
-The endpoint uses an API key from the [Operate dashboard](https://operate.dashboard.unity3d.com/). To find it:
+The endpoint uses an API key from the [Operate dashboard](https://operate.dashboard.unity3d.com/). Select **Ads Data Export** > **API Access** on the left navigation bar, then copy the API key from the **Monetization API Access** section, or click **Create api key** if none exists.
 
-1. From the **Operate** tab of the developer dashboard, select **Ads Data Export** > **API Access** on the left navigation bar.
-2. In the **Monetization API Access** section, copy the provided API key, or select **Create api key** if none exists.
+**Note**: The Monetization Statistics API generates a unique key for each user. For mediation integration purposes, any individual's key will work for the entire Organization.
 
 You must include the API key as the `"apikey=<token>"` query parameter, or using the authentication header `"Authorization: Token <token>"`.
 
@@ -105,6 +104,8 @@ The endpoint returns the following status codes indicating the result of the req
 | `503` | The service is unavailable. |
 
 ### Migrating from the Applifier API
+**Important**: The Applifier Statistics API is deprecated, but still works for mediated customers while their mediation partners update their API calls. Before migrating to the new API, please consult your mediation partner.
+
 Many changes from the [Applifier API](#using-the-applifier-stats-api) are not backwards compatible. However, they are not time consuming, and only require minor modifications. The following section highlights those changes, and guidance on how to adapt to the new API.
 
 The following main differences apply:
