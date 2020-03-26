@@ -8,6 +8,8 @@ app-ads.txt is an [IAB](https://www.iab.com/) initiative to combat fraud and cre
 
 While implementing app-ads.txt is not mandatory, failing to do so will cause developers to lose significant revenue. DSPs use this file to understand the supply chain of inventory they are buying. Some DSPs will only buy from developers that have correctly implemented this file. Developers that properly declare their authorized sellers help advertisers greatly reduce the risk of counterfeit inventory, which over time funnels more advertising dollars to quality developers. 
 
+**Important**: Implementing app-ads.txt is required for publishers that show banner ads. Not doing so will result in significantly decreased banner demand.
+
 For more information, read the [IAB Teach Lab spec](https://iabtechlab.com/wp-content/uploads/2019/03/app-ads.txt-v1.0-final-.pdf) and Unity's blog on [elevating inventory quality](https://blogs.unity3d.com/2019/09/06/elevating-inventory-quality-app-ads-txt-and-open-measurement/).
 
 ## Implementation
