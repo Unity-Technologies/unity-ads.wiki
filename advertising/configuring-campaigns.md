@@ -10,7 +10,8 @@ This article provides a comprehensive look at each setting for your campaigns. A
 * [Bids](#bids)
 * [Budgets](#budgets)
 * [Scheduling](#scheduling)
-* [User targeting](#targeting)
+* [App targeting](#app-targeting)
+* [Device targeting](#device-targeting)
 * [Attribution tracking links](#attribution-links)
 
 ## Creative packs
