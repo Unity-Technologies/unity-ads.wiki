@@ -257,7 +257,6 @@ Both LAT-enabled and LAT-disabled segments are included in campaigns by default,
 2. Ensure that you’ve entered a valid attribution tracking link from a provider that supports LAT (see [the list](#Attribution partners and LAT) above.) 
 3. Scroll to **Device Settings > Limited ad tracking** and click the edit icon.
 4. Uncheck the segment you want this campaign to ignore. For example: 
-
 <br><br><ul><li> To target devices with LAT enabled (cannot receive interest-based ads), only check Devices with LAT switched on. <br>![Limited ad tracking set to on.](https://github.com/Applifier/unity-ads/wiki/advertising/LATon.png)</li><li>To target devices with LAT disabled (can receive interest-based ads), only check Devices with LAT switched off.</li></ul>
 
 #### Troubleshooting 
