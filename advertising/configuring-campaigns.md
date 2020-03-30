@@ -4,7 +4,7 @@ Sort: 2
 */
 
 ## Overview
-This article provides a comprehensive look at each setting for your campaigns. Access campaigns through the [Developer Dashboard](https://acquire.dashboard.unity3d.com).
+This article provides a comprehensive look at each setting for your campaigns. Access campaigns through the [Acquire dashboard](https://acquire.dashboard.unity3d.com).
 
 * [Creative packs](#adding-a-new-creative-pack) 
 * [Bids](#bids)
@@ -227,12 +227,12 @@ Select the edit icon, then select a **Minimum OS version** and a **Maximum OS ve
 ### Device (Apple only)
 Select the edit icon, then check all desired iOS devices. Select **SAVE** to apply your preferences.
 
-#### Limited ad tracking 
+### Limited ad tracking 
 Players with iOS devices can enable the Limited Ad Tracking (LAT) setting on their devices to opt out of interest-based advertising. Use the LAT targeting setting in the dashboard to fine-tune your campaign bidding based on a a device’s LAT setting. This allows you to create separate campaigns and bids targeting users with LAT on or off if you value those users differently.
 
 For more information on the LAT setting, see [Apple’s documentation](https://support.apple.com/en-us/HT202074).
 
-##### Attribution partners and LAT
+#### Attribution partners and LAT
 
 *Important*: In order to use the Limited ad tracking setting, you must provide an attribution link from a provider that supports LAT. If no valid attribution link is detected, the setting will be disabled. 
 
@@ -249,7 +249,7 @@ For more about attribution partners and working with attribution links, see the 
  
 If you are using a preferred vendor but you still see an error message on the Limited ad tracking setting, please [contact support](mailto:unityads-support@unity3d.com)
 
-##### Configuring device targeting for LAT
+#### Configuring device targeting for LAT
 
 Both LAT-enabled and LAT-disabled segments are included in campaigns by default, meaning you’ll bid on both LAT segments equally. If you value each segment differently, create a targeted campaign by following these steps:
 
@@ -265,7 +265,7 @@ Both LAT-enabled and LAT-disabled segments are included in campaigns by default,
 
 * To target devices with LAT disabled (can receive interest-based ads), only check Devices with LAT switched off.
 
-#####Troubleshooting 
+#### Troubleshooting 
 If you see a message when you scroll to the Limited ad tracking setting, refer to this chart: 
 
 
@@ -310,13 +310,13 @@ To accurately report these events, you must [obtain attribution tracking links](
 
 See [Server to server install tracking](https://unityads.unity3d.com/help/advertising/s2s-install-tracking) to learn where to get the links you will need for this step. 
 
-**Note:** If you wish to differentiate campaings according to an iOS device's  *Limited ad tracking* (LAT) setting, be sure to choose an [attribution partner that supports LAT](#attribution-partners-and-LAT).
+**Note:** If you wish to differentiate campaigns according to an iOS device's  *Limited ad tracking* (LAT) setting, be sure to choose an [attribution partner that supports LAT](#attribution-partners-and-LAT).
 
 ### Setting the links 
 
 Once you have obtained your links:
 
-1. Navigate to the [Acquire Dashboard](https://acquire.dashboard.unity3d.com)
+1. Navigate to the [Acquire dashboard](https://acquire.dashboard.unity3d.com)
 2. Click Campaigns, then select the app and campaign name that you want to track.
 3. Scroll to **Attribution links**.
 4. Click the edit icon, then copy the appropriate URLs to the appropriate matching fields.
@@ -330,7 +330,7 @@ Once you have obtained your links:
 
 **Note:** Campaigns require a **Click** attribution link. However, we recommend assigning **Start (Impression)** and **Completed view** attribution links as well. Collecting these settings will help you compare campaigns. 
 
-**Note:** If you wish to differentiate campaings according to the Limited ad tracking (LAT) setting, be sure to choose an [attribution partner](#attribution- partners-and-LAT) that supports LAT.
+**Note:** If you wish to differentiate campaigns according to the Limited ad tracking (LAT) setting, be sure to choose an [attribution partner](#attribution- partners-and-LAT) that supports LAT.
 
 ### URL formatting requirements
 
