@@ -73,8 +73,8 @@ Make bulk edits by selecting the countries or regions to adjust, then selecting 
 Enter the new value and select **APPLY** to process the operation to all selected bids.
 
 ![Bulk-editing bids by percentage.](https://github.com/Applifier/unity-ads/wiki/advertising/BulkBidEdit.png)
-
-Select **SAVE** to apply changes.
+![
+](https://github.com/Applifier/unity-ads/wiki/advertising/DeleteBidSelect.png)Select **SAVE** to apply changes.
 
 ### Deleting bids
 To delete an existing bid, select **DELETE**, then select the bid(s) to delete. Select bids using the **Search** tool, by country, or in bulk by region. 
@@ -227,6 +227,54 @@ Select the edit icon, then select a **Minimum OS version** and a **Maximum OS ve
 ### Device (Apple only)
 Select the edit icon, then check all desired iOS devices. Select **SAVE** to apply your preferences.
 
+#### Limited ad tracking 
+Players with iOS devices can enable the Limited Ad Tracking (LAT) setting on their devices to opt out of interest-based advertising. Use the LAT targeting setting in the dashboard to fine-tune your campaign bidding based on a a device’s LAT setting. This allows you to create separate campaigns and bids targeting users with LAT on or off if you value those users differently.
+
+For more information on the LAT setting, see [Apple’s documentation](https://support.apple.com/en-us/HT202074).
+
+##### Attribution partners and LAT
+
+*Important*: In order to use the Limited ad tracking setting, you must provide an attribution link from a provider that supports LAT. If no valid attribution link is detected, the setting will be disabled. 
+
+The following attribution providers support this feature:
+
+- [Adjust](https://www.adjust.com/glossary/fingerprinting/)
+- [Appsflyer](https://www.appsflyer.com/mobile-attribution-glossary/fingerprinting/)
+- [Kochava](https://www.kochava.com/configurable-attribution-2-fingerprinting/)
+- [Branch.io](https://branch.io/glossary/fingerprinting/)
+- [Singular](https://support.singular.net/hc/en-us/articles/360002290752-Device-Fingerprinting-Methodology-)
+- [Tenjin](https://docs.tenjin.com/en/tracking/test.html)
+ 
+For more about attribution partners and working with attribution links, see the documentation on [server-to-server install tracking](https://unityads.unity3d.com/help/advertising/s2s-install-tracking) and [attribution tracking links](#tracking-links). 
+ 
+If you are using a preferred vendor but you still see an error message on the Limited ad tracking setting, please [contact support](mailto:unityads-support@unity3d.com)
+
+##### Configuring device targeting for LAT
+
+Both LAT-enabled and LAT-disabled segments are included in campaigns by default, meaning you’ll bid on both LAT segments equally. If you value each segment differently, create a targeted campaign by following these steps:
+
+1. From the [Acquire Dashboard](https://acquire.dashboard.unity3d.com), choose the campaign that you want to modify.
+2. Ensure that you’ve entered a valid attribution tracking link from a provider that supports LAT (see [the list](#Attribution partners and LAT) above.) 
+3. Scroll to **Device Settings > Limited ad tracking** and click the edit icon.
+4. Uncheck the segment you want this campaign to ignore. For example: 
+
+* To target devices with LAT enabled (cannot receive interest-based ads), only check **Devices with LAT switched on**. 
+
+![Limited ad tracking set to on.](https://github.com/Applifier/unity-ads/wiki/advertising/LATon.png)
+
+
+* To target devices with LAT disabled (can receive interest-based ads), only check Devices with LAT switched off.
+
+#####Troubleshooting 
+If you see a message when you scroll to the Limited ad tracking setting, refer to this chart: 
+
+
+| Message  | Cause | Solution |
+| ------------- | ------------- | ------------- |
+|`Use an attribution provider that supports LAT.` | The [tracking links](#tracking-links) for this campaign do not support LAT. |Switch to an [attribution partner](#attribution-partners-and-LAT) that supports LAT. |
+|`Add a supported tracking link.` | There is no attribution tracking link listed.| Add [tracking links](#tracking-links) to the campaign, using an [attribution partner](#attribution- partners-and-LAT) that supports LAT.|
+
+
 ### Screen Size (Google only)
 Select the edit icon, then check all desired options:
 
@@ -256,9 +304,23 @@ Three events can measure user interactions with your video ad campaign:
 * Completed views
 * Clicks
 
-To accurately report these events, you must [obtain attribution tracking links](https://unityads.unity3d.com/help/advertising/s2s-install-tracking) from a 3rd-party or in-house attribution service, then set them in your campaign configuration on the Acquire dashboard. 
+To accurately report these events, you must [obtain attribution tracking links](https://unityads.unity3d.com/help/advertising/s2s-install-tracking) from a 3rd-party or in-house attribution service. This section explains how to use the Aquire dashboard to tie these links to campaigns.
 
-In the campaign configuration menu, scroll to the **Attribution links** section and click the edit icon to set the URLs for each field.
+### Where do I get attribution tracking links?
+
+See [Server to server install tracking](https://unityads.unity3d.com/help/advertising/s2s-install-tracking) to learn where to get the links you will need for this step. 
+
+**Note:** If you wish to differentiate campaings according to an iOS device's  *Limited ad tracking* (LAT) setting, be sure to choose an [attribution partner that supports LAT](#attribution-partners-and-LAT).
+
+### Setting the links 
+
+Once you have obtained your links:
+
+1. Navigate to the [Acquire Dashboard](https://acquire.dashboard.unity3d.com)
+2. Click Campaigns, then select the app and campaign name that you want to track.
+3. Scroll to **Attribution links**.
+4. Click the edit icon, then copy the appropriate URLs to the appropriate matching fields.
+
 
 | **Setting** | **Description** | **Requirement** |
 | ----------- | --------------- | ------------ |
@@ -266,20 +328,23 @@ In the campaign configuration menu, scroll to the **Attribution links** section 
 | `Completed view` |Fired when players finish watching the video.<br><br>**Note**: This field is hidden by default. To display it, click **Show advanced**.| Optional |
 | `Click` | Fired when the player clicks the download button. | Required |
 
-**Note:** Campaigns require a **Click** attribution link. However, Unity recommends assigning **Start (Impression)** and **Completed view** attribution links as well. Tracking these events will help you compare campaign performances. 
+**Note:** Campaigns require a **Click** attribution link. However, we recommend assigning **Start (Impression)** and **Completed view** attribution links as well. Collecting these settings will help you compare campaigns. 
+
+**Note:** If you wish to differentiate campaings according to the Limited ad tracking (LAT) setting, be sure to choose an [attribution partner](#attribution- partners-and-LAT) that supports LAT.
 
 ### URL formatting requirements
-All attribution links must comply with the following requirements, or the attribution will not work correctly:
 
-* URLs and redirects must use HTTPS.
-* URLs must contain at least the `{ifa}` dynamic custom token.
-* HTTP redirects should be done via HTTP 3XX codes and not via HTML/Javascript.
-* URLs cannot redirect to the Apple app store or Google Play store.
+**IMPORTANT:** Ensure that ALL links comply with the following requirements.  Otherwise the attribution will not work correctly.
+
+* URLs and any redirection uses HTTPS.
+* URL contains at least the `{ifa}` dynamic custom token.
+* HTTP redirections should be done via HTTP 3XX codes and not via HTML/Javascript.
+* URLs cannot redirect to the Apple App Store or Google Play store.
 
 When you save the attribution link, the dashboard checks for errors to validate that the URL is syntactically correct. 
 
 ### Troubleshooting
-#### Problem
+#### Symptoms
 You see a zero conversion rate, because Unity stops delivering a campaign, or the attribution partner reporting doesn’t show starts, views, or installs.
 
 #### Cause 
@@ -290,4 +355,8 @@ Try the following:
 
 * Check the attributions links carefully and correct typographical errors.
 * Ensure that the attribution links follow the URL formatting rules listed above. 
-* Verify that each attribution link is in the correct field (for example, a start attribution link is not in the **Click** field). 
+* Be certain you have the appropriate attribution link in the appropriate field. (For example, do not put a **Completed view** link in the **Click** field.)
+
+#### Where to learn more
+To learn more about attribution links, see [Server to server install tracking](https://unityads.unity3d.com/help/advertising/s2s-install-tracking).
+
