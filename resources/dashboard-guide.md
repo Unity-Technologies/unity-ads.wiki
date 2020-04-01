@@ -137,39 +137,11 @@ Select **Reporting** > **IAP Purchases** from the left navigation bar to view a 
 
 You can filter data by date range, and display it as a spline chart, bar chart, or stacked chart.
 
-#### IAP Promotions
-Select **Reporting** > **IAP Promotions** from the left navigation bar to view analytic insights for your Project’s [IAP Promo](https://docs.unity3d.com/Manual/IAPPromo.html) performance. For more information on configuring Promos, see documentation on  [**IAP Promo integration**](https://docs.unity3d.com/Manual/IAPPromoIntegration.html).
-
-![IAP Promo revenue for an individual Project](https://github.com/Applifier/unity-ads/wiki/resources/PromoRevenue.png)
-
-You can filter the following metrics by Promotion and date range: 
-
-* **IAP Revenue**: The cumulative revenue generated from Promo offers.
-* **Users**: The number of users exposed to Promo offers.
-* **ARPPU**: The [average revenue per paying user](https://en.wikipedia.org/wiki/Average_revenue_per_user).
-* **Conversions**: The percent of exposed users that purchased the offer.
-* **Return Rate (7 days)**: The 7-day retention of users after exposure to a Promo offer.
-
-**Note**: The IAP Promo feature is deprecated. However, if you have implemented Promotions in your game, the dashboard will continue reporting revenue until March 31, 2020. For more information, see the [FAQ](https://unityads.unity3d.com/help/resources/monetization-faq#why-are-personalized-placements-and-iap-promo-being-deprecated-).
-
 ### Monetization
 #### Placements
 Select **Monetization** > **Placements** from the left navigation bar to create and manage Placements for your Project. For more information, see documentation on [Placements](https://unityads.unity3d.com/help/monetization/placements).
 
 You can also find your Project’s [Game IDs](#game-ids) for iOS and Android here. 
-
-#### eCPM Pricing
-[eCPM](https://en.wikipedia.org/wiki/Cost_per_mille) (effective cost per mille) is the average amount your game earns from advertisers per thousand impressions. Your game’s eCPM affects how advertisers bid on your ad space. The eCPM pricing tool allows you to set desired eCPM thresholds for ads to be served. Unity will target that price and optimize to deliver the desired CPM. 
-
-**Important**: While this can help drive your desired eCPM, implementing these restrictions will limit delivery and potentially impact your overall revenue. Higher targets have higher risks of lowering potential revenue.
-
-![IAP Promo revenue for an individual Project](https://github.com/Applifier/unity-ads/wiki/resources/ProjectECPM.png)
-
-Use the dashboard interface to set eCPM targets by app store, region, and Placement. To set a new target, click **Add**.
-
-![IAP Promo revenue for an individual Project](https://github.com/Applifier/unity-ads/wiki/resources/ProjectNewECPM.png) 
-
-You can also update targets by uploading a CSV file. You can download the template from the dashboard, or export your existing targets by clicking **Download**. Click **Upload** to import your updated file.
 
 #### Ad filters
 Select **Monetization** > **Ad Filters** to refine your ad strategy by choosing your specific content preferences. 
@@ -191,9 +163,6 @@ If you have additional questions or unique requests regarding ad filtering, [con
 
 #### In-App Purchases
 Select **Monetization** > **In-App Purchases** from the left navigation bar to import and manage IAP Product Catalogs for your Project. For a complete guide, see documentation on [**Product Catalogs**](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromoProducts.html). 
-
-#### IAP Promotions
-The IAP Promo feature is deprecated. For more information, see the [FAQ](https://unityads.unity3d.com/help/resources/monetization-faq#why-are-personalized-placements-and-iap-promo-being-deprecated-).
 
 ### Optimization
 Use unique analytics and machine learning features to fine-tune your games. 
