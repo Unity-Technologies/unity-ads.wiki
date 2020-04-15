@@ -6,38 +6,18 @@ Sort: 2
 ## Overview
 This article provides a comprehensive look at each setting for your campaigns. Access campaigns through the [Acquire dashboard](https://acquire.dashboard.unity3d.com).
 
-* [Creative packs](#adding-a-new-creative-pack) 
+* [Creative packs](#creative-packs) 
 * [Bids](#bids)
 * [Budgets](#budgets)
 * [Scheduling](#scheduling)
 * [App targeting](#app-targeting)
 * [Device targeting](#device-targeting)
-* [Attribution tracking links](#attribution-links)
+* [Attribution links](#attribution-links)
 
 ## Creative packs
-Creative packs are the content of your ad campaign. You can now assign more than one creative pack to a single campaign. This means you don’t need to create multiple campaigns in order to run additional creative packs for a single ad campaign. Furthermore, multiple campaigns can share the same creative packs, so long as they’re for the same app. 
+Creative packs are the content of your ad campaign. You can create, assign, remove, and delete creative packs directly from this section of the campaign settings. For a comprehensive guide on managing your creatives, see documentation on [creative packs](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creative-packs). 
 
-**Note:** When a campaign contains multiple creative packs, an algorithm determines the optimal one to show for each user. 
-
-### Adding a new creative pack
-In the Creative packs section of the campaign page, select **CREATE** (or **CREATE CREATIVE PACKS** if none exist yet).
-
-![Setting up a new creative pack.](https://github.com/Applifier/unity-ads/wiki/advertising/NewCreatives.png)
-
-Enter a **creative pack name**, then upload **end card** and **video** assets (detailed below).
-
-For more information on creative pack assets, see documentation on [creative asset specs](https://unityads.unity3d.com/help/advertising/campaign-design-guide).
-
-When finished uploading creative assets, click **CREATE**. Your new creative pack now appears in the campaign’s **Creative Packs** list with a **Processing** status. This status indicates that your creative pack is undergoing moderation (see section on **Moderation** below). Click **ASSIGN** to choose which creative packs to include with the campaign. Note that selecting the downward arrow expands the creative pack’s details.
-
-### Moderation
-All new creative packs undergo a moderation process when their associated campaigns go live for the first time. Moderation ensures that creatives adhere to Unity's advertising [content policies](https://unity3d.com/legal/advertising-content-policy). During moderation, Unity also age rates content according to app store publisher guidelines. Publishers can [filter the ads](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-filters) that show in their apps based on these ratings. 
-
-You must set a campaign with new creatives to **Live** in order to trigger moderation. If a creative has already been approved for use in other campaigns, it does not need to be moderated again.
-
-**Note:** Campaigns must contain at least one approved creative pack to go live. If your live campaign includes a mix of approved and pending creative packs, the pending ones will automatically run once approved. 
-
-**Important!** Due to the sensitive nature of gambling ads across many of our publishers, Unity requires gambling advertisers to be managed accounts. Gambling creatives from unmanaged partners will be rejected in moderation. To become a managed partner or learn more about Unity's gambling ad policies, please [contact us](mailto:adops-support@unity3d.com). 
+**Note**: All new creative packs undergo a human moderation process when their associated campaigns go live for the first time. A campaign must have at least one assigned and approved creative pack to go live. For more information, see documentation on [moderation](https://unityads.unity3d.com/help/advertising/campaign-design-guide#moderation).
 
 ## Bids
 Unity Ads is a bidding platform. The exposure of your ad campaign depends on its eCPM (effective cost per thousand impressions), which is determined by the CVR (video conversion rate from impression to install) and CPI (cost per install) of your campaign. The higher your campaign’s eCPM, the more exposure it receives. 
@@ -254,7 +234,7 @@ If you are using a preferred vendor but you still see an error message on the Li
 Both LAT-enabled and LAT-disabled segments are included in campaigns by default, meaning you’ll bid on both LAT segments equally. If you value each segment differently, create a targeted campaign by following these steps:
 
 1. From the [Acquire Dashboard](https://acquire.dashboard.unity3d.com), choose the campaign that you want to modify.
-2. Ensure that you’ve entered a valid attribution tracking link from a provider that supports LAT (see [the list](#Attribution partners and LAT) above.) 
+2. Ensure that you’ve entered a valid attribution tracking link from a provider that supports LAT (see [the list](#Attribution-partners-and-LAT) above.) 
 3. Scroll to **Device Settings > Limited ad tracking** and click the edit icon.
 4. Uncheck the segment you want this campaign to ignore. For example: 
 <br><ul><li> To target devices with LAT enabled (cannot receive interest-based ads), only check Devices with LAT switched on. <br>![Limited ad tracking set to on.](https://github.com/Applifier/unity-ads/wiki/advertising/LATon.png)</li><li>To target devices with LAT disabled (can receive interest-based ads), only check Devices with LAT switched off.</li></ul>
@@ -266,7 +246,7 @@ If you see a message when you scroll to the Limited ad tracking setting, refer t
 | Message  | Cause | Solution |
 | ------------- | ------------- | ------------- |
 |`Use an attribution provider that supports LAT.` | The [tracking links](#tracking-links) for this campaign do not support LAT. |Switch to an [attribution partner](#attribution-partners-and-LAT) that supports LAT. |
-|`Add a supported tracking link.` | There is no attribution tracking link listed.| Add [tracking links](#tracking-links) to the campaign, using an [attribution partner](#attribution- partners-and-LAT) that supports LAT.|
+|`Add a supported tracking link.` | There is no attribution tracking link listed.| Add [tracking links](#tracking-links) to the campaign, using an [attribution partner](#attribution-partners-and-LAT) that supports LAT.|
 
 
 ### Screen Size (Google only)
@@ -324,7 +304,7 @@ Once you have obtained your links:
 
 **Note:** Campaigns require a **Click** attribution link. However, we recommend assigning **Start (Impression)** and **Completed view** attribution links as well. Collecting these settings will help you compare campaigns. 
 
-**Note:** If you wish to differentiate campaigns according to the Limited ad tracking (LAT) setting, be sure to choose an [attribution partner](#attribution- partners-and-LAT) that supports LAT.
+**Note:** If you wish to differentiate campaigns according to the Limited ad tracking (LAT) setting, be sure to choose an [attribution partner](#attribution-partners-and-LAT) that supports LAT.
 
 ### URL formatting requirements
 

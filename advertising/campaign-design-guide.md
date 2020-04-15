@@ -1,15 +1,88 @@
 /*  
-Title: Creative asset specs  
+Title: Creative packs  
 Sort: 3  
 */
 
-For more information on creative assets, see documentation on [**Creative Packs**](https://unityads.unity3d.com/help/advertising/configuring-campaigns#creative-packs) in the **Configuring campaigns** guide. 
+Creative packs are the content of your ad campaigns.
 
-Please review Unity's [advertising content policy](https://unity3d.com/legal/advertising-content-policy). 
+## Managing creative packs
+From the [Acquire](https://acquire.dashboard.unity3d.com/) dashboard **Campaigns** page, click **Manage creative packs**to create, assign, unassign, and delete creative packs across your campaigns. 
 
-**Important!** Due to the sensitive nature of gambling ads across many of our publishers, Unity requires gambling advertisers to be managed accounts. Gambling creatives from unmanaged partners will be rejected in moderation. To become a managed partner or learn more about Unity's gambling ad policies, please [contact us](mailto:adops-support@unity3d.com). 
+![Creative packs page.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksManagement.png)
 
-## Videos
+This **Creative packs** page displays a summary of all your creative packs, including their type, moderation status, and number of campaigns they’re assigned to. You can use the search bar to filter creatives, click any column heading to sort by attribute, or click the chevron to expand a creative’s details. 
+
+### Adding new creative packs
+From the **Creative packs** page: 
+
+1. Click the **Create **button.
+2. Enter a **creative pack name**. 
+3. Upload **end card** and **video** assets. Be sure to specify each asset's orientation (for more information, see section on [creative asset specs](#creative-asset-specs), below).
+4. Click the **Create** button to progress.<br><br>![Adding a new creative pack.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksNewCreative.png)
+5. Select the end card and video languages, then click the **Create** button again to save.<br><br>![Selecting video and end card language.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksLanguage.png)
+
+Your new creative pack now appears in the campaign’s creative packs list with moderation **Pending** (see section on Moderation below). 
+
+**Note**: You can also add new creative packs from the [campaign configuration](https://unityads.unity3d.com/help/advertising/configuring-campaigns#adding-a-new-creative-pack) page.
+
+### Moderation
+All new creative packs undergo a human moderation process when their associated campaigns go live for the first time. Moderators ensure that creatives adhere to Unity's advertising [content policies](https://unity3d.com/legal/advertising-content-policy). They also age rate creatives according to app store publisher guidelines based on scary, violent, or otherwise inappropriate content for an age category. Publishers can [filter the ads](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-filters) that show in their apps based on these ratings.
+
+#### Rejections
+If Unity rejects your creative pack, the status in the **Moderation** column will be **Rejected**.
+
+For information on why Unity rejected a creative pack, hover over its name. Some examples include:
+
+* The creative content does not adhere to Unity’s advertising content policies (for example, it depicts adult content or drug use).
+* Scaling or UI elements break due to orientation change.
+* The ad doesn’t function or look okay when switching between portrait and landscape orientation.
+* The ad does not respect device lock actions. When a user locks a screen the sound should stop, then restart when the user unlocks the screen. 
+* The creative does not respond to the physical mute button on iOS. Flipping this switch should activate and deactivate the sound. 
+
+If Unity rejects your creative, fix the issue, then submit it again. For detailed requirements, see section on [creative asset specs](#creative-asset-specs), below. 
+
+**Important**: Due to the sensitive nature of gambling ads across many of our publishers, Unity requires gambling advertisers to be managed accounts. Gambling creatives from unmanaged partners will be rejected in moderation. To become a managed partner or learn more about Unity's gambling ad policies, please contact us.
+
+**Note**: Campaigns must contain at least one approved creative pack to go live. If your live campaign includes a mix of approved and pending creative packs, the pending ones will automatically run once approved.
+
+### Creative pack details
+From the **Creative packs** page, click any creative pack’s name, or its chevron icon, to expand its details. Click the overflow icon to rename or delete the pack.  
+
+**Important**: Before deleting a creative pack, please read the section on [deleting creative packs](#deleting-creative-packs) below.  
+
+You can also click **Show QR code** to [test](https://apps.apple.com/app/ad-testing/id1463016906) how the ad appears on a mobile device.  
+
+### Assigning creative packs
+To assign creative packs to a campaign from the **Creative packs** page, select the creative pack(s) you want to assign, then click the **Assign** button.
+
+![Assigning creative packs to campaigns.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksAssignCreatives.png)
+
+A list of available campaigns appears. You can assign more than one creative pack to a single campaign. When a campaign contains multiple creative packs, an algorithm determines the optimal one to show for each user. This means you don’t need to create multiple campaigns in order to run additional creative packs for the same campaign set-up. Multiple campaigns can share the same creative packs, as long as they’re for the same app. Check the campaign(s) you want to use with the selected creatives, then click **Assign**. 
+
+![Selecting campaigns to link with creative packs.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksSelectCampaigns.png)
+
+On the **Creative packs** page, the **Assigned to** column reflects each creative pack’s number of associated campaigns. You can click this field to view the associated campaigns. 
+
+### Unassigning creative packs
+To unassign creative packs, follow the same steps for assignment, but click the **Unassign** button instead.  
+
+**Important**: If you attempt to unassign the only creative pack assigned to a campaign, you will receive a validation message, because deleting the creative pack will stop that campaign. 
+
+### Deleting creative packs
+To delete creative packs, select the pack(s) you want to delete, then click the **Delete** button.
+
+**Note**: Deleting a creative pack does not delete the assets that comprise it. Any other creative packs that share the same assets will not be affected. 
+
+Upon deletion, the selected creative packs will no longer appear on the **Creative packs** page.
+
+**Important**: If you attempt to delete the only creative pack assigned to a campaign, you will receive a validation message, because deleting the creative pack will stop that campaign.   
+
+![Deleting the only creative pack assigned to a campaign will suspend the campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksDeleteWarning.png)
+
+## Creative asset specs
+**Important**: Please review Unity's [advertising content policy](https://unity3d.com/legal/advertising-content-policy). Due to the sensitive nature of gambling ads across many of our publishers, Unity requires gambling advertisers to be managed accounts. Gambling creatives from unmanaged partners will be rejected in moderation. To become a managed partner or learn more about Unity's gambling ad policies, please [contact us](mailto:adops-support@unity3d.com). 
+
+### Videos
 Video ad assets marketing your app. While only one video is required, uploading a video for each orientation yields better optimization. When a creative contains both, Unity’s valuation algorithm selects the best orientation to display.
 
 - 30 seconds or less.
@@ -18,7 +91,7 @@ Video ad assets marketing your app. While only one video is required, uploading 
 - Recommended file size is 10MB. Maximum file size is 100MB. Videos are re-encoded to be suitable for various bitrates. The final video shown will be optimized for the user's available network speed and cache settings.
 - (Apple only) Due to Apple requirements, Unity recommends only depicting the Apple app store logo. See [Apple marketing guidelines](https://developer.apple.com/app-store/marketing/guidelines/#badges) for more information.
 
-## End cards
+### End cards
 End cards are creative assets displayed at the end of an ad with a call to action for users to download the advertised product. 
  
 * Use JPG, PNG, or GIF format.
@@ -29,10 +102,10 @@ End cards are creative assets displayed at the end of an ad with a call to actio
 
 **Note**: Dynamic cropping may occur when using landscape and portrait images, to account for different device sizes. To avoid losing critical information, allow a 100-pixel buffer from the top and bottom edges of portrait images, or left and right edges for landscape images.
 
-## Playable ads 
+### Playable ads 
 Playable ads allow users to play a quick interactive demo of the game. 
 
-### Requirements
+#### Requirements
 Playable ads have the following required specifications:
 
 * Use a single *HTML.index* file.
@@ -55,7 +128,7 @@ In addition, Unity requires the following specifications outside of MRAID:
 * Any start/view/click attribution is handled server-side.
 * A Unity Ads loading screen overlay will appear when the ad starts, and display for a minimum of 2 seconds. This allows for SDK initialization and prepares the player for the playable ad.
 
-### MRAID methods
+#### MRAID methods
 MRAID is the common API for mobile rich media ads running in mobile apps. MRAID is injected by the Unity Ads webview, so you can use MRAID methods detailed in the guidelines.
 
 * View the complete [MRAID 2.0 guidelines](https://www.iab.com/guidelines/mobile-rich-media-ad-interface-definitions-mraid/) for detailed information on MRAID methods.
@@ -111,7 +184,7 @@ function viewableChangeHandler(viewable) {
 }
 ```
 
-### Testing playable ad implementation
+#### Testing playable ad implementation
 Unity provides an app for testing and debugging playables in a real ad unit, instead of a desktop browser or simulator.
 					
 To get started, download the test app for the appropriate platform, then follow the provided instructions.
