@@ -9,7 +9,7 @@ To help launch CPI campaigns in Unity Ads, Unity allow developers to send instal
 ## Third-party attribution providers
 A third party or in-house attribution service provider is needed to correctly run campaigns in Unity Ads. The following links refer to some common providers:
 
-[**Adjust**](https://www.adjust.com/)(preferred Unity [Asset store partner](https://assetstore.unity.com/packages/tools/utilities/adjust-sdk-160890?_ga=2.7705970.1132953650.1586817391-860992937.1518555361)
+[**Adjust**](https://www.adjust.com/) (preferred [Unity Asset store partner](https://assetstore.unity.com/packages/tools/utilities/adjust-sdk-160890?_ga=2.7705970.1132953650.1586817391-860992937.1518555361)
 * [Unity Ads integration](https://docs.adjust.com/en/special-partners/unity-ads/)
 * [Adjust tracker generation](https://docs.adjust.com/en/tracker-generation/)
 
@@ -30,7 +30,7 @@ A third party or in-house attribution service provider is needed to correctly ru
 
 [**Tenjin**](https://branch.io) (formerly Tune)
 * [Tenjin tracking guide](https://docs.tenjin.com/en/tracking/nonsan.html)
-* [Unity plugin](Tenjin tracking guide](https://docs.tenjin.com/en/tracking/nonsan.html)
+* [Unity plugin](https://docs.tenjin.com/en/tracking/nonsan.html)
 
 ## Winner-only transmission install tracking
 If you already use an external mobile install tracking service, such as [Kochava](https://www.kochava.com/unity/) (a preferred Unity [Asset store partner](https://assetstore.unity.com/packages/add-ons/services/analytics/kochava-attribution-analytics-130522)), [AppsFlyer](https://www.appsflyer.com/), [Adjust](https://www.adjust.com/), or [Mobile App Tracking by Tune](https://www.tune.com/), you can easily configure an [attribution tracking links](http://unityads.unity3d.com/help/advertising/configuring-campaigns#attribution-links) in Unity Ads to notify your install tracking service of the views (or clicks), then configure a Unity Ads postback URL in your install tracking service to notify Unity Ads about the install conversions.
