@@ -9,7 +9,7 @@ To help launch CPI campaigns in Unity Ads, Unity allow developers to send instal
 ## Third-party attribution providers
 A third party or in-house attribution service provider is needed to correctly run campaigns in Unity Ads. The following links refer to some common providers:
 
-[**Adjust**](https://www.adjust.com/) (preferred [Unity Asset store partner](https://assetstore.unity.com/packages/tools/utilities/adjust-sdk-160890?_ga=2.7705970.1132953650.1586817391-860992937.1518555361)
+[**Adjust**](https://www.adjust.com/) (preferred [Unity Asset store partner](https://assetstore.unity.com/packages/tools/utilities/adjust-sdk-160890?_ga=2.7705970.1132953650.1586817391-860992937.1518555361))
 * [Unity Ads integration](https://docs.adjust.com/en/special-partners/unity-ads/)
 * [Adjust tracker generation](https://docs.adjust.com/en/tracker-generation/)
 
