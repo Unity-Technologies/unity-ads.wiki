@@ -14,7 +14,7 @@ A third party or in-house attribution service provider is needed to correctly ru
 * [Adjust tracker generation](https://docs.adjust.com/en/tracker-generation/)
 
 [**AppsFlyer**](https://www.appsflyer.com/)
-* [Unity Ads integration](https://support.appsflyer.com/hc/en-us/sections/201695093-AppsFlyer-Ad-Network-Integration)
+* [Unity Ads integration](https://support.appsflyer.com/hc/en-us/articles/208005086-How-to-Configure-a-Campaign-with-Unity-Ads)
 * [AppsFlyer support](https://support.appsflyer.com) 
 
 [**Branch**](https://branch.io) (acquired Tune 2019)
