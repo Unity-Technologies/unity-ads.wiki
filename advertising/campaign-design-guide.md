@@ -6,7 +6,7 @@ Sort: 3
 Creative packs are the content of your ad campaigns.
 
 ## Managing creative packs
-From the [Acquire](https://acquire.dashboard.unity3d.com/) dashboard **Campaigns** page, click **Manage creative packs**to create, assign, unassign, and delete creative packs across your campaigns. 
+From the [Acquire](https://acquire.dashboard.unity3d.com/) dashboard **Campaigns** page, click **Manage creative packs** to create, assign, unassign, and delete creative packs across your campaigns. 
 
 ![Creative packs page.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksManagement.png)
 
