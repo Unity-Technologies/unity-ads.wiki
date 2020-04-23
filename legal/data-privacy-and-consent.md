@@ -70,9 +70,7 @@ In January of 2019, the California Consumer Privacy Act ([CCPA](https://oag.ca.g
 Unity recommends that you update to the latest version of the SDK, but it is not required for CCPA compliance. Versions 2.0 and higher automatically present affected users with an age-gated consent flow for targeted advertising, with no implementation needed from the publisher.
 
 ### Implementing a custom solution
-If a publisher or mediator manually requests a user opt-in, the Unity opt-in will not appear. 
-
-Use the following API to pass a consent flag to the Unity Ads SDK:
+If a publisher or mediator manually requests a user opt-in, they can use the following API to pass a consent flag to the Unity Ads SDK. If Unity receives this flag, its built-in opt-in will not appear. 
 
 #### Unity (C#)
 ```
@@ -116,3 +114,45 @@ privacyMetaData.commit();
 **Note**: If you've already implemented the `gdpr` API to solicit consent, you can also use it for CCPA compliance by extending your implementation to CCPA-affected users. Similarly, the `privacy` API can apply to GDPR when extended to affected users. 
 
 Please visit our legal site for more information on [Unity's approach to CCPA](https://unity3d.com/legal/ccpa).
+
+## Implementing a custom age gate
+If a publisher or mediator implements a custom age gate solution, they can use the following API to pass an age gate flag to the Unity Ads SDK. If Unity receives this flag, its built-in age gate will not appear.
+
+#### Unity (C#):
+```
+// If the user is over the specified age limit:
+MetaData ageGateMetaData = new MetaData("privacy");
+ageGateMetaData.Set("useroveragelimit", "true");
+Advertisement.SetMetaData(ageGateMetaData);
+
+// If the user is under the specified age limit:
+MetaData ageGateMetaData = new MetaData("privacy");
+gdprMetaData.Set("useroveragelimit", "false");
+Advertisement.SetMetaData(ageGateMetaData);
+```
+
+#### Android (Java)
+```
+// If the user is over the specified age limit:
+MetaData ageGateMetaData = new MetaData(this);
+ageGateMetaData.set("privacy.useroveragelimit", true);
+ageGateMetaData.commit();
+
+// If the user is under the specified age limit:
+MetaData ageGateMetaData = new MetaData(this);
+ageGateMetaData.set("privacy.useroveragelimit", false);
+ageGateMetaData.commit();
+```
+
+#### iOS (Objective-C)
+```
+// If the user is over the specified age limit:
+UADSMetaData *ageGateMetaData = [[UADSMetaData alloc] init];
+[ageGateMetaData set:@"privacy.useroveragelimit" value:@YES];
+[ageGateMetaData commit];
+
+// If the user is under the specified age limit:
+UADSMetaData *ageGateMetaData = [[UADSMetaData alloc] init];
+[ageGateMetaData set:@"privacy.useroveragelimit" value:@NO];
+[ageGateMetaData commit];
+```
