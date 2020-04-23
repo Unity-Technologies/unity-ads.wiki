@@ -115,7 +115,7 @@ privacyMetaData.commit();
 
 Please visit our legal site for more information on [Unity's approach to CCPA](https://unity3d.com/legal/ccpa).
 
-## Implementing a custom age gate
+## Custom age gates
 If a publisher or mediator implements a custom age gate solution, they can use the following API to pass an age gate flag to the Unity Ads SDK. If Unity receives this flag, its built-in age gate will not appear.
 
 #### Unity (C#):
