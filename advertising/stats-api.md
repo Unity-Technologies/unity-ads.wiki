@@ -13,7 +13,7 @@ Using the Unity Ads Statistics API requires an API key token. You can generate a
 token from [dashboard](https://acquire.dashboard.unity3d.com/) by selecting **Settings** from the left navigation bar.
 
 **Note**: The API key is generated for an specific username. If that username is removed
-from the organisation, that API key will be automatically revoked. Please be aware of this if you use the API key as part of an integration with a 3rd party or any other business intelligence solution.
+from the organization, that API key will be automatically revoked. Please be aware of this if you use the API key as part of an integration with a 3rd party or any other business intelligence solution.
 
 You can use the key token in two ways:
 
@@ -61,7 +61,6 @@ You can apply the following list of filters to your request:
 | `campaignSets` | A comma-separated list of campaign set IDs to filter. | `campaignSets=[:campaign_set_id]` |
 | `campaigns` | A comma-separated list of campaign IDs to filter. | `campaigns=[:campaign_id]` |
 | `targets` | A comma-separated list of target game IDs to filter. | `targets=[:target_id]` |
-| `sources` | A comma-separated list of source Game IDs to filter. The Game ID is a Unity-generated identifier. | `sources=[:source_id]` |
 | `adTypes` | A comma-separated list of ad types to filter. | `adTypes=[(video)]` |
 | `countries` | A comma-separated list of country codes to filter (for example, `US`, `FI`, `RU`). | `countries=[:country_code]` |
 | `stores` | A comma-separated list of app stores to filter. | `stores=[(apple)]` |
@@ -74,14 +73,14 @@ You can apply the following list of filters to your request:
 In addition, you can specify a comma-separated list of dimensions by which to split data:
 
 ```
-splitBy=[(campaignSet|creativePack|adType|campaign|target|source|sourceAppId|store|country|
+splitBy=[(campaignSet|creativePack|adType|campaign|target|sourceAppId|store|country|
 platform|osVersion|exchange)]
 ```
 
 The following allows you to specify comma-separated fields to display in your report:
 
 ```
-fields=[(timestamp|campaignSet|creativePack|adType|campaign|target|source|sourceAppId|store
+fields=[(timestamp|campaignSet|creativePack|adType|campaign|target|sourceAppId|store
 |country|platform|osVersion|starts|views|clicks|installs|spend)] (default:all)
 ```
 
@@ -117,7 +116,7 @@ Split `target` data results in three fields:
 * `target store id`
 * `target name`
 
-**Note**: Splitting data by too many dimensions may impact response times for querying the API. To avoid lagging or timeouts, we recommend querying 1 day of data at a time when splitting by `source`, `sourceAppId`, and `country`.
+**Note**: Splitting data by too many dimensions may impact response times for querying the API. To avoid lagging or timeouts, we recommend querying 1 day of data at a time when splitting by `sourceAppId` and `country`.
 
 ### Example response
 ```
@@ -138,3 +137,5 @@ Advertiser Stats API
 2013-03-01T00:00:00.000Z,50eeb7339e10c9d21c0225cb,"Campaign set
 #6",BE,209,120,180
 ```
+
+**Note**: 'Sources` (`source_id`) is being deprecated on May 11, 2020. It will be replaced with `Source App ID` (`sourceAppID`). 
