@@ -25,7 +25,7 @@ A third party or in-house attribution service provider is needed to correctly ru
 * [Kochava support](https://support.kochava.com)
 
 ## Winner-only transmission install tracking
-If you already use an external mobile install tracking service, such as [Kochava](https://www.kochava.com/unity/) (a preferred Unity [Asset store partner](https://assetstore.unity.com/packages/add-ons/services/analytics/kochava-attribution-analytics-130522)), [AppsFlyer](https://www.appsflyer.com/), [Adjust](https://www.adjust.com/), or [Mobile App Tracking by Tune](https://www.tune.com/), you can easily configure an [attribution tracking links](http://unityads.unity3d.com/help/advertising/configuring-campaigns#attribution-links) in Unity Ads to notify your install tracking service of the views (or clicks), then configure a Unity Ads postback URL in your install tracking service to notify Unity Ads about the install conversions.
+If you already use an external mobile install tracking service, such as [Kochava](https://www.kochava.com/unity/) (a preferred Unity [Asset store partner](https://assetstore.unity.com/packages/add-ons/services/analytics/kochava-attribution-analytics-130522)), [AppsFlyer](https://www.appsflyer.com/), [Adjust](https://www.adjust.com/), or [Mobile App Tracking by Tune](https://www.tune.com/), you can easily configure [attribution tracking links](http://unityads.unity3d.com/help/advertising/configuring-campaigns#attribution-links) in Unity Ads to notify your install tracking service of the views (or clicks), then configure a Unity Ads postback URL in your install tracking service to notify Unity Ads about the install conversions.
 
 ## Tracking URLs
 The [Acquire dashboard](https://acquire.dashboard.unity3d.com/) lets you define a custom tracking URL for your campaigns. This URL reports the user’s identification at the time of impressions (or clicks) from the campaign to your install tracking service. The service then uses this information to attribute any subsequent installs to the correct ad network and make a callback to that network with the proper user details.
@@ -55,7 +55,7 @@ The following dynamically replaced tokens are available in the Tracking URL:
 | `{campaign_id}` | The Unity Ads campaign ID. | `12345678abcdefgh9012ijkl` |
 | `{campaign_name}` | The Unity Ads campaign name. | `my_ad_campaign` |
 | `{game_id}` | The Unity Ads Game ID of the advertised game. | `1234567` |
-| `{source_game_id}` | The Unity Ads Game ID of the game showing the ad. | `7654321` |
+| `{source_app_id}` | The universal source identifier of the app showing the ad. This is a case-sensitive alphanumeric string.| `9g74cAw7WM1L`|
 | `{os}` | The operating system of the device. | <ul><li>`9.2.1` (iOS)</li><li>`4.4.0` (Android)</li></ul> |
 | `{device_type}` | The device type. | <ul><li>`iPad4,1`</li><li>`motorola XT1254`</li><li>`samsung SM-G900F`</li></ul> |
 | `{creative_pack}` | The name of the creative pack used in the ad. | `Video Creatives Pack - EN - 15s` |
@@ -72,14 +72,16 @@ The following dynamically replaced tokens are available in the Tracking URL:
 As an example, the following AppsFlyer tracking URL:
 
 ```
-https://app.appsflyer.com/id1234567890?idfa={ifa}&c={campaign_name}&af_sub2={source_game_id}&redirect=false
+https://app.appsflyer.com/id1234567890?idfa={ifa}&c={campaign_name}&af_sub2={source_app_id}&redirect=false
 ```
 
 might appear as:
 
 ```
-https://app.appsflyer.com/id1234567890?idfa=1234ABCD-1234-5678-ABCD-1A2B3C4D5E6F&c=Unity_Android_USA_Target&af_sub2=33333&redirect=false
+https://app.appsflyer.com/id1234567890?idfa=1234ABCD-1234-5678-ABCD-1A2B3C4D5E6F&c=Unity_Android_USA_Target&af_sub2=9g74cAw7WM1L&redirect=false
 ```
+
+**Note**: The identifier `Source` (`source_id`) is being deprecated on May 11, 2020. It will be replaced with `SourceAppID` (`source_App_Id`). The corresponding dynamic custom tracking URL token has also changed.
 
 ## Server responses to Impressions or Clicks
 The tracking URL can fire from an impression (when the user watches an ad) or a click (when the user clicks the download link from the ad). In both cases, the URL should not redirect to the Apple App Store or Google play, and the server should respond with an `HTTP 200 OK` message. Unity Ads will load the respective store page in an app sheet to avoid directing the player outside of the game.
