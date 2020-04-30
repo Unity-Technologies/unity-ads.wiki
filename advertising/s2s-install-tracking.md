@@ -81,7 +81,7 @@ might appear as:
 https://app.appsflyer.com/id1234567890?idfa=1234ABCD-1234-5678-ABCD-1A2B3C4D5E6F&c=Unity_Android_USA_Target&af_sub2=9g74cAw7WM1L&redirect=false
 ```
 
-**Note**: The identifier `Source` (`source_id`) is being deprecated on May 11, 2020. It will be replaced with `SourceAppID` (`source_App_Id`). The corresponding dynamic custom tracking URL token has also changed.
+**Note**: The identifier `Source` (`source_id`) is being deprecated on May 11, 2020. It will be replaced with `SourceAppID` (`source_App_Id`). The corresponding token has also been replaced, as shown in the table above.
 
 ## Server responses to Impressions or Clicks
 The tracking URL can fire from an impression (when the user watches an ad) or a click (when the user clicks the download link from the ad). In both cases, the URL should not redirect to the Apple App Store or Google play, and the server should respond with an `HTTP 200 OK` message. Unity Ads will load the respective store page in an app sheet to avoid directing the player outside of the game.
