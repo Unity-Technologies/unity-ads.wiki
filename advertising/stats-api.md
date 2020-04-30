@@ -138,4 +138,4 @@ Advertiser Stats API
 #6",BE,209,120,180
 ```
 
-**Note**: The identifier `Source ID` (`source_id`) is being deprecated on May 11, 2020. It will be replaced with `Source APP ID` (`source_App_Id`). 
+**Note**: The identifier `Source` (`source_id`) is being deprecated on May 11, 2020. It will be replaced with `SourceAppID` (`source_App_Id`). 
