@@ -55,7 +55,7 @@ The following dynamically replaced tokens are available in the Tracking URL:
 | `{campaign_id}` | The Unity Ads campaign ID. | `12345678abcdefgh9012ijkl` |
 | `{campaign_name}` | The Unity Ads campaign name. | `my_ad_campaign` |
 | `{game_id}` | The Unity Ads Game ID of the advertised game (the game being advertised). | `1234567` |
-| `{source_app_id}` | Active after May 11,2020. The universal source identifier of the app showing the ad. This is a case-sensitive alphanumeric string. Prior to migration May 11,2020, we use the field `source_game_id`. | `9g74cAw7WM1L`|
+| `{source_app_id}` | Active after May 11,2020. The universal source identifier of the app showing the ad. This is a case-sensitive alphanumeric string. Prior to migration May 11,2020, this was represented by `source_game_id`. | `9g74cAw7WM1L`|
 | `{source_game_id}` | Deprecated as of May 11,2020. This is the Unity Ads Game ID of the game showing the ad. This will be replaced by `source_app_id` as of May 11, 2020 |`7654321`|
 | `{os}` | The operating system of the device. | <ul><li>`9.2.1` (iOS)</li><li>`4.4.0` (Android)</li></ul> |
 | `{device_type}` | The device type. | <ul><li>`iPad4,1`</li><li>`motorola XT1254`</li><li>`samsung SM-G900F`</li></ul> |
