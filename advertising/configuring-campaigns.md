@@ -68,19 +68,19 @@ Affected bids display strikethrough font. Select **DELETE** to confirm their rem
 ### Source Bidding 
 Source bidding allows you to granulary target and price apps (sources) within your ad campaign to bid higher or lower on individual sources per geo.
 
-Source bidding gives you the self-service tools to granularly bid against source IDs on a per-country basis. Each source is valued differently based on its geos and quality of users. The ability to bid on sources accordingly, instead of placing a single bid across all sources within a given geo, creates greater efficiency within your ad spend.
+Source bidding gives you the self-service tools to granularly bid against source app IDs on a per-country basis. Each source app is valued differently based on its geos and quality of users. The ability to bid on sources accordingly, instead of placing a single bid across all sources within a given geo, creates greater efficiency within your ad spend.
 
 * **Granular optimization**: Instead of applying the same price across all sources within a geo or larger app targeting list, make intelligent optimizations with granular bids for individual sources in each geo.
 * **Flexibility and targeting control**: Increase control of how much you spend per source, and the flexibility to make changes.
 * **Self-service**: It’s easy to set up and optimize campaigns on the dashboard without specialized support. 
 
 #### How it works 
-Each source app has an associated ID. Source bidding lets you place bids against the source IDs you want to target, per country, by modifying and uploading a spreadsheet in the [Acquire dashboard](https://acquire.dashboard.unity3d.com/).
+Each source app has an associated source app ID. Source bidding lets you place bids against the source app IDs you want to target, per country, by modifying and uploading a spreadsheet in the [Acquire dashboard](https://acquire.dashboard.unity3d.com/).
 
 #### Source bid strategy 
 To determine which sources to isolate and target, Unity suggests starting with static CPI campaigns. Use the data from these initial campaigns to analyze the various sources driving traffic, and determine more granular bids based on your own individual return on ad spend (ROAS) and lifetime value (LTV) goals.
 
-Use source bidding as a standalone campaign strategy, or as an additional targeting tactic alongside standard bids. If the **Source Bids** and **Countries & Bids** sections target the same Source ID(s), the source bids receive priority. You may also target geos in **Source Bids** that are not targeted in **Countries & Bids**.
+Use source bidding as a standalone campaign strategy, or as an additional targeting tactic alongside standard bids. If the **Source Bids** and **Countries & Bids** sections target the same Source App ID(s), the source app bids receive priority. You may also target geos in **Source Bids** that are not targeted in **Countries & Bids**.
 
 #### Creating source bids
 To start using source bids, follow these steps:
@@ -108,12 +108,10 @@ To specify your source bids, open the exported template and populate the fields 
 | **Column** | **Description** | **Example values** |
 | ---------- | --------------- | ------------------ |
 | `Country code` | The two-letter (Alpha 2) [ISO country code](https://www.nationsonline.org/oneworld/country_code_list.htm) representing the source’s geo.<br><br>**Note**: Using three-letter country codes will cause an error. | <ul><li>`US`</li><li>`CA`</li><li>`KR`</li></ul> |
-| `Source ID` | The Unity Ads identifier for the source app. | `1234567` |
-| `Bid` | The amount you are willing to spend, in U.S. currency. This field supports up to two decimal places.<br><br>**Note**: Values with three or more decimals will cause an error. | <ul><li>`5`</li><li>`5.1`</li><li>`5.12`</li></ul> |
+| `Source ID` | The Unity Ads identifier for the source app, the source_app_id.
+<br><br>**Note**: This is a 12-character alphanumeric, case-sensitive value.| `9g74cAw7WM1L` |
 
-The finished spreadsheet might look like this:
-
-![A populated source bids template.](https://github.com/Applifier/unity-ads/wiki/advertising/SourceBidsTemplate.png) 
+| `Bid` | The amount you are willing to spend, in U.S. currency. This field supports up to two decimal places.<br><br>**Note**: Values with three or more decimals will cause an error.  | <ul><li>`5`</li><li>`5.1`</li><li>`5.12`</li></ul> |
 
 **Important**: Make sure to save the template as an `xlsx` file.
 
