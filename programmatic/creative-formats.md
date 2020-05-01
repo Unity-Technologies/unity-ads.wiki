@@ -200,8 +200,8 @@ Example VAST in `<Wrapper>`:
 | `601` | The Companion Ad (end card) size is unsupported. The minimum image size is 320 x 480 pixels (portrait) or 480 x 320 pixels (landscape). |
 | `602` | The Companion Ad (end card) is unable to display.|
 | `603` | Unable to fetch the Companion Ad (end card).|
-| `604` | A valid Companion Ad resource URL was not found. |
-| `699` | The Companion Ad does not contain a valid ClickThrough URL. |
+| `604` | A valid Companion Ad (end card) resource URL was not found. |
+| `699` | The Companion Ad (end card) does not contain a valid ClickThrough URL. |
 | `900` | Undefined error.|
 | `901` | General VPAID error.|
 | `998` | Invalid URL. |
