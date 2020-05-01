@@ -108,10 +108,7 @@ To specify your source bids, open the exported template and populate the fields 
 | **Column** | **Description** | **Example values** |
 | ---------- | --------------- | ------------------ |
 | `Country code` | The two-letter (Alpha 2) [ISO country code](https://www.nationsonline.org/oneworld/country_code_list.htm) representing the source’s geo.<br><br>**Note**: Using three-letter country codes will cause an error. | <ul><li>`US`</li><li>`CA`</li><li>`KR`</li></ul> |
-| `Source ID` | The Unity Ads identifier for the source app, the source_app_id.
-<br><br>**Note**: This is a 12-character alphanumeric, case-sensitive value.| `9g74cAw7WM1L` |
-
-| `Bid` | The amount you are willing to spend, in U.S. currency. This field supports up to two decimal places.<br><br>**Note**: Values with three or more decimals will cause an error.  | <ul><li>`5`</li><li>`5.1`</li><li>`5.12`</li></ul> |
+| `Source ID` | The Unity Ads identifier for the source app, the source_app_id. <br><br>**Note**: This is a 12-character alphanumeric, case-sensitive value.| `9g74cAw7WM1L` | `Bid` | The amount you are willing to spend, in U.S. currency. This field supports up to two decimal places.<br><br>**Note**: Values with three or more decimals will cause an error.  | <ul><li>`5`</li><li>`5.1`</li><li>`5.12`</li></ul> |
 
 **Important**: Make sure to save the template as an `xlsx` file.
 
