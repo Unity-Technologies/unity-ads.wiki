@@ -181,14 +181,28 @@ Example VAST in `<Wrapper>`:
 | **Error code** | **Description** |
 | -------------- | --------------- |
 | `100` | XML parsing error. |
+| `101` | Schema validation error. |
+| `102` | Unsupported version.     |
+| `200`|  Unsupported format.      |
 | `202` | The video duration is too long or is not formatted properly (HH:MM:SS). |
-| `302` | The wrapper limit was reached. Unity tries a maximum of 5 routes to fetch VAST content through `VASTAdTagURI`. |
-| `401` | The supported video media file was not found in the media link. |
+| `203 `| The size is unsupported. |
+| `300` | General wrapper error.|
+| `301` | Wrapper URI timeout |         
+| `302` | The wrapper depth limit was reached. Unity tries a maximum of 5 routes to fetch VAST content through `VASTAdTagURI`. |
+| `303` | No ads were found in Wrapper| 
+| `400` | Unable to play linear.| 
+| `401` | The supported video media file was not found in the media URL 
+| `402` | The media file timed out.|
 | `403` | The received media files are unsupported. Make sure they are `'video/mp4'` type with a maximum file size of 20 MB. |
 | `404` | The media file url is not supported in iOS. Make sure it uses HTTPS protocol. |
 | `499` | The media file is missing a valid ClickThrough URL under `<VideoClicks>`. |
+| `600` | The Companion Ad (end card) has a general error.|
 | `601` | The Companion Ad (end card) size is unsupported. The minimum image size is 320 x 480 pixels (portrait) or 480 x 320 pixels (landscape). |
+| `602` | The Companion Ad (end card) is unable to display.|
+| `603` | Unable to fetch the Companion Ad (end card).|
 | `604` | A valid Companion Ad resource URL was not found. |
 | `699` | The Companion Ad does not contain a valid ClickThrough URL. |
-| `998` | The VAST XML content contains an invalid URL. |
+| `900` | Undefined error.|
+| `901` | General VPAID error.|
+| `998` | Invalid URL. |
 | `999` | Unknown error. |
