@@ -44,8 +44,8 @@ Identifiers that were previously called `source_game_id` or `souce_id` in the da
 * attribution links
 * source targeting such as whitelisting, blacklisting or source bidding
 
-You will stop receiving (source_game_id) value in the attribution passback.
-You will start receiving (source_app_id) value in the attribution passback.
+You will stop receiving `source_game_id` value in the attribution passback.
+You will start receiving `source_app_id` value in the attribution passback.
 
 Attribution providers will change the default links generated for Unity.
 
