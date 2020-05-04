@@ -67,7 +67,7 @@ You can apply the following list of filters to your request:
 | `platforms` | A comma-separated list of platforms to filter. | `platforms=[(ios)]` |
 | `osVersions` | A comma-separated list of operating system versions to filter (for example, `1.0.0`, `2.1.0`). | `osVersions=[:os_version]` |
 | `creativePacks` | A comma-separated list of creative packs to filter. | `creativePack=[:creativePack_id]` |
-| `sourceAppId` | A comma-separated list of source app IDs to filter. The app ID is an identifier derived from the game's app store page. | `sourceAppId=[:source_app_id]` |
+| `sourceAppId` | A comma-separated list of source app IDs to filter. The app ID is an identifier derived from the game's app store page. This place was previously called `source_id` or `source_game_id`. See note.  | `sourceAppId=[:source_app_id]` |
 | `exchange` | A comma-seperated list of ad exchanges to filter. | `exchange=[unity]` |
 
 In addition, you can specify a comma-separated list of dimensions by which to split data:
