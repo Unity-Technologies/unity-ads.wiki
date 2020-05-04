@@ -36,11 +36,11 @@ Unity will be migrating all of our campaigns to use a new universal alphanumeric
 
 ### What will change? 
 
-The macro `{source_app_id}` will replace the `{source_id}` macro in the attribution URLs of all of your campaigns. Unity will make these changes for you on the backend.
+The macro `{source_app_id}` will replace the `{source_game_id}` macro in the attribution URLs of all of your campaigns. Unity will make these changes for you on the backend.
 
 ### What should I expect after the migration? 
 
-Identifiers that were previously called `source_game_id` or `souce_id` in the dashboard will change to source_app_id. This will happen in:
+Identifiers that were previously called `source_game_id` or `souce_id` in the dashboard will change to `source_app_id`. This will happen in:
 * attribution links
 * source targeting such as whitelisting, blacklisting or source bidding
 
