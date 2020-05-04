@@ -138,4 +138,4 @@ Advertiser Stats API
 #6",BE,209,120,180
 ```
 
-**Note**: The identifiers `Source` (`source_id`) and `source_game_id` are being deprecated on May 11, 2020. It will be replaced with `SourceAppID` (`source_App_Id`). For more information, please see the [FAQs] (https://unityads.unity3d.com/help/advertising/advertising#migration-to-source-app-id-faqs).
+**Note**: The identifiers `source_id` and `source_game_id` are being deprecated on May 11, 2020. They will be replaced with `SourceAppID` (`source_App_Id`). For more information, please see the [FAQs] (https://unityads.unity3d.com/help/advertising/advertising#migration-to-source-app-id-faqs).
