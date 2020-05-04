@@ -85,6 +85,7 @@ fields=[(timestamp|campaignSet|creativePack|adType|campaign|target|sourceAppId|s
 ```
 
 **Note**: Omitting the fields parameter results in outputting all fields.
+**Note**: The identifiers `source_id` and `source_game_id` are being deprecated on May 11, 2020. They will be replaced with `SourceAppID` (`source_App_Id`). For more information, please see the [FAQs] (https://unityads.unity3d.com/help/advertising/advertising#migration-to-source-app-id-faqs).
 
 ## Response
 The data returns in CSV format, with the following delimiters:
@@ -138,4 +139,3 @@ Advertiser Stats API
 #6",BE,209,120,180
 ```
 
-**Note**: The identifiers `source_id` and `source_game_id` are being deprecated on May 11, 2020. They will be replaced with `SourceAppID` (`source_App_Id`). For more information, please see the [FAQs] (https://unityads.unity3d.com/help/advertising/advertising#migration-to-source-app-id-faqs).
