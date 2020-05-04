@@ -84,7 +84,8 @@ fields=[(timestamp|campaignSet|creativePack|adType|campaign|target|sourceAppId|s
 |country|platform|osVersion|starts|views|clicks|installs|spend)] (default:all)
 ```
 
-**Note**: Omitting the fields parameter results in outputting all fields.
+**Note**: If you omit the fields parameter, all fields will be output.
+
 **Note**: The identifiers `source_id` and `source_game_id` are being deprecated on May 11, 2020. They will be replaced with `SourceAppID` (`source_App_Id`). For more information, please see the [FAQs] (https://unityads.unity3d.com/help/advertising/advertising#migration-to-source-app-id-faqs).
 
 ## Response
