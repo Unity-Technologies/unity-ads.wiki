@@ -8,7 +8,7 @@ Sort: 100
 * [What will change?](#what-will-change-)
 * [What should I expect after the migration?](#what-should-I-expect-after-the-migration-)
 * [How will these new identifiers affect the format?](#how-will-these-new-identifiers-affect-the-format-)
-* [Will anything else with my campaign workflow change?(#will-anything-else-with-my-campaign-workflow-change-)
+* [Will anything else with my campaign workflow change?](#will-anything-else-with-my-campaign-workflow-change-)
 * [How long will I be able to view data from the previous source ID?](how-long-will-I-be-able-to-view-data-from-the-previous-source-ID-)
 * [How does this impact stats API?](how-does-this-impact-stats-api-)
 
