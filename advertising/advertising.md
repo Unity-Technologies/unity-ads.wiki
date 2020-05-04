@@ -4,6 +4,14 @@ Sort: 100
 */
 
 # Quick links
+### Migration to Source App ID FAQs
+* [What will change?](#what-will-change-)
+* [What should I expect after the migration?](#what-should-I-expect-after-the-migration-)
+* [How will these new identifiers affect the format?](#how-will-these-new-identifiers-affect-the-format-)
+* [Will anything else with my campaign workflow change?(will-anything-else-with-my-campaign-workflow-change-)
+* [How long will I be able to view data from the previous source ID?](how-long-will-I-be-able-to-view-data-from-the-previous-source-ID-)
+* [How does this impact stats API?](how-does-this-impact-stats-api-)
+
 ### New Campaigns dashboard FAQs
 * [What has changed in the new dashboard?](#what-has-changed-in-the-new-dashboard-)
 * [When is the new dashboard live?](#when-is-the-new-dashboard-live-)
@@ -21,6 +29,42 @@ Sort: 100
 * [Can I configure Campaigns to promote my other games?](#can-i-configure-campaigns-to-promote-my-other-games-)
 * [Can I block specific apps from showing my campaign?](#can-i-block-specific-apps-from-showing-my-campaign-)
 * [Why did my install volume change?](#why-did-my-install-volume-change-)
+
+#Migration to Source App ID FAQs
+
+Unity will be migrating all of our campaigns to use a new universal alphanumeric source identifier, `source app ID` on May 11, 2020.
+
+## What will change? 
+
+The macro `{source_app_id}` will replace the `{source_id}` macro in the attribution URLs of all of your campaigns. Unity will make these changes for you on the backend.
+
+## What should I expect after the migration? 
+
+Identifiers that were previously called `source_game_id` or `souce_id` in the dashboard will change to source_app_id. This will happen in:
+* attribution links
+* source targeting such as whitelisting, blacklisting or source bidding
+
+You will stop receiving (source_game_id) value in the attribution passback.
+You will start receiving (source_app_id) value in the attribution passback.
+
+Attribution providers will change the default links generated for Unity.
+
+If you use our statistics API please replace anywhere that was using `source ID` or `source game ID` with `source app ID`.
+
+## How will these new identifiers affect the format?
+The format is now an alphanumeric string rather than an integer. Otherwise attribution links should work the same as the previous format.
+
+## Will anything else with my campaign workflow change?
+Once the migration is complete the only change will be `source_app_id` in all attribution passbacks, and the fact that you will use this idenitifier for any source targeting. If you are using our statistics API, you would just change any fields that currently use `source_ID` or `source_game_id` to `source_app_ID`.
+
+## How long will I be able to view data from the previous source ID?
+Once we migrate, you will no longer receive source IDs. The information may still be present in your own internal BI tools or through your attribution partner.
+
+## Can I expect any other changes with my reporting in my attribution partner portal or through Unity?
+There shouldn’t be any other changes.
+
+## How does this impact stats API? 
+If you are using the `source_game_id` or `source_id` field from Stats API to retrieve cost and other data, you can redirect your API to use the new `source_app_id` field post migration.
 
 # New Campaigns dashboard FAQs
 The [new advertiser dashboard](https://acquire.dashboard.unity3d.com) is a self-serve system with improved UI to enable faster, smoother user acquisition campaign management. To ensure familiarity, it uses a similar interface and functionality to the previous version, but includes several new features (with more on the way in the coming months).
