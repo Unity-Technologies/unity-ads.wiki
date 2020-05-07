@@ -106,6 +106,8 @@ Upon deletion, the selected creative packs will no longer appear on the **Creati
 
 ![Deleting the only creative pack assigned to a campaign will suspend the campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksDeleteWarning.png)
 
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksDeleteWarning.png" width="40" />
+
 ## Playable ads 
 Playable ads allow users to play a quick interactive demo of the game. 
 
