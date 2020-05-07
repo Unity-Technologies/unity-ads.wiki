@@ -109,7 +109,7 @@ Upon deletion, the selected creative packs will no longer appear on the **Creati
 <img src="https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksDeleteWarning.png" width="40" />
 
 ![](/https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksDeleteWarning.png)
-<img src="https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksDeleteWarning.png" width="40" height="40">
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksDeleteWarning.png" width="400" height="400">
 
 ## Playable ads 
 Playable ads allow users to play a quick interactive demo of the game. 
