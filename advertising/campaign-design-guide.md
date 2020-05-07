@@ -104,10 +104,6 @@ Upon deletion, the selected creative packs will no longer appear on the **Creati
 
 **Important**: If you attempt to delete the only creative pack assigned to a campaign, you will receive a validation message, because deleting the creative pack will stop that campaign.   
 
-![Deleting the only creative pack assigned to a campaign will suspend the campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksDeleteWarning.png)
-
-<img src="https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksDeleteWarning.png" width="40" />
-
 ![](/https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksDeleteWarning.png)
 <img src="https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksDeleteWarning.png" width="400" height="400">
 
