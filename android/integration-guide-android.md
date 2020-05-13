@@ -18,9 +18,7 @@ This guide covers basic integration for implementing Unity Ads in your native An
 * [Basic ads implementation](#basic-ads-implementation)
 * [Rewarded ads](#rewarded-video-ads)
 * [Banner ads](#banner-ads)
-* [Integration for Personalized Placements](#integration-for-personalized-placements)
 * [Testing your implementation](#testing)
-* [Advanced monetization suggestions](#optimizing-your-revenue)
 
 ## Basic ads implementation
 ### Creating a Project on the Unity Developer Dashboard
@@ -421,143 +419,7 @@ By default, banner ads display anchored on the bottom-center of the screen, supp
 UnityBanners.setBannerPosition (BannerPosition.TOP_CENTER);
 ```
 
-
 [Back to top](#overview)
-
-
-## Integration for Personalized Placements
-Unity’s monetization platform provides you with powerful revenue tools. If your game uses in-app purchases as well as ads, Unity’s machine learning data model can seamlessly blend content types for an optimized monetization strategy. To learn more about how Unity helps you optimize revenue, see documentation on [Personalized Placements](https://unityads.unity3d.com/help/android/personalized-placements-android).
-
-The Unity Ads integration for Personalized Placements is slightly different, as it requires the `UnityMonetization` API instead of the `UnityAds` API.
-
-### Importing the Monetization framework
-Download the Unity Ads framework [here](https://github.com/Unity-Technologies/unity-ads-android/releases), specifically *unity-ads.aar*. The [`UnityMonetization`](https://unityads.unity3d.com/help/android/api-android#unitymonetization) API requires SDK 3.0 or later. 
-
-#### Using Android Studio
-1. Create or open your existing Android project in Android Studio.
-2. Add a new module and import the *unity-ads.aar* file. Name the module "unity-ads", for example.
-3. Right-click on the module in the project view, then select **Open Module Settings** > **app**, and add "unity-ads" module as a dependency.
-4. Add the following imports to your java Activity file:
-
-```
-import com.unity3d.services.IUnityServicesListener;
-import com.unity3d.services.monetization.UnityMonetization;
-```
-
-#### Without Android Studio
-If you can't use the *.aar* packages with your build system, Unity also provides the same resources in a ZIP file (*unity-ads.zip* in GitHub releases). Follow these steps to use Unity Ads:
-
-1. Include *classes.jar* in your build.
-2. Manually merge the manifest from *AndroidManifest.xml*. Make sure you include both `AdUnitActivity` and `AdUnitSoftwareActivity` activities. You also need to add the `INTERNET` and `ACCESS_NETWORK_STATE` permissions.
-3. If you are using ProGuard, add all lines from *proguard.txt* to your ProGuard configuration.
-
-### Initialization
-To initialize the SDK, you must reference your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Settings** > **Project Settings** from the left navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details).
-
-In your game script, call the [`initialize`](https://unityads.unity3d.com/help/android/api-android#initialize) method to initialize the SDK early in your game’s run-time life cycle, before you need to show ads. For example:
-
-```
-@Override
-protected void onCreate (Bundle savedInstanceState) {
-    super.onCreate (savedInstanceState);
-    setContentView (R.layout.activity_main);
-
-    UnityMonetization.initialize (myActivity, unityGameID, myListener, true);
-}
-```
-
-In this example, the `myActivity` variable is the current Android Activity. The `unityGameID` variable is the [Unity Game ID](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) for your Project, located in the [developer dashboard](https://operate.dashboard.unity3d.com/). The `myListener` variable is the listener for `IUnityMonetizationListener` callbacks. You must implement this listener in order to initialize the SDK. For more information on how to do so, see the [API](https://unityads.unity3d.com/help/android/api-android#iunitymonetizationlistener). The `true` boolean indicates that the game is in test mode, and will only show test ads.   
-
-### Implementing basic (non-rewarded) ads
-`PlacementContent` is an object representing monetization content that your Placement can display (for more information, see documentation on [Content types](https://unityads.unity3d.com/help/resources/content-types) and [Personalized Placements](https://unityads.unity3d.com/help/monetization/placements#personalized-placements)). Use the `getPlacementContent` function to retrieve content when it’s ready to display, and the [`show`](https://unityads.unity3d.com/help/android/api-android#show) function to display it. For example:
-
-```
-@Override
-    public void showAds (View view) {
-
-        // Check if the Placement is ready:
-        if (UnityMonetization.isReady (placementId)) {
-            // Retrieve the PlacementContent that is ready:
-            PlacementContent pc = UnityMonetization.getPlacementContent (placementId);
-            // Check that the PlacementContent is the desired type:
-            if (pc.getType ().equalsIgnoreCase ("SHOW_AD")) {
-                // Cast the PlacementContent as the desired type:
-                ShowAdPlacementContent p = (ShowAdPlacementContent) pc;
-                // Show the PlacementContent:
-                p.show (this, this);
-            }
-        } else {
-            Log.e ("This Placement is not ready!");
-        }
-    }
-```
-
-### Implementing rewarded ads
-Rewarding players for watching ads increases user engagement, resulting in higher revenue. For example, games may reward players with in-game currency, consumables, additional lives, or experience-multipliers. For more information on how to effectively design your rewarded ads, see documentation on [Ads best practices](https://unityads.unity3d.com/help/resources/best-practices).
-
-To reward players for watching ads, follow the same steps as detailed in the basic implementation section, but show the ad using a reward callback method with custom logic for players completing the ad.
-
-#### Selecting a Placement
-You must display rewarded ads through [Rewarded Placements](https://unityads.unity3d.com/help/monetization/placements#placement-types). Every Unity Ads-enabled Project also has a ‘`rewardedVideo`’ Placement by default. Feel free to use this for your implementation, or [create your own](https://unityads.unity3d.com/help/monetization/placements#creating-new-placements) (but make sure your Placement is configured as Rewarded).
-
-#### Adding a callback method to your script
-The `show` function takes an `onAdsFinished` callback method that the SDK uses to return a `FinishState` enum. This result indicates whether the player finished or skipped the ad. Use this information to write a custom function for how to handle each scenario. For example:
-
-```
-@Override
-public void onAdFinished (String s, UnityAds.FinishState finishState) {
-    if (finishState == UnityAds.FinishState.COMPLETED) {
-        if (s.equals (rewardedPlacementId)) {
-            // Reward the player here.
-        }
-    }
-}
-```
-
-### Rewarded ads button code example
-The following example checks at a specific point in the game whether `PlacementContent` is ready to display. As an alternate method, you can implement a listener to notify you when content is available.
-
-```
-public class MainActivity extends AppCompatActivity implements View.OnClickListener, IUnityServicesListener, IShowAdListener {
-    private Button rewardedAdsButton;
-    private String unityGameID = "1234567";
-    private String interstitialPlacementId = "video";
-    private String rewardedPlacementId = "rewardedVideo";
-
-    @Override
-    protected void onCreate (Bundle savedInstanceState) {
-        super.onCreate (savedInstanceState);
-        setContentView (R.layout.activity_main);
-
-        UnityMonetization.initialize (myActivity, unityGameID, myListener, true);
-
-        rewardedAdsButton = findViewById (R.id.rewardedAdsButton);
-        rewardedAdsButton.setOnClickListener (this);
-    }
-
-    @Override
-    public void onClick (View view) {
-        if (UnityMonetization.isReady (rewardedPlacementId)) {
-            PlacementContent pc = UnityMonetization.getPlacementContent (rewardedPlacementId);
-            if (pc.getType ().equalsIgnoreCase ("SHOW_AD")) {
-                ShowAdPlacementContent p = (ShowAdPlacementContent) pc;
-                p.show(this, this);
-            }
-        } else {
-            Log.e ("This Placement is not ready!");
-        }
-    }
-
-    @Override
-    public void onAdFinished (String s, UnityAds.FinishState finishState) {
-        if (finishState == UnityAds.FinishState.COMPLETED) {
-            if (s.equals (rewardedPlacementId)) {
-                // Reward the player here.
-            }
-        }
-    }
-}
-```
 
 ## Testing
 Prior to publishing your game, enable test mode by following these steps: 
@@ -570,13 +432,3 @@ Prior to publishing your game, enable test mode by following these steps:
 Run your project and test your ads implementation.
 
 **Note**: You must enable test mode before testing ads integration, to avoid getting flagged for fraud.
-
-## Optimizing your revenue
-Congratulations on implementing Unity Ads! Our goal is to make it easy for you to maximize your revenue. With that in mind, consider these next steps:
-
-* If your game uses in-app purchasing, implement IAP Promo using [purchasing integration for Android](https://unityads.unity3d.com/help/android/purchasing-integration-android) to promote your in-app offers.
-* When you have Ads and IAP Promo set up, use [Personalized Placements](https://unityads.unity3d.com/help/monetization/placements#personalized-placements) to turbocharge your ads and IAP strategy and provide revenue lift for your entire game.
-* Review our [Best practices](https://unityads.unity3d.com/help/resources/best-practices) guide for insight on how to design effective ad mechanics.
-
-
-[Back to top](#overview)
