@@ -201,10 +201,17 @@ You need the __Game ID__ for each platform to [initialize the Unity Ads](https:/
 Find the following properties for your Project here:
 
 - **Project name** is the name of your Project. Though you cannot edit this setting here, Organization __owners__ can do so by navigating to the [Develop dashboard tab](https://developer.cloud.unity3d.com/), then selecting **Settings** > **General**, and following the prompts to rename your Project. 
-- __Project ID__ is a unique identifier for your Project. 
-- **Age designation** indicates whether your Project is directed at children under the age of 13 in the United States (required for [COPPA](https://www.ftc.gov/enforcement/rules/rulemaking-regulatory-reform-proceedings/childrens-online-privacy-protection-rule) compliance).
+- **Project ID** is a unique identifier for your Project. 
+- **Age designation** indicates whether your Project is directed at children under the age of 13 in the United States (required for [COPPA](https://www.ftc.gov/enforcement/rules/rulemaking-regulatory-reform-proceedings/childrens-online-privacy-protection-rule) compliance).<br><br>**Note**: Opting in to the Apple Kids Category or Google Designed for Family program will automatically configure the Age designation setting to **This app is directed to children under the age of 13**. For more information, see section on app store compliance, below.
 
 ![Locating your Project-specific information.](https://github.com/Applifier/unity-ads/wiki/resources/ProjectInfo.png)
+
+#### App store compliance
+Both Google and Apple introduced requirements to ensure that apps that are directed at children and serve ads are safe to use. If you serve ads in your app and wish to participate in Google’s [Designed for Families](https://developer.android.com/google-play/guides/families) program or the [Apple Kids Category](https://developer.apple.com/app-store/review/guidelines/#kids-category), you must set your [age limits filter](#ad-filters) to **Do not show ads rated 13+** or stricter. Selecting one of these programs in your **Project Settings** will automatically configure the **Age designation** setting to **This app is directed to children under the age of 13**, and set your **Age limits** [filter](#ad-filters) to **Do not show ads rated 13+** or stricter. For more information on age rated content, see documentation on [moderation](https://unityads.unity3d.com/help/advertising/campaign-design-guide#moderation).
+
+**Note**: Apple requests documentation links demonstrating that the ad network (Unity) complies with the [requirements](https://developer.apple.com/app-store/review/guidelines/#kids-category) outlined. You may provide a [link to this section](https://unityads.unity3d.com/help/resources/dashboard-guide#app-store-compliance) in the review notes of your submission.  
+
+**Important**: Unity does not provide legal advice. Therefore, the information on this page is not a substitute for reading the Apple App Store or Google Play guidelines, applicable publisher terms, or seeking your own legal counsel to determine the legal requirements of your business and processes, and how to address them.
 
 #### Store IDs
 Optionally link your Project to live Store IDs for the game’s Apple or Google Play app page. Skipping this step does not prevent you from showing ads, however, some of Unity's advertising partners require this information. In order to maximize revenue opportunities, please make sure you include it when your game is live.
