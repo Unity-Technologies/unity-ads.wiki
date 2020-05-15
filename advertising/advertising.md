@@ -5,7 +5,7 @@ Sort: 100
 
 # Quick links
 ### Migration to Source App ID FAQs
-* [What will change?](#what-will-change-)
+* [What has changed?](#what-has-changed-)
 * [What should I expect after the migration?](#what-should-I-expect-after-the-migration-)
 * [How will these new identifiers affect the format?](#how-will-these-new-identifiers-affect-the-format-)
 * [Will anything else with my campaign workflow change?](#will-anything-else-with-my-campaign-workflow-change-)
@@ -34,13 +34,13 @@ Sort: 100
 
 Unity has migrated all  campaigns to use a new universal alphanumeric source identifier, `source app ID` as of early May 2020.
 
-### What will change? 
+### What has changed? 
 
 The macro `{source_app_id}` has replaced the `{source_game_id}` macro in the attribution URLs of all of your campaigns. Unity has made these changes for you on the backend.
 
 ### What should I expect after the migration? 
 
-Identifiers that were previously called `source_game_id` or `souce_id` in the dashboard will change to `source_app_id`. This has happened in:
+Identifiers that were previously called `source_game_id` or `souce_id` in the dashboard have changed to `source_app_id`. This has happened in:
 * attribution links
 * source targeting such as whitelisting, blacklisting or source bidding
 
