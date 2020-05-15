@@ -55,8 +55,8 @@ The following dynamically replaced tokens are available in the Tracking URL:
 | `{campaign_id}` | The Unity Ads campaign ID. | `12345678abcdefgh9012ijkl` |
 | `{campaign_name}` | The Unity Ads campaign name. | `my_ad_campaign` |
 | `{game_id}` | The Unity Ads Game ID of the advertised game (the game being advertised). | `1234567` |
-| `{source_app_id}` | Active after May 11,2020. The universal source identifier of the app showing the ad. This is a case-sensitive alphanumeric string. Prior to migration May 11,2020, this was represented by `source_game_id`. | `9g74cAw7WM1L`|
-| `{source_game_id}` | Deprecated as of May 11,2020. This is the Unity Ads Game ID of the game showing the ad. This will be replaced by `source_app_id` as of May 11, 2020 |`7654321`|
+| `{source_app_id}` | The universal source identifier of the app showing the ad. This is a case-sensitive alphanumeric string. Prior to migration in May 2020, this was represented by `source_game_id`. | `9g74cAw7WM1L`|
+| `{source_game_id}` | Deprecated as of May 11,2020. This is the Unity Ads Game ID of the game showing the ad. This has been replaced by `source_app_id`. |`7654321`|
 | `{os}` | The operating system of the device. | <ul><li>`9.2.1` (iOS)</li><li>`4.4.0` (Android)</li></ul> |
 | `{device_type}` | The device type. | <ul><li>`iPad4,1`</li><li>`motorola XT1254`</li><li>`samsung SM-G900F`</li></ul> |
 | `{creative_pack}` | The name of the creative pack used in the ad. | `Video Creatives Pack - EN - 15s` |
@@ -82,7 +82,7 @@ might appear as:
 https://app.appsflyer.com/id1234567890?idfa=1234ABCD-1234-5678-ABCD-1A2B3C4D5E6F&c=Unity_Android_USA_Target&af_sub2=9g74cAw7WM1L&redirect=false
 ```
 
-**Note**: The identifier `Source` (`source_id`) is being deprecated on May 11, 2020. It will be replaced with `SourceAppID` (`source_App_Id`). The corresponding token has also been replaced, as shown in the table above.
+**Note**: The identifier `Source` (`source_id`) has been deprecated. It was replaced with `SourceAppID` (`source_App_Id`). The corresponding token has also been replaced, as shown in the table above.
 
 ## Server responses to Impressions or Clicks
 The tracking URL can fire from an impression (when the user watches an ad) or a click (when the user clicks the download link from the ad). In both cases, the URL should not redirect to the Apple App Store or Google play, and the server should respond with an `HTTP 200 OK` message. Unity Ads will load the respective store page in an app sheet to avoid directing the player outside of the game.
@@ -124,14 +124,6 @@ The following identification parameters must be relayed in the Postback URL requ
 Responses from Unity Ads' install tracking server are output as JSON files. If the message was received successfully, the server responds with a `status` field, with a value of `ok`. The server also always outputs its HTTP response code.
 
 The response includes a parameter `"install":true` if the postback initiated the successful conversion of a chargeable install. If this was not a valid conversion (for example, if the user had already installed the game or the lookback window has passed), the response reads `"install":false`.
-
-In addition, successful conversions include the source game ID in a `sourceGame` parameter. You can use this parameter to block certain source games or publishers, based on the quality of traffic they produce. If the conversion was not successful, the `sourceGame` parameter is omitted.
-
-For example:
-
-```
-{"install":true,"sourceGame":"11007","responseCode":200,"status":"ok"}
-```
 
 If the `status` field is not present, any available errors are available in the `error` field.
 
