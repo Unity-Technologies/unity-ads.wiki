@@ -7,11 +7,22 @@ Sort: 1
 This documentation suite helps advertisers acquire users through Unity’s self-serve ad [Campaigns dashboard](https://acquire.dashboard.unity3d.com). Use the dashboard to quickly and easily create high-performing advertising campaigns for your apps. 
 
 ### Quick links
+* [Reach extension](#reach-extension)
 * [Creating a Unity Developer ID](#creating-a-unity-developer-id)
 * [Adding apps to the Campaigns dashboard](#adding-apps-to-the-campaigns-dashboard)
 * [Creating campaigns](#creating-campaigns)
 * [Configuring campaigns](#configuring-campaigns)
 * [Optimizing campaigns](#optimizing-campaigns)
+
+## Reach extension
+
+Reach extension gives you access to more supply, reaching valuable users from other exchanges while leveraging Unity’s optimization tools and mobile advertising expertise. As of June 2, 2020, all new Unity user acquisition campaigns include reach extension inventory alongside Unity inventory, so you can manage targeting strategies across all supply sources from a single dashboard. 
+
+**Note: **Reach extension inventory is not available for [Audience Pinpointer](https://unityads.unity3d.com/help/advertising/audience-pinpointer)campaigns and [LAT targeting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#limited-ad-tracking).
+
+For more information, see the [reach extension FAQs](https://unityads.unity3d.com/help/advertising/advertising#reach-extension-faqs).
+
+**Note: **Reach extension is currently in beta.
 
 ## Creating a Unity Developer ID
 To get started, create a Unity Developer ID. If you already have one, skip this step.
