@@ -6,11 +6,11 @@ Sort: 100
 # Quick links
 ### Reach Extension
 * [What is reach extension?](#what-is-reach-extension-)
-* [Can I opt out of including reach extension inventory in my campaign?](#can-i-opt-out-of-including-reach-extension-inventory-in-my-campaign-) 
 * [Can I convert an existing campaign into a reach extension campaign?](can-i-convert-an-existing-campaign-into-a-reach-extension-campaign-)
 * [What geos are supported?](what-geos-are-supported-)
 * [What targeting is available?](what-targeting-is-available-)
 * [How do we evaluate reach extension performance?](how-do-we-evaluate-reach-extension-performance-)
+* [Can I opt out of including reach extension inventory in my campaign?](#can-i-opt-out-of-including-reach-extension-inventory-in-my-campaign-) 
 
 ### Migration to Source App ID FAQs
 * [What has changed?](#what-has-changed-)
@@ -45,9 +45,6 @@ Note: Reach extension is currently in beta release.
 ### What is reach extension?
 [Reach Extension](https://unityads.unity3d.com/help/advertising/getting-started#reach-extension) gives you access to more supply, reaching valuable users from other exchanges while leveraging Unity’s optimization tools and mobile advertising expertise. 
 
-### Can I opt out of including reach extension inventory in my campaign?
-Yes, please [contact support](adops-support@unity3d.com) for more information.
-
 ### Can I convert an existing campaign into a reach extension campaign?
 You can either recreate your existing campaign to automatically enable reach extension inventory, or contact support with your request.
 
@@ -64,6 +61,9 @@ Evaluate reach extension supply sources similarly to any Unity supply source.  U
 
 ### How can I track the quality of reach extension supply?
 You can track the quality of reach extension supply the same way you track quality across Unity supply. All supply utilize the same source identifiers (such as source_app_id).
+
+### Can I opt out of including reach extension inventory in my campaign?
+Yes, please [contact support](adops-support@unity3d.com) for more information.
 
 # Migration to Source App ID FAQs
 
