@@ -10,8 +10,9 @@ Sort: 100
 * [What geos are supported?](what-geos-are-supported-)
 * [What targeting is available?](what-targeting-is-available-)
 * [How do we evaluate reach extension performance?](how-do-we-evaluate-reach-extension-performance-)
-* [Can I opt out of including reach extension inventory in my campaign?](#can-i-opt-out-of-including-reach-extension-inventory-in-my-campaign-) 
+* [How can I track the quality of reach extension supply?](How-can-i-track-the-quality-of-reach-extension-supply-)
 * [Which ad formats are supported by reach extension?](which-ad-formats-are-supported-by-reach-extension-)
+* [Can I opt out of including reach extension inventory in my campaign?](#can-i-opt-out-of-including-reach-extension-inventory-in-my-campaign-) 
 
 ### Migration to Source App ID FAQs
 * [What has changed?](#what-has-changed-)
