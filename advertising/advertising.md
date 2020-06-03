@@ -11,6 +11,7 @@ Sort: 100
 * [What targeting is available?](what-targeting-is-available-)
 * [How do we evaluate reach extension performance?](how-do-we-evaluate-reach-extension-performance-)
 * [Can I opt out of including reach extension inventory in my campaign?](#can-i-opt-out-of-including-reach-extension-inventory-in-my-campaign-) 
+* [Which ad formats are supported by reach extension?](which-ad-formats-are-supported-by-reach-extension-)
 
 ### Migration to Source App ID FAQs
 * [What has changed?](#what-has-changed-)
@@ -55,6 +56,9 @@ Reach extension inventory is available for all geographical areas.
 You can access the same targeting levers, including [whitelisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#whitelisting), [blacklisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#blacklisting) and [source bidding ](https://unityads.unity3d.com/help/advertising/configuring-campaigns#source-bidding).
 
 Reach extension inventory is not available for [Audience Pinpointer](https://unityads.unity3d.com/help/advertising/audience-pinpointer) campaigns or [LAT targeting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#limited-ad-tracking).
+
+### Which ad formats are supported by reach extension?
+Video, end cards, and playable ads are all supported by reach extension.
 
 ### How do we evaluate reach extension performance?
 Evaluate reach extension supply sources similarly to any Unity supply source.  Use campaign optimization features like [whitelisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#whitelisting), [blacklisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#blacklisting) and [source bidding](https://unityads.unity3d.com/help/advertising/configuring-campaigns#source-bidding) to improve performance. 
