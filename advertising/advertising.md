@@ -6,12 +6,12 @@ Sort: 100
 # Quick links
 ### Reach Extension
 * [What is reach extension?](#what-is-reach-extension-)
-* [Can I convert an existing campaign into a reach extension campaign?](can-i-convert-an-existing-campaign-into-a-reach-extension-campaign-)
-* [What geos are supported?](what-geos-are-supported-)
-* [What targeting is available?](what-targeting-is-available-)
-* [How do we evaluate reach extension performance?](how-do-we-evaluate-reach-extension-performance-)
-* [How can I track the quality of reach extension supply?](How-can-i-track-the-quality-of-reach-extension-supply-)
-* [Which ad formats are supported by reach extension?](which-ad-formats-are-supported-by-reach-extension-)
+* [Can I convert an existing campaign into a reach extension campaign?](#can-i-convert-an-existing-campaign-into-a-reach-extension-campaign-)
+* [What geos are supported?](#what-geos-are-supported-)
+* [What targeting is available?](#what-targeting-is-available-)
+* [How do we evaluate reach extension performance?](#how-do-we-evaluate-reach-extension-performance-)
+* [How can I track the quality of reach extension supply?](#how-can-i-track-the-quality-of-reach-extension-supply-)
+* [Which ad formats are supported by reach extension?](#which-ad-formats-are-supported-by-reach-extension-)
 * [Can I opt out of including reach extension inventory in my campaign?](#can-i-opt-out-of-including-reach-extension-inventory-in-my-campaign-) 
 
 ### Migration to Source App ID FAQs
@@ -19,8 +19,8 @@ Sort: 100
 * [What should I expect after the migration?](#what-should-I-expect-after-the-migration-)
 * [How will these new identifiers affect the format?](#how-will-these-new-identifiers-affect-the-format-)
 * [Will anything else with my campaign workflow change?](#will-anything-else-with-my-campaign-workflow-change-)
-* [How long will I be able to view data from the previous source ID?](how-long-will-I-be-able-to-view-data-from-the-previous-source-ID-)
-* [How does this impact stats API?](how-does-this-impact-stats-api-)
+* [How long will I be able to view data from the previous source ID?](#how-long-will-I-be-able-to-view-data-from-the-previous-source-ID-)
+* [How does this impact stats API?](#how-does-this-impact-stats-api-)
 
 ### New Campaigns dashboard FAQs
 * [What has changed in the new dashboard?](#what-has-changed-in-the-new-dashboard-)
@@ -57,7 +57,7 @@ Reach extension inventory is available for all geographical areas.
 You can access the same targeting levers, including [whitelisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#whitelisting), [blacklisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#blacklisting) and [source bidding ](https://unityads.unity3d.com/help/advertising/configuring-campaigns#source-bidding).
 
 Reach extension inventory is not available for [Audience Pinpointer](https://unityads.unity3d.com/help/advertising/audience-pinpointer) campaigns or [LAT targeting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#limited-ad-tracking).
-
+ 
 ### Which ad formats are supported by reach extension?
 Video, end cards, and playable ads are all supported by reach extension.
 
