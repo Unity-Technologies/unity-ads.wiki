@@ -59,7 +59,7 @@ You can access the same targeting levers, including [whitelisting](https://unity
 Reach extension inventory is not available for [Audience Pinpointer](https://unityads.unity3d.com/help/advertising/audience-pinpointer) campaigns or [LAT targeting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#limited-ad-tracking).
  
 ### Which ad formats are supported by reach extension?
-Video, end cards, and playable ads are all supported by reach extension.
+Video with end cards, and playable ads are all supported by reach extension.
 
 ### How do we evaluate reach extension performance?
 Evaluate reach extension supply sources similarly to any Unity supply source.  Use campaign optimization features like [whitelisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#whitelisting), [blacklisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#blacklisting) and [source bidding](https://unityads.unity3d.com/help/advertising/configuring-campaigns#source-bidding) to improve performance. 
