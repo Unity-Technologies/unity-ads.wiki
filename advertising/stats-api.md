@@ -69,6 +69,7 @@ You can apply the following list of filters to your request:
 | `creativePacks` | A comma-separated list of creative packs to filter. | `creativePack=[:creativePack_id]` |
 | `sourceAppId` | A comma-separated list of source app IDs to filter. The app ID is an identifier derived from the game's app store page. Prior to migration, this was called `source_id` or `source_game_id`. See note.  | `sourceAppId=[:source_app_id]` |
 | `exchange` | A comma-seperated list of ad exchanges to filter. | `exchange=[unity]` |
+| `reachExtension` | A comma-separated list indicating external supply sources to filter. Possible values are `unity` and `exchanges`.  | `reachExtension=[exchanges]`|
 
 In addition, you can specify a comma-separated list of dimensions by which to split data:
 
