@@ -72,7 +72,7 @@ Yes, please [contact support](adops-support@unity3d.com) for more information.
 
 # Migration to Source App ID FAQs
 
-Unity has migrated all  campaigns to use a new universal alphanumeric source identifier, `source app ID` as of early May 2020.
+Unity has migrated all  campaigns to use a new universal alphanumeric source identifier, `source app ID` as of early May 2020. This new source identifier is a 12-character, alphanumeric, **case-sensitive** string. 
 
 ### What has changed? 
 
@@ -91,7 +91,7 @@ Attribution providers have changed the default links generated for Unity.
 If you use our statistics API please replace anywhere that was using `source ID` or `source game ID` with `source app ID`.
 
 ### How will these new identifiers affect the format?
-The format is now an alphanumeric string rather than an integer. Otherwise attribution links should work the same as the previous format.
+The format is now a 12-character, **case-sensitive** alphanumeric string rather than an integer. Otherwise attribution links should work the same as the previous format.
 
 ### Will anything else with my campaign workflow change?
 Once the migration is complete the only change will be `source_app_id` in all attribution passbacks, and the fact that you will use this identifier for any source targeting. If you are using our statistics API, just change any fields that currently use `source_ID` or `source_game_id` to `source_app_ID`.
