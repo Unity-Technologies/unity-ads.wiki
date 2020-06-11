@@ -92,7 +92,7 @@ To start using source bids, follow these steps:
 5. After exporting the template, populate the spreadsheet, as described in the [next section](#source-bid-templates).
 6. Return to the **Source bids** section of the campaign menu, then click **Import** to upload your modified spreadsheet.
 
-**Note: ** The `source_app_ID` is an alphanumeric, **case-sensitive**, 12-character string. 
+**Note:** The `source_app_ID` is an alphanumeric, **case-sensitive**, 12-character string. 
 
 ![Importing a source bid template.](https://github.com/Applifier/unity-ads/wiki/advertising/SourceBidsImport.png)
 
@@ -148,7 +148,7 @@ For additional validation, an alert will appear if a bid changed by a substantia
 #### App targeting and source bidding 
 [Whitelisting](#whitelisting) and source bidding are separate campaign targeting tactics. You must clear any whitelisted apps from a campaign in order to use source bids in that campaign. You can still use app blocking ([blacklisting](#blacklisting)) in tandem with source bidding.
 
-**Note: ** The `source_app_ID` is **case-sensitive**. 
+**Note:** The `source_app_ID` is **case-sensitive**. 
 
 ## Campaign details
 Edit the campaign **Name** and **Bid type**. Currently the only supported bid type is **CPI** (cost per install). 
