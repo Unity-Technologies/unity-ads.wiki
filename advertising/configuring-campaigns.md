@@ -128,7 +128,7 @@ Some examples of potential errors include:
 * Blank values
 * Incorrect values (such as three-character country codes, or bids with the wrong number of decimal places)
 * Unpopulated fields from a row
-* Note that `source_app_ID` is **case-sensitive** 
+* Mismatch in format. For example, `source_app_ID` is a 12-character alphanumeric **case-sensitive** string.
 
 If there are multiple errors, you will see a detailed explanation of all of them:
 
