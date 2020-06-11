@@ -188,6 +188,8 @@ Defines the end date of the campaign. The default value is Not set (the campaign
 ## App Targeting
 Use Source App IDs to whitelist or blacklist apps to bid on. For more information on acquiring Source App IDs, see section on [creating source bids](#creating-source-bids).
 
+**Note:** The `source_app_ID` is **case-sensitive**. 
+
 ### Whitelisting
 Adding Source App IDs to your whitelist restricts bidding to those specified apps. Note that limiting sources limits the scale of your campaign, so restricting your whitelist too much can negatively impact the campaign's performance.
 
