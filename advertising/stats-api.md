@@ -67,7 +67,7 @@ You can apply the following list of filters to your request:
 | `platforms` | A comma-separated list of platforms to filter. | `platforms=[(ios)]` |
 | `osVersions` | A comma-separated list of operating system versions to filter (for example, `1.0.0`, `2.1.0`). | `osVersions=[:os_version]` |
 | `creativePacks` | A comma-separated list of creative packs to filter. | `creativePack=[:creativePack_id]` |
-| `sourceAppId` | A comma-separated list of source app IDs to filter. The app ID is an identifier derived from the game's app store page. Prior to migration, this was called `source_id` or `source_game_id`. See note.  | `sourceAppId=[:source_app_id]` |
+| `sourceAppId` | A comma-separated list of source app IDs to filter. This ID is an identifier derived from the game's app store page. Prior to migration, this was called `source_id` or `source_game_id`. This identifier is an alphanumeric, 12-character case-sensitive string. See notes.  | `sourceAppId=[:source_app_id]` |
 | `exchange` | A comma-seperated list of ad exchanges to filter. | `exchange=[unity]` |
 | `reachExtension` | A comma-separated list indicating external supply sources to filter. Possible values are `unity` and `exchanges`.  | `reachExtension=[exchanges]`|
 
@@ -87,7 +87,7 @@ fields=[(timestamp|campaignSet|creativePack|adType|campaign|target|sourceAppId|s
 
 **Note**: If you omit the fields parameter, all fields will be output.
 
-**Note**: The identifiers `source_id` and `source_game_id` have been deprecated. They have been replaced with `SourceAppID` (`source_app_id`). For more information, please see the [FAQs] (https://unityads.unity3d.com/help/advertising/advertising#migration-to-source-app-id-faqs).
+**Note**: The identifiers `source_id` and `source_game_id` have been deprecated. They have been replaced with `SourceAppID` (`source_app_id`). While the deprecated source_game_id was an interger, the identifier `SourceAppID` (`source_app_id`)is a case-sensitive, 12-character, alphanumeric string. For more information, please see the [FAQs] (https://unityads.unity3d.com/help/advertising/advertising#migration-to-source-app-id-faqs).
 
 ## Response
 The data returns in CSV format, with the following delimiters:
