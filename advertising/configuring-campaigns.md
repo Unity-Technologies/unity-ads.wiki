@@ -92,6 +92,8 @@ To start using source bids, follow these steps:
 5. After exporting the template, populate the spreadsheet, as described in the [next section](#source-bid-templates).
 6. Return to the **Source bids** section of the campaign menu, then click **Import** to upload your modified spreadsheet.
 
+**Note: ** The `source_app_ID` is an alphanumeric, **case-sensitive**, 12-character string. 
+
 ![Importing a source bid template.](https://github.com/Applifier/unity-ads/wiki/advertising/SourceBidsImport.png)
 
 Once you have successfully imported your configuration, the **Source bids** section will display a list view of the countries you are targeting, and the bid amounts imported from your spreadsheet. A green icon indicates that source bidding is enabled and active.
@@ -108,7 +110,7 @@ To specify your source bids, open the exported template and populate the fields 
 | **Column** | **Description** | **Example values** |
 | ---------- | --------------- | ------------------ |
 |`Country code` | The two-letter (Alpha 2) [ISO country code](https://www.nationsonline.org/oneworld/country_code_list.htm) representing the source’s geo.<br><br>**Note**: Using three-letter country codes will cause an error. | <ul><li>`US`</li><li>`CA`</li><li>`KR`</li></ul> |
-|`Source ID` | The Unity Ads identifier for the source app, the source_app_id. <br><br>**Note**: This is a 12-character alphanumeric, case-sensitive value.| `9g74cAw7WM1L` |
+|`Source ID` | The Unity Ads identifier for the source app, the source_app_id. <br><br>**Note**: This is a 12-character alphanumeric, **case-sensitive** value.| `9g74cAw7WM1L` |
 |`Bid` | The amount you are willing to spend, in U.S. currency. This field supports up to two decimal places.<br><br>**Note**: Values with three or more decimals will cause an error.  | <ul><li>`5`</li><li>`5.1`</li><li>`5.12`</li></ul> |
 
 **Important**: Make sure to save the template as an `xlsx` file.
@@ -126,6 +128,7 @@ Some examples of potential errors include:
 * Blank values
 * Incorrect values (such as three-character country codes, or bids with the wrong number of decimal places)
 * Unpopulated fields from a row
+* Note that `source_app_ID` is **case-sensitive** 
 
 If there are multiple errors, you will see a detailed explanation of all of them:
 
@@ -144,6 +147,8 @@ For additional validation, an alert will appear if a bid changed by a substantia
 
 #### App targeting and source bidding 
 [Whitelisting](#whitelisting) and source bidding are separate campaign targeting tactics. You must clear any whitelisted apps from a campaign in order to use source bids in that campaign. You can still use app blocking ([blacklisting](#blacklisting)) in tandem with source bidding.
+
+**Note: ** The `source_app_ID` is **case-sensitive**. 
 
 ## Campaign details
 Edit the campaign **Name** and **Bid type**. Currently the only supported bid type is **CPI** (cost per install). 
