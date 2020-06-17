@@ -280,7 +280,7 @@ This will copy all aspects of a project except for the following 3 settings;
 * family settings
 * privacy settings
 
-To configure these values, plus the store information, continue with steps 3, 4, and 5 [above](#adding-projects), then click **Add Project**. 
+Continue with steps 3, 4, and 5 [above](#adding-projects), then click **Add Project**. 
 
 **Note:** You can only duplicate settings from another project during the creation of a new project.
 
