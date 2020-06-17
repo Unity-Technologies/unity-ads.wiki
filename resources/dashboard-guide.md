@@ -247,23 +247,42 @@ From the left navigation bar, select **Settings** > **Analytics Settings** to vi
 For more information, see documentation on [Analytics settings](https://docs.unity3d.com/2018.1/Documentation/Manual/UnityAnalyticsDashboardConfigure.html).
 
 ## Managing Projects
-To manage Projects, navigate to the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/organizations), and ensure no Projects are selected. Select **Projects** from the left navigation bar to view a list of your Organization’s Projects.
+To manage Projects, navigate to the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/organizations), and ensure no Projects are selected. Select **Projects** from the left navigation bar to view a list of your organization’s projects.
 
 ### Adding Projects
-Click **NEW PROJECT** to create a Project under your selected Organization.
+Click **NEW PROJECT** to create a project under your selected organization.
 
 ![Creating a new Project in the dashboard](https://github.com/Applifier/unity-ads/wiki/resources/NewProject.png)
 
 Enter the following information in the **Add new project** prompt:
 
-![New Project configuration menu](https://github.com/Applifier/unity-ads/wiki/resources/AddNewProject.png)
+![New Project configuration menu](https://github.com/Applifier/unity-ads/wiki/resources/AddNewProjectDuplicate.png)
 
-1. **Project name** acts as the title by which your Project is identified in the dashboard UI.
-2. **Apple App Store ID** is optional, but recommended for published games to maximize access to third-party advertising partners.
-3. **Google Play Store ID** is optional, but recommended for published games to maximize access to third-party advertising partners.<br><br>**Note**: You can always add store IDs later by selecting the Project, then **Monetization** > **Platforms** > **ADD STORE DETAILS**. For more information on locating the relative store IDs, see section on Adding store details.<br><br>
-4. Check the COPPA compliance designation if your game will target an audience under 13 years old in the United States. 
+1. **Project name** is the title that will appear on the dashboard.
+2. Click **Copy the settings from an existing project** to copy advertising strategies from an existing project to the new project. This can save you significant time when creating similar projects. See details [below](#duplicating-an-existing-project).
+3. An **Apple App Store ID** is optional, but recommended for published games to maximize access to third-party advertising partners.
+4. A **Google Play Store ID** is optional, but recommended for published games to maximize access to third-party advertising partners.<br><br>**Note**: You can always add store IDs later by selecting the Project, then **Monetization** > **Platforms** > **ADD STORE DETAILS**. For more information on locating the relative store IDs, see  [store IDs](#store-ids).<br><br>
+5. Check the COPPA compliance designation if your game will target an audience under 13 years old in the United States. 
 
 Click **ADD PROJECT** to create your Project. Projects created in the Developer Dashboard automatically enable the Operate services.
+
+### Duplicating an Existing Project
+
+If you have developed strategies and settings for an existing project that you would like to deploy in a new project, use the new project duplicator option. Follow the steps [above](#adding-projects) to begin adding a new project, then click  **Copy the settings from an existing project**.  
+
+After you enable the copy option, click the picklist to select the project that you want to duplicate.
+
+![Duplicator picklist](https://github.com/Applifier/unity-ads/wiki/resources/Picklist-Duplicator.png)
+
+This will copy all aspects of a project except for the following 3 settings;   
+
+* COPPA
+* family settings
+* privacy settings
+
+To configure these values, plus the store information, continue with steps 3, 4, and 5 [above](#adding-projects), then click **Add Project**. 
+
+**Note:** You can only duplicate settings from another project during the creation of a new project.
 
 ### Enabling an existing Project
 Projects created in the Unity Editor do not enable Operate services by default. If a Project’s Operate services are not enabled, selecting them on the dashboard Projects list will prompt you to do so. 
