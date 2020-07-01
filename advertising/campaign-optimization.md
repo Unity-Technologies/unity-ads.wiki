@@ -64,9 +64,12 @@ acquisition efforts. Some factors to consider include:
 
 You have the ability to track which publishers are delivering you the
 best and worst quality installs, and target accordingly. By adding a
-parameter to your tracking URL, we will pass you a 5-digit publisher ID.
-The macro for this parameter is “{source\_game\_id}”. Please consult
+parameter to your tracking URL, we will pass you an identifier called a `source_app_ID`. It's a 12-digit case-sensitive string.  
+
+The macro for this parameter is “{source\_app\_id}”. Please consult
 your tracking service for the corresponding parameter name. 
+
+**Note**: The prior macro `source_game_id` is no longer in use. 
 
 Once this parameter is in place, wait until you have collected a
 statistically significant amount of internal data regarding publisher
