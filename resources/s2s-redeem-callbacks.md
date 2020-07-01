@@ -24,12 +24,11 @@ using UnityEngine.Advertisements;
 
 public class UnityAdsManager : MonoBehaviour
 {
-    // an integer string of usually 5-7 digits, example: "12345"
     public string gameId;
     public string placement = "rewardedVideo"
 
-    // Call this function when Advertisement.IsReady == true
-    public void showAd() {
+    // Call this function when Advertisement.IsReady == true.
+    public void ShowAd() {
 
         ShowOptions options = new ShowOptions();
 
