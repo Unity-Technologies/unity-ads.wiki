@@ -325,7 +325,7 @@ public class RewardedAdsButton extends AppCompatActivity implements View.OnClick
 ### Placement configuration
 Banner ads require a specific type of dedicated [banner Placement](#creating-a-placement).
 
-Script implementation
+### Script implementation
 **Note**: You must initialize Unity Ads before displaying a banner ad.
 
 In your game script, import the `BannerView` API, then implement an [`IListener`](https://unityads.unity3d.com/help/android/api-android#ilistener) interface to provide callbacks to the SDK. The following script sample is an example implementation for displaying two banner ads on the screen, and buttons for testing them. For more information on the classes referenced, see the [`BannerView`](https://unityads.unity3d.com/help/android/api-android#bannerview) API section.
