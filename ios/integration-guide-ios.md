@@ -205,7 +205,7 @@ withFinishState:(UnityAdsFinishState)state {
 Banner ads require a specific type of dedicated [banner Placement](#creating-a-placement).
 
 ### Script implementation
-*Note*: You must initialize Unity Ads before displaying a banner ad.
+**Note**: You must initialize Unity Ads before displaying a banner ad.
 
 Add your banner code in the `ViewController` implementation (`.m`). The following script sample is an example implementation for displaying two banner ads on the screen. For more information on the classes referenced, see the [`UADSBannerView`](https://unityads.unity3d.com/help/ios/api-ios#uadsbannerview) API section.
 
