@@ -22,12 +22,6 @@ Sort: 100
 * [How long will I be able to view data from the previous source ID?](#how-long-will-I-be-able-to-view-data-from-the-previous-source-ID-)
 * [How does this impact stats API?](#how-does-this-impact-stats-api-)
 
-### New Campaigns dashboard FAQs
-* [What has changed in the new dashboard?](#what-has-changed-in-the-new-dashboard-)
-* [When is the new dashboard live?](#when-is-the-new-dashboard-live-)
-* [Do I need to do anything to move my existing campaigns to the new dashboard?](#do-i-need-to-do-anything-to-move-my-existing-campaigns-to-the-new-dashboard-)
-* [Has the way I set up campaigns changed?](#has-the-way-i-set-up-campaigns-changed-)
-* [Has the campaign approval process changed?](#has-the-campaign-approval-process-changed-)
 
 ### Advertising account FAQs
 * [Can I access the new dashboard with the same login credentials as before?](#can-i-access-the-new-dashboard-with-the-same-login-credentials-as-before-)
@@ -105,41 +99,6 @@ There shouldn’t be any other changes.
 ### How does this impact stats API? 
 If you are using the `source_game_id` or `source_id` field from Stats API to retrieve cost and other data, you can redirect your API to use the new `source_app_id` field post migration.
 
-# New Campaigns dashboard FAQs
-The [new advertiser dashboard](https://acquire.dashboard.unity3d.com) is a self-serve system with improved UI to enable faster, smoother user acquisition campaign management. To ensure familiarity, it uses a similar interface and functionality to the previous version, but includes several new features (with more on the way in the coming months).
-
-### What has changed in the new dashboard?
-* **Campaign structure**: You can now run multiple creative packs under the same campaign. This means you no longer need the video name in the campaign name. You can track each creative pack’s performance by adding the dynamic ```{creative_pack}``` macro in your tracking URL, or by pulling reports from the dashboard or updated [Statistics API](https://unityads.unity3d.com/help/advertising/stats-api).
-
-* **Flexible campaign management tools**: We’ve added convenient new tools for configuring campaigns, such as bulk CPI editing.
-
-* **Data model and algorithm**: With the new dashboard, our algorithm works exactly the same as it did before, while automatically optimizing performance between all creative packs included in each campaign.
-
-* **Reporting**: There is a new, enhanced Statistics API. You can now generate reports by creative pack or Source ID, with cost data in addition to other features. Be sure to check out the updated [Statistics API guide](https://unityads.unity3d.com/help/advertising/stats-api) for more details.
-
-* **Access**: Manage campaigns across all of your organizations with a single login.
-
-### When is the new dashboard live?
-The new advertiser dashboard is available **now** for new and migrated campaigns. Our Ad Ops team is currently migrating all existing advertiser campaigns, and expect them to be fully available by end of March.
-
-### Do I need to do anything to move my existing campaigns to the new dashboard?
-No! We will handle it for you, maintaining the general campaign structure and mapping. We will also consolidate multiple campaigns with the same targeting but different creative packs into one campaign in the new dashboard. 
-
-### Has the way I set up campaigns changed?
-No. To ensure familiarity, the new UI has similar functionality to the previous version. Watch this [demo video](https://drive.google.com/open?id=1ZQGmrgfi5ZM0YoViI7eIxAK5bZkTuHPp) for a high-level walkthrough of setting up a campaign in the new dashboard. 
-
-### Has the campaign approval process changed?
-No. We still need to review the following components of your campaign prior to activating it live:
-
-* Creative pack content is in the correct format.
-* Creative pack content is not overly graphic or sexually explicit.
-* Budgets and bids meet the minimum requirements.
-* Google Play icons do not appear in iOS creative packs.
-* Server-to-server tracking links are validated.
-
-To expedite the review process, please be sure to follow the requirements detailed in the [**Creative packs**](https://unityads.unity3d.com/help/advertising/configuring-campaigns#creative-packs) section of the **Configuring campaigns** documentation.
-
-If your campaign hasn’t received moderation after 48 business hours, please [contact the Ad Ops team](https://unityads.unity3d.com/help/help/contact) to follow up on its status.
 
 # Advertising account FAQs
 ### Can I access the new dashboard with the same login credentials as before?
