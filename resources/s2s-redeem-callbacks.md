@@ -20,22 +20,23 @@ Unity example:
 ```
 using UnityEngine;
 using System.Collections;
-using UnityEngine.Monetization;
+using UnityEngine.Advertisements;
 
-public class UnityAdsManager : MonoBehaviour {
+public class UnityAdsManager : MonoBehaviour
+{
+    // an integer string of usually 5-7 digits, example: "12345"
     public string gameId;
-    public string placementId = "rewardedVideo"
-    public bool testing = false;
+    public string placement = "rewardedVideo"
 
-    public void Awake (){
-        Monetization.Initialize (gameId, testing);
-    }
+    // Call this function when Advertisement.IsReady == true
+    public void showAd() {
 
-    // Call this method when a placement is ready
-    public void ShowAd () {
-        ShowAdPlacementContent ad = Monetization.GetPlacementContent (placementId) as ShowAdPlacementContent;
-        ad.gamerSid = "example";
-        ad.Show ();
+        ShowOptions options = new ShowOptions();
+
+        // setting the server ID
+        options.gamerSid = "example";
+
+        Advertisement.Show (placement, options);
     }
 }
 ```
