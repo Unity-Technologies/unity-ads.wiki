@@ -141,6 +141,11 @@ public class RewardedAdsScript : MonoBehaviour, IUnityAdsListener {
     public void OnUnityAdsDidStart (string placementId) {
         // Optional actions to take when the end-users triggers an ad.
     } 
+
+    // When the object that subscribes to ad events is destroyed, remove the listener:
+    public void OnDestroy() {
+        Advertisement.RemoveListener(this);
+    }
 }
 ```
 
