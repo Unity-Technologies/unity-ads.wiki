@@ -217,5 +217,7 @@ The following are loss reason codes Unity may return. Note that codes below `100
 | `1001` | Invalid JSON format | The bid response is a malformed JSON. |
 | `1002` | General marketplace rule block | A catch-all error for marketplace blocks that occur in the Unity Auction. |
 | `1003` | Max age rating exceeded | The publisher blocked the bid due to the advertised app's age rating. |
+| `1004` | Missing crypte in bid extension | Bid extension did not have crypte when responding to a consolidated bid request. |
+| `1005` | Invalid crypte in bid extension | The crypte ID was invalid or did not match any of the ad types sent in the consolidated bid request. |
 
 [Back to top](#overview)
