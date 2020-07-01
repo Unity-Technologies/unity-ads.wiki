@@ -202,85 +202,139 @@ withFinishState:(UnityAdsFinishState)state {
 
 ## Banner ads
 ### Placement configuration
-Banner ads require a specific type of dedicated banner Placement. To create a Banner Placement: 
-
-1. Select your Project from the Operate tab of the [developer dashboard](https://operate.dashboard.unity3d.com/).
-2. Select **Monetization** > **Placements** from the left navigation bar. 
-3. Click **ADD PLACEMENT**, then select **Banner** at the creation prompt.
+Banner ads require a specific type of dedicated [banner Placement](#creating-a-placement).
 
 ### Script implementation
-Add your code to the `ViewController` implementation (`.m`). The following script sample is an example implementation for displaying banner ads. For more information on the classes referenced, see the [`UnityAdsBanner` API](https://unityads.unity3d.com/help/ios/api-ios#unityadsbanner) section.
+*Note*: You must initialize Unity Ads before displaying a banner ad.
+
+Add your banner code in the `ViewController` implementation (`.m`). The following script sample is an example implementation for displaying two banner ads on the screen. For more information on the classes referenced, see the [`UADSBannerView`](https://unityads.unity3d.com/help/ios/api-ios#uadsbannerview) API section.
 
 ```
-@interface ViewController: UIViewController <UnityAdsBannerDelegate>
-
-@property (copy, nonatomic) NSString* bannerPlacementId;
-
+@interface ViewController () <UADSBannerViewDelegate>
+​
+// This is the Placement that will display banner ads:
+@property (strong) NSString* bannerPlacementId;
+// This banner view object will be placed at the top of the screen:
+@property (strong, nonatomic) UADSBannerView *topBannerView;
+// This banner view object will be placed at the bottom of the screen:
+@property (strong, nonatomic) UADSBannerView *bottomBannerView;
+​
 @end
-
+​
 @implementation ViewController
-
--(void) viewDidLoad {
+​
+- (void)viewDidLoad {
     [super viewDidLoad];
-    [UnityAdsBanner setDelegate: self];
-    [UnityAds initialize: @"1234567" delegate: nil testMode: YES];
+    self.bannerPlacementId = @"banner";
+    [UnityAds initialize: @"1234567" delegate: self testMode: YES];
+}
+​
+// Example method for creating and loading the top banner view object: 
+- (void)loadTopBanner{
+    // Instantiate a banner view object with Placement ID and size:
+    self.topBannerView = [[UADSBannerView alloc] initWithPlacementId: _bannerPlacementId size: CGSizeMake(320, 50)];
+    // Set the banner delegate for event callbacks:
+    self.topBannerView.delegate = self;
+    // Add the banner view object to the view hierarchy:
+    [self addBannerViewToTopView:self.topBannerView];
+    // Load ad content to the banner view object:
+    [_topBannerView load];
+}
+​
+// Example method for creating and loading the bottom banner view object: 
+- (void)loadBottomBanner{
+    self.bottomBannerView = [[UADSBannerView alloc] initWithPlacementId: _bannerPlacementId size: CGSizeMake(320, 50)];
+    self.bottomBannerView.delegate = self;
+    [self addBannerViewToTopView:self.bottomBannerView];
+    [_bottomBannerView load];
+}
+​
+// Example method for discarding the top banner view object (e.g. if there's no fill):
+- (void)unLoadTopBanner{
+    // Remove the banner view object from the view hierarchy:
+    [self.topBannerView removeFromSuperview];
+    // Set it to nil:
+    _topBannerView = nil;
+}
+​
+// Example method for discarding the bottom banner view object:
+- (void)unLoadBottomBanner{
+    [self.bottomBannerView removeFromSuperview];
+    _bottomBannerView = nil;
+}
+​
+​// Example method for placing the top banner view object:
+- (void)addBannerViewToTopView:(UIView *)bannerView {
+    bannerView.translatesAutoresizingMaskIntoConstraints = NO;
+    [self.view addSubview:bannerView];
+    [self.view addConstraints:@[
+                               [NSLayoutConstraint constraintWithItem:bannerView
+                                                            attribute:NSLayoutAttributeTop
+                                                            relatedBy:NSLayoutRelationEqual
+                                                               toItem:self.topLayoutGuide
+                                                            attribute:NSLayoutAttributeBottom
+                                                           multiplier:1
+                                                             constant:0],
+                               [NSLayoutConstraint constraintWithItem:bannerView
+                                                            attribute:NSLayoutAttributeCenterX
+                                                         r   elatedBy:NSLayoutRelationEqual
+                                                               toItem:self.view
+                                                            attribute:NSLayoutAttributeCenterX
+                                                           multiplier:1
+                                                             constant:0]
+                               ]];
 }
 
-// If the Placement is ready, load the banner:
--(void) loadBanner {
-    if ([UnityAds isReady: self.bannerPlacementId]) {
-        [UnityAdsBanner setDelegate: self];
-        // Optionally set the banner anchor position:
-        [UnityAdsBanner setBannerPosition:kUnityAdsBannerPositionBottomCenter];
-        // Request ad content for your Placement, and load the banner:
-        [UnityAdsBanner loadBanner: self.bannerPlacementId];
-    }
+​// Example method for placing the bottom banner view object:
+- (void)addBannerViewToBottomView: (UIView *)bannerView {
+    bannerView.translatesAutoresizingMaskIntoConstraints = NO;
+    [self.view addSubview:bannerView];
+    [self.view addConstraints:@[
+                               [NSLayoutConstraint constraintWithItem:bannerView
+                                                            attribute:NSLayoutAttributeBottom
+                                                            relatedBy:NSLayoutRelationEqual
+                                                               toItem:self.bottomLayoutGuide
+                                                            attribute:NSLayoutAttributeTop
+                                                           multiplier:1
+                                                             constant:0],
+                               [NSLayoutConstraint constraintWithItem:bannerView
+                                                            attribute:NSLayoutAttributeCenterX
+                                                            relatedBy:NSLayoutRelationEqual
+                                                               toItem:self.view
+                                                            attribute:NSLayoutAttributeCenterX
+                                                           multiplier:1
+                                                             constant:0]
+                               ]];
 }
 
--(void) unloadBanner {
-    [UnityAdsBanner destroy];
+​// Implement the delegate methods:
+#pragma mark : UADSBannerViewDelegate
+
+- (void)bannerViewDidLoad:(UADSBannerView *)bannerView {
+    // Called when the banner view object finishes loading an ad.
+    NSLog(@"Banner loaded for Placement: %@", bannerView.placementId);
 }
 
--(void) unityAdsBannerDidClick: (NSString *) placementId {
-    // Define behavior for the player clicking the banner.
+- (void)bannerViewDidClick:(UADSBannerView *)bannerView {
+    // Called when the banner is clicked.
+    NSLog(@"Banner was clicked for Placement: %@", bannerView.placementId);
 }
 
--(void) unityAdsBannerDidError: (NSString *) message {
-    // Define behavior for an error occurring within the banner.
-    // Consider the banner unloaded.
+- (void)bannerViewDidLeaveApplication:(UADSBannerView *)bannerView {
+    // Called when the banner links out of the application.
 }
 
--(void) unityAdsBannerDidHide: (NSString *) placementId {
-    // The banner was hidden due to being removed from the view hierarchy or the window changing
-}
 
--(void) unityAdsBannerDidShow: (NSString *) placementId {
-    // The banner entered the view hierarchy and is visible to the user
-}
-
-// The banner loaded and is available to show:
--(void) unityAdsBannerDidLoad: (NSString *) placementId view: (UIView *) view {
-    // Store the bannerView for later:
-    self.bannerView = view;
-    // Add the banner into your view hierarchy:
-    [self.view addSubview:self.bannerView];
-}
-
-// The banner was destroyed, so references can be removed:
--(void) unityAdsBannerDidUnload: (NSString *) placementId {
-    self.bannerView = nil;
+- (void)bannerViewDidError:(UADSBannerView *)bannerView error:(UADSBannerError *)error{
+    // Called when an error occurs showing the banner view object.
+    NSLog(@"Banner encountered an error for Placement: %@ with error message %@", bannerView.placementId, [error localizedDescription]);
+    // Note that the UADSBannerError can indicate no fill (see API documentation).
 }
 @end
 ```
 
-#### Banner position
-By default, banner ads display anchored on the bottom-center of the screen, supporting 320 x 50 or 728 x 90 pixel resolution. To specify the banner achor, use the `setBannerPosition` method. For example:
-
-```
-[UnityAdsBanner setBannerPosition:kUnityAdsBannerPositionTopCenter];
-```
-
-[Back to top](#overview)
+### Banner position
+You can place the banner view object into your view hierarchy, just like you would any other view. This allows you to customize the position of each banner instance, or display multiple banners.
 
 ## Testing
 Prior to publishing your game, enable test mode by following these steps: 
