@@ -248,8 +248,8 @@ If you see a message when you scroll to the Limited ad tracking setting, refer t
 
 | Message  | Cause | Solution |
 | ------------- | ------------- | ------------- |
-|`Use an attribution provider that supports LAT.` | The [tracking links](#tracking-links) for this campaign do not support LAT. |Switch to an [attribution partner](#attribution-partners-and-LAT) that supports LAT. |
-|`Add a supported tracking link.` | There is no attribution tracking link listed.| Add [tracking links](#tracking-links) to the campaign, using an [attribution partner](#attribution-partners-and-LAT) that supports LAT.|
+|`Use an attribution provider that supports LAT.` | The [attribution tracking links](#attribution-links) for this campaign do not support LAT. |Switch to an [attribution partner](#attribution-partners-and-LAT) that supports LAT. |
+|`Add a supported tracking link.` | There is no attribution tracking link listed.| Add [tracking links](#attribution-links) to the campaign, using an [attribution partner](#attribution-partners-and-LAT) that supports LAT.|
 
 
 ### Screen Size (Google only)
