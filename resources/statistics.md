@@ -44,16 +44,14 @@ The endpoint uses an API key from the [Operate dashboard](https://operate.dashbo
 
 **Note**: The Monetization Statistics API generates a unique key for each user. For mediation integration purposes, any individual's key will work for the entire Organization.
 
-You must include the API key as the `"apikey=<token>"` query parameter, or using the authentication header `"Authorization: Token <token>"`.
-
-The redirect URL fetches the data. This is standard HTTP behavior that is supported by all HTTP clients. 
+You must include the API key as the `"apikey=<token>"` query parameter, or using the authentication header `"Authorization: Token <token>"`. The redirect URL fetches the data. This is standard HTTP behavior that is supported by all HTTP clients. 
 
 If the authentication fails, the authentication server responds with an `HTTP/2` error code, and a  message in the body. For example:
 
 `400 {"errors":[{"msg":"access token required"}]}`
 
 ### Request Format
-To retrieve statistics data from the Unity Ads service, use the following [GET request](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods), where `organizationId` is the ID of your Unity [Organization](https://docs.unity3d.com/Manual/OrgsUnityOrganizations.html):
+To retrieve statistics data from the Unity Ads service, use the following [GET request](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods), where `organizationId` is the [**Organization core ID**](https://unityads.unity3d.com/help/resources/dashboard-guide#settings) of your Unity [Organization](https://docs.unity3d.com/Manual/OrgsUnityOrganizations.html):
 
 ```
 GET 
@@ -80,11 +78,11 @@ This API supports returning CSV or JSON files. Specify the output format in the 
 *   For CSV, use `"Accept: text/csv"` 
 *   For JSON, use `"Accept: application/json"`
 
-Following is an example request, complete with parameters:
+Following is an example request, using real parameters (with the exception of placeholder Organization core ID and API key):
 
 ```
 curl 
-https://monetization.api.unity.com/stats/v1/operate/organizations/1234567890abcdefghijkjlmn?groupBy=country,placement,platform,game&fields=adrequest_count,available_sum,revenue_sum,start_count,view_count&scale=hour&start=2019-05-01T00:00:00Z&end=2019-06-12T23:59:00Z&apikey=abcdefghijklmn1234567890 -H "Accept: text/csv" --output stats.csv
+https://monetization.api.unity.com/stats/v1/operate/organizations/:organizationId?groupBy=country,placement,platform,game&fields=adrequest_count,available_sum,revenue_sum,start_count,view_count&scale=hour&start=2020-05-01T00:00:00Z&end=2020-06-01T23:59:00Z&apikey=:apiKeyValue -H "Accept: text/csv" --output stats.csv
 ```
 
 **Note**: Splitting data across multiple dimensions causes the CSV to grow exponentially, which might cause some large data sets to time-out. The request times out if the server takes more than 60 seconds to process the request.
