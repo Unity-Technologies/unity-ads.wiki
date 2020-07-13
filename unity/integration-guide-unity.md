@@ -86,9 +86,17 @@ public class InterstitialAdsScript : MonoBehaviour {
 
     void Start () {
         // Initialize the Ads service:
-        Advertisement.Initialize (gameId, testMode);
-        // Show an ad:
-        Advertisement.Show ();
+        Advertisement.Initialize(gameId, testMode);
+    }
+    
+    public void ShowInterstitialAd() {
+        // Check if UnityAds ready before calling Show method:
+        if (Advertisement.IsReady()) {
+        	Advertisement.Show();
+        } 
+        else {
+        	Debug.Log("Interstitial ad not ready at the moment! Please try again later!");
+        }
     }
 }
 ```
@@ -115,6 +123,16 @@ public class RewardedAdsScript : MonoBehaviour, IUnityAdsListener {
         Advertisement.Initialize (gameId, testMode);
     }
 
+    public void ShowRewardedVideo() {
+        // Check if UnityAds ready before calling Show method:
+        if (Advertisement.IsReady(myPlacementId)) {
+        	Advertisement.Show(myPlacementId);
+        } 
+        else {
+        	Debug.Log("Rewarded video is not ready at the moment! Please try again later!");
+        }
+    }
+    
     // Implement IUnityAdsListener interface methods:
     public void OnUnityAdsDidFinish (string placementId, ShowResult showResult) {
         // Define conditional logic for each ad completion status:
@@ -130,7 +148,7 @@ public class RewardedAdsScript : MonoBehaviour, IUnityAdsListener {
     public void OnUnityAdsReady (string placementId) {
         // If the ready Placement is rewarded, show the ad:
         if (placementId == myPlacementId) {
-            Advertisement.Show (myPlacementId);
+            // Optional actions to take when the placement becomes ready(For example, enable the rewarded ads button)
         }
     }
 
@@ -244,13 +262,13 @@ public class BannerAdScript : MonoBehaviour {
     public bool testMode = true;
 
     void Start () {
-        Advertisement.Initialize (gameId, testMode);
-        StartCoroutine (ShowBannerWhenReady ());
+        Advertisement.Initialize(gameId, testMode);
+        StartCoroutine(ShowBannerWhenInitialized());
     }
 
-    IEnumerator ShowBannerWhenReady () {
-        while (!Advertisement.IsReady (placementId)) {
-            yield return new WaitForSeconds (0.5f);
+    IEnumerator ShowBannerWhenInitialized () {
+        while (!Advertisement.isInitialized) {
+            yield return new WaitForSeconds(0.5f);
         }
         Advertisement.Banner.Show (placementId);
     }
