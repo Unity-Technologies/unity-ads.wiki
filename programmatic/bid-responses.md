@@ -184,7 +184,7 @@ base64_URLEncode(blowfish_ecb_encrypt_pkcs5_padding(plaintext))
 
 | **Parameter** | **Example value** |
 |:---|:---| 
-| key | `"encryption key"` |
+| key | `"encryption_key"` |
 | plaintext | `"10.20"` |
 | encrypted, base64 URL encoded | `"z5eznndAkpE="` |
 
