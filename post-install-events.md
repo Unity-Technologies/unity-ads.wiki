@@ -1,9 +1,7 @@
-
-/*
-Title: Passing post-install events to Unity
-Sort: 8
+/*  
+Title: Passing post-install events to Unity 
+Sort: 8  
 */
-
 
 ## Secondary conversion endpoint integration
 Event parameters help refine Unity’s machine learning algorithm and improve campaign performance. [Audience Pinpointer campaigns](https://unityads.unity3d.com/help/advertising/audience-pinpointer) require session event data for retention optimization campaigns, and purchase event data for revenue optimization campaigns (for more information, see the **Required Audience Pinpointer event parameters** section below). Implement these post-install event callbacks through your third-party attribution partner.
