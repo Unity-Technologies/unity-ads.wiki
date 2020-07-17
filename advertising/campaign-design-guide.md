@@ -46,6 +46,7 @@ From the **Creative packs** page:
 2. Enter a **creative pack name**. 
 3. Upload **end card** ,  **video**, or **playable** assets. Be sure to provide the information requested (to learn more, see section on [creative asset specs](#creative-asset-specs), below).
 4. Click the **Create** button to progress.<br><br>![Adding a new creative pack.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksNewCreative.png)
+
 5. Select the end card and video languages, then click the **Create** button again to save.<br><br>![Selecting video and end card language.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksLanguage.png)
 
 Your new creative pack now appears in the campaign’s creative packs list with moderation **Pending** (see section on Moderation below). 
