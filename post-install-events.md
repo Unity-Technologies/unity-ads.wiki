@@ -1,8 +1,7 @@
 /*  
 Title: Passing post-install events to Unity
-Sort: 18  
+Sort: 8  
 */
-
 
 ## Secondary conversion endpoint integration
 Event parameters help refine Unity’s machine learning algorithm and improve campaign performance. [Audience Pinpointer campaigns](https://unityads.unity3d.com/help/advertising/audience-pinpointer) require session event data for retention optimization campaigns, and purchase event data for revenue optimization campaigns (for more information, see the **Required Audience Pinpointer event parameters** section below). Implement these post-install event callbacks through your third-party attribution partner.
@@ -10,10 +9,12 @@ Event parameters help refine Unity’s machine learning algorithm and improve ca
 ### Required Audience Pinpointer event parameters
 You must include the following components with your event query for Audience Pinpointer campaigns.
 
+**Note:** All parameters are case-sensitive. 
+
 | **Component** | **Parameter** |
 | ------------- | ------------- |
 | Base URL | `https://ads-secondary-conversion.unityads.unity3d.com/v1/events` |
-| User identification | One of the following: <br><br> <ul><li>`ifa={iOS Identifier for advertising in iOS}` (required for ios; also accepts idfa)</li> <li>`aid={Google Play Advertising Identifier}` (required for android)</li> <li>`android_id_md5={md5 hash of lowercase android id}`</li> <li>`gamer_id={Unity Ads gamer id}` (if available)</li></ul> **Note**: Both iOS and Android accept advertising IDs in uppercase or lowercase, but iOS converts to uppercase, while Android converts to lowercase. |
+| User identification | Mandatory identifier:<br><br><ul><li>`{{gamer_id={Unity Ads gamer ID of installing user}}}`<li>`{{ifa={iOS identifier for advertising in iOS}}}` (required for iOS; also accepts `idfa`)</li><li>`{{aid={Google Play Advertising Identifier}}}` (required for Android)</li></ul>Optional identifiers:<br><ul><br><li>`{{android_id_md5={md5 hash of lowercase Android ID}}}`</li><br>**Note**: Unity recommends passing `ifa` or `aid` to help diagnose potential issues with the incoming data. Passing `gamer_id` is required for running Audience Pinpointer campaigns, except in the case of limited tracking (LAT) users.</ul>Original install timestamp:<br><br><ul><li>`install_ts= {unix time in seconds or milliseconds}`<br><br>**Note**: The same parameter and value should be passed to Unity with the install attribution postback.|
 | Ad tracking setting | <code>tracking_enabled={1&#124;0}</code> or <code>tracking_limited={1&#124;0}</code> |
 | Campaign ID |`campaign_id={Unity Ads campaign ID}`  |
 | Game identification | `game_id={Unity Ads Game ID}` (required; locate this on the main page of the [advertising dashboard](https://acquire.dashboard.unity3d.com), listed under your game’s title) <br><br> Plus one of the following: <br><br> <ul><li><code>platform={ios&#124;android}&store_id={itunes id&#124;googleplay id}</code></li> <li><code>platform={ios&#124;android}&bundle_id={bundle id}</code></li> <li><code>platform={ios&#124;android}&project_id={Unity Project ID}</code></li></ul> Accepted values for iOS include `ios`, `itunes`, `iOS`, and `iTunes`. <br><br> Accepted values for Android include `android`, `google`, `Android`, `Google`, `gplay`, and `GooglePlay`. |
@@ -42,8 +43,14 @@ Include the following optional components with your event query to help improve 
 | OS version | `os_version=9.3.4` |
 | Language | `language=en_US` or `language=en` |
 
-#### Session event example
-`https://ads-secondary-conversion.unityads.unity3d.com/v1/events?ifa=AE06DF78-CA5A-46C3-BD44-1D3B6AA4D6E9&tracking_enabled=1&campaign_id=546b9257365339e0031572bd&game_id=UNITY_ADS_GAME_ID&platform=ios&store_id=123456789&event=session&ts=1466637860812&install_ts=1466637800175&was_conversion_attributed=1`
+#### Session event example iOS 
+` https://ads-secondary-conversion.unityads.unity3d.com/v1/events?ifa=AE06DF78-CA5A-46C3-BD44-1D3B6AA4D6E9&tracking_enabled=1&campaign_id=546b9257365339e0031572bd&game_id=UNITY_ADS_GAME_ID&platform=ios&store_id=123456789&event=session&ts=1466637860812&install_ts=1466637800175&was_conversion_attributed=1&gamer_id=88b48a1c94822c47b3458da3dd7aa42e9d0138a9d7036f05986fe9f763784d6887a215b69a83ca45e7b007399db6ccef20fe910b3758dd23d1cb318029d636e76428b0296d3f046f098eea964a4a711a1ce9559bcd159de21182d9f3`
 
-#### Purchase event example
-`https://ads-secondary-conversion.unityads.unity3d.com/v1/events?ifa=AE06DF78-CA5A-46C3-BD44-1D3B6AA4D6E9&tracking_enabled=1&campaign_id=546b9257365339e0031572bd&game_id=UNITY_ADS_GAME_ID&platform=ios&store_id=123456789&event=purchase&value=1.0&currency=USD&ts=1466637860812&install_ts=1466637800175&was_conversion_attributed=1`
+#### Session event example android
+`https://ads-secondary-conversion.unityads.unity3d.com/v1/events?ifa=ae06df78-ca5a-46c3-bd44-1d3b6aa4d6e9&tracking_enabled=1&campaign_id=546b9257365339e0031572bd&game_id=UNITY_ADS_GAME_ID&platform=android&store_id=com.example.store&event=session&ts=1466637860812&install_ts=1466637800175&was_conversion_attributed=1&gamer_id=88b48a1c94822c47b3458da3dd7aa42e9d0138a9d7036f05986fe9f763784d6887a215b69a83ca45e7b007399db6ccef20fe910b3758dd23d1cb318029d636e76428b0296d3f046f098eea964a4a711a1ce9559bcd159de21182d9f3`
+
+#### Purchase event example iOS
+`https://ads-secondary-conversion.unityads.unity3d.com/v1/events?ifa=AE06DF78-CA5A-46C3-BD44-1D3B6AA4D6E9&tracking_enabled=1&campaign_id=546b9257365339e0031572bd&game_id=UNITY_ADS_GAME_ID&platform=ios&store_id=123456789&event=purchase&value=1.0&currency=USD&ts=1466637860812&install_ts=1466637800175&was_conversion_attributed=1&gamer_id=88b48a1c94822c47b3458da3dd7aa42e9d0138a9d7036f05986fe9f763784d6887a215b69a83ca45e7b007399db6ccef20fe910b3758dd23d1cb318029d636e76428b0296d3f046f098eea964a4a711a1ce9559bcd159de21182d9f3`
+
+#### Purchase event example android
+` https://ads-secondary-conversion.unityads.unity3d.com/v1/events?ifa=ae06df78-ca5a-46c3-bd44-1d3b6aa4d6e9&tracking_enabled=1&campaign_id=546b9257365339e0031572bd&game_id=UNITY_ADS_GAME_ID&platform=android&store_id=com.example.store&event=purchase&value=1.0&currency=USD&ts=1466637860812&install_ts=1466637800175&was_conversion_attributed=1&gamer_id=88b48a1c94822c47b3458da3dd7aa42e9d0138a9d7036f05986fe9f763784d6887a215b69a83ca45e7b007399db6ccef20fe910b3758dd23d1cb318029d636e76428b0296d3f046f098eea964a4a711a1ce9559bcd159de21182d9f3`
