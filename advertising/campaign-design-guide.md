@@ -201,3 +201,8 @@ To get started, download the test app for the appropriate platform, then follow 
 
 * [iOS](https://apps.apple.com/us/app/ad-testing/id1463016906)
 * [Android](https://play.google.com/store/apps/details?id=com.unity3d.auicreativetestapp)
+
+
+
+
+See [Playable Ads on Unity](http://images.response.unity3d.com/Web/Unity/%7B0af0d351-f672-4aad-aa90-d356fea762fa%7D_UnityAds_Playable_guide_v1.6_(1).pdf?_ga=2.255248648.1648116047.1593467052-1690482477.1581940253) for best practices, technical basics, and requirements.
