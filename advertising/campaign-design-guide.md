@@ -116,8 +116,6 @@ Playable ads allow users to play a quick interactive demo of the game.
 
 ### Requirements
 
-See [_Playable Ads on Unity_](http://images.response.unity3d.com/Web/Unity/%7B0af0d351-f672-4aad-aa90-d356fea762fa%7D_UnityAds_Playable_guide_v1.6_(1).pdf?_ga=2.255248648.1648116047.1593467052-1690482477.1581940253) for best practices, technical basics, and requirements.
-
 Playable ads have the following required specifications:
 
 * Use a single *HTML.index* file.
@@ -134,6 +132,8 @@ In addition, Unity requires the following specifications outside of MRAID:
 * Ads should not need any network requests (XHR).
 * Ads should link directly to the app store using [`mraid.open`](#linking-to-app-store-pages). 
 * Wait for the MRAID `viewableChange` event before starting the playable content.
+
+See [Playable Ads on Unity](http://images.response.unity3d.com/Web/Unity/%7B0af0d351-f672-4aad-aa90-d356fea762fa%7D_UnityAds_Playable_guide_v1.6_(1).pdf?_ga=2.255248648.1648116047.1593467052-1690482477.1581940253) for best practices, technical basics, and requirements.
 
 ### Additional notes
 * The Unity Ads SDK controls the skippability of the ad.
