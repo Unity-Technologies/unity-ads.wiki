@@ -52,7 +52,7 @@ Your new creative pack now appears in the campaign’s creative packs list with 
 
 **Note**: You can also add new creative packs from the [campaign configuration](https://unityads.unity3d.com/help/advertising/configuring-campaigns#adding-a-new-creative-pack) page.
 
-**Note**: Playable ads are limited to 15 per month.  If you need to upload more[contact us](mailto:adops-support@unity3d.com). 
+**Note**: Playable ads are limited to 15 per month.  If you need to upload more than 15 playable adds in a month, [contact us](mailto:adops-support@unity3d.com). 
 
 ### Moderation
 All new creative packs undergo a human moderation process when their associated campaigns go live for the first time. Moderators ensure that creatives adhere to Unity's advertising [content policies](https://unity3d.com/legal/advertising-content-policy). They also age rate creatives according to app store publisher guidelines based on scary, violent, or otherwise inappropriate content for an age category. Publishers can [filter the ads](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-filters) that show in their apps based on these ratings.
