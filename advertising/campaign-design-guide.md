@@ -33,7 +33,7 @@ End cards are creative assets displayed at the end of an ad with a call to actio
 **Note**: Dynamic cropping may occur when using landscape and portrait images, to account for different device sizes. To avoid losing critical information, allow a 100-pixel buffer from the top and bottom edges of portrait images, or left and right edges for landscape images.
 
 ### Playables
-Playable ads allow users to play a quick interactive demo of the game. See below for the [playable requirements](playable-ads-requirements).
+Playable ads allow users to play a quick interactive demo of your game. See below for the [playable requirements](#playable-ads-requirements).
 
 ## Managing creative packs
 From the [Acquire](https://acquire.dashboard.unity3d.com/) dashboard **Campaigns** page, click **Manage creative packs** to create, assign, unassign, and delete creative packs across your campaigns. 
@@ -43,23 +43,38 @@ From the [Acquire](https://acquire.dashboard.unity3d.com/) dashboard **Campaigns
 This **Creative packs** page displays a summary of all your creative packs, including their type, moderation status, and number of campaigns they’re assigned to. You can use the search bar to filter creatives, click any column heading to sort by attribute, or click the chevron to expand a creative’s details. 
 
 ### Adding new creative packs
+
+When you click **Create**, you will be able to choose between `Video & End card`, and `Playable`.
+
+#### Adding a new video or end cards 
+
 From the **Creative packs** page: 
 
-1. Click the **Create **button.
+1. Click the **Create **button. Choose **Video & End card**.
 2. Enter a **creative pack name**. 
-3. Upload **end card** ,  **video**, or **playable** assets. Be sure to provide the information requested (to learn more, see section on [creative asset specs](#creative-asset-specs), below).
-4. Click the **Create** button to progress.<br><br>![Adding a new creative pack.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksNewCreative.png)
-
+3. Upload **end card** or **video** assets. Be sure to provide the information requested (to learn more, see section on [creative asset specs](#creative-asset-specs), below).
+4. Click the **Create** button to progress.<br><br>![Adding a new end card or video.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksNewCreative.png)
 5. Select the end card and video languages, then click the **Create** button again to save.<br><br>![Selecting video and end card language.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksLanguage.png)
 
-Your new creative pack now appears in the campaign’s creative packs list with moderation **Pending** (see section on Moderation below). 
+Your new creative pack now appears in the campaign’s creative packs list with moderation **Pending** (see section on [Moderation)[#moderation] below). 
 
+#### Adding a new Playable
+
+From the **Creative packs** page: 
+
+1. Click the **Create **button. Choose **Playable**. 
+   **Note:** If you don't see the control for adding playable ads, [contact support](mailto:adops-support@unity3d.com).. 
+2. Enter a **creative pack name**. 
+3. Upload  **playable** assets. Be sure to provide the information requested (to learn more, see section on [playable specs](#playable-ad-requirements), below).
+4. Click the **Create** button to progress.<br><br>![Adding a new playable ad.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePack-PlayablesUpload.png)
+5. If you are listing a URL, choose `Responsive` to point to a URL for a square ad, click the arrow to specify separate URL's for `Portrait & Landscape`.
+<br><br>![Adding a new playable ad via URLS.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePack-Playables-URL.png)
+6. Select the playable language(s), then click the **Create** button again to save.<br><br>![Selecting playable language.](https://github.com/Applifier/unity-ads/wiki/advertising/PlayableLanguageOnly.png)
+
+Your new creative pack now appears in the campaign’s creative packs list with moderation **Pending** (see section on [Moderation](#moderation) below). 
 **Note**: You can also add new creative packs from the [campaign configuration](https://unityads.unity3d.com/help/advertising/configuring-campaigns#adding-a-new-creative-pack) page.
 
-**Note**: Playable ads are limited to 15 per month.  If you need to upload more than 15 playable adds in a month, [contact us](mailto:adops-support@unity3d.com). If you don't see the control for adding playable ads, contact support. 
-
-See [Playable Ads on Unity](http://images.response.unity3d.com/Web/Unity/%7B0af0d351-f672-4aad-aa90-d356fea762fa%7D_UnityAds_Playable_guide_v1.6_(1%29.pdf) for best practices, technical basics, and requirements.
-
+**Note**: Playable ads are limited to 15 per month.  If you need to upload more than 15 playable adds in a month, [contact us](mailto:adops-support@unity3d.com). 
 ### Moderation
 All new creative packs undergo a human moderation process when their associated campaigns go live for the first time. Moderators ensure that creatives adhere to Unity's advertising [content policies](https://unity3d.com/legal/advertising-content-policy). They also age rate creatives according to app store publisher guidelines based on scary, violent, or otherwise inappropriate content for an age category. Publishers can [filter the ads](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-filters) that show in their apps based on these ratings.
 
@@ -115,7 +130,7 @@ Upon deletion, the selected creative packs will no longer appear on the **Creati
 ![](/https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksDeleteWarning.png)
 <img src="https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksDeleteWarning.png" width="400" height="400">
 
-## Playable ads Requirements
+## Playable ads requirements
 
 Playable ads have the following required specifications:
 
@@ -134,10 +149,9 @@ In addition, Unity requires the following specifications outside of MRAID:
 * Ads should link directly to the app store using [`mraid.open`](#linking-to-app-store-pages). 
 * Wait for the MRAID `viewableChange` event before starting the playable content.
 
-### Additional notes
-* The Unity Ads SDK controls the skippability of the ad.
-* Any start/view/click attribution is handled server-side.
-* A Unity Ads loading screen overlay will appear when the ad starts, and display for a minimum of 2 seconds. This allows for SDK initialization and prepares the player for the playable ad.
+See [Playable Ads on Unity](http://images.response.unity3d.com/Web/Unity/%7B0af0d351-f672-4aad-aa90-d356fea762fa%7D_UnityAds_Playable_guide_v1.6_(1%29.pdf) for best practices, technical basics, and requirements.
+
+
 
 ### MRAID methods
 MRAID is the common API for mobile rich media ads running in mobile apps. MRAID is injected by the Unity Ads webview, so you can use MRAID methods detailed in the guidelines.
@@ -203,7 +217,10 @@ To get started, download the test app for the appropriate platform, then follow 
 * [iOS](https://apps.apple.com/us/app/ad-testing/id1463016906)
 * [Android](https://play.google.com/store/apps/details?id=com.unity3d.auicreativetestapp)
 
-
-
+### Additional notes
+* The Unity Ads SDK controls the skippability of the ad.
+* Any start/view/click attribution is handled server-side.
+* A Unity Ads loading screen overlay will appear when the ad starts, and display for a minimum of 2 seconds. This allows for SDK initialization and prepares the player for the playable ad.
+* For more information and FAQs about playable ads, see [Playable Ads on Unity (http://images.response.unity3d.com/Web/Unity/%7B0af0d351-f672-4aad-aa90-d356fea762fa%7D_UnityAds_Playable_guide_v1.6_(1%29.pdf).
 
 
