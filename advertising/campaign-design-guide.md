@@ -32,6 +32,9 @@ End cards are creative assets displayed at the end of an ad with a call to actio
 
 **Note**: Dynamic cropping may occur when using landscape and portrait images, to account for different device sizes. To avoid losing critical information, allow a 100-pixel buffer from the top and bottom edges of portrait images, or left and right edges for landscape images.
 
+### Playables
+Playable ads allow users to play a quick interactive demo of the game. See below for the [playable requirements](#playable-requirements).
+
 ## Managing creative packs
 From the [Acquire](https://acquire.dashboard.unity3d.com/) dashboard **Campaigns** page, click **Manage creative packs** to create, assign, unassign, and delete creative packs across your campaigns. 
 
@@ -113,8 +116,6 @@ Upon deletion, the selected creative packs will no longer appear on the **Creati
 <img src="https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksDeleteWarning.png" width="400" height="400">
 
 ## Playable ads 
-
-Playable ads allow users to play a quick interactive demo of the game. 
 
 ### Requirements
 
