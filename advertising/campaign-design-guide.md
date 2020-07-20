@@ -46,13 +46,13 @@ This **Creative packs** page displays a summary of all your creative packs, incl
 
 When you click **Create**, you will be able to choose between `Video & End card`, and `Playable`.
 
-#### Adding a new video or end cards 
+#### Adding a new video or end card 
 
 From the **Creative packs** page: 
 
 1. Click the **Create **button. Choose **Video & End card**.
 2. Enter a **creative pack name**. 
-3. Upload **end card** or **video** assets. Be sure to provide the information requested (to learn more, see section on [creative asset specs](#creative-asset-specs), below).
+3. Upload **end card** or **video** assets. Be sure to provide the information requested (to learn more, see[creative asset specs](#creative-asset-specs).
 4. Click the **Create** button to progress.<br><br>![Adding a new end card or video.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksNewCreative.png)
 5. Select the end card and video languages, then click the **Create** button again to save.<br><br>![Selecting video and end card language.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksLanguage.png)
 
@@ -67,8 +67,10 @@ From the **Creative packs** page:
 2. Enter a **creative pack name**. 
 3. Upload  **playable** assets. Be sure to provide the information requested (to learn more, see section on [playable specs](#playable-ad-requirements), below).
 4. Click the **Create** button to progress.<br><br>![Adding a new playable ad.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePack-PlayablesUpload.png)
-5. If you are listing a URL, choose `Responsive` to point to a URL for a square ad, click the arrow to specify separate URL's for `Portrait & Landscape`.
+
+5. Click `upload` to upload a file, or `Add by URL` to add a URL. Click the down arrow to toggle between **Responsive** and **Portrait & landscape** to indicate URL's based on the shape of the playable ad. (For example, for a square ad, choose `responsive`.)
 <br><br>![Adding a new playable ad via URLS.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePack-Playables-URL.png)
+
 6. Select the playable language(s), then click the **Create** button again to save.<br><br>![Selecting playable language.](https://github.com/Applifier/unity-ads/wiki/advertising/PlayableLanguageOnly.png)
 
 Your new creative pack now appears in the campaign’s creative packs list with moderation **Pending** (see section on [Moderation](#moderation) below). 
@@ -150,8 +152,6 @@ In addition, Unity requires the following specifications outside of MRAID:
 * Wait for the MRAID `viewableChange` event before starting the playable content.
 
 See [Playable Ads on Unity](http://images.response.unity3d.com/Web/Unity/%7B0af0d351-f672-4aad-aa90-d356fea762fa%7D_UnityAds_Playable_guide_v1.6_(1%29.pdf) for best practices, technical basics, and requirements.
-
-
 
 ### MRAID methods
 MRAID is the common API for mobile rich media ads running in mobile apps. MRAID is injected by the Unity Ads webview, so you can use MRAID methods detailed in the guidelines.
