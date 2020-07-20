@@ -58,7 +58,7 @@ From the **Creative packs** page:
 
 Your new creative pack now appears in the campaign’s creative packs list with moderation **Pending** (see section on [Moderation)[#moderation] below). 
 
-#### Adding a new Playable
+#### Adding a new playable
 
 From the **Creative packs** page: 
 
