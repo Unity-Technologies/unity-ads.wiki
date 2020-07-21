@@ -63,7 +63,7 @@ Your new creative pack now appears in the campaign’s creative packs list with 
 From the **Creative packs** page: 
 
 1. Click the **Create **button. Choose **Playable**. 
-   **Note:** If you don't see the control for adding playable ads, [contact support](mailto:adops-support@unity3d.com).. 
+   **Note:** If you don't see the control for adding playable ads, [contact support](mailto:adops-support@unity3d.com). 
 2. Enter a **creative pack name**. 
 3. Upload  **playable** assets. Be sure to provide the information requested (to learn more, see section on [playable specs](#playable-ad-requirements), below).
 4. Click the **Create** button to progress.<br><br>![Adding a new playable ad.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePack-PlayablesUpload.png)
@@ -76,7 +76,7 @@ From the **Creative packs** page:
 Your new creative pack now appears in the campaign’s creative packs list with moderation **Pending** (see section on [Moderation](#moderation) below). 
 **Note**: You can also add new creative packs from the [campaign configuration](https://unityads.unity3d.com/help/advertising/configuring-campaigns#adding-a-new-creative-pack) page.
 
-**Note**: Playable ads are limited to 15 per month.  If you need to upload more than 15 playable adds in a month, [contact us](mailto:adops-support@unity3d.com). 
+**Note**: Playable ads are limited to 15 per month.  If you need to upload more than 15 playable ads in a month, [contact us](mailto:adops-support@unity3d.com). 
 ### Moderation
 All new creative packs undergo a human moderation process when their associated campaigns go live for the first time. Moderators ensure that creatives adhere to Unity's advertising [content policies](https://unity3d.com/legal/advertising-content-policy). They also age rate creatives according to app store publisher guidelines based on scary, violent, or otherwise inappropriate content for an age category. Publishers can [filter the ads](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-filters) that show in their apps based on these ratings.
 
