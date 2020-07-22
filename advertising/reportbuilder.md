@@ -1,8 +1,8 @@
 /*  
-Title: report builder (beta)
+Title: Report Builder (beta)
 Sort: 15  
 */
-
+# Note to readers: this doc will be ready for July 23. It is in testing mode as we used a new method to convert to Markdown. Please come back tomorrow to get a better user experience. 
 
 # Report Builder (beta)
 
@@ -37,9 +37,9 @@ Dashboards give a comprehensive look at your campaigns, while data cubes let you
 
 To start with a big picture view, click **Performance Visualizations **under **DASHBOARDS**. This displays snapshots of important metrics about your various campaigns.
 
-<kbd>![Performance visualizations](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_1.png)</kbd>
+![Performance visualizations](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_1.png)
 
-The first dashboard you will see is the **O****verview****_._** Under each value, you’ll see a positive or negative value reflecting the difference between this and the last similar period.
+The first dashboard you will see is the Overview.  Under each value, you’ll see a positive or negative value reflecting the difference between this and the last similar period.
 
 ### Metrics
 
