@@ -241,7 +241,7 @@ _Fill rate_ is the rate of _available_ ads served divided by the number of _ad r
 
 Unity Ads has a global fill rate of greater than 95%, but some regions outside of America and Europe that might have smaller ad pools won't always have ads available. It's important to check whether ads are available before showing ads to your users.
 
-For more tips on maximizing impressions, see the [best practices guide](https://unityads.unity3d.com/help/resources/best-practices). If you are interested in further restricting the maximum number of ads users can view, please contact Unity Ads support. 
+For more tips on maximizing impressions, see the [best practices guide](https://unityads.unity3d.com/help/resources/best-practices).
 
 #### Impressions (see also, Ad start)
 _Impressions_ indicate the number of times an ad is fetched from the server, and tally every time a video begins playing. Impressions earn revenue, however, the quality of impressions vary (see section on _interpreting the data_, below). 
