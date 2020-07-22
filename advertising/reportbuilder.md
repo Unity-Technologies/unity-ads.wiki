@@ -613,6 +613,15 @@ Adding Border, not sizing:
 -------
 This one needs a border, not sizing. This is using border 4. 
 ![Data cube mode](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_5.png). 
+
 <img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_5.png" border="4">
 
 ![Data cube mode](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_5.png). 
+
+ANother way to do a border (KBD)(border only)
+<kbd><img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_4.png"><kbd>
+
+ANother way to do a border with a size change also (KBD):
+SIZE CHANGE AND BORDER--width 200, height 100:
+<kbd><img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_5.png"width="200" height="100"><kbd>
+
