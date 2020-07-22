@@ -97,9 +97,9 @@ Click the settings icon in the upper-right corner to configure time zone, update
 
 As you scroll down the performance dashboards, you’ll see tables of useful statistics, Click the double-arrow icon to expand any of the Performance Overview sections and view them in Data Cube mode.  
 
---DOC TEST -- Please ignore this test! --KDO first image, img src second image)--
+--DOC TEST -- img src second image)--
 
-<KBD>![Data cube mode](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_4.png)</KBD>. 
+![Data cube mode](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_4.png). 
 
 <img src="r-builder_4.png" border="1">
 
