@@ -96,8 +96,6 @@ Click the settings icon in the upper-right corner to configure time zone, update
 
 As you scroll down the performance dashboards, you’ll see tables of useful statistics, Click the double-arrow icon to expand any of the Performance Overview sections and view them in Data Cube mode.  
 
-
-
 ![Data cube mode](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_4.png). 
 
 ### Comparing time periods
@@ -592,17 +590,30 @@ Click **Reset** to remove all filters except the time period.
 
 Report Builder will give you powerful insights. Please reach out to[ support](mailto:ads-support@unity3d.com) if you need help using it or you need more information.
 
---DOC TEST -- img src second image)--
+--DOC TEST -- img src second image: 
+
 ![Setting time zone](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_3.png)
 IMG SOURCE WITH HEIGHT AND WIDTH
-<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_3.png" border="4" width="200" height="200">
-<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_3.png" border="4" width="100" height="300">
+
+First one is 200x200 
+
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_3.png" width="200" height="200">
+
+Second one is 100 x 300
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_3.png" width="100" height="300">
+
+Default:
 
 ![Data cube mode](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_3.png). 
-TEST REMOVE
+
 Using URL in Img src statement:
-<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_3.png" border="4">
+Adding Border, not sizing:
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_4.png" border="4">
 
-<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_3.png" border="1">
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_4.png" border="1">
 -------
+This one needs a border, not sizing. This is using border 4. 
+![Data cube mode](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_5.png). 
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_5.png" border="4">
 
+![Data cube mode](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_5.png). 
