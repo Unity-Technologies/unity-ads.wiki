@@ -96,19 +96,9 @@ Click the settings icon in the upper-right corner to configure time zone, update
 
 As you scroll down the performance dashboards, you’ll see tables of useful statistics, Click the double-arrow icon to expand any of the Performance Overview sections and view them in Data Cube mode.  
 
---DOC TEST -- img src second image)--
+
 
 ![Data cube mode](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_4.png). 
-
-IMG SOURCE WITH HEIGHT AND WIDTH
-<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_4.png" border="1" width="200" height="200">
-
-![Data cube mode](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_4.png). 
-TEST REMOVE
-Using URL in Img src statement:
-<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_4.png" border="1">
-<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_4.png" border="1">
--------
 
 ### Comparing time periods
 
@@ -116,7 +106,7 @@ The green or red value beneath each metric shows the positive or negative delta 
 
 For example, the image below shows the number of Starts for your campaigns in the last 7 days, compared to the previous 7-day period.
 
-<KBD>![Comparing time periods](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_5.png)</KBD>
+![Comparing time periods](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_5.png)
 
 In the last 7 days, your ads were viewed over 3 million times, representing a 646,256 (or 24.1%) increase from the number of times your ads were viewed in the previous 7-day period.
 
@@ -601,3 +591,18 @@ Click **Reset** to remove all filters except the time period.
 ## For more information
 
 Report Builder will give you powerful insights. Please reach out to[ support](mailto:ads-support@unity3d.com) if you need help using it or you need more information.
+
+--DOC TEST -- img src second image)--
+![Setting time zone](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_3.png)
+IMG SOURCE WITH HEIGHT AND WIDTH
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_3.png" border="4" width="200" height="200">
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_3.png" border="4" width="100" height="300">
+
+![Data cube mode](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_3.png). 
+TEST REMOVE
+Using URL in Img src statement:
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_3.png" border="4">
+
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_3.png" border="1">
+-------
+
