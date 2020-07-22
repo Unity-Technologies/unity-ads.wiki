@@ -10,7 +10,6 @@ Sort: 15
 
 Report Builder is an easy-to-use drag and drop reporting tool available from the  [Acquire dashboard](https://acquire.dashboard.unity3d.com/). Use the Report Builder’s data visualizations to:
 
-
 * Analyze performance metrics and gain deeper insights into your campaign data.
 
 * Visualize data through your preferred chart options.
@@ -29,13 +28,13 @@ Access Report Builder from the left menu of the  [Acquire dashboard](https://acq
 
 * Dashboards provide holistic overviews of campaign performance.
 
-[Initial Dashboard](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_0.png)
+![Initial Dashboard](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_0.png)
 
-Dashboards give a comprehensive look at your campaigns, while data cubes let you drill down or filter over [35 dimensions](#heading=h.feifwhjwg0u) and over a dozen [metrics](#heading=h.ho3r1t123a3m).
+Dashboards give a comprehensive look at your campaigns, while data cubes let you drill down or filter over [35 dimensions](#dimensions) and over a dozen [metrics](#metrics).
 
-## <a name="dashboards"></a>Working with Dashboards
+## Working with Dashboards
 
-To start with a big picture view, click **Performance Visualizations **under **DASHBOARDS**. This displays snapshots of important metrics about your various campaigns.
+To start with a big picture view, click **Performance Visualizations** under **DASHBOARDS**. 
 
 ![Performance visualizations](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_1.png)
 
@@ -45,17 +44,17 @@ The first dashboard you will see is the Overview.  Under each value, you’ll se
 
 The top section provides an overview of your cumulative campaign performance over the specified time period (the default is **Latest 7 days**). The overview tracks the following metrics:
 
-* **Starts: **The** **number of times a user viewed your ad. Starts are commonly called** impressions**.
+* **Starts:** The number of times a user viewed your ad. Starts are commonly called **impressions**.
 
-* **Installs: **The number of times an install was attributed to your ads.
+* **Installs:** The number of times an install was attributed to your ads.
 
-* **Spend: **The total budget spent in this period, based on number of installs and cost per install.
+* **Spend:** The total budget spent in this period, based on number of installs and cost per install.
 
-* **eCPM: **Effective cost per mille is the estimated cost per 1,000 impressions shown.
+* **eCPM:** Effective cost per mille is the estimated cost per 1,000 impressions shown.
 
-* **CPI: **Cost per install
+* **CPI:** Cost per install
 
-* **CVR (Installs/Starts): **Conversion rate is** **the total number of installs divided by the number of starts or impressions.  
+* **CVR (Installs/Starts):** Conversion rate is the total number of installs divided by the number of starts or impressions.  
 
 ### Changing the dashboard filters
 
@@ -63,7 +62,7 @@ You can change the dashboard, time period, and other filters.
 
 ![Dashboard filters](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_2.png)
 
-1. This is the list of 5 available dashboards for you to choose from. These include:
+Use the left menu to choose a dashboard:
 
 * Overview (the default)
 
@@ -75,9 +74,9 @@ You can change the dashboard, time period, and other filters.
 
 * Audience Pinpointer - Retention
 
-2. Click **Latest 7 days **to select from a list of choices for filtering the time period shown.
+Click **Latest 7 days ** to select from a list of choices for filtering the time period shown.
 
-Click the **+ **icon** **to select from a list of [dimensions](#heading=h.agallvaajvr3) to filter by.  
+Click the **+** icon to select from a list of [dimensions](#dimensions) to filter by.  
 
 ### Setting time zone, caching, and update frequency
 
@@ -101,7 +100,15 @@ As you scroll down the performance dashboards, you’ll see tables of useful sta
 
 ![Data cube mode](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_4.png). 
 
-<img src="r-builder_4.png" border="1">
+IMG SOURCE WITH HEIGHT AND WIDTH
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_4.png" border="1" width="200" height="200">
+
+![Data cube mode](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_4.png). 
+TEST REMOVE
+Using URL in Img src statement:
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_4.png" border="1">
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_4.png" border="1">
+-------
 
 ### Comparing time periods
 
@@ -148,7 +155,7 @@ In the following example, the report will filter data so that only iOS data from
 
 <KBD>![Filtering choices](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_10.png)</KBD>
 
-#### Dimensions and descriptions
+#### Dimensions
 
 <table>
   <tr>
