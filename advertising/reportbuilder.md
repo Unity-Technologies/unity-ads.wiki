@@ -5,9 +5,6 @@ Moved it off menu til pictures are fixed.
 Title: Report Builder (beta)
 Sort: 15  
 */
-# Note to readers: this doc will be ready for July 23. It is in testing mode as we used a new method to convert to Markdown. Please come back tomorrow to get a better user experience. 
-
-# Report Builder (beta)
 
 ## Overview
 
