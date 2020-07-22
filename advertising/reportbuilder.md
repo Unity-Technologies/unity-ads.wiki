@@ -1,10 +1,9 @@
-
-
-Moved it off menu til pictures are fixed. 
 /*  
 Title: Report Builder (beta)
 Sort: 15  
 */
+
+Note: This doc is beta, and so is the Report Builder. The doc is still in test mode and is not finalized due to using a new Markdown converter. This will be fixed by July 24 2020. Thank you. 
 
 ## Overview
 
