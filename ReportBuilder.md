@@ -1,5 +1,5 @@
 /*  
-Title: Report Builder  
+Title: report builder (beta)
 Sort: 15  
 */
 
@@ -29,7 +29,7 @@ Access Report Builder from the left menu of the  [Acquire dashboard](https://acq
 
 * Dashboards provide holistic overviews of campaign performance.
 
-<KBD>![Initial Dashboard](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_0.png)</KBD>
+[Initial Dashboard](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_0.png)
 
 Dashboards give a comprehensive look at your campaigns, while data cubes let you drill down or filter over [35 dimensions](#heading=h.feifwhjwg0u) and over a dozen [metrics](#heading=h.ho3r1t123a3m).
 
@@ -124,7 +124,8 @@ Data Cubes allow you to explore and visualize data from different angles, custom
 
 When you open a Data Cube, a list of [dimensions ](#heading=h.feifwhjwg0u)appears in the left column.
 
-<KBD>![Using dimensions](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_7.png)</KBD>
+
+<KBD>![Using dimensions](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_7.png)</KBD>
 
 Add dimensions as building blocks for your reports. Use the **FILTER **field to restrict the range of data that appears in the report, and the **SHOW **field to specify what type of data appears in the report.
 
@@ -353,7 +354,8 @@ Regex arguments are case- and space-sensitive. For more information about how to
 
 Suppose you have a default report view, displaying all data from all campaigns within the last 7 days, and you would like to see specific campaigns.
 
-Drag **Campaign Name** from the **DIMENSIONS** panel to the **SHOW** field:
+
+Drag **Campaign Name** from the **DIMENSIONS** panel to the **SHOW** field:
 
 <KBD>![Using show](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_12.png)</KBD>
 
@@ -369,7 +371,8 @@ The right panel displays the **MEASURE** settings. Click the overflow options ic
 
 <KBD>![Filter choices](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_14.png)</KBD>
 
-#### **Measure (metrics)**You can apply the following metrics to your measure panel.
+#### **Measure (metrics)**
+You can apply the following metrics to your measure panel.
 
 <table>
   <tr>
