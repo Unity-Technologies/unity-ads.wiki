@@ -3,7 +3,7 @@ Title: Report Builder (beta)
 Sort: 15  
 */
 
-Note: This doc is beta, and so is the Report Builder. The doc is still in test mode and is not finalized due to using a new Markdown converter. This will be fixed by July 24 2020. Thank you. 
+Note: This doc is beta, and so is the Report Builder. The doc is still in test mode and images are not finalized due to using a new Markdown converter. 
 
 ## Overview
 
@@ -114,34 +114,44 @@ To build custom reports, choose the Data Cube you want.
 
 <img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_6.png">
 
-
 Data Cubes allow you to explore and visualize data from different angles, customizing metrics, chart types, dimensions, and displays.
 
 ### Using dimensions to customize reports
 
 When you open a Data Cube, a list of [dimensions ](#dimensions) appears in the left column.
 
-<kbd><img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_7.png"><kbd>
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_7.png">
 
 Add dimensions as building blocks for your reports. Use the **FILTER **field to restrict the range of data that appears in the report, and the **SHOW **field to specify what data fields appears in the report. 
 
 **Note**: A dimension can appear in both the FILTER and SHOW bar.
 
-**Example: ** Suppose you want to study the performance in a portion of the countries your campaign runs in. Drag the country dimension to the FILTER bar, then click the countries you want to have included on the dashboard. Then, to see the countries listed as a column header, and be able to sort by them, drag "country" to the SHOW bar. Move dimensions on the SHOW bar to order the columns. 
-
+**Example: ** Suppose you want to study a portion of the countries your campaign runs in. Drag the country dimension to the FILTER bar, then select the countries you want to include. Then, to see the countries listed as a column header, and to be able to sort by them, drag "country" to the SHOW bar.
+ 
 To apply dimensions to your report either:
 
-* drag the dimension from the left panel to the **+ **symbol in the FILTER or SHOW bar. If you are moving the dimension to the SHOW bar, that's it. The display will change to reflect this new field.  
+* drag the dimension from the left panel to the **+ **symbol in the FILTER or SHOW bar. 
 
-<kbd><img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_8.png"><kbd>
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_8.png">
 
-* highlight a dimension in the left panel, then use the context menu to select **Filter** or **Show**. The **Add **button also allows you to sort how the data appears, and limit what appears. If you are filtering by the dimension, a popup will ask you to refine it further:
+* highlight a dimension in the left panel, then use the context menu to select **Filter** or **Show**. The **Add **button also allows you to sort how the data appears, and limit what appears. 
 
-<kbd><img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_9.png"><kbd>
+#### Working with the FILTER bar
 
-In the following example, the report displays only iOS data from the last 30 days appears. Tables will list by OS version so that you learn if metrics differ depending on version. 
+When you drag a dimension to the FILTER bar, a popup appears: 
 
-<kbd><img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_10.png"><kbd>
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_9.png">
+
+This image shows a report that displays only iOS data, and only data from the last 30 days. The table that appears will list results according to OS version.
+
+For more about refining filter results, [see](#using-filters).
+
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_10.png">
+
+#### Working with the SHOW bar
+
+* Move dimensions on the SHOW bar into the order in which you want to display results. 
+* After you drag a dimension to the SHOW bar, the display will change to reflect this new field.  
 
 #### Dimensions
 
@@ -280,14 +290,9 @@ In the following example, the report displays only iOS data from the last 30 day
   </tr>
 </table>
 
-
 ### Using filters
 
-Apply filters to your data to gain powerful insight into campaign performance. You can apply filters for any [dimensions](#heading=h.feifwhjwg0u).
-
-To refine a filter, drag a dimension to the **+** symbol on the FILTER field, then click to open its context menu.
-
-
+Apply filters to your data to gain powerful insight into campaign performance. You can apply filters to any [dimensions](#dimensions). To refine a filter, drag a dimension to the **+** symbol on the FILTER field, then click to open its context menu.
 
 Apply parameters using the following operations:
 
@@ -302,27 +307,27 @@ Apply parameters using the following operations:
     <td>Use this operation to include the selected dimension parameters in your report. Anything not checked is excluded from the report for the corresponding dimension.</td>
     <td>To isolate campaign data for Android users:
 
-Add the Platform dimension to your filters.
-In the operations dropdown, select Include.
-Select Android from the dimension parameters, then click Okay.</td>
+1. Add the Platform dimension to your filters.
+1. In the operations dropdown, select Include.
+1. Select Android from the dimension parameters, then click Okay.</td>
   </tr>
   <tr>
     <td>Exclude</td>
     <td>Use this operation to exclude the selected dimension parameters from your report. Anything not checked is included in the report for the corresponding dimension.</td>
     <td>To isolate campaign data for users that are not in the U.S.:
 
-Add the Country dimension to your filters.
-In the operations dropdown, select Exclude.
-Select US from the dimension parameters, then click Okay.</td>
+1. Add the Country dimension to your filters.
+1. In the operations dropdown, select Exclude.
+1. Select US from the dimension parameters, then click Okay.</td>
   </tr>
   <tr>
     <td>Contains</td>
     <td>Use this operation to include any dimension parameters containing a partial string.</td>
     <td>To isolate campaign data for users that are running some version of the iOS 13 operating system:
 
-Add the OS Version dimension to your filters.
-In the operations dropdown, select Contains.
-Type 13 in the dimension parameters search bar, then click Okay.</td>
+1. Add the OS Version dimension to your filters.
+1. In the operations dropdown, select Contains.
+1. Type 13 in the dimension parameters search bar, then click Okay.</td>
   </tr>
   <tr>
     <td>Regex </td>
@@ -331,35 +336,31 @@ Type 13 in the dimension parameters search bar, then click Okay.</td>
 For more information, see section on [regular expressions](#regex).</td>
     <td>To isolate campaign data for three specific target games:
 
-Add the Target Game ID dimension to your filters.
-In the operations dropdown, select Regex.
-Type ^exampleID1$|^exampleID2$|^exampleID3$ in the dimension parameters search bar, then click Okay.</td>
+1. Add the Target Game ID dimension to your filters.
+1. In the operations dropdown, select Regex.
+1. Type ^exampleID1$|^exampleID2$|^exampleID3$ in the dimension parameters search bar, then click Okay.</td>
   </tr>
 </table>
 
+#### Regular expressions (REGEX)
 
-#### <a name=regex></a>Regular expressions (REGEX)
+Report Builder filters support regular expressions, or sequences of characters that define a search pattern. To apply regex operations to a filter dimension, select **Regex** from the operations dropdown that appears when you click a dimension on the FILTER BAR.
 
-Report Builder filters support regular expressions, or sequences of characters that define a search pattern.
-
-To apply regex operations to a filter dimension, select **Regex** from the operations dropdown that appears when you click a dimension that has been added as a filter.
-
-<KBD>![Choosing regex](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_11.png)</KBD>
+![Choosing regex](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_11.png)
 
 Regex arguments are case- and space-sensitive. For more information about how to use them, read the following example and [regular expressions](https://en.wikipedia.org/wiki/Regular_expression).
 
 ##### Regex Example
 
-Suppose you have a default report view, displaying all data from all campaigns within the last 7 days, and you would like to see specific campaigns.
+Suppose you have a default report view that displays all data from all campaigns within the last 7 days, and you would like to see specific campaigns.
 
+First, drag **Campaign Name** from the **DIMENSIONS** panel to the **SHOW** field:
 
-Drag **Campaign Name** from the **DIMENSIONS** panel to the **SHOW** field:
+![Using show](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_12.png)
 
-<KBD>![Using show](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_12.png)</KBD>
+What if you want to study only those campaigns with the words Farm or City? To do this, add a filter for **Campaign Name**, using the **Regex **option, with the text "Farm|City":
 
-Now, suppose you want to study only those campaigns with the words Farm or City. Add a filter for Campaign Name, using the **Regex **option, with the text "Farm|City":
-
-<KBD>![Regex example](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_13.png)</KBD>
+![Regex example](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_13.png)
 
 When you press **OK**, only those campaign names that contain the specified text will appear.
 
@@ -367,7 +368,7 @@ When you press **OK**, only those campaign names that contain the specified text
 
 The right panel displays the **MEASURE** settings. Click the overflow options icon to compare or filter by individual metrics, and the drop-down menu to select  which  metrics to apply.  
 
-<KBD>![Filter choices](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_14.png)</KBD>
+![Filter choices](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_14.png)
 
 #### **Measure (metrics)**
 You can apply the following metrics to your measure panel.
@@ -419,29 +420,25 @@ You can apply the following metrics to your measure panel.
   </tr>
 </table>
 
-
 #### Spotting trends with COMPARE
 
 Click **COMPARE** to see changes from different timeframes. This can help you drill down and understand performance impact.
 
-<KBD>![Time periods](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_15.png)</KBD>
+![Time periods](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_15.png)
 
 Use this feature to spot trends. Red and green indicators show if the change is positive (green) or negative (red), so that you can see performance at a glance.
 
-<KBD>![r-builder alt text](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_16.png)</KBD>
+![r-builder compare](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_16.png)
 
-<KBD>![r-builder alt text](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_17.png)</KBD>
+![r-builder compare2](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_17.png)
 
 #### Chart types
 
 As you add or subtract dimensions, Report Builder may automatically change to a chart type that might work better for your data. You can change back, or choose another chart type, by clicking the data visualization indicator. As you change chart types, Report Builder may prompt you to add or subtract dimensions.
 
-
-
 To see the different charts available, click the current chart type.
 
-![r-builder alt text](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_18.png)
-
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_18.png" width="300" height="600">
 
 #### Chart Requirements
 
@@ -522,21 +519,23 @@ The Big Picture Method
 
 1. Using **My Campaigns, **show all OS Versions from the past 30 days by selecting these filters:
 
-<KBD>![r-builder alt text](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_19.png)</KBD>
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_19.png" width="300" height="200">
 
 To narrow this to ios, drag platform over to FILTER, then click to select ios:
 
-<KBD>![r-builder alt text](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_20.png)</KBD>
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_20.png" width="300" height="300">
 
 2. Click the top of the column that you think will help you get your answer. You can sort it up or down:
 
-<KBD>![r-builder alt text](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_21.png)</KBD>
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_21.png">
 
-In the table, you can quickly glance to get an idea of the various OS’s in use. This is useful, but doesn’t give you the information you want at a glance.  
+In the table, you can quickly glance to see the various OS’s in use. This is useful, but doesn’t give you the information you want at a glance.  
 
-<KBD>![r-builder alt text](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_22.png)</KBD>
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_22.png">
 
-Click the **Installs** table header.  If Installs shows an up arrow, you will see the data sorted with least used operating systems on the top. <KBD>![r-builder alt text](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_23.png)</KBD>
+Click the **Installs** table header.  If Installs shows an up arrow, you will see the data sorted with least used operating systems on the top. 
+
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_23.png">
 
 To see this information in a way that works for you, experiment with different charts and settings, such as Tree Map. Consider limiting results to the top 5.  
 
@@ -544,43 +543,43 @@ To see this information in a way that works for you, experiment with different c
 
 Using the **Filter** and the **Show** settings, you can create a table like this:
 
-<KBD>![r-builder alt text](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_24.png)</KBD>
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_24.png">
 
 As you skim through this page, you notice that video ads that are served in Australia are performing especially well:
 
-<KBD>![r-builder alt text](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_25.png)</KBD>
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_25.png">
 
 Click on the row labeled **video** to see more information about this, then click **Select**.
 
-<KBD>![r-builder alt text](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_26.png)</KBD>
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_26.png">
 
 By narrowing what you are looking at to AU and video, the filters at the top also change.
 
-<KBD>![r-builder alt text](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_27.png)</KBD>
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_27.png">
 
-But this doesn’t tell you enough. Drag **Campaign Name** from the DIMENSIONS list to the Show bar.
+But this doesn’t tell you enough. Drag **Campaign Name** from the DIMENSIONS list to the SHOW bar.
 
-Click and sort by the heading that you think will give you the insight you need to learn which ad is helping AU perform so well. Then you can apply that knowledge to other campaigns:
+Click and sort by headings to discover which ad is helping AU perform so well. Then you can apply that knowledge to other campaigns:
 
-<KBD>![r-builder alt text](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_28.png)</KBD>
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_28.png">
 
 #### Limiting what is displayed
 
 If you see more than you need to see, you can limit what is displayed. For example, if you only want to see the top 10 countries in a chart, click a **SHOW **dimension and set the **Limit** to narrow the elements shown:
 
-<KBD>![r-builder alt text](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_29.png)</KBD>
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_29.png">
 
 #### More about comparing by time
 
 To see what installs and eCPM were the previous quarter, click the ellipsis and select **Compare**.
 
-<KBD>![r-builder alt text](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_30.png)</KBD>
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_30.png">
 
-<KBD>![r-builder alt text](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_31.png)</KBD>
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_31.png">
 
 To choose the value that matches the current time filter, select **Previous period**.
 
-<KBD>![r-builder alt text](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_32.png)</KBD>
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_32.png">
 
 ### Removing all filters and dimensions
 
