@@ -103,7 +103,8 @@ The green or red value beneath each metric shows the positive or negative delta 
 
 For example, the image below shows the number of Starts for your campaigns in the last 7 days, compared to the previous 7-day period.
 
-<kbd><img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_5.png"><kbd>
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_5.png" border="5">
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_5.png" border="5">
 
 In this case, your ads were viewed over 3 million times, representing a 646,256 (or 24.1%) increase from the number of times your ads were viewed in the previous 7-day period. For more information, see the section about [comparisons](#spotting-trends-with-compare)
 
@@ -111,7 +112,8 @@ In this case, your ads were viewed over 3 million times, representing a 646,256 
 
 To build custom reports, choose the Data Cube you want.
 
-<kbd><img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_6.png"><kbd>
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_6.png">
+
 
 Data Cubes allow you to explore and visualize data from different angles, customizing metrics, chart types, dimensions, and displays.
 
@@ -624,3 +626,9 @@ ANother way to do a border with a size change also (KBD):
 SIZE CHANGE AND BORDER--width 200, height 100:
 <kbd><img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_5.png"width="200" height="100"><kbd>
 
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_6.png" border="5">
+Below: Says 5px solid black 
+
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_6.png" border="5px solid black">
+
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_6.png" border="5px">
