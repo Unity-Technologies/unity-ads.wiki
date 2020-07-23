@@ -3,8 +3,6 @@ Title: Report Builder (beta)
 Sort: 15  
 */
 
-Note: This doc is beta, and so is the Report Builder. The doc is still in test mode and images are not finalized due to using a new Markdown converter. 
-
 ## Overview
 
 Report Builder is an easy-to-use drag and drop reporting tool available from the  [Acquire dashboard](https://acquire.dashboard.unity3d.com/). Use the Report Builder’s data visualizations to:
