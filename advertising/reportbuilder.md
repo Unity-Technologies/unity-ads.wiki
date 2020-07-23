@@ -303,10 +303,10 @@ Apply parameters using the following operations:
     <td>Include</td>
     <td>Use this operation to include the selected dimension parameters in your report. Anything not checked is excluded from the report for the corresponding dimension.</td>
     <td>To isolate campaign data for Android users:
-
-1. Add the Platform dimension to your filters.
-2. In the operations dropdown, select Include.
-3. Select Android from the dimension parameters, then click Okay.</td>
+<ol>
+<li>Add the Platform dimension to your filters.</li>
+<li>In the operations dropdown, select Include.</li>
+<li>Select Android from the dimension parameters, then click Okay.</li></ol></td>
   </tr>
   <tr>
     <td>Exclude</td>
@@ -321,10 +321,10 @@ Apply parameters using the following operations:
     <td>Contains</td>
     <td>Use this operation to include any dimension parameters containing a partial string.</td>
     <td>To isolate campaign data for users that are running some version of the iOS 13 operating system:
-
-1. Add the OS Version dimension to your filters.
-2. In the operations dropdown, select Contains.
-3. Type 13 in the dimension parameters search bar, then click Okay.</td>
+<ol>
+<li>Add the OS Version dimension to your filters.</li>
+<li>In the operations dropdown, select Contains.</li>
+<li>Type 13 in the dimension parameters search bar, then click Okay.</li></ol></td>
   </tr>
   <tr>
     <td>Regex </td>
@@ -332,10 +332,10 @@ Apply parameters using the following operations:
 
 For more information, see section on [regular expressions](#regular-expressions-regex-).</td>
     <td>To isolate campaign data for three specific target games:
-
-1. Add the Target Game ID dimension to your filters.
-2. In the operations dropdown, select Regex.
-3. Type ^exampleID1$|^exampleID2$|^exampleID3$ in the dimension parameters search bar, then click Okay.</td>
+<ol>
+<li>Add the Target Game ID dimension to your filters.</li>
+<li>In the operations dropdown, select Regex.</li>
+<li>Type ^exampleID1$|^exampleID2$|^exampleID3$ in the dimension parameters search bar, then click Okay.</li></ol></td>
   </tr>
 </table>
 
