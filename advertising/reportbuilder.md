@@ -102,7 +102,6 @@ The green or red value beneath each metric shows the positive or negative delta 
 For example, the image below shows the number of Starts for your campaigns in the last 7 days, compared to the previous 7-day period.
 
 <img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_5.png" border="5">
-<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_5.png" border="5">
 
 In this case, your ads were viewed over 3 million times, representing a 646,256 (or 24.1%) increase from the number of times your ads were viewed in the previous 7-day period. For more information, see the section about [comparisons](#spotting-trends-with-compare)
 
