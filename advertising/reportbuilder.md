@@ -103,7 +103,7 @@ For example, the image below shows the number of Starts for your campaigns in th
 
 <img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_5.png" border="5">
 
-In this case, your ads were viewed over 3 million times, representing a 646,256 (or 24.1%) increase from the number of times your ads were viewed in the previous 7-day period. For more information, see the section about [comparisons](#spotting-trends-with-compare)
+In this case, your ads were viewed over 3 million times, representing a 646,256 (or 24.1%) increase from the number of times your ads were viewed in the previous 7-day period. For more information, see the section about [comparisons](#spotting-trends-with-compare).
 
 ## Working with Data Cubes
 
@@ -512,7 +512,7 @@ Problem: Keeping your game and creatives backwards-compatible (meaning they work
 
 Here are two ways you can find out.
 
-The Big Picture Method
+<h5>The Big Picture Method</h5>
 
 1. Using **My Campaigns, **show all OS Versions from the past 30 days by selecting these filters:
 
