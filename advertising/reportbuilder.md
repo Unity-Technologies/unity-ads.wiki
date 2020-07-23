@@ -235,7 +235,7 @@ For more about refining filter results, see [Using filters](#using-filters).
   </tr>
   <tr>
     <td>Connection Type</td>
-    <td>The way you are connected to the internet ( WIFI or Cellular).</td>
+    <td>The way you are connected to the internet (WIFI or Cellular).</td>
   </tr>
   <tr>
     <td>Source App ID</td>
@@ -330,7 +330,7 @@ Apply parameters using the following operations:
     <td>Regex </td>
     <td>Use this operation to specify custom or compound parameters to include in your report. Some common examples include fuzzy matches, grouping, and "or" statements.
 
-For more information, see section on [regular expressions](#regex).</td>
+For more information, see section on [regular expressions](#regular-expressions-regex-).</td>
     <td>To isolate campaign data for three specific target games:
 
 1. Add the Target Game ID dimension to your filters.
