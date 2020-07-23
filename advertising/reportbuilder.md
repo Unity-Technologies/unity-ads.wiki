@@ -79,7 +79,7 @@ Click the **+** icon to select from a list of [dimensions](#dimensions) to filte
 
 Click the settings icon in the upper-right corner to configure time zone, update frequency, and caching options.
 
-<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_3.png" width="300" height="500">
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_3.png" width="300" height="500" style="border: 1px solid black;">
 
 **1 - ** Set the timezone for the period of the data displayed.
 
@@ -512,13 +512,13 @@ Problem: Keeping your game and creatives backwards-compatible (meaning they work
 
 Here are two ways you can find out.
 
-<h5>The Big Picture Method</h5>
+The Big Picture Method
 
 1. Using **My Campaigns, **show all OS Versions from the past 30 days by selecting these filters:
 
 <img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_19.png" width="300" height="200">
 
-To narrow this to ios, drag platform over to FILTER, then click to select ios:
+To narrow this to iOS, drag platform over to FILTER, then click to select ios:
 
 <img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_20.png" width="300" height="300">
 
