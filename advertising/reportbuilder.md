@@ -626,9 +626,16 @@ ANother way to do a border with a size change also (KBD):
 SIZE CHANGE AND BORDER--width 200, height 100:
 <kbd><img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_5.png"width="200" height="100"><kbd>
 
+**No border added:**
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_6.png">
+
+**Border 5 added**
+
 <img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_6.png" border="5">
-Below: Says 5px solid black 
 
-<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_6.png" border="5px solid black">
+**Border 20px solid black **
 
-<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_6.png" border="5px">
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_6.png" border="20px solid black">
+
+**Border 20px **
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_6.png" border="20px">
