@@ -305,17 +305,17 @@ Apply parameters using the following operations:
     <td>To isolate campaign data for Android users:
 
 1. Add the Platform dimension to your filters.
-1. In the operations dropdown, select Include.
-1. Select Android from the dimension parameters, then click Okay.</td>
+2. In the operations dropdown, select Include.
+3. Select Android from the dimension parameters, then click Okay.</td>
   </tr>
   <tr>
     <td>Exclude</td>
     <td>Use this operation to exclude the selected dimension parameters from your report. Anything not checked is included in the report for the corresponding dimension.</td>
     <td>To isolate campaign data for users that are not in the U.S.:
-
-1. Add the Country dimension to your filters.
-1. In the operations dropdown, select Exclude.
-1. Select US from the dimension parameters, then click Okay.</td>
+<ol>
+<li>Add the Country dimension to your filters.</li>
+<li>In the operations dropdown, select Exclude.</li>
+<li>Select US from the dimension parameters, then click Okay.</li></ol></td>
   </tr>
   <tr>
     <td>Contains</td>
@@ -323,8 +323,8 @@ Apply parameters using the following operations:
     <td>To isolate campaign data for users that are running some version of the iOS 13 operating system:
 
 1. Add the OS Version dimension to your filters.
-1. In the operations dropdown, select Contains.
-1. Type 13 in the dimension parameters search bar, then click Okay.</td>
+2. In the operations dropdown, select Contains.
+3. Type 13 in the dimension parameters search bar, then click Okay.</td>
   </tr>
   <tr>
     <td>Regex </td>
@@ -334,8 +334,8 @@ For more information, see section on [regular expressions](#regular-expressions-
     <td>To isolate campaign data for three specific target games:
 
 1. Add the Target Game ID dimension to your filters.
-1. In the operations dropdown, select Regex.
-1. Type ^exampleID1$|^exampleID2$|^exampleID3$ in the dimension parameters search bar, then click Okay.</td>
+2. In the operations dropdown, select Regex.
+3. Type ^exampleID1$|^exampleID2$|^exampleID3$ in the dimension parameters search bar, then click Okay.</td>
   </tr>
 </table>
 
