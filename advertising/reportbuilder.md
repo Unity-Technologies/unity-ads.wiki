@@ -29,7 +29,7 @@ Access Report Builder from the left menu of the  [Acquire dashboard](https://acq
 
 ![Initial Dashboard](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_0.png)
 
-Dashboards give a comprehensive look at your campaigns, while data cubes let you drill down or filter over [35 dimensions](#dimensions) and over a dozen [metrics](#metrics).
+Dashboards provide a comprehensive view of your campaigns, while data cubes let you drill down or filter over [35 dimensions](#dimensions) and over a dozen [metrics](#metrics).
 
 ## Working with Dashboards
 
@@ -37,7 +37,7 @@ To start with a big picture view, click **Performance Visualizations** under **D
 
 ![Performance visualizations](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_1.png)
 
-The first dashboard you will see is the Overview.  Under each value, you’ll see a positive or negative value reflecting the difference between this and the last similar period.
+The first dashboard you will see is the Overview.  Under each value, you’ll see a positive or negative  value reflecting the difference between this and the last similar period. To help you spot trends, positive values appear green, with an up-arrow, while negative values appear red, with a down-arrow. 
 
 ### Metrics
 
@@ -61,7 +61,7 @@ You can change the dashboard, time period, and other filters.
 
 ![Dashboard filters](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_2.png)
 
-Use the left menu to choose a dashboard:
+**1** - Use the left menu to choose a dashboard:
 
 * Overview (the default)
 
@@ -73,29 +73,29 @@ Use the left menu to choose a dashboard:
 
 * Audience Pinpointer - Retention
 
-Click **Latest 7 days ** to select from a list of choices for filtering the time period shown.
+**2** - Click **Latest 7 days ** to select from a list of choices for filtering the time period shown.
 
 Click the **+** icon to select from a list of [dimensions](#dimensions) to filter by.  
 
 ### Setting time zone, caching, and update frequency
 
-Click the settings icon in the upper-right corner to configure time zone, update frequency, and caching options..
+Click the settings icon in the upper-right corner to configure time zone, update frequency, and caching options.
 
-![Setting time zone](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_3.png)
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_3.png" width="300" height="500">
 
-1. Set the timezone for the period of the data displayed.
+**1 - ** Set the timezone for the period of the data displayed.
 
-2. Set how often the data refreshes. You can click the refresh icon at any time to manually update the data.
+**2 -** Set how often the data refreshes. You can click the refresh icon at any time to manually update the data.
 
-3. Set whether to enable caching.
+**3 -** Set whether to enable caching.
 
-4. Click **View Essence** to see the programmatic expression of your data filters.
+**4 -** Click **View Essence** to see the programmatic expression of your data filters.
 
-### Switching to Data Cube mode
+### Switching to Data Cube
 
-As you scroll down the performance dashboards, you’ll see tables of useful statistics, Click the double-arrow icon to expand any of the Performance Overview sections and view them in Data Cube mode.  
+As you scroll through the performance dashboards, you’ll see additional tables. Click the double-arrow icon to expand any of the Performance Overview sections. This will switch you to Data Cube mode, where you can drill down further.    
 
-![Data cube mode](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_4.png). 
+![Switch to data cube mode](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_4.png). 
 
 ### Comparing time periods
 
@@ -103,44 +103,43 @@ The green or red value beneath each metric shows the positive or negative delta 
 
 For example, the image below shows the number of Starts for your campaigns in the last 7 days, compared to the previous 7-day period.
 
-![Comparing time periods](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_5.png)
+<kbd><img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_5.png"><kbd>
 
-In the last 7 days, your ads were viewed over 3 million times, representing a 646,256 (or 24.1%) increase from the number of times your ads were viewed in the previous 7-day period.
+In this case, your ads were viewed over 3 million times, representing a 646,256 (or 24.1%) increase from the number of times your ads were viewed in the previous 7-day period. For more information, see the section about [comparisons](#spotting-trends-with-compare)
 
-For more information, see the section about [comparisons](#heading=h.blg33ragt9nl)[. ](#heading=h.blg33ragt9nl)
-
-## <a name="datacubes"></a>Working with Data Cubes
+## Working with Data Cubes
 
 To build custom reports, choose the Data Cube you want.
 
-<KBD>![Customizing Reports](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_6.png)</KBD>
+<kbd><img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_6.png"><kbd>
 
 Data Cubes allow you to explore and visualize data from different angles, customizing metrics, chart types, dimensions, and displays.
 
 ### Using dimensions to customize reports
 
-When you open a Data Cube, a list of [dimensions ](#heading=h.feifwhjwg0u)appears in the left column.
+When you open a Data Cube, a list of [dimensions ](#dimensions) appears in the left column.
 
+<kbd><img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_7.png"><kbd>
 
-<KBD>![Using dimensions](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_7.png)</KBD>
+Add dimensions as building blocks for your reports. Use the **FILTER **field to restrict the range of data that appears in the report, and the **SHOW **field to specify what data fields appears in the report. 
 
-Add dimensions as building blocks for your reports. Use the **FILTER **field to restrict the range of data that appears in the report, and the **SHOW **field to specify what type of data appears in the report.
+**Note**: A dimension can appear in both the FILTER and SHOW bar.
 
-**Note**: A dimension can appear in both FILTER and SHOW bar.
+**Example: ** Suppose you want to study the performance in a portion of the countries your campaign runs in. Drag the country dimension to the FILTER bar, then click the countries you want to have included on the dashboard. Then, to see the countries listed as a column header, and be able to sort by them, drag "country" to the SHOW bar. Move dimensions on the SHOW bar to order the columns. 
 
 To apply dimensions to your report either:
 
-* drag the dimension from the left panel to the **+ **symbol in the FILTER or SHOW bar. If you are showing it, you are done after dragging. If you are filtering it, a popup will ask you to refine it further:
+* drag the dimension from the left panel to the **+ **symbol in the FILTER or SHOW bar. If you are moving the dimension to the SHOW bar, that's it. The display will change to reflect this new field.  
 
-<KBD>![Dragging a dimension](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_8.png)</KBD>
+<kbd><img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_8.png"><kbd>
 
-* highlight a dimension in the left panel, then use the context menu to select **Filter** or **Show**. The **Add **button also allows you to sort how the data appears, and limit what appears.
+* highlight a dimension in the left panel, then use the context menu to select **Filter** or **Show**. The **Add **button also allows you to sort how the data appears, and limit what appears. If you are filtering by the dimension, a popup will ask you to refine it further:
 
-<KBD>![List of dimensions](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_9.png)</KBD>
+<kbd><img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_9.png"><kbd>
 
-In the following example, the report will filter data so that only iOS data from the last 30 days appears. Tables will list by  OS version so that you can find how the version impacted metrics.
+In the following example, the report displays only iOS data from the last 30 days appears. Tables will list by OS version so that you learn if metrics differ depending on version. 
 
-<KBD>![Filtering choices](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_10.png)</KBD>
+<kbd><img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_10.png"><kbd>
 
 #### Dimensions
 
@@ -215,11 +214,11 @@ In the following example, the report will filter data so that only iOS data from
   </tr>
   <tr>
     <td>Screen density </td>
-    <td>How many pixels appear within a constant area of the display. See [Android’s documentation](https://developer.android.com/training/multiscreen/screendensities) for more information. </td>
+    <td>How many pixels appear within a constant area of the display. See [Android pixel size  documentation](https://developer.android.com/training/multiscreen/screendensities). </td>
   </tr>
   <tr>
     <td>Screen Size (Android)</td>
-    <td>Amount of physical space available for displaying an interface. See [Android’s documentation](https://developer.android.com/training/multiscreen/screensizes) for more information. </td>
+    <td>Amount of physical space available for displaying an interface. See [Android screen size documentation](https://developer.android.com/training/multiscreen/screensizes). </td>
   </tr>
   <tr>
     <td>OS Version</td>
@@ -419,7 +418,7 @@ You can apply the following metrics to your measure panel.
 </table>
 
 
-#### Using COMPARE to spot trends
+#### Spotting trends with COMPARE
 
 Click **COMPARE** to see changes from different timeframes. This can help you drill down and understand performance impact.
 
