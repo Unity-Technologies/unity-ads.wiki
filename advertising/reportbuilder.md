@@ -19,7 +19,7 @@ Report Builder is an easy-to-use drag and drop reporting tool available from the
 
 Use Report Builder as a standalone tool, or to supplement your own business intelligence tools, including data you collect using Unity’s [Advertiser Statistics API](https://unityads.unity3d.com/help/advertising/stats-api).  
 
-Access Report Builder from the left menu of the  [Acquire dashboard](https://acquire.dashboard.unity3d.com/). The landing page displays two sections: [DATA CUBES](#datacubes) and [DASHBOARDS](#dashboards).
+Access Report Builder from the left menu of the  [Acquire dashboard](https://acquire.dashboard.unity3d.com/). The landing page displays two sections: [DATA CUBES](#working-with-data-cubes) and [DASHBOARDS](#working-with-dashboards).
 
 * Data Cubes provide granular report filtering, so that you can drill down and easily modify what is displayed.
 
@@ -93,7 +93,7 @@ Click the settings icon in the upper-right corner to configure time zone, update
 
 As you scroll through the performance dashboards, you’ll see additional tables. Click the double-arrow icon to expand any of the Performance Overview sections. This will switch you to Data Cube mode, where you can drill down further.    
 
-![Switch to data cube mode](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_4.png). 
+![Switch to data cube mode](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_4.png) 
 
 ### Comparing time periods
 
@@ -141,7 +141,7 @@ When you drag a dimension to the FILTER bar, a popup appears:
 
 This image shows a report that displays only iOS data, and only data from the last 30 days. The table that appears will list results according to OS version.
 
-For more about refining filter results, [see](#using-filters).
+For more about refining filter results, see [Using filters](#using-filters).
 
 <img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_10.png">
 
