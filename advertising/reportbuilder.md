@@ -162,8 +162,8 @@ For more about refining filter results, see [Using filters](#using-filters).
 
 <table>
   <tr>
-    <td>Dimension</td>
-    <td>Description</td>
+    <td>**Dimension**</td>
+    <td>**Description**</td>
   </tr>
   <tr>
     <td>Time</td>
@@ -226,7 +226,7 @@ For more about refining filter results, see [Using filters](#using-filters).
     <td>The specific device type where the ad serves (iPhone 7, iPhone 9; limited to Apple only)</td>
   </tr>
   <tr>
-    <td>Limited Ad Tracking (IOS)</td>
+    <td>Limited Ad Tracking (iOS)</td>
     <td>The LAT setting of the device (enabled or disabled) </td>
   </tr>
   <tr>
@@ -303,36 +303,36 @@ Apply parameters using the following operations:
 
 <table>
   <tr>
-    <td>Operation</td>
-    <td>Description</td>
-    <td>Example</td>
+    <td>**Operation**</td>
+    <td>**Description**</td>
+    <td>**Example**</td>
   </tr>
   <tr>
     <td>Include</td>
     <td>Use this operation to include the selected dimension parameters in your report. Anything not checked is excluded from the report for the corresponding dimension.</td>
     <td>To isolate campaign data for Android users:
 <ol>
-<li>Add the Platform dimension to your filters.</li>
-<li>In the operations dropdown, select Include.</li>
-<li>Select Android from the dimension parameters, then click Okay.</li></ol></td>
+<li>Add the **Platform** dimension to your filters.</li>
+<li>In the operations dropdown, select **Include**.</li>
+<li>Select **Android** from the dimension parameters, then click **Okay**.</li></ol></td>
   </tr>
   <tr>
     <td>Exclude</td>
     <td>Use this operation to exclude the selected dimension parameters from your report. Anything not checked is included in the report for the corresponding dimension.</td>
     <td>To isolate campaign data for users that are not in the U.S.:
 <ol>
-<li>Add the Country dimension to your filters.</li>
-<li>In the operations dropdown, select Exclude.</li>
-<li>Select US from the dimension parameters, then click Okay.</li></ol></td>
+<li>Add the **Country** dimension to your filters.</li>
+<li>In the operations dropdown, select **Exclude**.</li>
+<li>Select **US** from the dimension parameters, then click **Okay**.</li></ol></td>
   </tr>
   <tr>
     <td>Contains</td>
     <td>Use this operation to include any dimension parameters containing a partial string.</td>
     <td>To isolate campaign data for users that are running some version of the iOS 13 operating system:
 <ol>
-<li>Add the OS Version dimension to your filters.</li>
-<li>In the operations dropdown, select Contains.</li>
-<li>Type 13 in the dimension parameters search bar, then click Okay.</li></ol></td>
+<li>Add the **OS Version** dimension to your filters.</li>
+<li>In the operations dropdown, select **Contains**.</li>
+<li>Type **13** in the dimension parameters search bar, then click **Okay**.</li></ol></td>
   </tr>
   <tr>
     <td>Regex </td>
@@ -341,9 +341,9 @@ Apply parameters using the following operations:
 For more information, see section on [regular expressions](#regular-expressions-regex-).</td>
     <td>To isolate campaign data for three specific target games:
 <ol>
-<li>Add the Target Game ID dimension to your filters.</li>
-<li>In the operations dropdown, select Regex.</li>
-<li>Type ^exampleID1$|^exampleID2$|^exampleID3$ in the dimension parameters search bar, then click Okay.</li></ol></td>
+<li>Add the **Target Game ID** dimension to your filters.</li>
+<li>In the operations dropdown, select **Regex**.</li>
+<li>Type **^exampleID1$|^exampleID2$|^exampleID3$** in the dimension parameters search bar, then click **Okay**.</li></ol></td>
   </tr>
 </table>
 
@@ -355,7 +355,7 @@ Report Builder filters support regular expressions, or sequences of characters t
 
 Regex arguments are case- and space-sensitive. For more information about how to use them, read the following example and [regular expressions](https://en.wikipedia.org/wiki/Regular_expression).
 
-##### Regex Example
+##### **Regex Example**
 
 Suppose you have a default report view that displays all data from all campaigns within the last 7 days, and you would like to see specific campaigns.
 
@@ -516,17 +516,17 @@ Geo Shades </td>
 
 #### Which OS versions should I support?
 
-Problem: Keeping your game and creatives backwards-compatible (meaning they work on older levels of operating systems) can be expensive. Is it worth it to keep supporting older systems? Suppose you have this question about ios devices.
+Problem: Keeping your game and creatives backwards-compatible (meaning they work on older levels of operating systems) can be expensive. Is it worth it to keep supporting older systems? Suppose you have this question about iOS devices.
 
 Here are two ways you can find out.
 
-The Big Picture Method
+**The Big Picture Method**
 
 1. Using **My Campaigns, **show all OS Versions from the past 30 days by selecting these filters:
 
 <img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_19.png" width="300" height="200">
 
-To narrow this to iOS, drag platform over to FILTER, then click to select ios:
+To narrow this to iOS, drag platform over to FILTER, then click to select iOS:
 
 <img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_20.png" width="300" height="300">
 
@@ -584,7 +584,7 @@ To see what installs and eCPM were the previous quarter, click the ellipsis and 
 
 To choose the value that matches the current time filter, select **Previous period**.
 
-<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_32.png">
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_32.png" width="300" height="200">
 
 ### Removing all filters and dimensions
 
