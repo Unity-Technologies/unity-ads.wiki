@@ -38,12 +38,11 @@ Playable ads allow users to play a quick interactive demo of your game. See belo
 ## Managing creative packs
 
 1. From the **Apps** page of the [Acquire Dashboard](https://acquire.dashboard.unity3d.com/), select or search to find the app that you want to manage. 
-<--! add ManagingCreativePacks1.png here -->
+
 2. The **Campaigns** page appears and displays all campaigns from this app. 
-<--! add ManagineCreativePacks2.png here -->
+
 
 From the [Acquire](https://acquire.dashboard.unity3d.com/) dashboard **Campaigns** page, click **Manage creative packs** to create, assign, unassign, and delete creative packs across your campaigns. 
-<--! Replace below with CreativePacksManagement.png here -->
 
 ![Creative packs page.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksManagement.png)
 
@@ -113,8 +112,6 @@ You can also click **Show QR code** to [test](https://apps.apple.com/app/ad-test
 
 ### Assigning creative packs
 To assign creative packs to a campaign from the **Creative packs** page, select the creative pack(s) you want to assign, then click the **Assign** button.
-
-<--! Replace below with CreativePacksManagement.png here -->
 
 ![Assigning creative packs to campaigns.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksAssignCreatives.png)
 
@@ -231,3 +228,4 @@ To get started, download the test app for the appropriate platform, then follow 
 * For more information and FAQs about playable ads, see [Playable Ads on Unity](http://images.response.unity3d.com/Web/Unity/%7B0af0d351-f672-4aad-aa90-d356fea762fa%7D_UnityAds_Playable_guide_v1.6_(1%29.pdf) .
 
 
+<--! Replace below with CreativePacksManagement.png here -->
