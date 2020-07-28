@@ -36,7 +36,14 @@ End cards are creative assets displayed at the end of an ad with a call to actio
 Playable ads allow users to play a quick interactive demo of your game. See below for the [playable requirements](#playable-ads-requirements).
 
 ## Managing creative packs
+
+1. From the **Apps** page of the [Acquire Dashboard](https://acquire.dashboard.unity3d.com/), select or search to find the app that you want to manage. 
+<--! add ManagingCreativePacks1.png here -->
+2. The **Campaigns** page appears and displays all campaigns from this app. 
+<--! add ManagineCreativePacks2.png here -->
+
 From the [Acquire](https://acquire.dashboard.unity3d.com/) dashboard **Campaigns** page, click **Manage creative packs** to create, assign, unassign, and delete creative packs across your campaigns. 
+<--! Replace below with CreativePacksManagement.png here -->
 
 ![Creative packs page.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksManagement.png)
 
@@ -107,11 +114,11 @@ You can also click **Show QR code** to [test](https://apps.apple.com/app/ad-test
 ### Assigning creative packs
 To assign creative packs to a campaign from the **Creative packs** page, select the creative pack(s) you want to assign, then click the **Assign** button.
 
+<--! Replace below with CreativePacksManagement.png here -->
+
 ![Assigning creative packs to campaigns.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksAssignCreatives.png)
 
 A list of available campaigns appears. You can assign more than one creative pack to a single campaign. When a campaign contains multiple creative packs, an algorithm determines the optimal one to show for each user. This means you don’t need to create multiple campaigns in order to run additional creative packs for the same campaign set-up. Multiple campaigns can share the same creative packs, as long as they’re for the same app. Check the campaign(s) you want to use with the selected creatives, then click **Assign**. 
-
-![Selecting campaigns to link with creative packs.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksSelectCampaigns.png)
 
 On the **Creative packs** page, the **Assigned to** column reflects each creative pack’s number of associated campaigns. You can click this field to view the associated campaigns. 
 
