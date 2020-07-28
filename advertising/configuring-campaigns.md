@@ -337,3 +337,4 @@ Try the following:
 #### Where to learn more
 To learn more about attribution links, see [Server to server install tracking](https://unityads.unity3d.com/help/advertising/s2s-install-tracking).
 
+![Selecting operating system parameters for audience targeting.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksMgmt.png)
