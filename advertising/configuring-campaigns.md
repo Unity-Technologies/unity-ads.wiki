@@ -86,11 +86,11 @@ Use source bidding as a standalone campaign strategy, or as an additional target
 To start using source bids, follow these steps:
 
 1. Log in to the [Acquire dashboard](https://acquire.dashboard.unity3d.com/).
-2. Find the app that you want to work with.
+2. Find the app that has the campaign that you want to modify, then select it.
 
 ![Apps menu.](https://github.com/Applifier/unity-ads/wiki/advertising/managingcreativepacks1.png)
 
-3. The campaigns page will appear.
+3. The campaigns page for this app will appear.
 
 ![Apps menu.](https://github.com/Applifier/unity-ads/wiki/advertising/managingcreativepacks2.png)
 
