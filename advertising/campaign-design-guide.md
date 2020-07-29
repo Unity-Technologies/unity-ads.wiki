@@ -38,13 +38,14 @@ Playable ads allow users to play a quick interactive demo of your game. See belo
 ## Managing creative packs
 
 1. From the **Apps** page of the [Acquire Dashboard](https://acquire.dashboard.unity3d.com/), select or search to find the app that you want to manage. 
+![Apps page.](https://github.com/Applifier/unity-ads/wiki/advertising/managingcreativepacks1.png)
 
 2. The **Campaigns** page appears and displays all campaigns from this app. 
-
+![Apps2 page.](https://github.com/Applifier/unity-ads/wiki/advertising/managingcreativepacks2.png)
 
 From the [Acquire](https://acquire.dashboard.unity3d.com/) dashboard **Campaigns** page, click **Manage creative packs** to create, assign, unassign, and delete creative packs across your campaigns. 
 
-![Creative packs page.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksManagement.png)
+![Creative packs page.](https://github.com/Applifier/unity-ads/wiki/advertising/creativepacksmgmt.png)
 
 This **Creative packs** page displays a summary of all your creative packs, including their type, moderation status, and number of campaigns they’re assigned to. You can use the search bar to filter creatives, click any column heading to sort by attribute, or click the chevron to expand a creative’s details. 
 
@@ -113,7 +114,7 @@ You can also click **Show QR code** to [test](https://apps.apple.com/app/ad-test
 ### Assigning creative packs
 To assign creative packs to a campaign from the **Creative packs** page, select the creative pack(s) you want to assign, then click the **Assign** button.
 
-![Assigning creative packs to campaigns.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksAssignCreatives.png)
+![Assigning creative packs to campaigns.](https://github.com/Applifier/unity-ads/wiki/advertising/creativepacksmgmt.png)
 
 A list of available campaigns appears. You can assign more than one creative pack to a single campaign. When a campaign contains multiple creative packs, an algorithm determines the optimal one to show for each user. This means you don’t need to create multiple campaigns in order to run additional creative packs for the same campaign set-up. Multiple campaigns can share the same creative packs, as long as they’re for the same app. Check the campaign(s) you want to use with the selected creatives, then click **Assign**. 
 
