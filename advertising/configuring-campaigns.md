@@ -15,7 +15,7 @@ This article provides a comprehensive look at each setting for your campaigns. A
 * [Attribution links](#attribution-links)
 
 ## Creative packs
-Creative packs are the content of your ad campaign. For a comprehensive guide about managing your creatives, including creating, assigning, and removing them, see[creative packs](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creative-packs). 
+Creative packs are the content of your ad campaign. For a comprehensive guide about managing your creatives, including creating, assigning, and removing them, see [creative packs](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creative-packs). 
 
 **Note**: All new creative packs undergo a human moderation process when their associated campaigns go live for the first time. A campaign must have at least one assigned and approved creative pack to go live. For more information, see  [moderation](https://unityads.unity3d.com/help/advertising/campaign-design-guide#moderation).
 
