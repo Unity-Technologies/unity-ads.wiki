@@ -15,9 +15,9 @@ This article provides a comprehensive look at each setting for your campaigns. A
 * [Attribution links](#attribution-links)
 
 ## Creative packs
-Creative packs are the content of your ad campaign. You can create, assign, remove, and delete creative packs directly from this section of the campaign settings. For a comprehensive guide on managing your creatives, see documentation on [creative packs](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creative-packs). 
+Creative packs are the content of your ad campaign. For a comprehensive guide about managing your creatives, including creating, assigning, and removing them, see [creative packs](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creative-packs). 
 
-**Note**: All new creative packs undergo a human moderation process when their associated campaigns go live for the first time. A campaign must have at least one assigned and approved creative pack to go live. For more information, see documentation on [moderation](https://unityads.unity3d.com/help/advertising/campaign-design-guide#moderation).
+**Note**: All new creative packs undergo a human moderation process when their associated campaigns go live for the first time. A campaign must have at least one assigned and approved creative pack to go live. For more information, see  [moderation](https://unityads.unity3d.com/help/advertising/campaign-design-guide#moderation).
 
 ## Bids
 Unity Ads is a bidding platform. The exposure of your ad campaign depends on its eCPM (effective cost per thousand impressions), which is determined by the CVR (video conversion rate from impression to install) and CPI (cost per install) of your campaign. The higher your campaign’s eCPM, the more exposure it receives. 
@@ -66,7 +66,7 @@ Affected bids display strikethrough font. Select **DELETE** to confirm their rem
 ![Specifying bids to delete.](https://github.com/Applifier/unity-ads/wiki/advertising/DeleteBidSelect.png)
 
 ### Source Bidding 
-Source bidding allows you to granulary target and price apps (sources) within your ad campaign to bid higher or lower on individual sources per geo.
+Use Source bidding to granulary target and price apps (sources) within your ad campaign, so that you can bid higher or lower on individual sources per geo.
 
 Source bidding gives you the self-service tools to granularly bid against source app IDs on a per-country basis. Each source app is valued differently based on its geos and quality of users. The ability to bid on sources accordingly, instead of placing a single bid across all sources within a given geo, creates greater efficiency within your ad spend.
 
@@ -86,11 +86,18 @@ Use source bidding as a standalone campaign strategy, or as an additional target
 To start using source bids, follow these steps:
 
 1. Log in to the [Acquire dashboard](https://acquire.dashboard.unity3d.com/).
-2. Select **Campaigns** from the left navigation bar.
-3. Select the campaign you wish to work with, or [create a new campaign](https://unityads.unity3d.com/help/advertising/getting-started#creating-campaigns).
-4. On the campaign menu, navigate to the **Source bids** section, then click **Export** template.
-5. After exporting the template, populate the spreadsheet, as described in the [next section](#source-bid-templates).
-6. Return to the **Source bids** section of the campaign menu, then click **Import** to upload your modified spreadsheet.
+2. Find the app that has the campaign that you want to modify, then select it.
+
+![Apps menu.](https://github.com/Applifier/unity-ads/wiki/advertising/managingcreativepacks1.png)
+
+3. The campaigns page for this app will appear.
+
+![Apps menu.](https://github.com/Applifier/unity-ads/wiki/advertising/managingcreativepacks2.png)
+
+4. Click the **Campaign Name** that you wish to modify, or [create a new campaign](https://unityads.unity3d.com/help/advertising/getting-started#creating-campaigns).
+5. On the campaign page, navigate to the **Source bids** section, then click **Export template**.
+6. After exporting the template, populate the spreadsheet, as described in the [next section](#source-bid-templates).
+7. Return to the **Source bids** section of the campaign menu, then click **Import** to upload your modified spreadsheet.
 
 **Note:** The `source_app_ID` is an alphanumeric, **case-sensitive**, 12-character string. 
 
@@ -236,8 +243,8 @@ If you are using a preferred vendor but you still see an error message on the Li
 
 Both LAT-enabled and LAT-disabled segments are included in campaigns by default, meaning you’ll bid on both LAT segments equally. If you value each segment differently, create a targeted campaign by following these steps:
 
-1. From the [Acquire Dashboard](https://acquire.dashboard.unity3d.com), choose the campaign that you want to modify.
-2. Ensure that you’ve entered a valid attribution tracking link from a provider that supports LAT (see [the list](#Attribution-partners-and-LAT) above.) 
+1. From the [Acquire Dashboard](https://acquire.dashboard.unity3d.com), choose the app, then click it. The campaign page appears. Choose the campaign name that you want to modify.
+2. Ensure that you’ve entered a valid attribution tracking link from a provider that supports LAT (see [the list](#Attribution-partners-and-LAT) above. 
 3. Scroll to **Device Settings > Limited ad tracking** and click the edit icon.
 4. Uncheck the segment you want this campaign to ignore. For example: 
 <br><ul><li> To target devices with LAT enabled (cannot receive interest-based ads), only check Devices with LAT switched on. <br>![Limited ad tracking set to on.](https://github.com/Applifier/unity-ads/wiki/advertising/LATon.png)</li><li>To target devices with LAT disabled (can receive interest-based ads), only check Devices with LAT switched off.</li></ul>
@@ -294,7 +301,7 @@ See [Server to server install tracking](https://unityads.unity3d.com/help/advert
 Once you have obtained your links:
 
 1. Navigate to the [Acquire dashboard](https://acquire.dashboard.unity3d.com)
-2. Click Campaigns, then select the app and campaign name that you want to track.
+2. Click the app you want, then select campaign name that you want to track.
 3. Scroll to **Attribution links**.
 4. Click the edit icon, then copy the appropriate URLs to the appropriate matching fields.
 
@@ -336,5 +343,3 @@ Try the following:
 
 #### Where to learn more
 To learn more about attribution links, see [Server to server install tracking](https://unityads.unity3d.com/help/advertising/s2s-install-tracking).
-
-![Selecting operating system parameters for audience targeting.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksMgmt.png)
