@@ -36,8 +36,6 @@ Once you’ve created and verified your account, you can start adding apps to th
 2. Add the app's store url in the App Details pop up.  
 3. Click **Advertise this app** to continue. 
 
-![Locating you app by its product URL.](https://github.com/Applifier/unity-ads/wiki/advertising/AdvertiseApp.png)
-
 ## Creating campaigns
 To create a new campaign for your app: 
 
@@ -46,7 +44,6 @@ To create a new campaign for your app:
 3. Name your campaign. Unity recommends using a format that includes the app name, platform, and targeted region for clarity (for example, "_TrashDash_iOS_Tier1_"). 
 3. Select the campaign type. The default type is **CPI**, which focuses on getting more users into your app. For information on **Retention** or **ROAS** campaigns, see documentation on [Audience Pinpointer](https://unityads.unity3d.com/help/advertising/audience-pinpointer). 
 4. Click **Create** to create the campaign.
-
 
 ![Creating a new campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/NewCampaign.png)
 
@@ -65,7 +62,7 @@ The option to activate your campaign remains disabled until it meets these crite
 
 **Note:** Your campaign will go live once it has been approved (see documentation on [campaign moderation](https://unityads.unity3d.com/help/advertising/advertising#has-the-campaign-approval-process-changed-)). If your campaign is live, you will see a **PAUSE CAMPAIGN** button instead. If your campaign is paused, you will see **RESUME CAMPAIGN**.
 
-Change any of your campaign’s settings at any time from the dashboard [Campaigns](https://acquire.dashboard.unity3d.com) page associated with your app. You can view a list of the app's associated campaigns and their name, remaining budget, and status (**live** or **paused**).  Select the campaign’s **Campaign Name** to edit its settings.
+You can view a list of the app's associated campaigns and their name, remaining budget, and status (**live** or **paused**). Change any of your campaign’s settings at any time from the [dashboard](https://acquire.dashboard.unity3d.com) campaigns page associated with your app. Select the campaign’s **Campaign Name** to edit its settings.
 
 ## Configuring campaigns
 Next, you’ll want to configure the campaign. The documentation on **[Configuring campaigns](https://unityads.unity3d.com/help/advertising/configuring-campaigns)** covers the following topics in depth:
