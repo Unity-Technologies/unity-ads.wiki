@@ -4,7 +4,11 @@ Sort: 1
 */
 
 ## Overview
-This documentation suite helps advertisers acquire users through Unity’s self-serve ad [Campaigns dashboard](https://acquire.dashboard.unity3d.com). Use the dashboard to quickly and easily create high-performing advertising campaigns for your apps. 
+This documentation suite helps advertisers acquire users through Unity’s self-serve ad [Acquire dashboard](https://acquire.dashboard.unity3d.com). 
+
+(![Apps page.](https://github.com/Applifier/unity-ads/wiki/advertising/managingcreativepacks1.png)
+
+Use the dashboard to quickly and easily create high-performing advertising campaigns for your apps. 
 
 ### Quick links
 
