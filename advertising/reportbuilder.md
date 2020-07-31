@@ -592,10 +592,6 @@ Click **Reset** to remove all filters except the time period.
 
 ## For more information
 
-Report Builder will give you powerful insights. Please reach out to[ support](mailto:ads-support@unity3d.com) if you need help using it or you need more information. 
+Report Builder will give you powerful insights. Please reach out to [support](mailto:ads-support@unity3d.com) if you need help using it or you need more information. 
 
-Please disregard the following: 
-Test: Adding information July 31 after Repo Change. 
-
-<img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_32-test.png" width="300" height="200">
 
