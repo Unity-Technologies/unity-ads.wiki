@@ -174,13 +174,13 @@ MAX will automatically switch to call the new Unity reporting API.
 #### Updating your API key in MoPub
 1. In the MoPub dashboard, edit the **Unity Ads** network settings.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/MoPubUpdate1.png) 
 2. In the "Network settings" tab, make sure the **Reporting access** toggle is enabled.
-3. Input the **Organization core ID** and **Monetization Stats API key** from Unity's Operate dashboard. ![](https://github.com/Applifier/unity-ads/wiki/resources/MoPubUpdate2.png)
+3. Input the **Organization core ID** and **Monetization Stats API key** from Unity's Operate dashboard.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/MoPubUpdate2.png)
 
 MoPub will automatically switch to call the new Unity reporting API.
 
 #### Updating your API key in IronSource
-1. In the IronSource dashboard, select **Monetize** > **SETUP** > **SDK Networks**.<br><br>
-2. Select **Unity Ads** from the list of available networks.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/IronsourceUpdate2.png)
+1. In the IronSource dashboard, select **Monetize** > **SETUP** > **SDK Networks**.
+2. Select **Unity Ads** from the list of available networks.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/IronsourceUpdate1.png)
 3. In the Account Settings modal, input the **Organization core ID** and **Monetization Stats API key** from Unity's Operate dashboard.
 
 IronSource will automatically switch to call the new Unity reporting API.
@@ -188,7 +188,7 @@ IronSource will automatically switch to call the new Unity reporting API.
 #### Updating your API key in AdMob
 1. In the AdMob dashboard, select **Mediation** from the left nav.
 2. Select the **AD SOURCES** tab. 
-3. Locate **Unity Ads** in the waterfall list, then select **Edit** in the Network Credentials column.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/AdMobUpdate1.png)
+3. Locate **Unity Ads** in the waterfall list, then select **Edit** in the Network Credentials column.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/AdmobUpdate1.png)
 4. In the edit modal, input the **Organization core ID** and **Monetization Stats API key** from Unity's Operate dashboard.
 
 AdMob will automatically switch to call the new Unity reporting API.
