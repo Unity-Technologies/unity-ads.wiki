@@ -101,9 +101,7 @@ The endpoint returns the following status codes indicating the result of the req
 | `500` | The request failed for an unknown reason. |
 | `503` | The service is unavailable. |
 
-### Migrating from the Applifier API
-**Important**: The Applifier Statistics API is deprecated, but still works for mediated customers while their mediation partners update their API calls. Before migrating to the new API, please consult your mediation partner.
-
+## Migrating from the Applifier API
 Many changes from the [Applifier API](#using-the-applifier-stats-api) are not backwards compatible. However, they are not time consuming, and only require minor modifications. The following section highlights those changes, and guidance on how to adapt to the new API.
 
 The following main differences apply:
@@ -158,8 +156,45 @@ The `start` and `end` parameters are the same. However, while the Applifier API 
 
 The `sourceIDs` parameter represents a source's store-specific ID. Note that this is different from a Game ID, which refers to a source's internal Unity ID.
 
-### Help
-For additional questions regarding the Monetization Statistics API, please [contact support](mailto:unityads-support@unity3d.com).
+### Migration for mediated customers
+The Applifier Statistics API is deprecated, but still works for mediated customers while their mediation partners update their API calls. If your mediation partner isn't listed in this section, contact them directly for more information.
+
+In order to update your API key in mediation, you'll need the following information:  
+
+* **Organization Core ID** (located in the [Operate dashboard](https://dashboard.unity3d.com/operate) under **Settings**).
+* **Monetization Stats API key** (located in the [Operate dashboard](https://dashboard.unity3d.com/operate) under **Ads Data Export** > **API Access**).
+
+#### Updating your API key in MAX
+1. In the MAX dashboard, select **Networks** from the left nav bar, then Unity **Settings**.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/MAXupdate1.png)
+2. Click the link to reconnect the network with new credentials.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/MAXupdate2.png)
+3. Input the **Organization core ID** and **Monetization Stats API key** from Unity's Operate dashboard, then click **Save**. <br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/MAXupdate3.png)
+
+MAX will automatically switch to call the new Unity reporting API.
+
+#### Updating your API key in MoPub
+1. In the MoPub dashboard, edit the **Unity Ads** network settings.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/MoPubUpdate1.png) 
+2. In the "Network settings" tab, make sure the **Reporting access** toggle is enabled.
+3. Input the **Organization core ID** and **Monetization Stats API key** from Unity's Operate dashboard. ![](https://github.com/Applifier/unity-ads/wiki/resources/MoPubUpdate2.png)
+
+MoPub will automatically switch to call the new Unity reporting API.
+
+#### Updating your API key in IronSource
+1. In the IronSource dashboard, select **Monetize** > **SETUP** > **SDK Networks**.<br><br>
+2. Select **Unity Ads** from the list of available networks.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/IronsourceUpdate2.png)
+3. In the Account Settings modal, input the **Organization core ID** and **Monetization Stats API key** from Unity's Operate dashboard.
+
+IronSource will automatically switch to call the new Unity reporting API.
+
+#### Updating your API key in AdMob
+1. In the AdMob dashboard, select **Mediation** from the left nav.
+2. Select the **AD SOURCES** tab. 
+3. Locate **Unity Ads** in the waterfall list, then select **Edit** in the Network Credentials column.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/AdMobUpdate1.png)
+4. In the edit modal, input the **Organization core ID** and **Monetization Stats API key** from Unity's Operate dashboard.
+
+AdMob will automatically switch to call the new Unity reporting API.
+
+#### Support
+For additional questions regarding migration, please [contact support](mailto:unityads-support@unity3d.com).
 
 ## Using the Applifier Stats API
 **Note**: The Applifier API is supported, but will be deprecated in the future. Unity recommends [migrating](#migrating-from-the-applifier-api) to the new API.
