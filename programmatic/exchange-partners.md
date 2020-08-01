@@ -39,13 +39,13 @@ In order to participate in Unified Auction, please review the following criteria
 * [Creative format specs](https://unityads.unity3d.com/help/programmatic/creative-formats) 
 * [FAQs](https://unityads.unity3d.com/help/programmatic/faq)
 
-# iOS 14 Support
+# iOS 14 support
 
 This section documents important changes to Unity Ads auction logic for its programmatic partners. Please note the specific changes in bid requests and bid responses to ensure readiness in advance of Apple’s launch of iOS 14 in September 2020.
 
  **Note:** This page will continually be updated with useful information regarding signals and workflows between now and the release of iOS 14. As a result, we encourage you to revisit this documentation periodically to ensure that you have the most up-to-date guidance.
 
-## Bid Request Change
+## Bid Request change
 
 **BidRequest.imp.ext.skadn**
 
@@ -84,7 +84,7 @@ If a DSP has at least one `SKAdNetworkItem` in the publisher app’s `info.plist
 </table>
 
 
-## Bid Response Change
+## Bid Response change
 
 ### seatbid.bid.ext.skadn
 
