@@ -39,7 +39,7 @@ In order to participate in Unified Auction, please review the following criteria
 * [Creative format specs](https://unityads.unity3d.com/help/programmatic/creative-formats) 
 * [FAQs](https://unityads.unity3d.com/help/programmatic/faq)
 
-# ios 14 Support
+# iOS 14 Support
 
 This section documents important changes to Unity Ads auction logic for its programmatic partners. Please note the specific changes in bid requests and bid responses to ensure readiness in advance of Apple’s launch of iOS 14 in September 2020.
 
