@@ -116,7 +116,7 @@ in the skadnetids array in the request.</td>
 
 ## Device IDs
 
-**_Note_**: Unity will pass IDFA where present. Where IDFA is not present, IDFV will be passed.*
+**_Note_**: Unity will pass IDFA where present. Where IDFA is not present, IDFV will be passed.
 
 <table>
   <tr>
