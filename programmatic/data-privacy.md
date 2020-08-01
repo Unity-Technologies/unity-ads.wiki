@@ -79,7 +79,7 @@ Any non-compliance with this requirement will result in the partner not receivin
 ```
 # iOS 14 support
 
-This section documents important changes to Unity Ads auction logic for its programmatic partners. Please note the specific changes in bid requests and bid responses to ensure readiness in advance of Apple’s launch of iOS 14 in September 2020.
+This section documents important changes to Unity Ads auction logic for its programmatic partners. Please note the upcoming changes in bid requests and bid responses to ensure readiness for Apple’s launch of iOS 14 in September 2020. You will start seeing these changes in August on a limited scale, enabling you to test and validate in advance of Apple's release. 
 
  **Note:** This page will continually be updated with useful information regarding signals and workflows between now and the release of iOS 14. As a result, we encourage you to revisit this documentation periodically to ensure that you have the most up-to-date guidance.
 
