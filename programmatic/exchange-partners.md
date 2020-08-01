@@ -38,3 +38,4 @@ In order to participate in Unified Auction, please review the following criteria
   * [Loss notifications](https://unityads.unity3d.com/help/programmatic/optimization#loss-notifications) 
 * [Creative format specs](https://unityads.unity3d.com/help/programmatic/creative-formats) 
 * [FAQs](https://unityads.unity3d.com/help/programmatic/faq)
+
