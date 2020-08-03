@@ -107,7 +107,7 @@ in the skadnetids array in the request.</td>
   </tr>
   <tr>
     <td>timestamp</td>
-    <td>Unix time in millis at the time the signature was generated. </td>
+    <td>Unix time in milliseconds at the time the signature was generated. </td>
     <td>string</td>
     <td>"timestamp": "1225091839"</td>
   </tr>
@@ -139,7 +139,7 @@ in the skadnetids array in the request.</td>
     <td>IDFV</td>
     <td>Device.ext.idfv</td>
     <td>Unique identifier across apps from same vendor</td>
-    <td>String</td>
+    <td>string</td>
     <td>ABCDEFGH-ABCD-1234-1234-ABCDEFGHABCD</td>
   </tr>
 </table>
