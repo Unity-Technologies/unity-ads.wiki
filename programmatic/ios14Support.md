@@ -11,7 +11,7 @@ This guide documents important changes to Unity Ads auction logic for its progra
 
 ## Bid Request Change
 
-**BidRequest.imp.ext.skadn**
+### BidRequest.imp.ext.skadn
 
 If a DSP has at least one `SKAdNetworkItem` in the publisher app’s `info.plist`, Unity will include this object in the bid request. This provides the information required to create a signature.
 
@@ -52,7 +52,7 @@ If a DSP has at least one `SKAdNetworkItem` in the publisher app’s `info.plist
 
 ### seatbid.bid.ext.skadn
 
-If a bid request includes a `Bid.Request.imp.ext.skadn`, a DSP can send a `BidResponse.seatbid.bid.ext.skadn` object in response.. If present, Unity will use the signature of this object for attribution. For more information, please refer to [Apple’s API documentation.](https://developer.apple.com/documentation/storekit/skadnetwork) 
+If a bid request includes a `Bid.Request.imp.ext.skadn`, a DSP can send a `BidResponse.seatbid.bid.ext.skadn` object in response. If present, Unity will use the signature of this object for attribution. For more information, please refer to [Apple’s API documentation.](https://developer.apple.com/documentation/storekit/skadnetwork) 
 
 <table>
   <tr>
