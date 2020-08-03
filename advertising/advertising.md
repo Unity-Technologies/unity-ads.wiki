@@ -1,6 +1,6 @@
 /*  
 Title: Advertising FAQs  
-Sort: 100  
+Sort: 100
 */
 
 # Quick links

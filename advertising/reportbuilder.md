@@ -592,5 +592,6 @@ Click **Reset** to remove all filters except the time period.
 
 ## For more information
 
-Report Builder will give you powerful insights. Please reach out to[ support](mailto:ads-support@unity3d.com) if you need help using it or you need more information.
+Report Builder will give you powerful insights. Please reach out to [support](mailto:ads-support@unity3d.com) if you need help using it or you need more information. 
+
 
