@@ -11,7 +11,7 @@ This guide documents important changes to Unity Ads auction logic for its progra
 
 ## Bid Request Change
 
-**BidRequest.imp.ext.skadn**
+### BidRequest.imp.ext.skadn
 
 If a DSP has at least one `SKAdNetworkItem` in the publisher app’s `info.plist`, Unity will include this object in the bid request. This provides the information required to create a signature.
 
