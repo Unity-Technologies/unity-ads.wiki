@@ -12,7 +12,7 @@ Sort: 100
 * [How do we evaluate reach extension performance?](#how-do-we-evaluate-reach-extension-performance-)
 * [How can I track the quality of reach extension supply?](#how-can-i-track-the-quality-of-reach-extension-supply-)
 * [Which ad formats are supported by reach extension?](#which-ad-formats-are-supported-by-reach-extension-)
-* [Can I opt out of including reach extension inventory in my campaign?](#can-i-opt-out-of-including-reach-extension-inventory-in-my-campaign-) 
+* [Can I opt out of including reach extension inventory in my campaign?](#can-i-opt-out-of-including-reach-extension-inventory-in-my-campaign-)
 
 ### Migration to Source App ID FAQs
 * [What has changed?](#what-has-changed-)
@@ -36,10 +36,10 @@ Sort: 100
 
 # Reach Extension FAQs
 
-Note: Reach extension is currently in beta release. 
+Note: Reach extension is currently in beta release.
 
 ### What is reach extension?
-[Reach Extension](https://unityads.unity3d.com/help/advertising/getting-started#reach-extension) gives you access to more supply, reaching valuable users from other exchanges while leveraging Unity’s optimization tools and mobile advertising expertise. 
+[Reach Extension](https://unityads.unity3d.com/help/advertising/getting-started#reach-extension) gives you access to more supply, reaching valuable users from other exchanges while leveraging Unity’s optimization tools and mobile advertising expertise.
 
 ### Can I convert an existing campaign into a reach extension campaign?
 You can either recreate your existing campaign to automatically enable reach extension inventory, or contact support with your request.
@@ -51,12 +51,12 @@ Reach extension inventory is available for all geographical areas.
 You can access the same targeting levers, including [whitelisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#whitelisting), [blacklisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#blacklisting) and [source bidding ](https://unityads.unity3d.com/help/advertising/configuring-campaigns#source-bidding).
 
 Reach extension inventory is not available for [Audience Pinpointer](https://unityads.unity3d.com/help/advertising/audience-pinpointer) campaigns or [LAT targeting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#limited-ad-tracking).
- 
+
 ### Which ad formats are supported by reach extension?
 Video with end cards, and playable ads are all supported by reach extension.
 
 ### How do we evaluate reach extension performance?
-Evaluate reach extension supply sources similarly to any Unity supply source.  Use campaign optimization features like [whitelisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#whitelisting), [blacklisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#blacklisting) and [source bidding](https://unityads.unity3d.com/help/advertising/configuring-campaigns#source-bidding) to improve performance. 
+Evaluate reach extension supply sources similarly to any Unity supply source.  Use campaign optimization features like [whitelisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#whitelisting), [blacklisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#blacklisting) and [source bidding](https://unityads.unity3d.com/help/advertising/configuring-campaigns#source-bidding) to improve performance.
 
 ### How can I track the quality of reach extension supply?
 You can track the quality of reach extension supply the same way you track quality across Unity supply. All supply utilize the same source identifiers (such as source_app_id).
@@ -66,13 +66,13 @@ Yes, please [contact support](adops-support@unity3d.com) for more information.
 
 # Migration to Source App ID FAQs
 
-Unity has migrated all  campaigns to use a new universal alphanumeric source identifier, `source app ID` as of early May 2020. This new source identifier is a 12-character, alphanumeric, **case-sensitive** string. 
+Unity has migrated all  campaigns to use a new universal alphanumeric source identifier, `source app ID` as of early May 2020. This new source identifier is a 12-character, alphanumeric, **case-sensitive** string.
 
-### What has changed? 
+### What has changed?
 
 The macro `{source_app_id}` has replaced the `{source_game_id}` macro in the attribution URLs of all of your campaigns. Unity has made these changes for you on the backend.
 
-### What should I expect after the migration? 
+### What should I expect after the migration?
 
 Identifiers that were previously called `source_game_id` or `souce_id` in the dashboard have changed to `source_app_id`. This has happened in:
 * attribution links
@@ -96,20 +96,20 @@ You can no longer receive source IDs. The information may still be present in yo
 ### Can I expect any other changes with my reporting in my attribution partner portal or through Unity?
 There shouldn’t be any other changes.
 
-### How does this impact stats API? 
+### How does this impact stats API?
 If you are using the `source_game_id` or `source_id` field from Stats API to retrieve cost and other data, you can redirect your API to use the new `source_app_id` field post migration.
 
 
 # Advertising account FAQs
 ### Can I access the new dashboard with the same login credentials as before?
-Yes. Please log in to the new [dashboard](https://acquire.dashboard.unity3d.com) with the same credentials that you used before. 
+Yes. Please log in to the new [dashboard](https://acquire.dashboard.unity3d.com) with the same credentials that you used before.
 
 ### How do I add users to my organization?
 You must have owner or manager privileges to add new members to an organization. To do so, follow these steps:
 
 1. [Sign in to your Unity account](https://id.unity.com/)
-2. Select **Organizations** on the left navigation bar. This displays a list of organizations associated with your account. 
-3. Navigate to the organization you wish to add a new member to, then select the **Manage** settings icon. 
+2. Select **Organizations** on the left navigation bar. This displays a list of organizations associated with your account.
+3. Navigate to the organization you wish to add a new member to, then select the **Manage** settings icon.
 4. On the organization profile page, select **Members & Groups** from the left navigation bar.
 5. Select **+ Add members**.
 6. Enter emails manually or copy paste from a list of emails. To add multiple members, separate email addresses with a space or comma, or enter each email on a new line.
@@ -117,14 +117,14 @@ You must have owner or manager privileges to add new members to an organization.
 8. Review the settings, then select **Invite members**.
 
 ### Why can’t I see my apps?
-The most common cause of this is viewing the wrong organization. When you create a new UDN account, it also creates a new organization for you, but does not automatically set that organization as the default for that email. Verify that the correct organization is selected in the top-right corner of the dashboard. If you do not have access to the correct organization, you may request that the organization’s owner adds you. If the problem persists, please [contact Ad Ops](https://unityads.unity3d.com/help/help/contact). 
+The most common cause of this is viewing the wrong organization. When you create a new UDN account, it also creates a new organization for you, but does not automatically set that organization as the default for that email. Verify that the correct organization is selected in the top-right corner of the dashboard. If you do not have access to the correct organization, you may request that the organization’s owner adds you. If the problem persists, please [contact Ad Ops](https://unityads.unity3d.com/help/help/contact).
 
 # Campaign performance FAQs
 ### How can I improve my campaign’s performance?
-Our machine learning algorithm will always work to find the best users for you. However, there are two main factors that contribute to a successful ad campaign: 
+Our machine learning algorithm will always work to find the best users for you. However, there are two main factors that contribute to a successful ad campaign:
 
 * Use engaging creatives that drive conversion rate.
-* Make competitive CPI bids. 
+* Make competitive CPI bids.
 
 The key to success is high user engagement. For more tips, please see documentation on [Optimizing campaigns](https://unityads.unity3d.com/help/advertising/campaign-optimization). We will continue updating this article to help you get the most out of your advertisements!
 
@@ -147,4 +147,4 @@ Some factors contributing to a decrease in volume include:
 On the other side of the coin, the inverse reasons can cause increases in volume:
 
 * **The addition of a well-matched publisher**: We constantly add new publishers. If we happen to add a publisher whose users are particularly engaged with your ads, you may see volume suddenly skyrocket.
-* **High-performing new creatives**: Advertisers often see noticeable volume increases after conducting a trailer refresh. Rotating in new trailers approximately once per quarter is a best practice if resources permit.
+* **High-performing new creatives**: Advertisers often see noticeable volume increases after conducting a trailer refresh. Rotating in new trailers approximately once per quarter is a best practice if resources permit. TEST
