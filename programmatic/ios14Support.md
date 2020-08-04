@@ -62,15 +62,16 @@ Unity will include the status for app tracking authorization in the `BidRequest.
     <td>att</td>
     <td>The status value for app tracking authorization. Possible values are:
     <br>
-  <ol>  0 = notDetermined </ol>
-    <ol> 1 = restricted </ol>
-     <ol>2 = denied </ol>
-     <ol>3 = authorized </ol>
+    <br>
+    <ol> 
+     <ol> 0 = notDetermined </ol>
+     <ol> 1 = restricted </ol>
+     <ol> 2 = denied </ol>
+     <ol> 3 = authorized </ol>
     </ol>
  <td>integer</td>
  <td>"att":2
   </table>
-
 
 ## Bid Response Change
 
