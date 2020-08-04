@@ -32,7 +32,7 @@ If a DSP has at least one `SKAdNetworkItem` in the publisher app’s `info.plist
     <td>sourceapp</td>
     <td>Publisher app ID in Apple’s App Store. Should match app.bundle value in the bid request.</td>
     <td>string</td>
-    <td>"sourceapp":"880047117"
+    <td>"sourceapp":"123456789"
 </td>
   </tr>
   <tr>
@@ -91,7 +91,7 @@ in the skadnetids array in the request.</td>
     <td>itunesitem</td>
     <td>Advertiser app ID in Apple’s App Store. Should match bid.bundle in the bid response.</td>
     <td>string</td>
-    <td>"itunesitem":"892832198"</td>
+    <td>"itunesitem":"987654321"</td>
   </tr>
   <tr>
     <td>nonce</td>
@@ -129,11 +129,11 @@ in the skadnetids array in the request.</td>
   <tr>
     <td>IDFA</td>
     <td>Device.ifa</td>
-    <td>Preferred device ID to pass. For iOS, is all zeros unless permission to track has been granted.
+    <td>Preferred device advertising identifier. It has a value of 00000000-0000-0000-0000-000000000000 when permission to track has not been granted.
 
 </td>
     <td>string</td>
-    <td>5CD1D2BF-7958-4955-A964-95DBF9ABF780</td>
+    <td>ABC123AB-1234-5678-A1B2-123ABCBCD789</td>
   </tr>
   <tr>
     <td>IDFV</td>
