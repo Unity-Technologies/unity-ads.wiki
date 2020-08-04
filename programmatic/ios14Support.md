@@ -103,7 +103,7 @@ in the skadnetids array in the request.</td>
     <td>sourceapp</td>
     <td>ID of publisher app in Apple’s App Store. Should match imp.ext.skadn.sourceapp in the bid request.</td>
     <td>string</td>
-    <td>"sourceapp":"1234567"</td>
+    <td>"sourceapp":"123456789"</td>
   </tr>
   <tr>
     <td>timestamp</td>
