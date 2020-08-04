@@ -47,12 +47,36 @@ If a DSP has at least one `SKAdNetworkItem` in the publisher app’s `info.plist
   </tr>
 </table>
 
+### BidRequest.app.ext.att
+
+Unity will include the status for app tracking authorization in the `BidRequest.app.ext.att field`.  For more information about this field, please refer to [Apple’s API documentation.](https://developer.apple.com/documentation/storekit/skadnetwork) 
+
+<table>
+  <tr>
+    <td>Field </td>
+    <td>Description</td>
+    <td>Type</td>
+    <td>Example</td>
+  </tr>
+  <tr>
+    <td>att</td>
+    <td>The status value for app tracking authorization. Possible values are:
+    <br>
+  <ol>  0 = notDetermined </ol>
+    <ol> 1 = restricted </ol>
+     <ol>2 = denied </ol>
+     <ol>3 = authorized </ol>
+    </ol>
+ <td>integer</td>
+ <td>"att":2
+  </table>
+
 
 ## Bid Response Change
 
-### seatbid.bid.ext.skadn
+### BidResponse.seatbid.bid.ext.skadn
 
-If a bid request includes a `Bid.Request.imp.ext.skadn`, a DSP can send a `BidResponse.seatbid.bid.ext.skadn` object in response. If present, Unity will use the signature of this object for attribution. For more information, please refer to [Apple’s API documentation.](https://developer.apple.com/documentation/storekit/skadnetwork) 
+If a bid request includes a `BidRequest.imp.ext.skadn`, a DSP can send a `BidResponse.seatbid.bid.ext.skadn` object in response. If present, Unity will use the signature of this object for attribution. For more information, please refer to [Apple’s API documentation.](https://developer.apple.com/documentation/storekit/skadnetwork) 
 
 <table>
   <tr>
