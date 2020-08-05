@@ -5,7 +5,7 @@ Sort: 2
 
 ## Overview
 
-This guide documents important changes to Unity Ads auction logic for its programmatic partners. Please note the upcoming changes in bid requests and bid responses to ensure readiness for Apple’s launch of iOS 14 in September 2020. You will start seeing these changes in August on a limited scale, enabling you to test and validate in advance of Apple's release. 
+This guide documents important changes to Unity Ads auction logic for our programmatic partners. Please note the upcoming changes in bid requests and bid responses to ensure readiness for Apple’s launch of iOS 14 in September 2020. You will start seeing these changes in August on a limited scale, enabling you to test and validate prior to Apple's release. 
 
  **Note:** This page will continually be updated with useful information regarding signals and workflows between now and the release of iOS 14. As a result, we encourage you to revisit this documentation periodically to ensure that you have the most up-to-date guidance.
 
@@ -13,7 +13,7 @@ This guide documents important changes to Unity Ads auction logic for its progra
 
 ### BidRequest.imp.ext.skadn
 
-If a DSP has at least one `SKAdNetworkItem` in the publisher app’s `info.plist`, Unity will include this object in the bid request. This provides the information required to create a signature.
+If a DSP has at least one `SKAdNetworkItem` in the publisher app’s `Info.plist`, Unity will include this object in the bid request. This provides the information required to create a signature.
 
 <table>
   <tr>
@@ -38,7 +38,7 @@ If a DSP has at least one `SKAdNetworkItem` in the publisher app’s `info.plist
   <tr>
     <td>skadnetids
 </td>
-    <td>A list of  DSP-specific SKAdNetworkItem entries that appear in the publisher app’s info.plist.
+    <td>A list of  DSP-specific SKAdNetworkItem entries that appear in the publisher app’s Info.plist.
 
 </td>
     <td>array of string</td>
@@ -47,9 +47,9 @@ If a DSP has at least one `SKAdNetworkItem` in the publisher app’s `info.plist
   </tr>
 </table>
 
-### BidRequest.app.ext.att
+### BidRequest.app.ext.AuthStatus
 
-Unity will include the status for app tracking authorization in the `BidRequest.app.ext.att field`.  For more information about this field, please refer to [Apple’s API documentation.](https://developer.apple.com/documentation/storekit/skadnetwork) 
+Unity will include the status for app tracking authorization in the `BidRequest.app.ext.AuthStatus` field. For more information about this field, please refer to [Apple’s API documentation.](https://developer.apple.com/documentation/apptrackingtransparency/attrackingmanager/authorizationstatus) 
 
 <table>
   <tr>
@@ -70,7 +70,7 @@ Unity will include the status for app tracking authorization in the `BidRequest.
      <ol> 3 = authorized </ol>
     </ol>
  <td>integer</td>
- <td>"att":2
+ <td>"trackingAuthStatus":2
   </table>
 
 ## Bid Response Change
