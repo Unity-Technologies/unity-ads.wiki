@@ -9,6 +9,8 @@ This guide documents important changes to Unity Ads auction logic for our progra
 
  **Note:** This page will continually be updated with useful information regarding signals and workflows between now and the release of iOS 14. As a result, we encourage you to revisit this documentation periodically to ensure that you have the most up-to-date guidance.
 
+**Note:** All fields and names are case-sensitive. 
+
 ## Bid Request Change
 
 ### BidRequest.imp.ext.skadn
@@ -47,9 +49,9 @@ If a DSP has at least one `SKAdNetworkItem` in the publisher app’s `Info.plist
   </tr>
 </table>
 
-### BidRequest.app.ext.AuthStatus
+### BidRequest.app.ext.trackingAuthStatus
 
-Unity will include the status for app tracking authorization in the `BidRequest.app.ext.AuthStatus` field. For more information about this field, please refer to [Apple’s API documentation.](https://developer.apple.com/documentation/apptrackingtransparency/attrackingmanager/authorizationstatus) 
+Unity will include the status for app tracking authorization in the `BidRequest.app.ext.trackingAuthStatus` field. For more information about this field, please refer to [Apple’s API documentation.](https://developer.apple.com/documentation/apptrackingtransparency/attrackingmanager/authorizationstatus) 
 
 <table>
   <tr>
