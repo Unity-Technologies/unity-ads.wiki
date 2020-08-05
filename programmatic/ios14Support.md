@@ -61,7 +61,7 @@ Unity will include the status for app tracking authorization in the `BidRequest.
     <td>Example</td>
   </tr>
   <tr>
-    <td>att</td>
+    <td>trackingAuthStatus</td>
     <td>The status value for app tracking authorization. Possible values are:
     <br>
     <br>
