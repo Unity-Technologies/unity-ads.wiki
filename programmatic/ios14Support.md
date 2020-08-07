@@ -5,15 +5,17 @@ Sort: 2
 
 ## Overview
 
-This guide documents important changes to Unity Ads auction logic for its programmatic partners. Please note the upcoming changes in bid requests and bid responses to ensure readiness for Apple’s launch of iOS 14 in September 2020. You will start seeing these changes in August on a limited scale, enabling you to test and validate in advance of Apple's release. 
+This guide documents important changes to Unity Ads auction logic for our programmatic partners. Please note the upcoming changes in bid requests and bid responses to ensure readiness for Apple’s launch of iOS 14 in September 2020. You will start seeing these changes in August on a limited scale, enabling you to test and validate prior to Apple's release. 
 
  **Note:** This page will continually be updated with useful information regarding signals and workflows between now and the release of iOS 14. As a result, we encourage you to revisit this documentation periodically to ensure that you have the most up-to-date guidance.
+
+**Note:** All fields and names are case-sensitive. 
 
 ## Bid Request Change
 
 ### BidRequest.imp.ext.skadn
 
-If a DSP has at least one `SKAdNetworkItem` in the publisher app’s `info.plist`, Unity will include this object in the bid request. This provides the information required to create a signature.
+If a DSP has at least one `SKAdNetworkItem` in the publisher app’s `Info.plist`, Unity will include this object in the bid request. This provides the information required to create a signature.
 
 <table>
   <tr>
@@ -32,13 +34,13 @@ If a DSP has at least one `SKAdNetworkItem` in the publisher app’s `info.plist
     <td>sourceapp</td>
     <td>Publisher app ID in Apple’s App Store. Should match app.bundle value in the bid request.</td>
     <td>string</td>
-    <td>"sourceapp":"880047117"
+    <td>"sourceapp":"123456789"
 </td>
   </tr>
   <tr>
     <td>skadnetids
 </td>
-    <td>A list of  DSP-specific SKAdNetworkItem entries that appear in the publisher app’s info.plist.
+    <td>A list of  DSP-specific SKAdNetworkItem entries that appear in the publisher app’s Info.plist.
 
 </td>
     <td>array of string</td>
@@ -47,12 +49,37 @@ If a DSP has at least one `SKAdNetworkItem` in the publisher app’s `info.plist
   </tr>
 </table>
 
+### BidRequest.app.ext.trackingAuthStatus
+
+Unity will include the status for app tracking authorization in the `BidRequest.app.ext.trackingAuthStatus` field. For more information about this field, please refer to [Apple’s API documentation.](https://developer.apple.com/documentation/apptrackingtransparency/attrackingmanager/authorizationstatus) 
+
+<table>
+  <tr>
+    <td>Field </td>
+    <td>Description</td>
+    <td>Type</td>
+    <td>Example</td>
+  </tr>
+  <tr>
+    <td>trackingAuthStatus</td>
+    <td>The status value for app tracking authorization. Possible values are:
+    <br>
+    <br>
+    <ol> 
+     <ol> 0 = notDetermined </ol>
+     <ol> 1 = restricted </ol>
+     <ol> 2 = denied </ol>
+     <ol> 3 = authorized </ol>
+    </ol>
+ <td>integer</td>
+ <td>"trackingAuthStatus":2
+  </table>
 
 ## Bid Response Change
 
-### seatbid.bid.ext.skadn
+### BidResponse.seatbid.bid.ext.skadn
 
-If a bid request includes a `Bid.Request.imp.ext.skadn`, a DSP can send a `BidResponse.seatbid.bid.ext.skadn` object in response. If present, Unity will use the signature of this object for attribution. For more information, please refer to [Apple’s API documentation.](https://developer.apple.com/documentation/storekit/skadnetwork) 
+If a bid request includes a `BidRequest.imp.ext.skadn`, a DSP can send a `BidResponse.seatbid.bid.ext.skadn` object in response. If present, Unity will use the signature of this object for attribution. For more information, please refer to [Apple’s API documentation.](https://developer.apple.com/documentation/storekit/skadnetwork) 
 
 <table>
   <tr>
@@ -91,7 +118,7 @@ in the skadnetids array in the request.</td>
     <td>itunesitem</td>
     <td>Advertiser app ID in Apple’s App Store. Should match bid.bundle in the bid response.</td>
     <td>string</td>
-    <td>"itunesitem":"892832198"</td>
+    <td>"itunesitem":"987654321"</td>
   </tr>
   <tr>
     <td>nonce</td>
@@ -103,11 +130,11 @@ in the skadnetids array in the request.</td>
     <td>sourceapp</td>
     <td>ID of publisher app in Apple’s App Store. Should match imp.ext.skadn.sourceapp in the bid request.</td>
     <td>string</td>
-    <td>"sourceapp":"1234567"</td>
+    <td>"sourceapp":"123456789"</td>
   </tr>
   <tr>
     <td>timestamp</td>
-    <td>Unix time in millis at the time the signature was generated. </td>
+    <td>Unix time in milliseconds at the time the signature was generated. </td>
     <td>string</td>
     <td>"timestamp": "1225091839"</td>
   </tr>
@@ -129,17 +156,17 @@ in the skadnetids array in the request.</td>
   <tr>
     <td>IDFA</td>
     <td>Device.ifa</td>
-    <td>Preferred device ID to pass. For iOS, is all zeros unless permission to track has been granted.
+    <td>Preferred device advertising identifier. It has a value of 00000000-0000-0000-0000-000000000000 when permission to track has not been granted.
 
 </td>
     <td>string</td>
-    <td>5CD1D2BF-7958-4955-A964-95DBF9ABF780</td>
+    <td>ABC123AB-1234-5678-A1B2-123ABCBCD789</td>
   </tr>
   <tr>
     <td>IDFV</td>
     <td>Device.ext.idfv</td>
     <td>Unique identifier across apps from same vendor</td>
-    <td>String</td>
+    <td>string</td>
     <td>ABCDEFGH-ABCD-1234-1234-ABCDEFGHABCD</td>
   </tr>
 </table>
