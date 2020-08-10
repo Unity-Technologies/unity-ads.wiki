@@ -156,3 +156,6 @@ UADSMetaData *ageGateMetaData = [[UADSMetaData alloc] init];
 [ageGateMetaData set:@"privacy.useroveragelimit" value:@NO];
 [ageGateMetaData commit];
 ```
+
+## iOS ad tracking transparency
+Apple requires developers to provide custom text, which is displayed as a system-permission alert request, informing the user that the app is requesting permission to use user or device tracking data. For more information on how to implement this, see the [iOS integration documentation](https://unityads.unity3d.com/help/ios/integration-guide-ios#user-tracking-description).
