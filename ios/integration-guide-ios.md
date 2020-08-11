@@ -54,6 +54,44 @@ Download the Unity Ads framework [here](https://github.com/Unity-Technologies/un
 @end
 ```
 
+### Modifying the properties list
+#### Ad network IDs
+Games targeting users running iOS 14 or above must implement Unity Ads' network ID in the information property list file (_Info.plist_): 
+
+1. In the Xcode project navigator, select _Info.plist_.
+2. Click the add button (**+**) beside any key in the property list editor to create a new property key.
+3. Enter the key name `SKAdNetworkItems`.
+4. For the value type, select **Array**.
+5. Add a **dictionary** to the array, with the `SKAdNetworkIdentifier` key and `4DZT52R2T5.skadnetwork` Unity Ads network ID string.
+6. Include an additional dictionary to the array for each additional network in the [list of available SKAdNetwork IDs](https://unityads.unity3d.com/help/ios/skadnetwork-ids) (note that Unity will periodically update the list).    
+
+For more information on editing the property list, see the [Xcode documentation](https://help.apple.com/xcode/mac/current/#/dev3f399a2a6).
+
+The following example shows an array with the dictionaries that represent Unity Ads.
+
+```
+<array>
+    <dict>
+        <key>SKAdNetworkIdentifier</key>
+        <string>4DZT52R2T5.skadnetwork</string>
+    </dict>
+    <dict>
+        <key>SKAdNetworkIdentifier</key>
+        <string>bvpn9ufa9b.skadnetwork</string>
+    </dict>
+</array>
+```
+#### User tracking description
+iOS 14 and above requires publishers to obtain permission to track the user's device across applications. Unity recommends implementing a custom permission flow. To provide a message that informs the user why you are requesting permission to use device tracking data:
+
+1. In the Xcode project navigator, select _Info.plist_.
+2. Click the add button (**+**) beside any key in the property list editor to create a new property key.
+3. Enter the key name `NSUserTrackingUsageDescription`.
+4. Select a string value type.
+5. Enter the app tracking transparency message in the value field. Some examples include:<br><br>`Your data will be used to provide you a better and personalized ad experience.`<br><br>`We try to show ads for apps and products that will be most interesting to you based on the apps you use, the device you are on, and the country you are in.`<br><br>`We try to show ads for apps and products that will be most interesting to you based on the apps you use.`<br><br>**Important**: Unity does not provide legal advice. Therefore, the information on this page is not a substitute for seeking your own legal counsel to determine the legal requirements of your business and processes, and how to address them.
+
+For more information, see Apple's [developer documentation](https://developer.apple.com/documentation/bundleresources/information_property_list/nsusertrackingusagedescription).
+
 ### Initializing the Unity Ads SDK
 To initialize the SDK, you must reference your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Settings** > **Project Settings** from the left navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details).
 
