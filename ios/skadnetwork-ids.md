@@ -33,3 +33,7 @@ Include the following list of Unity’s approved partner IDs for advertising att
 | `238da6jt44.skadnetwork` | 8/11/20 |
 | `22mmun2rn5.skadnetwork` | 8/11/20 |
 | `KBD757YWX3.skadnetwork` | 8/11/20 |
+| `hs6bdukanm.skadnetwork` | 8/12/20 |
+| `9RD848Q2BZ.skadnetwork` | 8/12/20 |
+| `TL55SBB4FM.skadnetwork` | 8/12/20 |
+| `zmvfpc5aq8.skadnetwork` | 8/12/20 |
