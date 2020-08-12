@@ -153,7 +153,7 @@ For additional validation, an alert will appear if a bid changed by a substantia
 ![Example of a new bid that has changed significantly.](https://github.com/Applifier/unity-ads/wiki/advertising/SourceBidsChangeWarning.png) 
 
 #### App targeting and source bidding 
-[Whitelisting](#whitelisting) and source bidding are separate campaign targeting tactics. You must clear any whitelisted apps from a campaign in order to use source bids in that campaign. You can still use app blocking ([blacklisting](#blacklisting)) in tandem with source bidding.
+[Allowlisting](#allowlisting) and source bidding are separate campaign targeting tactics. You must clear any allowlisted apps from a campaign in order to use source bids in that campaign. You can still use app blocking ([blocklisting](#blocklisting)) in tandem with source bidding.
 
 **Note:** The `source_app_ID` is **case-sensitive**. 
 
@@ -193,15 +193,15 @@ Defines the end date of the campaign. The default value is Not set (the campaign
 ![Scheduling the run period for a campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/Scheduling.png)
 
 ## App Targeting
-Use Source App IDs to whitelist or blacklist apps to bid on. For more information on acquiring Source App IDs, see section on [creating source bids](#creating-source-bids).
+Use Source App IDs to allow or block apps to bid on. For more information on acquiring Source App IDs, see section on [creating source bids](#creating-source-bids).
 
 **Note:** The `source_app_ID` is **case-sensitive**. 
 
-### Whitelisting
-Adding Source App IDs to your whitelist restricts bidding to those specified apps. Note that limiting sources limits the scale of your campaign, so restricting your whitelist too much can negatively impact the campaign's performance.
+### Allowlisting
+Adding Source App IDs to your allowlist restricts bidding to those specified apps. Note that limiting sources limits the scale of your campaign, so restricting your allowlist too much can negatively impact the campaign's performance.
 
-### Blacklisting
-Adding Source App IDs to your blacklist excludes those specified apps from receiving bids.
+### Blocklisting
+Adding Source App IDs to your blocklist excludes those specified apps from receiving bids.
 
 ## Device Targeting
 Use this section to refine your targeted devices. You only bid for users that fit specified criteria.
@@ -343,3 +343,28 @@ Try the following:
 
 #### Where to learn more
 To learn more about attribution links, see [Server to server install tracking](https://unityads.unity3d.com/help/advertising/s2s-install-tracking).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#### Note so that search engines will find this during the transition:
+
+The term blacklist has been replaced with blocklist, and whitelist has been replaced with allowlist. 
