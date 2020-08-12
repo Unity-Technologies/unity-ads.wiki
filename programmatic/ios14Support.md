@@ -5,7 +5,7 @@ Sort: 2
 
 ## Overview
 
-This guide documents important changes to Unity Ads auction logic for our programmatic partners. Please note the upcoming changes in bid requests and bid responses to ensure readiness for Apple’s launch of iOS 14 in September 2020. You will start seeing these changes in August on a limited scale, enabling you to test and validate prior to Apple's release. 
+This guide represents our current proposed changes to Unity Ads auction logic for our programmatic partners. Please note that this proposal is subject to change, as we are working closely with the IAB and other key stakeholders on any necessary modifications leading up to Apple’s release of iOS14 in September 2020. You may start seeing these changes in August on a limited scale, enabling you to test and validate prior to Apple's release.
 
  **Note:** This page will continually be updated with useful information regarding signals and workflows between now and the release of iOS 14. As a result, we encourage you to revisit this documentation periodically to ensure that you have the most up-to-date guidance.
 
