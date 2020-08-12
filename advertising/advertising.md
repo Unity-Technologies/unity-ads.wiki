@@ -48,7 +48,7 @@ You can either recreate your existing campaign to automatically enable reach ext
 Reach extension inventory is available for all geographical areas.
 
 ### What targeting is available?
-You can access the same targeting levers, including [whitelisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#whitelisting), [blacklisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#blacklisting) and [source bidding ](https://unityads.unity3d.com/help/advertising/configuring-campaigns#source-bidding).
+You can access the same targeting levers, including [allowlisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#allowlisting), [blocklisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#blocklisting) and [source bidding ](https://unityads.unity3d.com/help/advertising/configuring-campaigns#source-bidding).
 
 Reach extension inventory is not available for [Audience Pinpointer](https://unityads.unity3d.com/help/advertising/audience-pinpointer) campaigns or [LAT targeting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#limited-ad-tracking).
 
@@ -56,7 +56,7 @@ Reach extension inventory is not available for [Audience Pinpointer](https://uni
 Video with end cards, and playable ads are all supported by reach extension.
 
 ### How do we evaluate reach extension performance?
-Evaluate reach extension supply sources similarly to any Unity supply source.  Use campaign optimization features like [whitelisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#whitelisting), [blacklisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#blacklisting) and [source bidding](https://unityads.unity3d.com/help/advertising/configuring-campaigns#source-bidding) to improve performance.
+Evaluate reach extension supply sources similarly to any Unity supply source.  Use campaign optimization features like [allowlisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#allowlisting), [blocklisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#blocklisting) and [source bidding](https://unityads.unity3d.com/help/advertising/configuring-campaigns#source-bidding) to improve performance.
 
 ### How can I track the quality of reach extension supply?
 You can track the quality of reach extension supply the same way you track quality across Unity supply. All supply utilize the same source identifiers (such as source_app_id).
@@ -76,7 +76,7 @@ The macro `{source_app_id}` has replaced the `{source_game_id}` macro in the att
 
 Identifiers that were previously called `source_game_id` or `souce_id` in the dashboard have changed to `source_app_id`. This has happened in:
 * attribution links
-* source targeting such as whitelisting, blacklisting or source bidding
+* source targeting such as allowlisting, blocklisting or source bidding
 
 There is no longer a  `source_game_id` value in the attribution passback. Now, there is a  `source_app_id` value in the attribution passback.
 
