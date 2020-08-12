@@ -344,27 +344,4 @@ Try the following:
 #### Where to learn more
 To learn more about attribution links, see [Server to server install tracking](https://unityads.unity3d.com/help/advertising/s2s-install-tracking).
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-#### Note so that search engines will find this during the transition:
-
-The term blacklist has been replaced with blocklist, and whitelist has been replaced with allowlist. 
+ 
