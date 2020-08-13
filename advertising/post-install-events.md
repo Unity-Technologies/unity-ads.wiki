@@ -22,7 +22,6 @@ You must include the following components with your event query for Audience Pin
 | Event identification | Identify which event was triggered by the user: <br><br> `event={event name}`, where the event name is one of the following: <ul><li>`session` (user started a gameplay session; **required** for retention optimization campaigns)</li> <li>`purchase` (user purchased something via IAP) and `value={amount}&currency={currency}` (both **required** for revenue optimization campaigns. Amount must be in decimal point, for example `1.23`)</li></ul> |
 | Original conversion attributed? | Indicate whether the original conversion of this user has been attributed to this network or not: <br><br> `was_conversion_attributed=1` |
 
-*Note:* The same parameter and value should be passed to Unity with the install attribution postback
 
 ### Optional event parameters
 Include the following optional components with your event query to help improve campaign performance.
