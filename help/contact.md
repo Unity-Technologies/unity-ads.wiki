@@ -48,7 +48,7 @@ The PubOps team primarily handles questions related to monetizing using the [Ope
 
 **Contact Email**: [exchange-support@unity3d.com](mailto:exchange-support@unity3d.com)
 
-Contact us with questions about your [programmatic ads](https://unityads.unity3d.com/help/programmatic/exchange-partners) integration.
+The [Programmatic Ads](https://unityads.unity3d.com/help/programmatic/exchange-partners) team primarily handles questions related to programmatic bidders and exchange partnerships.
 
 #### Unity Ads Sales Team
 
