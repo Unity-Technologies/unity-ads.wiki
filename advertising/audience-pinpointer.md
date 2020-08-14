@@ -50,6 +50,8 @@ Dynamic Audience Pinpointer campaigns work very well alongside standard ones, be
 2. Unity confirms ingestion and validation of events.
 3. Configure a retention or ROAS campaign in the [Acquire dashboard](https://acquire.dashboard.unity3d.com/).
 
+Note: You must meet [minimum levels](##eligibility-for-roas-and-retention) in order to be eligible. 
+
 ### Passing post-install events
 Audience Pinpointer requires you to pass post-install session events (indicating retention) and in-app purchase events, which allows Unity to dynamically find the right users. For instructions on how to do this, see documentation on [passing post-install events to Unity](https://unityads.unity3d.com/help/advertising/post-install-events#required-audience-pinpointer-event-parameters).
 
@@ -97,3 +99,25 @@ You will also be able to view suggested D7 ROAS goals based on the last 30 days 
 
 ### Allowlists and Blocklists
 Note that Unity recommends that you clear any allowlisted or blocklisted games for dynamic campaigns, as they are purely optimized towards users. This is considered a best practice, but you may speak to your Unity representative if you wish to retain these lists for your dynamic campaign(s). For more information, see [App Targeting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#app-targeting). 
+
+## Eligibility for ROAS and Retention
+
+You will not be able to select ROAS or RETENTION without the following eligibility.
+
+### Retention requirements 
+
+Base (minimum): 
+* At least 100 installs within 7 days
+* At least 1% retention rate per country
+Optimal:
+* At least 200 installs within 7 days
+* At least 1% retention rate per country
+
+### ROAS requirements
+
+Base (minimum): 
+* At least 10 depositors in the past 30 days cohorted per country
+
+Optimal:
+* At least 50 depositors in the past 30 days cohorted per country
+
