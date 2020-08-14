@@ -82,8 +82,10 @@ public class InitializeAdsScript extends AppCompatActivity implements View.OnCli
         setContentView (R.layout.activity_main);
         // Declare a new listener:
         final UnityAdsListener myAdsListener = new UnityAdsListener ();
+        // Add the listener to the SDK:
+        UnityAds.addListener(myAdsListener);
         // Initialize the SDK:
-        UnityAds.initialize (this, unityGameID, myAdsListener, testMode);
+        UnityAds.initialize (this, unityGameID, testMode);
     }
 
     // Implement the IUnityAdsListener interface methods:
@@ -112,7 +114,7 @@ public class InitializeAdsScript extends AppCompatActivity implements View.OnCli
 }
 ```
 
-For the `initialize` function, the `myActivity` parameter is the current Android Activity. The `unityGameID` variable is the [Unity Game ID](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) for you Project, found in the [developer dashboard](https://operate.dashboard.unity3d.com/). The `myAdsListener` variable is the listener for `IUnityMonetizationListener` callbacks. The `true` boolean indicates that the game is in test mode, and will only show test ads.
+For the `initialize` function, the `myActivity` parameter is the current Android Activity. The `unityGameID` variable is the [Unity Game ID](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) for you Project, found in the [developer dashboard](https://operate.dashboard.unity3d.com/). The `myAdsListener` variable is the listener for `IUnityAdsListener` callbacks. The `true` boolean indicates that the game is in test mode, and will only show test ads.
 
 **Note**: You must implement each of the callback methods in the listener interface, even if they are empty functions for now. You will populate them with the appropriate logic where needed in the following sections. For more information on each listener callback method, see documentation on [`IUnityAdsListener` API](https://unityads.unity3d.com/help/android/api-android#iunityadslistener). 
 
@@ -128,7 +130,7 @@ public class ShowInterstitialAds extends AppCompatActivity implements View.OnCli
 
     private String unityGameID = "1234567";
     private Boolean testMode = true;
-    private String placementId = “interstitial”;
+    private String placementId = "video";
 
     @Override
     protected void onCreate (Bundle savedInstanceState) {
@@ -136,15 +138,16 @@ public class ShowInterstitialAds extends AppCompatActivity implements View.OnCli
         setContentView (R.layout.activity_main);
         // Declare a new listener:
         final UnityAdsListener myAdsListener = new UnityAdsListener ();
+        // Add the listener to the SDK:
+        UnityAds.addListener(myAdsListener);
         // Initialize the SDK:
-        UnityAds.initialize (this, unityGameID, myAdsListener, testMode);
+        UnityAds.initialize (this, unityGameID, testMode);
     }
 
     // Implement a function to display an ad if the Placement is ready:
-    @Override
     public void DisplayInterstitialAd () {
         if (UnityAds.isReady (placementId)) {
-            UnityAds.show (placementId);
+            UnityAds.show (this, placementId);
         }
     }
 
@@ -190,7 +193,7 @@ public class ShowRewardedAds extends AppCompatActivity implements View.OnClickLi
 
     private String unityGameID = "1234567";
     private Boolean testMode = true;
-    private String placementId = “rewarded”;
+    private String placementId = "rewardedVideo";
 
     @Override
     protected void onCreate (Bundle savedInstanceState) {
@@ -198,15 +201,16 @@ public class ShowRewardedAds extends AppCompatActivity implements View.OnClickLi
         setContentView (R.layout.activity_main);
         // Declare a new listener:
         final UnityAdsListener myAdsListener = new UnityAdsListener ();
+        // Add the listener to the SDK:
+        UnityAds.addListener(myAdsListener);
         // Initialize the SDK:
-        UnityAds.initialize (this, unityGameID, myAdsListener, testMode);
+        UnityAds.initialize (this, unityGameID, testMode);
     }
 
     // Implement a function to display an ad if the Placement is ready:
-    @Override
     public void DisplayRewardedVideoAd () {
         if (UnityAds.isReady (placementId)) {
-            UnityAds.show (placementId);
+            UnityAds.show (this, placementId);
         }
     }
 
@@ -225,7 +229,7 @@ public class ShowRewardedAds extends AppCompatActivity implements View.OnClickLi
         @Override
         public void onUnityAdsFinish (String placementId, UnityAds.FinishState finishState) {
             // Implement conditional logic for each ad completion status:
-           if (result == FinishState.COMPLETED) {
+           if (finishState.equals(UnityAds.FinishState.COMPLETED) {
               // Reward the user for watching the ad to completion.
            } else if (result == FinishState.SKIPPED) {
               // Do not reward the user for skipping the ad.
@@ -243,24 +247,24 @@ public class ShowRewardedAds extends AppCompatActivity implements View.OnClickLi
 ```
 
 #### Rewarded video ad buttons
-Using a button to allow the player to opt in to watching an ad is a common implementation for rewarded video ads. Use the example code below to create a rewarded ads button. The ads button displays an ad when pressed, as long as ads are available. To configure the button in the Unity Editor:
+Using a button to allow the player to opt in to watching an ad is a common implementation for rewarded video ads. Use the example code below to create a rewarded ads button. The ads button displays an ad when pressed, as long as ads are available. For information on configuring buttons, see Android's [documentation](https://developer.android.com/guide/topics/ui/controls/button).
 
-1. Select **Game Object** > **UI** > **Button** to add a button to your Scene.
-2. Select the button you added to your Scene, then add a script component to it using the Inspector (**Add Component** > **New Script**). Name the script `RewardedAdsButton` to match the class name.
-3. Open the script and add the following code: 
+Once you've implemented your button, add a script with the following code, where `showAdButton` is a button configured in the View: 
 
 ```
-import com.unity3d.ads.IUnityAdsListener;
-import com.unity3d.ads.UnityAds;
+import androidx.appcompat.app.AppCompatActivity;
+import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
+import com.unity3d.ads.IUnityAdsListener;
+import com.unity3d.ads.UnityAds;
 
-public class RewardedAdsButton extends AppCompatActivity implements View.OnClickListener, IUnityAdsListener {
+public class MainActivity extends AppCompatActivity {
 
     private String unityGameID = "1234567";
     private Boolean testMode = true;
-    private String placementId = “rewardedButton”;
-    private Button rewardedAdsButton;
+    private String placementId = "rewardedVideo";
+    private Button rewardedButton;
 
     @Override
     protected void onCreate (Bundle savedInstanceState) {
@@ -268,24 +272,26 @@ public class RewardedAdsButton extends AppCompatActivity implements View.OnClick
         setContentView (R.layout.activity_main);
         // Declare a new listener:
         final UnityAdsListener myAdsListener = new UnityAdsListener ();
+        //Add the listener to the SDK:
+        UnityAds.addListener(myAdsListener);
         // Initialize the SDK:
-        UnityAds.initialize (this, unityGameID, myAdsListener, testMode);
+        UnityAds.initialize (this, unityGameID, testMode);
+
+        // Find the button in the view hierarchy and set its click function to show ads:
+        rewardedButton = findViewById (R.id.showAdButton);
+        rewardedButton.setOnClickListener (new View.OnClickListener () {
+            @Override
+            public void onClick (View v) {
+                DisplayRewardedAd ();
+                rewardedButton.setEnabled (false);
+            }
+        });
     }
 
-    // Find the button in the view hierarchy and set its click function to show ads:
-    final Button interstitialButton = (Button) findViewById (R.id.unityads_example_interstitial_button);
-    interstitialButton.setOnClickListener (new View.OnClickListener () {
-        @Override
-        public void onClick (View v) {
-            UnityAds.show (self, rewardedButton);
-        }
-    });
-
-    // Implement a function to display an ad if the Placement is ready: 
-    @Override
+    // Implement a function to display an ad if the Placement is ready:
     public void DisplayRewardedAd () {
         if (UnityAds.isReady (placementId)) {
-            UnityAds.show (placementId);
+            UnityAds.show (this, placementId);
         }
     }
 
@@ -294,6 +300,7 @@ public class RewardedAdsButton extends AppCompatActivity implements View.OnClick
 
         public void onUnityAdsReady (String placementId) {
             // Implement functionality for an ad being ready to show.
+            rewardedButton.setEnabled (true);
         }
 
         @Override
@@ -304,13 +311,13 @@ public class RewardedAdsButton extends AppCompatActivity implements View.OnClick
         @Override
         public void onUnityAdsFinish (String placementId, UnityAds.FinishState finishState) {
             // Implement conditional logic for each ad completion status:
-           if (result == FinishState.COMPLETED) {
-              // Reward the user for watching the ad to completion.
-           } else if (result == FinishState.SKIPPED) {
-              // Do not reward the user for skipping the ad.
-           } else if (result == FinishState.ERROR) {
-              // Log an error.
-           }
+            if (finishState.equals(UnityAds.FinishState.COMPLETED)) {
+                // Reward the user for watching the ad to completion.
+            } else if (finishState.equals(UnityAds.FinishState.SKIPPED)) {
+                // Do not reward the user for skipping the ad.
+            } else if (finishState.equals(UnityAds.FinishState.ERROR)) {
+                // Log an error.
+            }
         }
 
         @Override
