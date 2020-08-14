@@ -119,6 +119,7 @@ Optimal:
 ### ROAS requirements
 
 **Note: ** Depositors must come from Unity-attributed installs. 
+
 Base (minimum): 
 
 * At least 10 depositors in the past 30 days cohorted per country
