@@ -107,17 +107,22 @@ You will not be able to select ROAS or RETENTION without the following eligibili
 ### Retention requirements 
 
 Base (minimum): 
+
 * At least 100 installs within 7 days
 * At least 1% retention rate per country
+
 Optimal:
+
 * At least 200 installs within 7 days
 * At least 1% retention rate per country
 
 ### ROAS requirements
 
 Base (minimum): 
+
 * At least 10 depositors in the past 30 days cohorted per country
 
 Optimal:
+
 * At least 50 depositors in the past 30 days cohorted per country
 
