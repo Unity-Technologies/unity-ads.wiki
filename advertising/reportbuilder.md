@@ -1,5 +1,5 @@
 /*  
-Title: Report Builder (beta)
+Title: Report Builder
 Sort: 15  
 */
 
