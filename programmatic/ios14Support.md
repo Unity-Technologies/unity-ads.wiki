@@ -17,40 +17,13 @@ This guide represents our current proposed changes to Unity Ads auction logic fo
 
 If a DSP has at least one `SKAdNetworkItem` in the publisher app’s `Info.plist`, Unity will include this object in the bid request. This provides the information required to create a signature.
 
-<table>
-  <tr>
-    <td>Field</td>
-    <td>Description</td>
-    <td>Type</td>
-    <td>Example</td>
-  </tr>
-  <tr>
-    <td>version</td>
-    <td>Version of skadnetwork supported, which is always "2.0" or higher. Depends on both the OS version and the SDK version.</td>
-    <td>string</td>
-    <td>"version":"2.0"</td>
-  </tr>
-  <tr>
-    <td>sourceapp</td>
-    <td>Publisher app ID in Apple’s App Store. Should match app.bundle value in the bid request.</td>
-    <td>string</td>
-    <td>"sourceapp":"123456789"
-</td>
-  </tr>
-  <tr>
-    <td>skadnetids
-</td>
-    <td>A list of  DSP-specific SKAdNetworkItem entries that appear in the publisher app’s Info.plist.
-
-</td>
-    <td>array of string</td>
-    <td>"skadnetids": ["dsp1.skadnetwork"]
-</td>
-  </tr>
-</table>
+| **Field** | **Type** | **Description** | **Example**|
+| :-------- | :------- | :-------------- | :--------- |
+| `version` | string | Version of `skadnetwork` supported, which is always `2.0` or higher. Depends on both the OS version and the SDK version. | `"version":"2.0"` |
+| `sourceapp` | string | Publisher app ID in Apple’s App Store. Should match app.bundle value in the bid request. | `"sourceapp":"123456789"` |
+| `skadnetids` | string array | A list of  DSP-specific `SKAdNetworkItem` entries that appear in the publisher app’s _Info.plist_ file. | `"skadnetids": ["dsp1.skadnetwork"]` |
 
 ### BidRequest.app.ext.trackingAuthStatus
-
 Unity will include the status for app tracking authorization in the `BidRequest.app.ext.trackingAuthStatus` field. For more information about this field, please refer to [Apple’s API documentation.](https://developer.apple.com/documentation/apptrackingtransparency/attrackingmanager/authorizationstatus) 
 
 <table>
