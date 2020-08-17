@@ -26,27 +26,9 @@ If a DSP has at least one `SKAdNetworkItem` in the publisher app’s `Info.plist
 ### BidRequest.app.ext.trackingAuthStatus
 Unity will include the status for app tracking authorization in the `BidRequest.app.ext.trackingAuthStatus` field. For more information about this field, please refer to [Apple’s API documentation.](https://developer.apple.com/documentation/apptrackingtransparency/attrackingmanager/authorizationstatus) 
 
-<table>
-  <tr>
-    <td>Field </td>
-    <td>Description</td>
-    <td>Type</td>
-    <td>Example</td>
-  </tr>
-  <tr>
-    <td>trackingAuthStatus</td>
-    <td>The status value for app tracking authorization. Possible values are:
-    <br>
-    <br>
-    <ol> 
-     <ol> 0 = notDetermined </ol>
-     <ol> 1 = restricted </ol>
-     <ol> 2 = denied </ol>
-     <ol> 3 = authorized </ol>
-    </ol>
- <td>integer</td>
- <td>"trackingAuthStatus":2
-  </table>
+| **Field** | **Type** | **Description** | **Example**|
+| :-------- | :------- | :-------------- | :--------- |
+| `trackingAuthStatus` | integer | The status value for app tracking authorization. Possible values are:<br><br><ul><li>`0` = not determined</li><li>`1` = restricted</li><li>`2` = denied</li><li>`3` = authorized | `"trackingAuthStatus":2` |
 
 ## Bid Response Change
 
