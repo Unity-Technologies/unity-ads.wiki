@@ -36,65 +36,16 @@ Unity will include the status for app tracking authorization in the `BidRequest.
 
 If a bid request includes a `BidRequest.imp.ext.skadn`, a DSP can send a `BidResponse.seatbid.bid.ext.skadn` object in response. If present, Unity will use the signature of this object for attribution. For more information, please refer to [Apple’s API documentation.](https://developer.apple.com/documentation/storekit/skadnetwork) 
 
-<table>
-  <tr>
-    <td>Field </td>
-    <td>Description</td>
-    <td>Type</td>
-    <td>Example</td>
-  </tr>
-  <tr>
-    <td>signature</td>
-    <td>SKAdNetwork signature specified by Apple</td>
-    <td>string</td>
-    <td>"signature": "WOBQQIRTnAcfYzF..."</td>
-  </tr>
-  <tr>
-    <td>network</td>
-    <td>Ad network identifier used in signature. Should match one of the items
-in the skadnetids array in the request.</td>
-    <td>string</td>
-    <td>"network":"5HUO92BLLQ.skadnetwork"</td>
-  </tr>
-  <tr>
-    <td>version</td>
-    <td>Version of desired SKAdNetwork. Must be version 2.0 or above.</td>
-    <td>string</td>
-    <td>"version":"2.0"</td>
-  </tr>
-  <tr>
-    <td>campaign</td>
-    <td>Campaign ID compatible with Apple’s spec. As of version 2.0, should be an integer between 1 and 100, expressed as a string.
-</td>
-    <td>string</td>
-    <td>"campaign":"83"</td>
-  </tr>
-  <tr>
-    <td>itunesitem</td>
-    <td>Advertiser app ID in Apple’s App Store. Should match bid.bundle in the bid response.</td>
-    <td>string</td>
-    <td>"itunesitem":"987654321"</td>
-  </tr>
-  <tr>
-    <td>nonce</td>
-    <td>An id that is unique to each ad response.</td>
-    <td>string</td>
-    <td>"nonce":"385c9n44-a9ik-28fd-8247-gjk2efoa56a9"</td>
-  </tr>
-  <tr>
-    <td>sourceapp</td>
-    <td>ID of publisher app in Apple’s App Store. Should match imp.ext.skadn.sourceapp in the bid request.</td>
-    <td>string</td>
-    <td>"sourceapp":"123456789"</td>
-  </tr>
-  <tr>
-    <td>timestamp</td>
-    <td>Unix time in milliseconds at the time the signature was generated. </td>
-    <td>string</td>
-    <td>"timestamp": "1225091839"</td>
-  </tr>
-</table>
-
+| **Field** | **Type** | **Description** | **Example**|
+| :-------- | :------- | :-------------- | :--------- |
+| `signature` | string | SKAdNetwork signature specified by Apple. | `"signature": "WOBQQIRTnAcfYzF..."` |
+| `network` | string | Ad network identifier used in signature. Should match one of the items in the `skadnetids` array in the request. | `"network":"5HUO92BLLQ.skadnetwork"` |
+| `version` string | Version of desired SKAdNetwork. Must be version 2.0 or above. | `"version":"2.0"` |
+| `campaign` | string | Campaign ID compatible with Apple’s spec. As of version 2.0, should be an integer between `1` and `100`, expressed as a string.  | `"campaign":"83"` |
+| `itunesitem` | string | Advertiser app ID in Apple’s App Store. Should match bid.bundle in the bid response. | `"itunesitem":"987654321"` | 
+| `nonce` | string | An id that is unique to each ad response. | `"nonce":"385c9n44-a9ik-28fd-8247-gjk2efoa56a9"` | 
+| `sourceapp` | string | ID of publisher app in Apple’s App Store. Should match `imp.ext.skadn.sourceapp` in the bid request. | `"sourceapp":"123456789"` |
+| `timestamp` | string | Unix time in milliseconds at the time the signature was generated. | `"timestamp": "1225091839"`|
 
 ## Device IDs
 
