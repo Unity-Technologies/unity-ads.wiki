@@ -51,6 +51,7 @@ If a bid request includes a `BidRequest.imp.ext.skadn`, a DSP can send a `BidRes
 **Note**: Unity will pass IDFA where present. Where IDFA is not present, IDFV will be passed.
 
 | **Name** | **Object** | **Type** | **Description** | **Example** |
+| :------- | :--------- | :------- | :-------------- | :---------- |
 | `IDFA` | `Device.ifa` | string | Preferred device advertising identifier. It has a value of `00000000-0000-0000-0000-000000000000` when permission to track has not been granted. | `ABC123AB-1234-5678-A1B2-123ABCBCD789` |
 | `IDFV` | `Device.ext.idfv` | string | Unique identifier across apps from same vendor. | `ABCDEFGH-ABCD-1234-1234-ABCDEFGHABCD` |
 
