@@ -48,33 +48,10 @@ If a bid request includes a `BidRequest.imp.ext.skadn`, a DSP can send a `BidRes
 | `timestamp` | string | Unix time in milliseconds at the time the signature was generated. | `"timestamp": "1225091839"`|
 
 ## Device IDs
+**Note**: Unity will pass IDFA where present. Where IDFA is not present, IDFV will be passed.
 
-**_Note_**: Unity will pass IDFA where present. Where IDFA is not present, IDFV will be passed.
-
-<table>
-  <tr>
-    <td>Name</td>
-    <td>Object</td>
-    <td>Description</td>
-    <td>Value</td>
-    <td>Example Value</td>
-  </tr>
-  <tr>
-    <td>IDFA</td>
-    <td>Device.ifa</td>
-    <td>Preferred device advertising identifier. It has a value of 00000000-0000-0000-0000-000000000000 when permission to track has not been granted.
-
-</td>
-    <td>string</td>
-    <td>ABC123AB-1234-5678-A1B2-123ABCBCD789</td>
-  </tr>
-  <tr>
-    <td>IDFV</td>
-    <td>Device.ext.idfv</td>
-    <td>Unique identifier across apps from same vendor</td>
-    <td>string</td>
-    <td>ABCDEFGH-ABCD-1234-1234-ABCDEFGHABCD</td>
-  </tr>
-</table>
+| **Name** | **Object** | **Type** | **Description** | **Example** |
+| `IDFA` | `Device.ifa` | string | Preferred device advertising identifier. It has a value of `00000000-0000-0000-0000-000000000000` when permission to track has not been granted. | `ABC123AB-1234-5678-A1B2-123ABCBCD789` |
+| `IDFV` | `Device.ext.idfv` | string | Unique identifier across apps from same vendor. | `ABCDEFGH-ABCD-1234-1234-ABCDEFGHABCD` |
 
 
