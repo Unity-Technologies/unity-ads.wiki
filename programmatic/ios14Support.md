@@ -40,7 +40,7 @@ If a bid request includes a `BidRequest.imp.ext.skadn`, a DSP can send a `BidRes
 | :-------- | :------- | :-------------- | :--------- |
 | `signature` | string | SKAdNetwork signature specified by Apple. | `"signature": "WOBQQIRTnAcfYzF..."` |
 | `network` | string | Ad network identifier used in signature. Should match one of the items in the `skadnetids` array in the request. | `"network":"5HUO92BLLQ.skadnetwork"` |
-| `version` string | Version of desired SKAdNetwork. Must be version 2.0 or above. | `"version":"2.0"` |
+| `version` | string | Version of desired SKAdNetwork. Must be version 2.0 or above. | `"version":"2.0"` |
 | `campaign` | string | Campaign ID compatible with Apple’s spec. As of version 2.0, should be an integer between `1` and `100`, expressed as a string.  | `"campaign":"83"` |
 | `itunesitem` | string | Advertiser app ID in Apple’s App Store. Should match bid.bundle in the bid response. | `"itunesitem":"987654321"` | 
 | `nonce` | string | An id that is unique to each ad response. | `"nonce":"385c9n44-a9ik-28fd-8247-gjk2efoa56a9"` | 
