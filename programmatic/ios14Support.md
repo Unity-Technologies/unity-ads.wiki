@@ -53,6 +53,6 @@ If a bid request includes a `BidRequest.imp.ext.skadn`, a DSP can send a `BidRes
 | **Name** | **Object** | **Type** | **Description** | **Example** |
 | :------- | :--------- | :------- | :-------------- | :---------- |
 | `IDFA` | `Device.ifa` | string | Preferred device advertising identifier. It has a value of `00000000-0000-0000-0000-000000000000` when permission to track has not been granted. | `ABC123AB-1234-5678-A1B2-123ABCBCD789` |
-| `IDFV` | `Device.ext.idfv` | string | Unique identifier across apps from same vendor. | `ABCDEFGH-ABCD-1234-1234-ABCDEFGHABCD` |
+| `IFV` | `Device.ext.ifv` | string | IDFV of the device in the publisher. This is a unique identifier across apps from the same vendor. | `ABCDEFGH-ABCD-1234-1234-ABCDEFGHABCD` |
 
 
