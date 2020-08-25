@@ -50,7 +50,7 @@ From the **Campaigns** page, click **Creative packs** from the left menu to crea
 
 ![Creative packs page.](https://github.com/Applifier/unity-ads/wiki/advertising/creativepacksmgmt.png)
 
-This **Creative packs** page displays a summary of all your creative packs, including their type, moderation status, and number of campaigns they’re assigned to. You can use the search bar to filter creatives, click any column heading to sort by attribute, or click the chevron to expand a creative’s details. 
+This **Creative packs** page displays a summary of all your creative packs, including their type, moderation status, and number of campaigns they’re assigned to. You can use the search bar to filter creatives, click any column heading to sort by attribute, or click the chevron to expand a creative’s details. (You can also [manage creative files](#managing-creatives) individually rather than as part of a creative pack.) 
 
 ### Adding new creative packs
 
@@ -124,11 +124,10 @@ Refer to the “Used in” column to learn:
 * Which creatives are the most commonly shared resource for campaigns
 * Which creatives may or may not be easily deleted because of their use in other creative packs
 
-You can’t delete a creative from this page because a creative might be tied to multiple creative packs or several apps. See “Delete creatives for an app” to learn how to delete a creative.
+You can’t delete a creative from this page because a creative might be tied to multiple creative packs or several apps. See [Deleting creatives](#deleting creatives).
 
 #### Deleting creatives 
 
-Delete creatives for an app
 If a creative is already used in one or more campaigns, you must delete the campaigns that use the creative before deleting the creative itself. 
 
 Follow these steps to delete a creative for an app:
