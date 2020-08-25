@@ -105,7 +105,7 @@ To upload multiple video and end card images, so that they are ready to assign t
 
 **Note:** If you are uploading end cards, both portrait and landscape end card types are required. Ensure that both a portrait version and landscape version are uploaded together. If only one end card type is uploaded by mistake, delete it, and re-upload it again with the missing end card type.
 5. Click **Assign language** to set a language for all creatives, or set a language for each creative individually if the language differs by creative. 
-6. Click  **Upload** button to upload your creatives.
+6. Click the **Upload** button to upload your creatives.
 ![Uploading.](https://github.com/Applifier/unity-ads/wiki/advertising/bulkuploadcreatives.PNG)
 7. Click **Back to Creatives** to return to the **Creatives** page. 
 ![Uploading Back](https://github.com/Applifier/unity-ads/wiki/advertising/bulkuploadcreativesdone.PNG)
