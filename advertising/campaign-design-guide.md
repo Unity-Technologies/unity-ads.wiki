@@ -134,14 +134,9 @@ If a creative is already used in one or more campaigns, you must delete the camp
 Follow these steps to delete a creative for an app:
 
 1. Find the creative you want to delete, then note where it is used. 
-2. Click **Creative Packs** from the left navigation menu.
-3. Select the campaign(s) that contain the creative you want to delete. 
-4. Click **Delete**. A confirmation window will appear asking you to confirm your deletion. 
-5. Select the “I understand and accept” checkbox and confirm “Delete”. 
-![][Creatives Page](https://github.com/Applifier/unity-ads/wiki/advertising/confirmdeletecreativepack.PNG)
-<img src="https://github.com/Applifier/unity-ads/wiki/advertising/confirmdeletecreativepack.PNG" width="500 height="500">
-6. Once the creative packs associated with the creative have been deleted, click Creatives from the left navigation menu.
-7. From the Creatives page, select the creative you want to remove, and click **Delete**. If you are still not able to delete a creative, that means you have not yet removed all the creative packs that use this creative. See steps 1-5.
+2. Follow these steps to [delete the creative pack(s) that contain the creative](#deleting-creative-packs).
+3. Once the creative packs associated with the creative have been deleted, click **Creatives** from the left navigation menu.
+4. From the Creatives page, select the creative you want to remove, and click **Delete**. If you are still not able to delete a creative, that means you have not yet removed all the creative packs that use this creative.
 
 ### Moderation
 All new creative packs undergo a human moderation process when their associated campaigns go live for the first time. Moderators ensure that creatives adhere to Unity's advertising [content policies](https://unity3d.com/legal/advertising-content-policy). They also age rate creatives according to app store publisher guidelines based on scary, violent, or otherwise inappropriate content for an age category. Publishers can [filter the ads](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-filters) that show in their apps based on these ratings.
@@ -187,7 +182,7 @@ To unassign creative packs, follow the same steps for assignment, but click the 
 ### Deleting creative packs
 To delete creative packs, select the pack(s) you want to delete, then click the **Delete** button.
 
-**Note**: Deleting a creative pack does not delete the assets that comprise it. Any other creative packs that share the same assets will not be affected. 
+**Note**: Deleting a creative pack does not delete the assets that comprise it. Any other creative packs that share the same assets will not be affected. To delete the creative, see [the section above](#deleting-creatives).
 
 Upon deletion, the selected creative packs will no longer appear on the **Creative packs** page.
 
