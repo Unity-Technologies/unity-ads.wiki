@@ -99,14 +99,15 @@ To easily keep track of multiple creatives, you can now upload them in bulk, sim
 To upload multiple video and end card images, so that they are ready to assign to a future creative pack or campaign:
 
 1. From the **Acquire** dashboard, select the app that you want to associate with the creatives you are uploading. 
-1. Click **Creatives** from the left menu.
-1. From the Creatives page, click **Upload**. 
-1. Drag your creative files or browse your computer to upload the required creatives. 
-**Note:** If you are uploading end cards , both portrait and landscape end card types are required. Ensure that both a portrait version and landscape version are uploaded together. If only one end card type is uploaded by mistake, delete it, and re-upload it again with the missing end card type.
-1. Click **Assign language** to set a language for all creatives, or set a language for each creative individually if the language differs. 
-1. Click  **Upload** button to upload your creatives.
+2. Click **Creatives** from the left menu.
+3. From the Creatives page, click **Upload**. 
+4. Drag your creative files or browse your computer to upload the required creatives. 
+
+**Note:** If you are uploading end cards, both portrait and landscape end card types are required. Ensure that both a portrait version and landscape version are uploaded together. If only one end card type is uploaded by mistake, delete it, and re-upload it again with the missing end card type.
+5. Click **Assign language** to set a language for all creatives, or set a language for each creative individually if the language differs by creative. 
+6. Click  **Upload** button to upload your creatives.
 ![Uploading.](https://github.com/Applifier/unity-ads/wiki/advertising/bulkuploadcreatives.PNG)
-1. Click **Back to Creatives** to return to the **Creatives** page. 
+7. Click **Back to Creatives** to return to the **Creatives** page. 
 ![Uploading Back](https://github.com/Applifier/unity-ads/wiki/advertising/bulkuploadcreativesdone.PNG)
 
 **Note:** If you see an error, check the following: 
@@ -120,7 +121,7 @@ Use the Creatives page to  track of your creatives and their moderation status. 
 ![Creatives Page](https://github.com/Applifier/unity-ads/wiki/advertising/creativespage.PNG)
 
 Refer to the “Used in” column to learn: 
-* where creatives are used
+* Where creatives are used
 * Which creatives are the most commonly shared resource for campaigns
 * Which creatives may or may not be easily deleted because of their use in other creative packs
 
@@ -133,14 +134,14 @@ If a creative is already used in one or more campaigns, you must delete the camp
 Follow these steps to delete a creative for an app:
 
 1. Find the creative you want to delete, then note where it is used. 
-1. Click **Creative Packs** from the left navigation menu.
-1. Select the campaign(s) that contain the creative you want to delete. 
-1. Click **Delete**. A confirmation window will appear asking you to confirm your deletion. 
-1. Select the “I understand and accept” checkbox and confirm “Delete”. 
+2. Click **Creative Packs** from the left navigation menu.
+3. Select the campaign(s) that contain the creative you want to delete. 
+4. Click **Delete**. A confirmation window will appear asking you to confirm your deletion. 
+5. Select the “I understand and accept” checkbox and confirm “Delete”. 
 
 ![Creatives Page](https://github.com/Applifier/unity-ads/wiki/advertising/confirmdeletecreativepack.PNG)
-1. Once the creative packs associated with the creative have been deleted, click Creatives from the left navigation menu.
-1. From the Creatives page, select the creative you want to remove, and click **Delete**. If you are still not able to delete a creative, that means you have not yet removed all the creative packs that use this creative. See steps 1-5.
+6. Once the creative packs associated with the creative have been deleted, click Creatives from the left navigation menu.
+7. From the Creatives page, select the creative you want to remove, and click **Delete**. If you are still not able to delete a creative, that means you have not yet removed all the creative packs that use this creative. See steps 1-5.
 
 ### Moderation
 All new creative packs undergo a human moderation process when their associated campaigns go live for the first time. Moderators ensure that creatives adhere to Unity's advertising [content policies](https://unity3d.com/legal/advertising-content-policy). They also age rate creatives according to app store publisher guidelines based on scary, violent, or otherwise inappropriate content for an age category. Publishers can [filter the ads](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-filters) that show in their apps based on these ratings.
