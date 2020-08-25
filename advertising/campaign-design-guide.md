@@ -138,7 +138,7 @@ Follow these steps to delete a creative for an app:
 3. Select the campaign(s) that contain the creative you want to delete. 
 4. Click **Delete**. A confirmation window will appear asking you to confirm your deletion. 
 5. Select the “I understand and accept” checkbox and confirm “Delete”. 
-
+![][Creatives Page](https://github.com/Applifier/unity-ads/wiki/advertising/confirmdeletecreativepack.PNG)
 <img src="https://github.com/Applifier/unity-ads/wiki/advertising/confirmdeletecreativepack.PNG" width="500 height="500">
 6. Once the creative packs associated with the creative have been deleted, click Creatives from the left navigation menu.
 7. From the Creatives page, select the creative you want to remove, and click **Delete**. If you are still not able to delete a creative, that means you have not yet removed all the creative packs that use this creative. See steps 1-5.
