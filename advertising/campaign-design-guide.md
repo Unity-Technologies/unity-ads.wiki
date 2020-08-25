@@ -7,6 +7,7 @@ Creative packs are the content of your ad campaigns. This article covers the fol
 
 * [Creative asset specs](#creative-asset-specs)
 * [Managing creative packs](#managing-creative-packs)
+* [Managing creatives](#managing-creatives)
 * [Playable ads](#playable-ads)
 
 ## Creative asset specs
@@ -37,13 +38,15 @@ Playable ads allow users to play a quick interactive demo of your game. See belo
 
 ## Managing creative packs
 
+**Creative packs**  are the set of files (**creatives**) that you use to create your ad campaign. This section describes how to work with creative packs and how to manage creatives. 
+
 1. From the **Apps** page of the [Acquire Dashboard](https://acquire.dashboard.unity3d.com/), select or search to find the app that you want to manage. 
 ![Apps page.](https://github.com/Applifier/unity-ads/wiki/advertising/managingcreativepacks1.png)
 
 2. The **Campaigns** page appears and displays all campaigns from this app. 
 ![Apps2 page.](https://github.com/Applifier/unity-ads/wiki/advertising/managingcreativepacks2.png)
 
-From the [Acquire](https://acquire.dashboard.unity3d.com/) dashboard **Campaigns** page, click **Manage creative packs** to create, assign, unassign, and delete creative packs across your campaigns. 
+From the **Campaigns** page, click **Creative packs** from the left menu to create, assign, unassign, and delete creative packs across your campaigns. 
 
 ![Creative packs page.](https://github.com/Applifier/unity-ads/wiki/advertising/creativepacksmgmt.png)
 
@@ -51,7 +54,9 @@ This **Creative packs** page displays a summary of all your creative packs, incl
 
 ### Adding new creative packs
 
-When you click **Create**, you will be able to choose between `Video & End card`, and `Playable`.
+When you click **Create**, you will be able to choose between `Video & End card`, and `Playable`. 
+
+**Note:** You can preload Creatives prior to creating creative packs, or you can add creatives as you create the creative pack. 
 
 #### Adding a new video or end card 
 
@@ -59,11 +64,11 @@ From the **Creative packs** page:
 
 1. Click the **Create **button. Choose **Video & End card**.
 2. Enter a **creative pack name**. 
-3. Upload **end card** or **video** assets. Be sure to provide the information requested (to learn more, see[creative asset specs](#creative-asset-specs).
+3. Upload **end card** or **video** assets or select **Choose existing** if this applies.  Be sure to provide the information requested (to learn more, see [creative asset specs](#creative-asset-specs).
 4. Click the **Create** button to progress.<br><br>![Adding a new end card or video.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksNewCreative.png)
 5. Select the end card and video languages, then click the **Create** button again to save.<br><br>![Selecting video and end card language.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksLanguage.png)
 
-Your new creative pack now appears in the campaign’s creative packs list with moderation **Pending** (see section on [Moderation)[#moderation] below). 
+Your new creative pack now appears in the campaign’s creative packs list with moderation **Pending** (see section on [Moderation)[#moderation] below). Also, the creatives used in this campaign will be available to easily be added to other creative packs. 
 
 #### Adding a new playable
 
@@ -84,6 +89,60 @@ Your new creative pack now appears in the campaign’s creative packs list with 
 **Note**: You can also add new creative packs from the [campaign configuration](https://unityads.unity3d.com/help/advertising/configuring-campaigns#adding-a-new-creative-pack) page.
 
 **Note**: Playable ads are limited to 15 per month.  If you need to upload more than 15 playable ads in a month, [contact us](mailto:adops-support@unity3d.com). 
+
+### Managing creatives
+
+To easily keep track of multiple creatives, you can now upload them in bulk, simultaneously tracking  many files,  creative packs,  and campaigns. You can preload files, easily fine tuning creative packs by mixing and matching files more dynamically. 
+
+#### Uploading multiple creatives at once
+
+To upload multiple video and end card images, so that they are ready to assign to a future creative pack or campaign:
+
+1. From the **Acquire** dashboard, select the app that you want to associate with the creatives you are uploading. 
+1. Click **Creatives** from the left menu.
+1. From the Creatives page, click **Upload**. 
+1. Drag your creative files or browse your computer to upload the required creatives. 
+**Note:** If you are uploading end cards , both portrait and landscape end card types are required. Ensure that both a portrait version and landscape version are uploaded together. If only one end card type is uploaded by mistake, delete it, and re-upload it again with the missing end card type.
+1. Click **Assign language** to set a language for all creatives, or set a language for each creative individually if the language differs. 
+1. Click  **Upload** button to upload your creatives.
+![Uploading.](https://github.com/Applifier/unity-ads/wiki/advertising/bulkuploadcreatives.png)
+1. Click **Back to Creatives** to return to the **Creatives** page. 
+![Uploading Back](https://github.com/Applifier/unity-ads/wiki/advertising/bulkuploadcreativesdone.png)
+
+**Note:** If you see an error, check the following: 
+* The end card must have the correct dimensions for portrait or landscape
+* End cards must be provided for both portrait or landscape version (e.g. if only a portrait end card was uploaded and not the respective landscape end card, an error occurs)
+
+#### Managing uploaded creatives
+
+Use the Creatives page to  track of your creatives and their moderation status. Use the eye icon to preview creatives. 
+
+![Creatives Page](https://github.com/Applifier/unity-ads/wiki/advertising/creativespage.png)
+
+Refer to the “Used in” column to learn: 
+* where creatives are used
+* Which creatives are the most commonly shared resource for campaigns
+* Which creatives may or may not be easily deleted because of their use in other creative packs
+
+You can’t delete a creative from this page because a creative might be tied to multiple creative packs or several apps. See “Delete creatives for an app” to learn how to delete a creative.
+
+#### Deleting creatives 
+
+Delete creatives for an app
+If a creative is already used in one or more campaigns, you must delete the campaigns that use the creative before deleting the creative itself. 
+
+Follow these steps to delete a creative for an app:
+
+1. Find the creative you want to delete, then note where it is used. 
+1. Click **Creative Packs** from the left navigation menu.
+1. Select the campaign(s) that contain the creative you want to delete. 
+1. Click **Delete**. A confirmation window will appear asking you to confirm your deletion. 
+1. Select the “I understand and accept” checkbox and confirm “Delete”. 
+
+![Creatives Page](https://github.com/Applifier/unity-ads/wiki/advertising/confirmdeletecreativepack.png)
+1. Once the creative packs associated with the creative have been deleted, click Creatives from the left navigation menu.
+1. From the Creatives page, select the creative you want to remove, and click **Delete**. If you are still not able to delete a creative, that means you have not yet removed all the creative packs that use this creative. See steps 1-5.
+
 ### Moderation
 All new creative packs undergo a human moderation process when their associated campaigns go live for the first time. Moderators ensure that creatives adhere to Unity's advertising [content policies](https://unity3d.com/legal/advertising-content-policy). They also age rate creatives according to app store publisher guidelines based on scary, violent, or otherwise inappropriate content for an age category. Publishers can [filter the ads](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-filters) that show in their apps based on these ratings.
 
