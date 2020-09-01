@@ -9,3 +9,5 @@ To help publishers save time and energy, Unity provides an updated list of adver
 
 * View the latest list in [JSON](https://skan.mz.unity3d.com/v2/partner/skadnetworks.plist.json) format
 * View the latest list in [XML](https://skan.mz.unity3d.com/v2/partner/skadnetworks.plist.xml) format
+
+For more information, read the Unity Ads iOS 14 [publisher guide](https://unityads.unity3d.com/help/resources/ios14-publisher-guide).
