@@ -218,9 +218,9 @@ Select the edit icon, then select a **Minimum OS version** and a **Maximum OS ve
 Select the edit icon, then check all desired iOS devices. Select **SAVE** to apply your preferences.
 
 ### Limited ad tracking 
-Players with iOS devices can enable the Limited Ad Tracking (LAT) setting on their devices to opt out of interest-based advertising. Use the LAT targeting setting in the dashboard to fine-tune your campaign bidding based on a device’s LAT setting. This allows you to create separate campaigns and bids targeting users with LAT on or off if you value those users differently.
+Players with iOS or Android devices can enable the Limited Ad Tracking (LAT) setting on their devices to opt out of interest-based advertising. Use the LAT targeting setting in the dashboard to fine-tune your campaign bidding based on a device’s LAT setting. This allows you to create separate campaigns and bids targeting users with LAT on or off if you value those users differently.
 
-For more information on the LAT setting, see [Apple’s documentation](https://support.apple.com/en-us/HT202074).
+For more information on the LAT setting, see [Apple’s documentation](https://support.apple.com/en-us/HT202074) or [Google’s documentation](https://support.google.com/ads/answer/2662856?co=GENIE.Platform%3DAndroid&hl=en).
 
 #### Attribution partners and LAT
 
