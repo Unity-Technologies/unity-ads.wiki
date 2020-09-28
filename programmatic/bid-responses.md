@@ -73,38 +73,36 @@ An object subclass extending the `bid` object.
 ### MRAID response 
 ```
 { 
-    "id":"7jrUifdKuw3HDIR9dbqDVJ", 
-    "seatbid":[{ 
-        "bid":[{ 
-            "id":"1234567890123456789", 
-            "impid":"1", 
-            "price":0.78, 
-            "adid":"12345678", 
-            "nurl":"https://secure-datacenter.dsp.com/ab?e=wqT_3FL8Bqh8AwAAAwDWRRUBCKfTuMUFEK7wir7HkaardRiKsMqYu7T-5gUgASotCQAAAQIs8D8R9ihcj8L16D8ZARAQAADwPyEREgApERKoMMm1mAU9uTlA5hRIAlCn0ZoeWJqiRmAAaPbPXnjY0QSAAQGKAQNVU0SSAQEG8FCYAQGgAQGoAQGwAQC4AQPAAQXIAQLCEQDYAQDgAQDwAQCKAnN1ZignYScsIDQ5NjA4NSwgMTQ4NzgwODkzNSk7dWYoD6InLCA2MzM1MDk1MSxCHgAsZycsIDM4MTc1NDQsQh0AAGkBVww0MTQ2OjkA8IeSAuUBIUNpN095d2lhc013SEVLZlJtaDRZQUNDYW9rWXdBRGdBUUFCSTVoUlF5YldZQlZnQVlPSUdhQUJ3QUhnQWdBRUFpQUVBa0FFQm1BRUJvQUVCcUFFRHNBRUF1UUVwaTRpREFBRHdQOEVCS1l1SWd3QUE4RF9KQVFBQUFBQUFBUEFfMlFFCQyIQUR3UC1BDtlmZ2E5UUVBQUNCQW1BS0tocXlzRGFBQ0FMVUMFKQhMMEMFCNBNQUNBTWdDQU5HJ0FOZ0NBT0FDQU9nQ0FQZ0NBSUFEQVpBREFKZ0RBUS4umgIxITdnaUV0dzboAEBtcUpHSUFBb2lvYXNyQTB4QRkA3BQBLtgCAOAC_eA56gI6cGxheS5nb29nbGUuY29tL3N0b3JlL2FwcHMvZGV0YWlscz9pZD1jb20ua2FyYXBwcy59cmFpbmNhYoADAIgDAZADAJgDFKADAaoDAMADkBzIAwDSAygIChIkYzJmNjMwMGItZDQ4Yi00MzcwLTljNTktNjM2OGIyMmM0MGUx2APtuF3dEwDoAwL4AwCABACSBAkvb3BlbnJ0YjKYBACiBA04OS4xODAuNjcuMTY1qAQBsgQMCAAQABigBiC8AzAAuAQAwAQAyAQA0gQNNTAuMy4xMzkuMjEz2gQCCADgBADwBKfRmh6CBRRjb20ua2FyYXBwcy50cmFpbmNhNogFAZgFAKAF_____wUEqAGqBSdVWC1lNTBlYTU5Yy1iNTgwLTQ3ZDAtNWY4MS03OWRjNzhjZjkxNjQ.\\u1134s=eefb9fawb327e7f035f8119da5ay9940689edf0a\\u0026referrer=play.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.karapps.traincab\\u0026pp=${AUCTION_PRICE}", 
-            "adomain":[ "viaplay.fi" ], 
-            "bundle":"com.unityexample.game", 
-            "iurl":"https://secure-datacenter.dsp.com/cr?id=12345678", 
-            "cid":"1234", 
-            "crid":"12345678", 
-            "cat":["IAB3-12", "IAB3-8", "IAB21-2", "IAB10-9", "IAB3", "NEX3-101", "IAB3-11", "IAB3-10", "NEX3-102", "IAB3-5", "IAB3-6"], 
-            "attr":[], 
-            "h":1, 
-            "w":1, 
-            "appid":"1234567890123", 
-            "appname":"Example Game", "storeurl":"https://itunes.apple.com/us/app/trash-dash/id1198634425?mt=8", 
-            "appcategory":["Games"], 
-            "appsubcategory":["Adventure", "Action"] 
-            "ext": { 
-                "unity": { 
-                    "mraidUrl": "",
-                    "crtype": "MRAID display" 
-                } 
-            } 
-        }], 
-        "seat":"1234" 
-    }], 
-    "bidid":"CHYr9b0ODI8OGLpedtfCpuCH", 
-    "cur":"USD", 
+  "id": "7jrUifdKuw3HDIR9dbqDVJ",
+  "seatbid": [{
+    "bid": [{
+      "id": "1234567890123456789",
+      "impid": "1",
+      "price": 0.78,
+      "adid": "12345678",
+      "nurl": "https://secure-datacenter.dsp.com/ab?e=wqT_3FL5gUgASotCQAAAQZjkxNjQ.\\u0026referrer=play.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.any.game\\u0026pp=${AUCTION_PRICE}",
+      "adm": "<img src=\"https://my.impression.com/custom/pixel?1234%3D\" style=\"display: none;\">\n <a href=\"https:/my.custom.click/event?&partner=myDSP\"><div style=\"position: fixed; top:0; left:0; width: 100vw; height: 100vh; background-position: center center; background-image: url('https://ex_assets.com/ad_assets/files/000/897/403/original/.jpg?c=1595511733'); background-size: contain;\"></div></a>\n<script type=\"application/javascript\"> bmTrackViewableChange=function(e){mraid.addEventListener(\"viewableChange\",function(){console.log(\"empty viewableChange.....event\")}),e&&bmSendImpression()},bmSubscribeViewableEvent=function(){bmSendFill(),bmSubscribeClickEvent(),mraid.addEventListener(\"ready\",function(){console.log(\"empty ready event\")}),mraid.isViewable()?bmSendImpression():(mraid.addEventListener(\"viewableChange\",function(){}),mraid.addEventListener(\"viewableChange\",bmTrackViewableChange))},bmSubscribeClickEvent=function(){window.addEventListener(\"click\",function(e){bmSendClick()},!1)};bmAddContextToUrl(),\"loading\"===mraid.getState()?(mraid.addEventListener(\"ready\",function(){}),mraid.addEventListener(\"ready\",bmSubscribeViewableEvent)):bmSubscribeViewableEvent();\n</script>",
+      "adomain": ["viaplay.fi"],
+      "bundle": "com.unityexample.game",
+      "iurl": "https://secure-datacenter.dsp.com/cr?id=12345678",
+      "cid": "1234",
+      "crid": "12345678",
+      "cat": ["IAB3-12", "IAB3-8", "IAB21-2", "IAB10-9", "IAB3", "NEX3-101", "IAB3-11", "IAB3-10", "NEX3-102", "IAB3-5", "IAB3-6"],
+      "attr": [],
+      "h": 320,
+      "w": 480,
+      "appcategory": ["Games"],
+      "appsubcategory": ["Adventure", "Action"],
+      "ext": {
+        "appname": "Example Game",
+        "storeurl": "https://play.google.com/store/apps/details?id=com.unityexample.game",
+        "crtype": "MRAID 2.0"
+      }
+    }],
+    "seat": "1234"
+  }],
+  "bidid": "CHYr9b0ODI8OGLpedtfCpuCH",
+  "cur": "USD",
 } 
  ``` 
 
