@@ -176,7 +176,6 @@ An object class that describes the end user’s device. For more information, se
         "ifa": "ab12c456-78de-90f1-ghi2-j3kl4567890m", 
         "make": "Apple", 
         "model": "iPhone", 
-        "lmt": 0, 
         "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_0 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Mobile/14A345", 
         "os": "ios", 
         "ip": "12.34.5.6", 
@@ -241,7 +240,6 @@ An object class that describes the end user’s device. For more information, se
      	    "type": 2, 
      	    "utcoffset": 180 
         }, 
-   	"lmt": 1, 
    	"ip": "12.34.5.6", 
    	"devicetype": 5, 
    	"model": "iPad5,3", 
