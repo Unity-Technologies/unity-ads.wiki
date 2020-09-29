@@ -33,9 +33,9 @@ public class UnityAdsManager : MonoBehaviour
         ShowOptions options = new ShowOptions();
 
         // setting the server ID
-        options.gamerSid = "example";
+        options.gamerSid = "your-side-id";
 
-        Advertisement.Show (placement, options);
+        Advertisement.Show(placementID, options);
     }
 }
 ```
