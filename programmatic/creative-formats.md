@@ -57,8 +57,8 @@ The following are requirements for video ads:
     * Video file sizes less than 20 MB. 
 * Unity supports companion ads that appear after the initial video ad completes:  
     * `<StaticResource>` as an image/jpeg, image/jpg, image/gif, or image/png. 
+    * `<HTMLResource>` as a "snippet" of HTML code. 
 * For click events, the click-through URL should be a single item, while the click-tracking URL may be multiple items.  
-    * `<CompanionClickTracking>` is not currently supported, but may be in the future.
     * Landscape dimensions are 480 x 320 pixels. 
     * Portrait dimensions are 320 x 480 pixels.
 *  For error reporting, Unity fires an `<Error>` tracking URL with an associated error code: 
