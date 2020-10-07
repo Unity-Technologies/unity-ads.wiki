@@ -13,8 +13,14 @@ Manage Placements from the Developer Dashboard:
 1. From the **Monetize** tab of the dashboard, click Explore. 
 ![New dash](https://github.com/Applifier/unity-ads/wiki/monetization/mz-button-new.png)
 
-2. Select **Monetization** from the left navigation bar to view a list of your Project's monetization options.
-3. Select __Placements__ to manage and create ad Placements.
+The Monetization page appears. 
+
+2. Click **Projects**, then enter a project name in the search bar to find the project you want. (Note that after you've entered one project, you can switch to other projects from the top menu.
+
+3. Expand the Monetization menu, then choose **Placements**, or **Placement Management**. 
+
+![New mz menu](https://github.com/Applifier/unity-ads/wiki/monetization/placemen ts-project-menus.png)
+
 
 ## Creating new Placements
 To create a new __Placement__, click **ADD PLACEMENT** to open the **Add new placement** configuration window.
