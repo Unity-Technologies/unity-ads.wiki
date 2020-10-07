@@ -19,8 +19,7 @@ The Monetization page appears.
 
 3. Expand the Monetization menu, then choose **Placements**, or **Placement Management**. 
 
-![New mz menu](https://github.com/Applifier/unity-ads/wiki/monetization/placemen ts-project-menus.png)
-
+![New mz menu](https://github.com/Applifier/unity-ads/wiki/monetization/mz-placement-menu.png)
 
 ## Creating new Placements
 To create a new __Placement__, click **ADD PLACEMENT** to open the **Add new placement** configuration window.
