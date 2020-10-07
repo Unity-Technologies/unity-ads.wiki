@@ -26,7 +26,7 @@ To create a new __Placement__, click **Placements** from the Monetization menu o
 
 Click the icon for video or rewarded video to modify information about each type. Click the gear to change the type of placement choice that appears by default. 
 
-![New placement types](https://github.com/Applifier/unity-ads/wiki/monetization/placements-manage-border.png)
+![New placement types](https://github.com/Applifier/unity-ads/wiki/monetization/placements-manag-border.png)
 
 The **Placement name** you specify auto-generates a __Placement ID__, which you call in your code implementation. Note that you can change Placement name later, but once you create the Placement, you cannot change the corresponding ID.
 
