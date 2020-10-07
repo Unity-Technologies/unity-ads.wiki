@@ -8,7 +8,7 @@ Sort: 2
 __Placements__ are triggered events within your game that display monetization content. In this guide, you’ll learn how to configure, implement, and personalize Placements. 
 
 ## Managing Placements
-Manage Placements from the Developer Dashboard:
+Manage Placements from the Monetization page:
 
 1. From the **Monetize** tab of the dashboard, click Explore. 
 ![New dash](https://github.com/Applifier/unity-ads/wiki/monetization/mz-button-new.png)
@@ -19,10 +19,14 @@ The Monetization page appears.
 
 3. Expand the Monetization menu, then choose **Placements**, or **Placement Management**. 
 
-![New mz menu](https://github.com/Applifier/unity-ads/wiki/monetization/mz-placement-menu.png)
+![New mz menu](https://github.com/Applifier/unity-ads/wiki/monetization/mz-placements-menu.png)
 
 ## Creating new Placements
-To create a new __Placement__, click **ADD PLACEMENT** to open the **Add new placement** configuration window.
+To create a new __Placement__, click **Placements** from the Monetization menu on the Monetization page. 
+
+Click the icon for video or rewarded video to modify information about each type. Click the gear to change the type of placement choice that appears by default. 
+
+![New placement types](https://github.com/Applifier/unity-ads/wiki/monetization/placements-manage-border.png)
 
 The **Placement name** you specify auto-generates a __Placement ID__, which you call in your code implementation. Note that you can change Placement name later, but once you create the Placement, you cannot change the corresponding ID.
 
