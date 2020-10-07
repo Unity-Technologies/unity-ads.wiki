@@ -24,7 +24,9 @@ The Monetization page appears.
 ## Creating new Placements
 To create a new __Placement__, click **Placements** from the Monetization menu on the Monetization page. 
 
-Click the icon for video or rewarded video to modify information about each type. Click the gear to change the type of placement choice that appears by default. 
+* Click the icon for video or rewarded video to modify information about each type. 
+* Click the gear to change the type of placement choice that appears by default. 
+* Click **ADD PLACEMENT** to begin adding information about a new placement. 
 
 ![New placement types](https://github.com/Applifier/unity-ads/wiki/monetization/placements-manag-border.png)
 
