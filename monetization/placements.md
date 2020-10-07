@@ -11,7 +11,7 @@ __Placements__ are triggered events within your game that display monetization c
 Manage Placements from the Developer Dashboard:
 
 1. From the **Monetize** tab of the dashboard, click Explore. 
-![New Dashboard ](https://github.com/Applifier/unity-ads/wiki/resources/MonetizeNewButton.png)
+![New Dashboard ](https://github.com/Applifier/unity-ads/wiki/MonetizeNewButton.png)
 
 2. Select **Monetization** from the left navigation bar to view a list of your Project's monetization options.
 3. Select __Placements__ to manage and create ad Placements.
