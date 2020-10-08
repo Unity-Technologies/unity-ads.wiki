@@ -3,6 +3,7 @@ Title: Dashboard guide
 Sort: 1
 */
 
+NOTE: This document is in the process of being updated to reflect the new centralized Unified Dashboard design. Refer to the [New Dashboard Guide](https://unityads.unity3d.com/help/The-New-Dashboard) to learn about the highlights and how to navigate the new dashboard. 
 
 The **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) provides tools to manage monetization across your Unity Projects. From the dashboard, you can configure [Placements](https://unityads.unity3d.com/help/monetization/placements), filters, test devices, IAP Product Catalogs, and revenue reports to maximize your earning potential.
 
