@@ -3,6 +3,7 @@ Title: Monetization statistics
 Sort: 3
 */
 
+NOTE: This document is in the process of being updated to reflect the new centralized Unified Dashboard design. Refer to the [New Dashboard Guide](https://unityads.unity3d.com/help/The-New-Dashboard) to learn about the highlights and how to navigate the new dashboard. 
 
 ## Overview
 Unity Ads provides robust reporting tools for analyzing your monetization metrics. There are three reporting methods, outlined below:
