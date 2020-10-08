@@ -4,6 +4,7 @@ Description: An overview of the various content types you can show through Place
 Sort: 3 
 */
 
+NOTE: This document is in the process of being updated to reflect the new centralized Unified Dashboard design. Refer to the [New Dashboard Guide](https://unityads.unity3d.com/help/The-New-Dashboard) to learn about the highlights and how to navigate the new dashboard. 
 
 ## Overview
 Unity’s [Personalized Placements](https://unityads.unity3d.com/help/monetization/placements#personalized-placements) optimize revenue by intelligently serving a mix of engaging content to the right player at the right time. Get to know the various content types, and learn how to deploy them in your monetization strategy.   
