@@ -27,4 +27,4 @@ If you don't see the new dashboard:
 
 ![ChangeBack](https://github.com/Applifier/unity-ads/wiki/monetization/revert-old-dash.png)
 
-## Watch this space: this document will continue to be updated 
+**Note: **Please watch this space: this document will continue to be updated with tips and information about the transition
