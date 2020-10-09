@@ -53,7 +53,7 @@ Click ** Explore** to navigate through an option.
 #### Monetization
 * Monetize
  
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-mz.png" width="400" height="200"">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-mz.png" width="400" height="200">
 
 #### Analytics 
 * Analytics
