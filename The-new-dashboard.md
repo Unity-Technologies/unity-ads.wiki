@@ -1,4 +1,4 @@
-# The New Unified Dashboard 
+# The New Unified dashboard 
 
 The new unified [dashboard](https://dashboard.unity3d.com) will help you find everything you need from one place. 
 
