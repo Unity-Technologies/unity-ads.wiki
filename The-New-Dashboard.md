@@ -32,8 +32,6 @@ If you don't see the new dashboard:
 ## A tour of the new dashboard
 When you launch the new dashboard, you can scroll to see all options, or use the top menu to see a smaller set of options. 
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/dash-all-border.png" width="500" height="500">
-
 ### Exploring Unity Services
 You can click directly to the item you want, or use the shortcut menu (notice the arrow key that reveals more options): 
 
@@ -69,10 +67,7 @@ Click ** Explore** to navigate through an option.
 
 #### Multiplayer
 * Multiplay 
-* Matchmaker  
 * Vivox
-
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-multiplayer.png" width="400" height="200">
   
 #### Backend
 * Cloud Content Delivery 
