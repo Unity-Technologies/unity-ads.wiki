@@ -39,7 +39,7 @@ You can click directly to the item you want, or use the shortcut menu (notice th
 
 ![Dash-menu](https://github.com/Applifier/unity-ads/wiki/monetization/explore-part1.png)
 
-Click explore to navigate through the option.
+Click ** Explore** to navigate through an option.
 
 #### All Solutions
 * Displays all
@@ -86,7 +86,6 @@ Click explore to navigate through the option.
 * GameTune
 
 <img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-player.png" width="200" height="100">
- 
  
 #### For more information
 
