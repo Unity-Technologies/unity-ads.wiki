@@ -4,7 +4,7 @@ The new unified [dashboard](https://dashboard.unity3d.com) will help you find ev
 
 When you start, you'll see the welcome page.
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/dash-welcome-border.png" width="500" height="200">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/dash-welcome-border.png" width="400" height="300">
 
 We'll talk about the parts of the dashboard in updates to this doc, but for now, here are some quick tips.
 
@@ -32,7 +32,7 @@ If you don't see the new dashboard:
 ## A tour of the dashboard
 When you launch the new dashboard, you can scroll to see all options, or use the top menu to see a smaller set of options. 
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/dash-all-border.png" width="600" height="300">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/dash-all-border.png" width="500" height="500">
 
 ### Exploring Unity Services
 You can click directly to the item you want, or use the shortcut menu (notice the arrow key that reveals more options): 
