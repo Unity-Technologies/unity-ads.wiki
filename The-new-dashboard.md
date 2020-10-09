@@ -48,44 +48,44 @@ Click ** Explore** to navigate through an option.
 * Acquire
 * Game Growth
  
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-grow.png" width="300" height="250">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-grow.png" width="400" height="200">
 
 #### Monetization
 * Monetize
  
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-mz.png" width="300" height="250">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-mz.png" width="400" height="200"">
 
 #### Analytics 
 * Analytics
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-analytics.png" width="300" height="250">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-analytics.png" width="400" height="200">
  
 #### Devops
 * Cloud Build
 * Cloud Diagnostics 
 * Collaborate
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-devops.png" width="300" height="250">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-devops.png" width="400" height="200">
 
 #### Multiplayer
 * Multiplay 
 * Matchmaker  
 * Vivox
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-multiplayer.png" width="300" height="250">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-multiplayer.png" width="400" height="200">
   
 #### Backend
 * Cloud Content Delivery 
 * Remote Config
 * Game Simulation
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-backend.png" width="300" height="250">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-backend.png" width="400" height="200">
  
 #### Player Engagement
 * Delta DNA  
 * GameTune
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-player.png" width="300" height="250">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-player.png" width="400" height="200">
  
 #### For more information
 
