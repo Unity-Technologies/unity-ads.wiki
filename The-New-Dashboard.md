@@ -31,6 +31,8 @@ If you don't see the new dashboard:
 When you launch the new dashboard, you can scroll to see all options, or use the top menu to see a smaller set of options. 
 
 ![Dash](https://github.com/Applifier/unity-ads/wiki/monetization/dash-all-border.png)
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/dash-all-border.png" width="300" height="100">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/dash-all-border.png" width="300" height="300">
 
 ### Exploring Unity Services
 You can click directly to the item you want, or use the shortcut menu (notice the arrow key that reveals more options): 
@@ -47,6 +49,7 @@ Click explore to navigate through the option.
 * Game Growth
  
 ![Explore Grow](https://github.com/Applifier/unity-ads/wiki/monetization/explore-grow.png)
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-grow.png" width="200" height="100">
 
 #### Monetization
 * Monetize
