@@ -29,7 +29,7 @@ If you don't see the new dashboard:
 ![ChangeBack](https://github.com/Applifier/unity-ads/wiki/monetization/revert-old-dash.png)
 
 
-## A tour of the dashboard
+## A tour of the new dashboard
 When you launch the new dashboard, you can scroll to see all options, or use the top menu to see a smaller set of options. 
 
 <img src="https://github.com/Applifier/unity-ads/wiki/monetization/dash-all-border.png" width="500" height="500">
@@ -86,7 +86,7 @@ Click ** Explore** to navigate through an option.
 * GameTune
 
 <img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-player.png" width="400" height="200">
- 
+
 #### For more information
 
 **Note: **Please watch this space: this document will continue to be updated with tips and information about the transition
