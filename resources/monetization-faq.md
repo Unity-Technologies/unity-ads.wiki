@@ -14,7 +14,7 @@ Sort: 100
 #### [Can the daily number of available ads be limited?](https://unityads.unity3d.com/help/resources/statistics#fill-rate)
 #### [Can Unity Ads be implemented through mediation?](https://unityads.unity3d.com/help/monetization/getting-started)
 #### What are the requirements for participating in the Google Designed for Families program or the Apple Kids Category?
-You must onfigure your [**Age designation** setting](https://unityads.unity3d.com/help/resources/dashboard-guide#project-info) to **This app is directed to children under the age of 13**, and your [age limit filters](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-filters) to **Do not show ads rated 13+** or stricter.
+You must configure your [**Age designation** setting](https://unityads.unity3d.com/help/resources/dashboard-guide#project-info) to **This app is directed to children under the age of 13**, and your [age limit filters](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-filters) to **Do not show ads rated 13+** or stricter.
 #### Why are Personalized Placements and IAP Promo being deprecated?
 Unity has deprecated Personalized Placements and IAP Promo in order to reallocate resources for two recent live ops acquisitions, deltaDNA and ChilliConnect. Incorporating these companies will provide a holistic platform with which to engage players, improve user experiences, increase retention, and build robust, profitable businesses. If you've already implemented IAP Promo or Personalized Placements, they will continue to function normally until March 31, 2020. This allows ample time to remove them from your game. After March 31st, these features will be removed from the developer dashboard.
 
@@ -30,7 +30,7 @@ We encourage you to read about deltaDNA’s robust [CRM and messaging tool](http
 #### [Is revenue earned by completed views, or based on installs?](https://unityads.unity3d.com/help/resources/best-practices#understanding-how-ads-generate-revenue)
 #### [How much money can I expect to make with my game?](https://unityads.unity3d.com/help/resources/revenue-and-payment#monetization-factors)
 #### What is Authorized Sellers for Apps? 
-Authorized Sellers for Apps (app-ads.txt) is an [IAB](https://www.iab.com/) initiative to combat fraud and create transparency in the advertising ecosystem. While implementing app-ads.txt is not manadatory, failing to do so will cause developers to lose significant revenue. For more information, see documentation on [app-ads.txt support](https://unityads.unity3d.com/help/resources/app-ads-txt-support).
+Authorized Sellers for Apps (app-ads.txt) is an [IAB](https://www.iab.com/) initiative to combat fraud and create transparency in the advertising ecosystem. While implementing app-ads.txt is not mandatory, failing to do so will cause developers to lose significant revenue. For more information, see documentation on [app-ads.txt support](https://unityads.unity3d.com/help/resources/app-ads-txt-support).
 
 ## Payment FAQs
 #### [How does the payment process work?](https://unityads.unity3d.com/help/resources/revenue-and-payment#payment)
