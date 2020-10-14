@@ -4,7 +4,7 @@ The new unified [dashboard](https://dashboard.unity3d.com) will help you find ev
 
 When you start, you'll see the welcome page.
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/dash-welcome-border.png" width="400" height="300">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/dash-welcome-border.png" width="400" height="300" text-align="left">
 
 We'll talk about the parts of the dashboard in updates to this doc, but for now, here are some quick tips.
 
@@ -46,7 +46,7 @@ Click ** Explore** to navigate through an option.
 * Acquire
 * Game Growth
  
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-grow.png" width="400" height="200">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/explore-grow.png" width="400" height="200" text-align="left">
 
 #### Monetization
 * Monetize
