@@ -3,7 +3,7 @@ Title: Revenue and payment
 Sort: 5
 */
 
-NOTE: This document is in the process of being updated to reflect the new centralized Unified Dashboard design. Refer to the [New Dashboard Guide](https://unityads.unity3d.com/help/The-New-Dashboard) to learn about the highlights and how to navigate the new dashboard. 
+NOTE: This document is in the process of being updated to reflect the new centralized Unified Dashboard design. Refer to the [Unified Dashboard Guide](https://unityads.unity3d.com/help/resources/dashboard-guide) to learn about the highlights and how to navigate the unified dashboard. 
 
 ## Earning revenue
 Unity Ads generates revenue by displaying paid advertisements in your game. The more traffic and [impressions](https://unityads.unity3d.com/help/resources/statistics#terminology) your game creates, the more money you can earn.
