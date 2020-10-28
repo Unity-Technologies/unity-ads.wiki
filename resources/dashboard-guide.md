@@ -8,8 +8,8 @@ Sort: 1
 The new Unity Dashboard design unifies all your Unity services in a single interface, allowing you to navigate between them with greater ease and convenience. This document will guide you through the highlights, new features, and navigation flows of the new dashboard. 
 As you get used to navigating the redesigned dashboard, it might be helpful to occasionally switch to the previous version for reference or comparison. During the beta period, you can freely switch between dashboards by selecting your user profile icon, then **Revert to Old Dashboard** from the dropdown (or **Try the new beta dashboard** to switch back).
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/returnToOld.PNG" width="192" height="175" display="inline">
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/returnToNew.PNG" width="192" height="175" display="inline">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/returnToOld.PNG" width="250" height="225" display="inline !important">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/returnToNew.PNG" width="250" height="225" display="inline !important">
 
 For detailed information about each dashboard page, skip to the dashboard walkthrough.
 
@@ -60,7 +60,7 @@ The dedicated Settings menu item lets you go directly to an Organization’s or 
 #### Select project 
 Switch between projects at any time from any page, directly from the header menu.
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newSwitchProject.PNG" width="250" height="200">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newSwitchProject.PNG" width="550" height="500">
 
 #### Create project
 Click Create project at any time from any page, directly from the header menu.
