@@ -36,26 +36,26 @@ The header menu persists throughout the dashboard, so you can access its tools a
 
 The overflow menu (☰) now includes navigation to all services from anywhere in the dashboard,  organized by service category.
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newProductCategorization.PNG" width="450" height="400">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newProductCategorization.PNG" width="550" height="500">
 
 The navigation menu offers more intuitive workflows with project-level navigation to distinguish between Organization- and project-level operations. Select any service to expand its context menu and choose an operation specific to your Organization or desired project.
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newProjetNav.PNG" width="250" height="400">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newProjetNav.PNG" width="550" height="600">
 
 Menu personalization lets you customize the navigation menu. Pin, hide, and reorder menu items for a cleaner interface with quick access to frequently used items.
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newServicePinning.PNG" width="250" height="200">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newServicePinning.PNG" width="550" height="500">
 
 #### Billing
 
 Select **Billing** to manage your Organization’s invoices, or purchase Unity Game Simulation, Cloud Content Delivery, and Unity Simulation services directly from the Unity Dashboard.
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newBilling.PNG" width="250" height="300"> 
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newBilling.PNG" width="550" height="575">
 
 #### Modify Settings
 The dedicated Settings menu item lets you go directly to an Organization’s or project’s settings.
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newSettings.PNG" width="250" height="400">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newSettings.PNG" width="550" height="600">
 
 #### Select project 
 Switch between projects at any time from any page, directly from the header menu.
@@ -65,12 +65,12 @@ Switch between projects at any time from any page, directly from the header menu
 #### Create project
 Click Create project at any time from any page, directly from the header menu.
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newCreateProjectButton.PNG" width="250" height="250">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newCreateProjectButton.PNG" width="550" height="500">
 
 #### Contact support
 Click the help icon in the header menu to contact support.
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newSupport.PNG">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newSupport.PNG" width="550" height="500">
 
 # Monetize Dashboard
 
