@@ -3,19 +3,81 @@ Title: Dashboard guide
 Sort: 1
 */
 
-NOTE: This document is in the process of being updated to reflect the new centralized Unified Dashboard design. Refer to the [Unified Dashboard Guide](https://unityads.unity3d.com/help/resources/dashboard-guide) to learn about the highlights and how to navigate the unified dashboard. 
+## Dashboard redesign
 
-The **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) provides tools to manage monetization across your Unity Projects. From the dashboard, you can configure [Placements](https://unityads.unity3d.com/help/monetization/placements), filters, test devices, IAP Product Catalogs, and revenue reports to maximize your earning potential.
+The new Unity Dashboard design unifies all your Unity services in a single interface, allowing you to navigate between them with greater ease and convenience. This document will guide you through the highlights, new features, and navigation flows of the new dashboard. 
+As you get used to navigating the redesigned dashboard, it might be helpful to occasionally switch to the previous version for reference or comparison. During the beta period, you can freely switch between dashboards by selecting your user profile icon, then Revert to Old Dashboard from the dropdown (or Try the new beta dashboard to switch back).
 
-## Organization-level navigation
-By default, you enter the dashboard at the Organization level (for more information, see [Unity Organizations](https://docs.unity3d.com/2018.1/Documentation/Manual/OrgsUnityOrganizations.html)). The information on the **Operate** landing page applies to your entire Organization, rather than a specific Project. 
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/returnToOld.PNG" width="96" height="87">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/returnToNew.PNG" width="96" height="87">
 
-![Org-level navigation for the Operate dashboard](https://github.com/Applifier/unity-ads/wiki/resources/OrgNav.png)
+For detailed information about each dashboard page, skip to the dashboard walkthrough.
 
-Use the left navigation bar to select your desired option.
+### What’s new?
+If you’re wondering what’s new in the Unity Dashboard, take a guided tour to learn about the new layout and navigation. 
 
-### Dashboard
-Select Dashboard from the left navigation bar to display your Organization’s at-a-glance revenue report. The overview shows the following performance metrics across your Organization’s entire Project portfolio:
+To start, select the help icon, then **Dashboard tour**.
+
+
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newDashboardTour.PNG" width="325" height="138">
+
+### Home page
+
+The new homepage lets you explore all Unity services available to you, along with a description and link to each service. You can filter which services to display by category, using the ribbon navigation. 
+
+For example, if you select **Backend** from the ribbon, the landing page only displays Unity backend services to explore.
+
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/backendRibbon.PNG" width="460" height="154">
+
+### Header menu
+
+The header menu persists throughout the dashboard, so you can access its tools at any time, from anywhere in your workflow.
+
+### Navigation menu
+
+The overflow menu (☰) now includes navigation to all services from anywhere in the dashboard,  organized by service category.
+
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newProductCategorization.PNG">
+
+The navigation menu offers more intuitive workflows with project-level navigation to distinguish between Organization- and project-level operations. Select any service to expand its context menu and choose an operation specific to your Organization or desired project.
+
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newProjetNav.PNG">
+
+Menu personalization lets you customize the navigation menu. Pin, hide, and reorder menu items for a cleaner interface with quick access to frequently used items.
+
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newServicePinning.PNG">
+
+#### Billing
+
+Select **Billing** to manage your Organization’s invoices, or purchase Unity Game Simulation, Cloud Content Delivery, and Unity Simulation services directly from the Unity Dashboard.
+
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newBilling.PNG"> 
+
+#### Modify Settings
+The dedicated Settings menu item lets you go directly to  an Organization’s or project’s settings.
+
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newSettings.PNG">
+
+#### Select project 
+Switch between projects at any time from any page, directly from the header menu.
+
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newSwitchProject.PNG">
+
+#### Create project
+Click Create project at any time from any page, directly from the header menu.
+
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newCreateProjectButton.PNG">
+
+#### Contact support
+Click the help icon in the header menu to contact support.
+
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newSupport.PNG">
+
+# Monetize Dashboard
+
+Note: In the prior dashboard, you would have reached most of the features described in this section by selecting Operate. We are currently updating the documentation to reflect the new changes.  
+
+Select Monetize from the left navigation bar or the unified dashboard to display your Organization’s at-a-glance revenue report. The overview shows the following performance metrics across your Organization’s entire Project portfolio:
 
 * Ad revenue over the last 24 hours
 * Ad revenue over the last 30 days
