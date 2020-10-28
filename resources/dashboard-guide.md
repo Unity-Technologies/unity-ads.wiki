@@ -26,7 +26,7 @@ The new homepage lets you explore all Unity services available to you, along wit
 
 For example, if you select **Backend** from the ribbon, the landing page only displays Unity backend services to explore.
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/backendRibbon.PNG" width="460" height="154">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/backendRibbon.PNG" width="612" height="204">
 
 #### Header menu
 
@@ -36,7 +36,7 @@ The header menu persists throughout the dashboard, so you can access its tools a
 
 The overflow menu (☰) now includes navigation to all services from anywhere in the dashboard,  organized by service category.
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newProductCategorization.PNG">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/newProductCategorization.PNG" width="450" height="400">
 
 The navigation menu offers more intuitive workflows with project-level navigation to distinguish between Organization- and project-level operations. Select any service to expand its context menu and choose an operation specific to your Organization or desired project.
 
