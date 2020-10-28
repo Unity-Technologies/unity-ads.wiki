@@ -3,7 +3,7 @@ Title: app-ads.txt support
 Sort: 7  
 */
 
-NOTE: This document is in the process of being updated to reflect the new centralized Unified Dashboard design. Refer to the [New Dashboard Guide](https://unityads.unity3d.com/help/The-New-Dashboard) to learn about the highlights and how to navigate the new dashboard. 
+NOTE: This document is in the process of being updated to reflect the new centralized Unified Dashboard design. Refer to the [Unified Dashboard Guide](https://unityads.unity3d.com/help/resources/dashboard-guide) to learn about the highlights and how to navigate the unified dashboard. 
 
 ## Overview
 app-ads.txt is an [IAB](https://www.iab.com/) initiative to combat fraud and create transparency in the advertising ecosystem. App developers host the _app-ads.txt_ file on their site, which lists the developer’s authorized sellers. Brand advertisers and demand-side platforms (DSPs) scrape the file and cross-reference it when they buy ad inventory programmatically via exchanges, supply-side platforms (SSPs), and ad networks to verify the legitimacy of the sellers they bought the app inventory from. 
