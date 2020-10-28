@@ -5,7 +5,8 @@ Sort: 1
 
 ## Dashboard redesign
 
-The new Unity Dashboard design unifies all your Unity services in a single interface, allowing you to navigate between them with greater ease and convenience. This document will guide you through the highlights, new features, and navigation flows of the new dashboard. 
+The new [Unity Dashboard](https://dashboard.unity3d.com/) design unifies all your Unity services in a single interface, allowing you to navigate between them with greater ease and convenience. This document will guide you through the highlights, new features, and navigation flows of the new dashboard. 
+
 As you get used to navigating the redesigned dashboard, it might be helpful to occasionally switch to the previous version for reference or comparison. During the beta period, you can freely switch between dashboards by selecting your user profile icon, then **Revert to Old Dashboard** from the dropdown (or **Try the new beta dashboard** to switch back).
 
 <img src="https://github.com/Applifier/unity-ads/wiki/monetization/returnToOld.PNG" width="250" height="225">
@@ -13,14 +14,14 @@ As you get used to navigating the redesigned dashboard, it might be helpful to o
 
 For detailed information about each dashboard page, skip to the dashboard walkthrough.
 
-### What’s new?
+## What’s new?
 If you’re wondering what’s new in the Unity Dashboard, take a guided tour to learn about the new layout and navigation. 
 
 To start, select the help icon, then **Dashboard tour**.
 
 <img src="https://github.com/Applifier/unity-ads/wiki/monetization/newDashboardTour.PNG" width="325" height="138">
 
-#### Home page
+### Home page
 
 The new homepage lets you explore all Unity services available to you, along with a description and link to each service. You can filter which services to display by category, using the ribbon navigation. 
 
@@ -28,13 +29,13 @@ For example, if you select **Backend** from the ribbon, the landing page only di
 
 <img src="https://github.com/Applifier/unity-ads/wiki/monetization/backendRibbon.PNG" width="612" height="204">
 
-#### Header menu
+### Header menu
 
 The header menu persists throughout the dashboard, so you can access its tools at any time, from anywhere in your workflow.
 
 #### Navigation menu
 
-The overflow menu (☰) now includes navigation to all services from anywhere in the dashboard,  organized by service category.
+The overflow menu (☰) now includes navigation to all services from anywhere in the dashboard, organized by service category.
 
 <img src="https://github.com/Applifier/unity-ads/wiki/monetization/newProductCategorization.PNG" width="550" height="500">
 
@@ -46,18 +47,18 @@ Menu personalization lets you customize the navigation menu. Pin, hide, and reor
 
 <img src="https://github.com/Applifier/unity-ads/wiki/monetization/newServicePinning.PNG" width="550" height="500">
 
-#### Billing
+#### Manage Billing
 
 Select **Billing** to manage your Organization’s invoices, or purchase Unity Game Simulation, Cloud Content Delivery, and Unity Simulation services directly from the Unity Dashboard.
 
 <img src="https://github.com/Applifier/unity-ads/wiki/monetization/newBilling.PNG" width="550" height="575">
 
 #### Modify Settings
-The dedicated Settings menu item lets you go directly to an Organization’s or project’s settings.
+The dedicated **Settings** menu item lets you go directly to an Organization’s or project’s settings.
 
 <img src="https://github.com/Applifier/unity-ads/wiki/monetization/newSettings.PNG" width="550" height="600">
 
-#### Select project 
+#### Project Selector
 Switch between projects at any time from any page, directly from the header menu.
 
 <img src="https://github.com/Applifier/unity-ads/wiki/monetization/newSwitchProject.PNG" width="550" height="500">
@@ -74,7 +75,7 @@ Click the help icon in the header menu to contact support.
 
 # Monetize Dashboard
 
-**Note:** In the prior dashboard, you would have reached most of the features described in this section by selecting **Operate**. We are currently updating the documentation to reflect the new changes.  
+**Note:** In the prior dashboard, you would have accessed most of the features described in this section by selecting **Operate**. We are currently updating the documentation to reflect the new changes.  
 
 Select Monetize from the left navigation bar or the unified dashboard to display your Organization’s at-a-glance revenue report. The overview shows the following performance metrics across your Organization’s entire Project portfolio:
 
