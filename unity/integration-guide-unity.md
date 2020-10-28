@@ -4,7 +4,7 @@ Description: A guide to integrating Unity Ads in Unity (C#)
 Sort: 1 
 */
 
-NOTE: This document is in the process of being updated to reflect the new centralized Unified Dashboard design. Refer to the [New Dashboard Guide](https://unityads.unity3d.com/help/The-New-Dashboard) to learn about the highlights and how to navigate the new dashboard. 
+NOTE: This document is in the process of being updated to reflect the new centralized Unified Dashboard design. Refer to the [Unified Dashboard Guide](https://unityads.unity3d.com/help/resources/dashboard-guide) to learn about the highlights and how to navigate the unified dashboard. 
 
 ## Overview
 This guide covers integration for implementing Unity Ads in your made-with-Unity game.
