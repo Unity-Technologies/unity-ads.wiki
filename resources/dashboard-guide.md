@@ -21,7 +21,7 @@ To start, select the help icon, then **Dashboard tour**.
 
 <img src="https://github.com/Applifier/unity-ads/wiki/monetization/newDashboardTour.PNG" width="325" height="138">
 
-### Home page
+#### Home page
 
 The new homepage lets you explore all Unity services available to you, along with a description and link to each service. You can filter which services to display by category, using the ribbon navigation. 
 
@@ -29,11 +29,11 @@ For example, if you select **Backend** from the ribbon, the landing page only di
 
 <img src="https://github.com/Applifier/unity-ads/wiki/monetization/backendRibbon.PNG" width="460" height="154">
 
-### Header menu
+#### Header menu
 
 The header menu persists throughout the dashboard, so you can access its tools at any time, from anywhere in your workflow.
 
-### Navigation menu
+#### Navigation menu
 
 The overflow menu (☰) now includes navigation to all services from anywhere in the dashboard,  organized by service category.
 
