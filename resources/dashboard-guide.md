@@ -8,8 +8,8 @@ Sort: 1
 The new Unity Dashboard design unifies all your Unity services in a single interface, allowing you to navigate between them with greater ease and convenience. This document will guide you through the highlights, new features, and navigation flows of the new dashboard. 
 As you get used to navigating the redesigned dashboard, it might be helpful to occasionally switch to the previous version for reference or comparison. During the beta period, you can freely switch between dashboards by selecting your user profile icon, then Revert to Old Dashboard from the dropdown (or Try the new beta dashboard to switch back).
 
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/returnToOld.PNG" width="96" height="87">
-<img src="https://github.com/Applifier/unity-ads/wiki/monetization/returnToNew.PNG" width="96" height="87">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/returnToOld.PNG" width="192" height="175" display="inline">
+<img src="https://github.com/Applifier/unity-ads/wiki/monetization/returnToNew.PNG" width="192" height="175" display="inline">
 
 For detailed information about each dashboard page, skip to the dashboard walkthrough.
 
@@ -17,7 +17,6 @@ For detailed information about each dashboard page, skip to the dashboard walkth
 If you’re wondering what’s new in the Unity Dashboard, take a guided tour to learn about the new layout and navigation. 
 
 To start, select the help icon, then **Dashboard tour**.
-
 
 <img src="https://github.com/Applifier/unity-ads/wiki/monetization/newDashboardTour.PNG" width="325" height="138">
 
