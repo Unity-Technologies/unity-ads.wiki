@@ -79,5 +79,5 @@ Any non-compliance with this requirement will result in the partner not receivin
 ```
 # iOS 14 support
 
-Please see this (guide)[https://unityads.unity3d.com/help/programmatic/ios14Support] for guidance regarding the upcoming iOS 15 release.
+Please see this [guide](https://unityads.unity3d.com/help/programmatic/ios14Support) for guidance regarding the upcoming iOS 15 release.
 
