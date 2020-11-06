@@ -3,8 +3,6 @@ Title: app-ads.txt support
 Sort: 7  
 */
 
-NOTE: This document is in the process of being updated to reflect the new centralized Unified Dashboard design. Refer to the [Unified Dashboard Guide](https://unityads.unity3d.com/help/resources/dashboard-guide) to learn about the highlights and how to navigate the unified dashboard. 
-
 ## Overview
 app-ads.txt is an [IAB](https://www.iab.com/) initiative to combat fraud and create transparency in the advertising ecosystem. App developers host the _app-ads.txt_ file on their site, which lists the developer’s authorized sellers. Brand advertisers and demand-side platforms (DSPs) scrape the file and cross-reference it when they buy ad inventory programmatically via exchanges, supply-side platforms (SSPs), and ad networks to verify the legitimacy of the sellers they bought the app inventory from. 
 
@@ -17,12 +15,11 @@ For more information, read the [IAB Teach Lab spec](https://iabtechlab.com/wp-co
 ## Implementation
 Unity provides the list of approved sellers, making it easy to implement this specification for your game. See the screenshot below.
 
-1. From the [Operate dashboard](https://operate.dashboard.unity3d.com), select **Settings**, then scroll to the **app-ads.txt** section. 
+1. Click **Monetize** from the unityDashboard. 
+2. From the Monetize menu, select **Settings**, then scroll to the **app-ads.txt** section. 
 2. Copy the list of sellers from the dashboard.
 3. If you already have an _app-ads.txt_ file, append the copied list to your existing file. If you don't already have one, create a new file and save it with the name _app-ads.txt_, then paste the copied list in the file you created.
 3. Place the _app-ads.txt_ file in the root of your developer website (the website you defined in the "developer website" field on the store pages that host your apps).
-
-![app-ads.txt settings in the Operate dashboard.](https://github.com/Applifier/unity-ads/wiki/resources/AppAdsTxt.png)
 
 **Important**: This list may change over time. Please check the settings page monthly, or whenever you are notified.
 
