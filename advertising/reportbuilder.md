@@ -29,7 +29,15 @@ Report Builder is an easy-to-use drag and drop reporting tool available from the
 
 Use Report Builder as a standalone tool, or to supplement your own business intelligence tools, including data you collect using Unity’s [Advertiser Statistics API](https://unityads.unity3d.com/help/advertising/stats-api).  
 
-Access Report Builder from the left menu of the  [Acquire dashboard](https://acquire.dashboard.unity3d.com/). The landing page displays two sections: [DATA CUBES](#working-with-data-cubes) and [DASHBOARDS](#working-with-dashboards).
+1. Click **Reporting** from the Acquire dashboard left menu. [Acquire dashboard](https://acquire.dashboard.unity3d.com/). 
+
+![menu](https://github.com/Applifier/unity-ads/wiki/advertising/acquire-reporting.png)
+
+2. You'll see the Report Builder launch page. Play the video for a brief introduction, then click **Go to Report Builder**. 
+
+![reporting page](https://github.com/Applifier/unity-ads/wiki/advertising/report-builder-splash.png)
+
+The landing page displays two sections: [DATA CUBES](#working-with-data-cubes) and [DASHBOARDS](#working-with-dashboards).
 
 * Data Cubes provide granular report filtering, so that you can drill down and easily modify what is displayed.
 
