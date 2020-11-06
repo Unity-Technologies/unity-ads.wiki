@@ -15,7 +15,7 @@ For more information, read the [IAB Teach Lab spec](https://iabtechlab.com/wp-co
 ## Implementation
 Unity provides the list of approved sellers, making it easy to implement this specification for your game. See the screenshot below.
 
-1. Click **Monetize** from the unityDashboard. 
+1. Click **Monetize** from the [unity Dashboard](https://dashboard.unity3d.com/landing). 
 2. From the Monetize menu, select **Settings**, then scroll to the **app-ads.txt** section. 
 2. Copy the list of sellers from the dashboard.
 3. If you already have an _app-ads.txt_ file, append the copied list to your existing file. If you don't already have one, create a new file and save it with the name _app-ads.txt_, then paste the copied list in the file you created.
