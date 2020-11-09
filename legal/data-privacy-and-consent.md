@@ -22,6 +22,8 @@ Use the following API to pass a consent flag to the Unity Ads SDK:
 
 #### Unity (C#)
 ```
+// Note: You must commit the changes to the MetaData for each value before trying to set another value.
+// Note: The second parameter is an object (a string in this example). Using a boolean value will result in an error.
 // If the user opts in to targeted advertising:
 MetaData gdprMetaData = new MetaData("gdpr");
 gdprMetaData.Set("consent", "true");
@@ -35,6 +37,7 @@ Advertisement.SetMetaData(gdprMetaData);
 
 #### iOS (Objective-C)
 ```
+// Note: You must commit the changes to the MetaData for each value before trying to set another value.
 // If the user opts in to targeted advertising:
 UADSMetaData *gdprConsentMetaData = [[UADSMetaData alloc] init];
 [gdprConsentMetaData set:@"gdpr.consent" value:@YES];
@@ -48,6 +51,7 @@ UADSMetaData *gdprConsentMetaData = [[UADSMetaData alloc] init];
 
 #### Android (Java)
 ```
+// Note: You must commit the changes to the MetaData for each value before trying to set another value.
 // If the user opts in to targeted advertising:
 MetaData gdprMetaData = new MetaData(this);
 gdprMetaData.set("gdpr.consent", true);
@@ -74,6 +78,8 @@ If a publisher or mediator manually requests a user opt-in, they can use the fol
 
 #### Unity (C#)
 ```
+// Note: You must commit the changes to the MetaData for each value before trying to set another value.
+// Note: The second parameter is an object (a string in this example). Using a boolean value will result in an error.
 // If the user opts in to targeted advertising:
 MetaData privacyMetaData = new MetaData("privacy");
 privacyMetaData.Set("consent", "true");
@@ -87,6 +93,7 @@ Advertisement.SetMetaData(privacyMetaData);
 
 #### iOS (Objective-C)
 ```
+// Note: You must commit the changes to the MetaData for each value before trying to set another value.
 // If the user opts in to targeted advertising:
 UADSMetaData *privacyConsentMetaData = [[UADSMetaData alloc] init];
 [privacyConsentMetaData set:@"privacy.consent" value:@YES];
@@ -100,6 +107,7 @@ UADSMetaData *privacyConsentMetaData = [[UADSMetaData alloc] init];
 
 #### Android (Java)
 ```
+// Note: You must commit the changes to the MetaData for each value before trying to set another value.
 // If the user opts in to targeted advertising:
 MetaData privacyMetaData = new MetaData(this);
 privacyMetaData.set("privacy.consent", true);
@@ -120,6 +128,8 @@ If a publisher or mediator implements a custom age gate solution, they can use t
 
 #### Unity (C#):
 ```
+// Note: You must commit the changes to the MetaData for each value before trying to set another value.
+// Note: The second parameter is an object (a string in this example). Using a boolean value will result in an error.
 // If the user is over the specified age limit:
 MetaData ageGateMetaData = new MetaData("privacy");
 ageGateMetaData.Set("useroveragelimit", "true");
@@ -133,6 +143,7 @@ Advertisement.SetMetaData(ageGateMetaData);
 
 #### Android (Java)
 ```
+// Note: You must commit the changes to the MetaData for each value before trying to set another value.
 // If the user is over the specified age limit:
 MetaData ageGateMetaData = new MetaData(this);
 ageGateMetaData.set("privacy.useroveragelimit", true);
@@ -146,6 +157,7 @@ ageGateMetaData.commit();
 
 #### iOS (Objective-C)
 ```
+// Note: You must commit the changes to the MetaData for each value before trying to set another value.
 // If the user is over the specified age limit:
 UADSMetaData *ageGateMetaData = [[UADSMetaData alloc] init];
 [ageGateMetaData set:@"privacy.useroveragelimit" value:@YES];
