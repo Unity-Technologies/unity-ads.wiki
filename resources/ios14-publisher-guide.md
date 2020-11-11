@@ -3,19 +3,41 @@ Title: iOS 14 publisher guide
 Sort: 6  
 */
 
-Apple’s iOS 14 release brings some key changes to the advertising ecosystem. Unity has laid out a few simple steps to help you prepare and ensure your monetization efforts continue with minimal disruption. Please complete the following actions that support the changes.
+# Preparing for iOS 14 
 
-## Upgrade your Ads SDK
-Unity Ads [version 3.4.8](https://unity.com/products/monetization) or higher supports iOS 14. The SDK allows developers to begin building and testing their own cross-app tracking permissions in advance of Apple’s release. 
+Apple’s iOS 14 release brings key changes to the advertising ecosystem. The iOS 14’s new privacy guidelines will not be fully implemented until early 2021.  Please complete the following actions to prepare. They will ensure that your monetization efforts continue with minimal disruption. 
 
-**Important**: It is advised that all Unity publishers integrate the latest SDK into their apps for iOS 14. Apps using older versions of Unity Ads will not be able to pass ad identifiers (IDFAs) to advertisers, which may impact performance if you do not upgrade.
+## Upgrade your Ads SDK to 3.5.1 or higher
+Unity advises that all Unity publishers integrate Unity Ads 3.5.1 or higher into their apps for iOS 14. Apps using older versions of Unity Ads will not be able to accurately report the App Tracking Transparency status to advertisers, which may impact performance. 
 
-For more information on updating the SDK, see the [iOS integration guide](https://unityads.unity3d.com/help/ios/integration-guide-ios).
+While version 3.5.1 has remedied the SKAdNetwork bug for iOS14 that was present in versions 3.4.8 and 3.5, we understand that the eventual postback verification with SKAdNetwork changes come with unknowns. We plan to continue to update our SDKs and any other related items as quickly and effectively as we can, to continue enabling our developers for success. We will continue to be transparent with updates through January as more is known about iOS14.
 
-## Update your plist file
-For iOS builds, the [information property list](https://developer.apple.com/documentation/bundleresources/information_property_list) (_Info.plist_) file is a resource containing key-value pairs that identify and configure an app. This file should contain a list of ad network IDs that publishers use to configure their apps, enabling ad sources to properly attribute their ad spend via Apple’s SKAdNetwork framework. To help publishers save time and energy, Unity provides an updated list of advertiser IDs across the industry [to include in their plist files](https://unityads.unity3d.com/help/ios/integration-guide-ios#modifying-the-properties-list). When implemented with Unity Ads version 3.4.8 or higher, this list will allow Unity and other trusted ad sources to confidently bid on publisher inventory.
+Find information about the latest Unity Ads SDK [here](https://unityads.unity3d.com/help/monetization/getting-started), and information about updating the SDK in the  [iOS integration guide](https://unityads.unity3d.com/help/ios/integration-guide-ios).
 
-## Test Apple’s permission flow
-With Unity Ads’ new SDK, you will be able to serve Apple’s user permissions popup in your game. This allows you to test the user experience in advance of iOS 14, and be fully prepared once the update is live.
+### Update your plist file
+For iOS builds, Info.plist, the [information property list](https://developer.apple.com/documentation/bundleresources/information_property_list) is a resource that contains key-value pairs that identify and configure apps. This file contains a [list of ad network IDs](https://unityads.unity3d.com/help/ios/skadnetwork-ids) that publishers use to configure their apps, enabling ad sources to properly attribute their ad spend via Apple’s SKAdNetwork framework. To help publishers save time and energy, Unity provides an updated list of advertiser IDs across the industry [to include in their plist files](https://unityads.unity3d.com/help/ios/integration-guide-ios#modifying-the-properties-list). When implemented with Unity Ads version  3.5.1 or higher, this list will allow Unity and other trusted ad sources to confidently bid on publisher inventory.
 
-Unity will provide resources through and beyond Apple’s official release. The documentation will be updated regularly, so please visit these resources regularly. We will also communicate any major updates directly as needed. This is a major change affecting the industry at large, and we are already seeing major changes from key players in response. Please be assured that Unity is prepared, and views our obligation to our publisher and advertiser communities as our top priority.
+### Test Apple’s permission flow
+During the transition to iOS 14’s new privacy guidelines, which will not be fully implemented until early 2021, Unity is providing access to iOS 14 APIs via packages.  Made with Unity games will be able to access the AppTrackingTransparency API and SKAdNetwork APIs. 
+For example, you will be able to serve Apple’s user permissions popup in your game.
+
+<img src="https://github.com/Applifier/unity-ads/wiki/advertising/app-tracking-ios14-screen.png" width="296" height="287">
+
+ 
+This allows you to test the user experience in advance of iOS 14, and be fully prepared once the update is live.
+
+### We're with you on this journey . . . 
+
+This is a major change affecting the industry at large, and we are already seeing significant changes from key players in response. Please be assured that Unity is prepared, and committed to meet the needs of our publisher and advertiser communities as a top prioirty.  
+
+Unity will provide resources through and beyond Apple’s official release, including monitoring tools that will provide insight into the impact of the new settings.
+
+Please bookmark this and related documents so that you can note updates as they occur. We will also communicate any updates directly as needed. 
+
+#### For more information: 
+
+[User Privacy, App Privacy, and Data Use](https://developer.apple.com/app-store/user-privacy-and-data-use/)
+
+[SKADNetwork details](https://developer.apple.com/documentation/storekit/skadnetwork)
+
+[Configuring apps for SKADNetwork](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_participating_apps)
