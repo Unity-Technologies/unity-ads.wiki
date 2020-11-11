@@ -22,9 +22,8 @@ During the transition to iOS 14’s new privacy guidelines, which will not be fu
 For example, you will be able to serve Apple’s user permissions popup in your game.
 
 <img src="https://github.com/Applifier/unity-ads/wiki/advertising/app-tracking-ios14-screen.png" width="296" height="287">
-
  
-This allows you to test the user experience in advance of iOS 14, and be fully prepared once the update is live.
+This allows you to test the user experience in advance of iOS 14, and to be fully prepared once the update is live.
 
 ### We're with you on this journey . . . 
 
