@@ -24,7 +24,7 @@ The new homepage lets you explore all Unity services available to you, along wit
 
 For example, if you select **Backend** from the ribbon, the landing page only displays Unity backend services to explore.
 
-![](https://github.com/Applifier/unity-ads/wiki/resources/DashboardRibbon.png)
+![](https://github.com/Applifier/unity-ads/wiki/resources/DashboardProductRibbon.png)
 
 #### Header menu
 The header menu persists throughout the dashboard, so you can access its tools at any time, from anywhere in your workflow.
