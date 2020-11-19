@@ -75,6 +75,33 @@ The **Dashboard** home page displays your Organization’s at-a-glance revenue r
 * Average daily active users (DAU)
 * Available balance (see documentation on [automated payouts](http://unityads.unity3d.com/help/resources/revenue-and-payment#automated-payouts))
 
+### iOS Privacy Report
+Beginning with iOS 14, Apple will begin phasing in a [requirement](https://developer.apple.com/app-store/user-privacy-and-data-use/) that mobile apps, including games, prompt users to decide if they want to opt out of advertiser tracking. Advertiser tracking means that an app is collecting the IDFA (Identifier for Advertisers) of the user, and that advertisers can follow (or track) that IDFA as they visit different apps. 
+
+This framework is known also as **App Tracking Transparency**, or [ATT](https://developer.apple.com/app-store/user-privacy-and-data-use/). **App Tracking** means that an app is collecting the IDFA (Identifier for Advertisers) of the user, and that advertisers can follow that IDFA as they visit different apps. **Cross-app trackin**g allows advertisers to utilize knowledge of probable preferences and interests across applications for ad targeting. 
+
+Prior to iOS 14, users could opt out of tracking by navigating to a setting called Limited Ad Tracking (LAT) on their phone. With iOS 14, the game or app is required to present a message the first time the user opens the app:
+
+![](https://github.com/Applifier/unity-ads/wiki/resources/DashboardATTPermissions.png)
+
+An _**ATT-enabled**_ user is a user who has clicked **Allow Tracking**. 
+
+SDK 3.5.1 and higher support the new iOS 14 features. Please [check here](https://unity.com/products/monetization) for updates. 
+
+#### Discovering the impact of privacy selections 
+
+Use Unity's new privacy dashboard to learn how a user's ATT choices impact revenue. The dashboard displays: 
+* The number of users who opt in or opt out of tracking
+* How opting in or out of tracking affects revenue
+
+Note: Apple has not yet enforced the App Tracking Transparency framework for iOS 14. The data that you will see is preliminary, based on limited sample sizes, and might not be a true indicator of performance after the release of this framework. 
+
+![](https://github.com/Applifier/unity-ads/wiki/resources/DashboardPrivacyPage.png)
+
+1. Displays a chart of your iOS 14 ATT user statuses (see table on app-tracking statuses below).
+2. Click** See More** to view the more detailed App Tracking Transparency (ATT) Report.
+3. Compare the eCPM of those who have enabled tracking to those who have not. 
+
 #### Top 5 Movers and Shakers
 This report interface shows the 5 projects with have the largest percentage change in ad revenue over the last 7 days. This includes both revenue increases and decreases. 
 
@@ -106,6 +133,18 @@ This report provides a snapshot of your apps' performance over the specified per
 * **New Users** displays the unique users that installed your game.
 * **Sessions** displays the number of unique play sessions your users engaged in.
 * **MAU** displays the monthly active users.
+
+#### App Tracking Transparency (ATT) Report
+
+This report compares metrics for iOS 14+ users across all your projects by ATT status over the last 7 days. 
+Use the drop-down menu on the left to filter data by metric (Revenue, eCPM, or Impressions). 
+Use the drop-down menu on the right to filter projects. 
+
+![](https://github.com/Applifier/unity-ads/wiki/resources/DashboardPrivacyATT.png)
+
+**Tip:** Hover over a section of a report to view more details. 
+
+Click the download button at the bottom of the report to save the report in CSV format. This will automatically download reports for your top 5 games, unless you specify otherwise in the projects filter.
 
 ### Projects
 Select **Projects** from the left navigation bar to view a list of your Organization’s projects. The list view provides at-a-glance information about each project’s **Total Revenue**, **Ad Revenue**, **New Users**, **Average DAU** (average daily active users), and **ARPDAU** (average revenue per daily active user).
