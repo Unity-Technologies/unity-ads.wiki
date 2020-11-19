@@ -86,7 +86,7 @@ Prior to iOS 14, users could opt out of tracking by navigating to a setting call
 
 An _**ATT-enabled**_ user is a user who has clicked **Allow Tracking**. 
 
-SDK 3.5.1 and higher support the new iOS 14 features. Please [check here](https://unity.com/products/monetization) for updates. 
+SDK 3.5.1 and higher support the new iOS 14 features. Please [check here](https://unity.com/products/monetization) for updates, and [here for more information](https://unityads.unity3d.com/help/monetization/getting-started).
 
 **Discovering the impact of privacy selections**
 
