@@ -102,7 +102,7 @@ Note: Apple has not yet enforced the App Tracking Transparency framework for iOS
 2. Click** See More** to view the more detailed App Tracking Transparency (ATT) Report.
 3. Compare the eCPM of those who have enabled tracking to those who have not. 
 
-![](https://github.com/Applifier/unity-ads/wiki/resources/DashboardATTStatus.png)
+<img src="https://github.com/Applifier/unity-ads/wiki/resources/DashboardATTStatus.png" width="425" height="438">
 
 Also see [App Tracking Transparency Report](#app-tracking-transparency-report).
 
