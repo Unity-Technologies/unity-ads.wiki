@@ -88,7 +88,7 @@ An _**ATT-enabled**_ user is a user who has clicked **Allow Tracking**.
 
 SDK 3.5.1 and higher support the new iOS 14 features. Please [check here](https://unity.com/products/monetization) for updates. 
 
-**Discovering the impact of privacy selections **
+**Discovering the impact of privacy selections**
 
 Use Unity's new privacy dashboard to learn how a user's ATT choices impact revenue. The dashboard displays: 
 * The number of users who opt in or opt out of tracking
