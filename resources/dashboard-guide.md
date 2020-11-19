@@ -96,11 +96,13 @@ Use Unity's new privacy dashboard to learn how a user's ATT choices impact reven
 
 Note: Apple has not yet enforced the App Tracking Transparency framework for iOS 14. The data that you will see is preliminary, based on limited sample sizes, and might not be a true indicator of performance after the release of this framework. 
 
-![](https://github.com/Applifier/unity-ads/wiki/resources/DashboardPrivacyPage.png)
+![](https://github.com/Applifier/unity-ads/wiki/resources/DashboardATTPrivacyPage.png)
 
 1. Displays a chart of your iOS 14 ATT user statuses (see table on app-tracking statuses below).
 2. Click** See More** to view the more detailed App Tracking Transparency (ATT) Report.
 3. Compare the eCPM of those who have enabled tracking to those who have not. 
+
+![](https://github.com/Applifier/unity-ads/wiki/resources/DashboardATTStatus.png)
 
 #### Top 5 Movers and Shakers
 This report interface shows the 5 projects with have the largest percentage change in ad revenue over the last 7 days. This includes both revenue increases and decreases. 
