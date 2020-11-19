@@ -104,6 +104,8 @@ Note: Apple has not yet enforced the App Tracking Transparency framework for iOS
 
 ![](https://github.com/Applifier/unity-ads/wiki/resources/DashboardATTStatus.png)
 
+Also see [App Tracking Transparency Report](#app-tracking-transparency-report).
+
 #### Top 5 Movers and Shakers
 This report interface shows the 5 projects with have the largest percentage change in ad revenue over the last 7 days. This includes both revenue increases and decreases. 
 
@@ -136,9 +138,9 @@ This report provides a snapshot of your apps' performance over the specified per
 * **Sessions** displays the number of unique play sessions your users engaged in.
 * **MAU** displays the monthly active users.
 
-#### App Tracking Transparency (ATT) Report
+#### App Tracking Transparency Report
 
-This report compares metrics for iOS 14+ users across all your projects by ATT status over the last 7 days. 
+The ATT report compares metrics for iOS 14+ users across all your projects by ATT status over the last 7 days. 
 Use the drop-down menu on the left to filter data by metric (Revenue, eCPM, or Impressions). 
 Use the drop-down menu on the right to filter projects. 
 
@@ -147,6 +149,8 @@ Use the drop-down menu on the right to filter projects.
 **Tip:** Hover over a section of a report to view more details. 
 
 Click the download button at the bottom of the report to save the report in CSV format. This will automatically download reports for your top 5 games, unless you specify otherwise in the projects filter.
+
+For more about this topic, including how to interpret ATT status,[see this section](#discovering-the-impact-of-privacy-selections). 
 
 ### Projects
 Select **Projects** from the left navigation bar to view a list of your Organization’s projects. The list view provides at-a-glance information about each project’s **Total Revenue**, **Ad Revenue**, **New Users**, **Average DAU** (average daily active users), and **ARPDAU** (average revenue per daily active user).
