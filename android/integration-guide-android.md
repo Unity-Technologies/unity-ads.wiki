@@ -31,7 +31,7 @@ If you don't have a Unity Developer (UDN) account yet, create one [here](https:/
 Locate your Project’s Game ID by selecting your Project, then selecting **Project Settings** from the navigation bar. From the Project Settings page, go to the **Game IDs** section. Copy the **Google Play Store Game ID**, as you will need it to activate the Unity Ads service in your game.
 
 ### Creating a Placement
-[Placements](https://unityads.unity3d.com/help/monetization/placements) are triggered events within your game that display monetization content. Manage Placements from the [Monetize Dashboard](https://dashboard.unity3d.com/organizations/2474212300232/monetization/overview) by selecting your Project, then selecting **Monetization** > **Placements** from the left navigation bar.
+[Placements](https://unityads.unity3d.com/help/monetization/placements) are triggered events within your game that display monetization content. Manage Placements from the [Monetize Dashboard](https://dashboard.unity3d.com/organizations/2474212300232/monetization/overview) by selecting your Project, then selecting **Monetization** > **Placements** from the navigation bar.
 
 Click the **Add Placement** button to bring up the Add new placement creation prompt. Enter your Placement ID and select its type:
 
