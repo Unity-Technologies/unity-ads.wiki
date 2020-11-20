@@ -40,3 +40,5 @@ Please bookmark this and related documents so that you can note updates as they 
 [SKADNetwork details](https://developer.apple.com/documentation/storekit/skadnetwork)
 
 [Configuring apps for SKADNetwork](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_participating_apps)
+
+[ios14 Privacy Dashboard Tools](https://github.com/Unity-Technologies/unity-ads/wiki/dashboard-guide#ios-privacy-report)
