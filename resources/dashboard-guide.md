@@ -104,11 +104,9 @@ Note: Apple has not yet enforced the App Tracking Transparency framework for iOS
 
 | **App Tracking Status** | **Chart Color** | **Description**|**SDK Related Notes**|
 | ------------------ | -------------- | --------------- |------|
-| `Tracking Enabled` | Green| User authorizes access.  App-related data can be used for tracking the user or the device.|If the app is not on SDK 3.4.8 or above and the user's IDFA is present, we will infer a user has Allowed Tracking.|
-|`Tracking Not Enabled`| Blue | User denies access. Or, user is restricted (for example, COPPA). Or, user enabled LAT prior to iOS14. In these cases, access to app-related data that can be used for tracking the user or the device is denied. |If an app is not on SDK 3.4.8 or above, we will infer a user has chosen Tracking Not Enabled when their IDFA is not present (if it is all zeros)
-| `Unavailable` | Gray | User has not yet received an authorization request to authorize access to app-related data. Due to the delay in the enforcement of the ATT framework, the majority of users are likely to be in this category since they have not yet received an authorization request. |As apps upgrade to SDK 3.4.8 and later, users may shift from the other statuses to Unavailable.
-
-![](https://github.com/Applifier/unity-ads/wiki/resources/DashboardATTStatus.png)
+| Tracking Enabled | Green| User authorizes access.  App-related data can be used for tracking the user or the device.|If the app is not on SDK 3.4.8 or above and the user's IDFA is present, we will infer a user has Allowed Tracking.|
+|Tracking Not Enabled| Blue | User denies access. Or, user is restricted (for example, COPPA). Or, user enabled LAT prior to iOS14. In these cases, access to app-related data that can be used for tracking the user or the device is denied. |If an app is not on SDK 3.4.8 or above, we will infer a user has chosen Tracking Not Enabled when their IDFA is not present (if it is all zeros)
+| Unavailable | Gray | User has not yet received an authorization request to authorize access to app-related data. Due to the delay in the enforcement of the ATT framework, the majority of users are likely to be in this category since they have not yet received an authorization request. |As apps upgrade to SDK 3.4.8 and later, users may shift from the other statuses to Unavailable.
 
 Also see [App Tracking Transparency Report](#app-tracking-transparency-report).
 
