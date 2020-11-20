@@ -2,9 +2,7 @@
 Title: Integration guide for iOS (Objective-C)
 Description: A guide to integrating the Unity Ads SDK for iOS  
 Sort: 1  
-*/
-
-NOTE: This document is in the process of being updated to reflect the new centralized Unified Dashboard design. Refer to the [Unified Dashboard Guide](https://unityads.unity3d.com/help/resources/dashboard-guide) to learn about the highlights and how to navigate the unified dashboard. 
+*/ 
 
 ## Overview
 This guide covers basic integration for implementing Unity Ads in your made-with-Unity game.
@@ -25,19 +23,20 @@ This guide covers basic integration for implementing Unity Ads in your made-with
 ### Creating a Project in the Unity Developer Dashboard
 If you don't have a Unity Developer (UDN) account yet, create one [here](https://id.unity.com/). When you have an account, follow these steps to create a Unity Project:
 
-1. Log in to the [Developer Dashboard](https://operate.dashboard.unity3d.com/), and navigate to the **Operate** tab. 
-2. Select **Projects** from the left navigation bar.
-3. Click the **NEW PROJECT** button in the top right corner.
+1. Log in to the [Unififed Dashboard](https://operate.dashboard.unity3d.com/).
+2. From the landing page, navigate to the **Monetize** service. Click **Explore** to launch the **Monetize** Dashboard. 
+3. Select **Projects** from the navigation bar.
+4. Click the **New Project** button.
 
-Locate your Project’s Game ID by selecting your Project, then selecting **Monetization** > **Platforms** from the left navigation bar. Copy the **Apple App Store Game ID**, because you need it to activate the Unity Ads service in your game.
+Locate your Project’s Game ID by selecting your Project, then selecting **Project Settings** from the navigation bar. From the Project Settings page, go to the **Game IDs** section. Copy the **Apple App Store Game ID**, because you need it to activate the Unity Ads service in your game.
 
 ### Creating a Placement
-[Placements](https://unityads.unity3d.com/help/monetization/placements) are triggered events within your game that display monetization content. Manage Placements from the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting your Project, then selecting **Monetization** > **Placements** from the left navigation bar.
+[Placements](https://unityads.unity3d.com/help/monetization/placements) are triggered events within your game that display monetization content. Manage Placements from the [Monetize Dashboard](https://operate.dashboard.unity3d.com/) by selecting your Project, then selecting **Monetization** > **Placements** from the navigation bar.
 
-Click the **ADD PLACEMENT** button to bring up the Placement creation prompt. Name your Placement and select its type:
+Click the **Add Placement** button to bring up the Add new placement creation prompt. Enter your Placement ID and select its type:
 
-* Select **Non-rewarded** to show basic interstitial ads or promotional content. Non-rewarded Placements allow players to skip the ad after a specified period of time.
-* Select **Rewarded** to allow players to opt-in to viewing ads in exchange for incentives. Rewarded Placements do not allow the player to skip the ad.
+* Select **Rewarded video** to allow players to opt-in to viewing ads in exchange for incentives. Rewarded Placements do not allow the player to skip the ad.
+* Select **Interstitial video** to show basic interstitial ads or promotional content. Interstitial Placements allow players to skip the ad after a specified period of time.
 * Select **Banner** to create a dedicated Banner ad Placement. 
 
 Every Unity Ads-enabled project has a (non-rewarded) `'video'` and (rewarded) `'rewardedVideo'` Placement by default. Feel free to use one of these for your first implementation if they suit your needs, or create your own.
@@ -95,7 +94,7 @@ iOS 14 and above requires publishers to obtain permission to track the user's de
 For more information, see Apple's [developer documentation](https://developer.apple.com/documentation/bundleresources/information_property_list/nsusertrackingusagedescription).
 
 ### Initializing the Unity Ads SDK
-To initialize the SDK, you must reference your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Settings** > **Project Settings** from the left navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details).
+To initialize the SDK, you must reference your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Monetize Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Project Settings** from the navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details).
 
 In your `ViewController` implementation (`.m`), you’ll need to implement the [`UnityAdsDelegate` interface](https://unityads.unity3d.com/help/ios/api-ios#unityadsdelegate) that handles ad callbacks, and reference it as a parameter in the `initialize` method. Initialize the SDK early in your game’s run-time life cycle, before you need to show ads. For example:
 
@@ -379,10 +378,10 @@ You can place the banner view object into your view hierarchy, just like you wou
 ## Testing
 Prior to publishing your game, enable test mode by following these steps: 
 
-1. From the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/), select your Project.
-2. Select **Monetization** > **Platforms** from the left navigation bar.
-3. Select the desired platform, then select the **SETTINGS** tab.
-4. Scroll down to the **TEST MODE** section and toggle **override client test mode**, then select the **Force test mode ON** radio button.
+1. From the [Monetize Dashboard](https://operate.dashboard.unity3d.com/), select your Project.
+2. Select **Project Settings** from the navigation bar.
+3. Scroll down to the **Test Mode** section, then edit the Apple App Store.
+4. Select the **Override client test mode** checkbox, then select the **Force test mode ON for all devices** radio button.
 
 Run your project and test your ads implementation.
 
