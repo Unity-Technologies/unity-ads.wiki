@@ -3,8 +3,6 @@ Title: Revenue and payment
 Sort: 5
 */
 
-NOTE: This document is in the process of being updated to reflect the new centralized Unified Dashboard design. Refer to the [Unified Dashboard Guide](https://unityads.unity3d.com/help/resources/dashboard-guide) to learn about the highlights and how to navigate the unified dashboard. 
-
 ## Earning revenue
 Unity Ads generates revenue by displaying paid advertisements in your game. The more traffic and [impressions](https://unityads.unity3d.com/help/resources/statistics#terminology) your game creates, the more money you can earn.
  
@@ -16,7 +14,7 @@ The average [eCPM](https://en.wikipedia.org/wiki/Cost_per_mille) for Unity Ads d
 ### Analyzing revenue
 You can view statistics on your Ads monetization on the [Ads Monetization Developer Dashboard](https://operate.dashboard.unity3d.com/). If your revenue displays as $0.00, you may need to be patient. Each time a video is started, it creates an impression. However, it may take around 5000 impressions for our targeting algorithms to determine the quality of users provided and start showing consistent revenue. 
 
-For more information on using the Developer Dashboard to analyze revenue metrics, see documentation on [**Monetization statistics**](https://unityads.unity3d.com/help/resources/statistics).
+For more information on using the Monetize Dashboard to analyze revenue metrics, see documentation on [**Monetization statistics**](https://unityads.unity3d.com/help/resources/statistics).
 
 ## Payment
 ### Automated payouts
@@ -102,7 +100,7 @@ The country of your bank dictates the type of transfer (local or international) 
 
 Once you’ve completed the Worldpay form, you will return to the **Add Payout Method** page. 
 
-**Note**: For bank transfers, Unity deducts a transaction fee of 1.5 EUR in the U.S. and 7.5 EUR in all other countries. The intermediate or receiving bank may charge additional fees. If you want receive the payment in any currency other than USD, there will be conversion fees. 
+**Note**: For bank transfers, Unity deducts a transaction fee of 1.5 EUR in the U.S. and 7.5 EUR in all other countries. The intermediate or receiving bank may charge additional fees. If you want to receive the payment in any currency other than USD, there will be conversion fees. 
 
 #### PayPal
 To set up PayPal deposits, all you need to provide is the minimum payout amount (see section below) and your registered PayPal email address.
@@ -126,9 +124,9 @@ Unity allows you to allocate a portion of your ad revenue into an advertising bu
 
 To set up a revenue transfer:
 
-1. On the [Operate dashboard](https://operate.dashboard.unity3d.com/), select **Finance** from the left navigation bar. 
+1. On the [Monetize dashboard](https://operate.dashboard.unity3d.com/), select **Finance** from the left navigation bar. 
 2. Under **Transaction history**, click **Request transfer**.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/OrgRevenueTransfer.png)<br>
-3. In the revenue transfer dialogue, add the amount you want to transfer, then choose the advertiser org you want to transfer to from the dropdown menu.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/OrgRequestTransfer.png)<br>**Important**: You must be the Owner of the publisher Organization to request a revenue transfer. However, you may transfer funds to any Organization you belong to, regardless of role. For more information, see documentation on [managing your Organization](https://docs.unity3d.com/Manual/OrgsManagingyourOrganization.html).<br><br>
+3. In the revenue transfer dialogue, enter the amount you want to transfer, then choose the advertiser org you want to transfer to from the dropdown menu.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/OrgRequestTransfer.png)<br>**Important**: You must be the Owner of the publisher Organization to request a revenue transfer. However, you may transfer funds to any Organization you belong to, regardless of role. For more information, see documentation on [managing your Organization](https://docs.unity3d.com/Manual/OrgsManagingyourOrganization.html).<br><br>
 4. Click **Request**.
 
 Transfers will be available in your advertising account instantly. For questions, please [contact](mailto:unityads-support@unity3d.com) Unity Ads support.
@@ -161,7 +159,7 @@ Unity will not deduct taxes from your payment. Handling taxes for your revenue i
 The European Union (EU) requires members to have a [VAT](https://en.wikipedia.org/wiki/VAT_identification_number) number. The local legislation in each country specifies when you need to apply for a VAT number. If you do not have one, state ”No VAT” or “None” in the corresponding invoice field.
 
 ### Payout history
-You can view records of your Unity Ads payouts from the [Operate dashboard](https://operate.dashboard.unity3d.com/) at any time, by selecting **Finance** from the left navigation bar. You can also view a comprehensive transaction history from the [Unity ID](https://id.unity.com) portal:
+You can view records of your Unity Ads payouts from the [Monetize dashboard](https://operate.dashboard.unity3d.com/) at any time, by selecting **Finance** from the left navigation bar. You can also view a comprehensive transaction history from the [Unity ID](https://id.unity.com) portal:
 
 1. Select **Organizations** from the left navigation bar.
 2. Select the desired Organization from the list.
