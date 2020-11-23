@@ -17,7 +17,7 @@ To generate a CSV report for your Organization:
 2. Under the **Raw Data CSV Download** section, configure the parameters of your report. Specify the data split (by country, placement, and platform), granularity of statistics reported, and date range.
 3. Click the **Download CSV** button.
 
-![Download Raw CSV File](https://github.com/Applifier/unity-ads/wiki/resources/DownloadRawCSV.png)
+![Download Raw CSV File](https://github.com/Applifier/unity-ads/wiki/resources/DownloadRawCSV.PNG)
 
 To generate a CSV report for a specific Project, select your Project from the **Monetize** Dashboard before following the same steps.
 
@@ -28,7 +28,7 @@ To create automated reports on a specified cadence:
 2. Under the **Email reporting** section, click the **Add** button. 
 3. In the configuration prompt, name the report, then set how to split the data (by country, placement, or platform) and how often you want to generate the report. Finally, enter the email addresses (separated by commas) to receive the reports.
 
-![Ad content filters](https://github.com/Applifier/unity-ads/wiki/resources/ConfigureAutomatedReport.png)
+![Ad content filters](https://github.com/Applifier/unity-ads/wiki/resources/ConfigureAutomatedReport.PNG)
 
 ## Using the Monetization Stats API
 The Monetization Stats API allows you to retrieve monetization data directly in CSV format. The API fetches the same statistics that are available on the developer dashboard, however you can use it to programmatically pull data for your own uses.
