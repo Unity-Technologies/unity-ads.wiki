@@ -4,8 +4,6 @@ Description: A guide to integrating Unity Ads in Unity (C#)
 Sort: 1 
 */
 
-NOTE: This document is in the process of being updated to reflect the new centralized Unified Dashboard design. Refer to the [Unified Dashboard Guide](https://unityads.unity3d.com/help/resources/dashboard-guide) to learn about the highlights and how to navigate the unified dashboard. 
-
 ## Overview
 This guide covers integration for implementing Unity Ads in your made-with-Unity game.
 
@@ -43,18 +41,18 @@ Install the latest version of Unity Ads through the [Unity Package Manager](http
 3. Click the **Install** or **Update** button.
 
 ### Creating a Placement
-[Placements](https://unityads.unity3d.com/help/monetization/placements) are triggered events within your game that display monetization content. Manage Placements from the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting your Project, then selecting **Monetization** > **Placements** from the left navigation bar.
+[Placements](https://unityads.unity3d.com/help/monetization/placements) are triggered events within your game that display monetization content. Manage Placements from the [Monetize Dashboard](https://operate.dashboard.unity3d.com/) by selecting your Project, then selecting **Monetization** > **Placements** from the navigation bar.
 
-Click the **ADD PLACEMENT** button to bring up the Placement creation prompt. Name your Placement and select its type:
+Click the **Add Placement** button to bring up the Add new placement creation prompt. Enter your Placement ID and select its type:
 
-* Select **Non-rewarded** to show basic interstitial ads or promotional content. Non-rewarded Placements allow players to skip the ad after a specified period of time.
-* Select **Rewarded** to allow players to opt-in to viewing ads in exchange for incentives. Rewarded Placements do not allow the player to skip the ad.
+* Select **Rewarded video** to allow players to opt-in to viewing ads in exchange for incentives. Rewarded Placements do not allow the player to skip the ad.
+* Select **Interstitial video** to show basic interstitial ads or promotional content. Interstitial Placements allow players to skip the ad after a specified period of time.
 * Select **Banner** to create a dedicated Banner ad Placement. 
 
 Every Unity Ads-enabled project has a (non-rewarded) ‘`video`’ and (rewarded) ‘`rewardedVideo`’ Placement by default. Feel free to use one of these for your first implementation if they suit your needs, or create your own.
 
 ### Initializing the SDK
-To initialize the SDK, you must reference your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Settings** > **Project Settings** from the left navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details). 
+To initialize the SDK, you must reference your Project’s Game ID for the appropriate platform. You can locate the ID in the [Monetize Dashboard](https://operate.dashboard.unity3d.com/) by selecting **Project Settings** from the navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details). 
 
 In your game script header, include the [`UnityEngine.Advertisements`](#monetization) namespace. Initialize the SDK early in the game’s run-time life cycle, preferably at launch, using the [`Initialize`](#initialize) function. For example:
 
@@ -289,10 +287,12 @@ Advertisement.Banner.SetPosition (BannerPosition.TOP_CENTER);
 ## Testing
 Prior to publishing your game, enable test mode by following these steps: 
 
-1. From the **Operate** tab of the [Developer Dashboard](https://operate.dashboard.unity3d.com/), select your Project.
-2. Select **Settings** > **Project Settings** from the left navigation bar.
-3. Scroll down to the **Test mode** section and click the edit button on a platform(*Apple App Store* or *Google Play Store*), check **Override client test mode** box, then select the **Force test mode ON** radio button.
+1. From the [Monetize Dashboard](https://operate.dashboard.unity3d.com/), select your Project.
+2. Select **Project Settings** from the navigation bar.
+3. Scroll down to the **Test mode** section.
+4. Edit either the *Apple App Store* or *Google Play Store* depending on which device you want to enable the test mode.
+5. Select the **Override client test mode** checkbox, then select the **Force test mode ON for all devices** radio button.
 
-In the Unity Editor, click the play button to run your Project and test your ads implementation.
+In the Unity Editor, click the Play button to run your Project and test your ads implementation.
 
 **Note**: You must enable test mode before testing ads integration, to avoid getting flagged for fraud.

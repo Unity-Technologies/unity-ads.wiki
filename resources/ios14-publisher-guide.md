@@ -4,7 +4,6 @@ Sort: 6
 */
 
 # Preparing for iOS 14 
-
 Apple’s iOS 14 release brings key changes to the advertising ecosystem. The iOS 14’s new privacy guidelines will not be fully implemented until early 2021.  Please complete the following actions to prepare. They will ensure that your monetization efforts continue with minimal disruption. 
 
 ## Upgrade your Ads SDK to 3.5.1 or higher
@@ -25,18 +24,14 @@ For example, you will be able to serve Apple’s user permissions popup in your 
  
 This allows you to test the user experience in advance of iOS 14, and to be fully prepared once the update is live.
 
-### We're with you on this journey . . . 
+### We're with you on this journey 
 
-This is a major change affecting the industry at large, and we are already seeing significant changes from key players in response. Please be assured that Unity is prepared, and committed to meet the needs of our publisher and advertiser communities as a top prioirty.  
-
-Unity will provide resources through and beyond Apple’s official release, including monitoring tools that will provide insight into the impact of the new settings.
+This is a major change affecting the industry at large, and we are already seeing significant changes from key players in response. Please be assured that Unity is prepared, and committed to meet the needs of our publisher and advertiser communities as a top prioirty. Unity will provide resources through and beyond Apple’s official release, including monitoring tools that will provide insight into the impact of the new settings.
 
 Please bookmark this and related documents so that you can note updates as they occur. We will also communicate any updates directly as needed. 
 
-#### For more information: 
-
-[User Privacy, App Privacy, and Data Use](https://developer.apple.com/app-store/user-privacy-and-data-use/)
-
-[SKADNetwork details](https://developer.apple.com/documentation/storekit/skadnetwork)
-
-[Configuring apps for SKADNetwork](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_participating_apps)
+#### More information 
+* [User Privacy, App Privacy, and Data Use](https://developer.apple.com/app-store/user-privacy-and-data-use/)
+* [SKADNetwork details](https://developer.apple.com/documentation/storekit/skadnetwork)
+* [Configuring apps for SKADNetwork](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_participating_apps)
+* [ios14 Privacy Dashboard Tools](https://github.com/Unity-Technologies/unity-ads/wiki/dashboard-guide#ios-privacy-report)
