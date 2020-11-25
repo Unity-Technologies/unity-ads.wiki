@@ -513,17 +513,20 @@ An account’s or individual’s purchases or purchase tendencies.
 
 
 
-<table>
+<table width="100%">
+  <col style="width:40%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <thead>
   <tr>
-   <td><strong>Usage data</strong>
-   </td>
-   <td><strong>Collected?</strong>
-   </td>
-   <td><strong>Linked to user?</strong>
-   </td>
-   <td><strong>Purpose</strong>
-   </td>
+   <th><strong>Usage data</strong></th>
+   <th><strong>Collected?</strong></th>
+   <th><strong>Linked to user?</strong></th>
+   <th><strong>Purpose</strong></th>
   </tr>
+  </thead>
+  <tbody>
   <tr>
    <td><strong>Product Interaction</strong>
 <p>
@@ -560,21 +563,25 @@ Any other data about user activity in the app.
    <td>Third-party advertising, tracking, analytics, and product personalization
    </td>
   </tr>
+  </tbody>
 </table>
 
 
 
-<table>
+<table width="100%">
+  <col style="width:40%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <thead>
   <tr>
-   <td><strong>Diagnostic data</strong>
-   </td>
-   <td><strong>Collected?</strong>
-   </td>
-   <td><strong>Linked to user?</strong>
-   </td>
-   <td><strong>Purpose</strong>
-   </td>
+   <th><strong>Diagnostic data</strong></th>
+   <th><strong>Collected?</strong></th>
+   <th><strong>Linked to user?</strong></th>
+   <th><strong>Purpose</strong></th>
   </tr>
+  </thead>
+  <tbody>
   <tr>
    <td><strong>Crash Data</strong>
 <p>
@@ -611,21 +618,25 @@ Any other data collected for the purposes of measuring technical diagnostics rel
    <td>Not applicable
    </td>
   </tr>
+  </tbody>
 </table>
 
 
 
-<table>
+<table width="100%">
+  <col style="width:40%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <thead>
   <tr>
-   <td><strong>Other data</strong>
-   </td>
-   <td><strong>Collected?</strong>
-   </td>
-   <td><strong>Linked to user?</strong>
-   </td>
-   <td><strong>Purpose</strong>
-   </td>
+   <th><strong>Other data</strong></th>
+   <th><strong>Collected?</strong></th>
+   <th><strong>Linked to user?</strong></th>
+   <th><strong>Purpose</strong></th>
   </tr>
+  </thead>
+  <tbody>
   <tr>
    <td><strong>Other Data Types</strong>
 <p>
@@ -638,4 +649,5 @@ Any other data types not mentioned.
    <td>App functionality
    </td>
   </tr>
+  </tbody>
 </table>
