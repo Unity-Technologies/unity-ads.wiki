@@ -84,7 +84,7 @@ Any other information that can be used to contact the user outside the app.
 </table>
 
 
-\* Unity may collect this information if provided by a user solely to fulfill a data subject's access request under the CCPA.
+\* _Unity may collect this information if provided by a user solely to fulfill a data subject's access request under the CCPA._
 
 
 <table>
@@ -346,7 +346,7 @@ Any other user-generated content.
 </table>
 
 
-\*\* Unity Ads may collect that information if a user submits a report of an ad creative.
+\*\* _Unity Ads may collect that information if a user submits a report of an ad creative._
 
 
 <table>
