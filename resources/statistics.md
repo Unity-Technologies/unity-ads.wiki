@@ -3,37 +3,24 @@ Title: Monetization statistics
 Sort: 3
 */
 
-NOTE: This document is in the process of being updated to reflect the new centralized Unified Dashboard design. Refer to the [Unified Dashboard Guide](https://unityads.unity3d.com/help/resources/dashboard-guide) to learn about the highlights and how to navigate the unified dashboard. 
+Unity Ads provides robust reporting tools for analyzing your monetization metrics. You can either use the [dashboard reporting tools](#dashboard-statistics-reports), or the Monetization [stats API](#using-the-monetization-stats-api) to pull performance data.
 
-## Overview
-Unity Ads provides robust reporting tools for analyzing your monetization metrics. There are three reporting methods, outlined below:
+## Dashboard Statistics reports
+From the [Unity Dashboard](https://dashboard.unity3d.com), click the navigation menu (☰) and select **Monetize** > **Project**/**Reporting**. If you're using the old dashboard interface, click the **Operate** tab, then select **Reporting** > **Ad Revenue** from the left navigation. 
 
-* Downloading [raw CSV data](#downloading-raw-csv-data) through the Statistics section of the Developer Dashboard
-* Configuring [automated reports](#configuring-an-automated-report) through the Statistics section of the Developer Dashboard
-* Using the Monetization [stats API](#using-the-monetization-stats-api)
+![](https://github.com/Applifier/unity-ads/wiki/resources/ProjectAdRevenue.png)
 
-## Downloading raw CSV data
-To generate a CSV report for your Organization:
+Use the filters to isolate data by date range, platform, country, [Placement](http://unityads.unity3d.com/help/monetization/placements), or [content type](http://unityads.unity3d.com/help/monetization/content-types). 
 
-1. From the [**Operate** tab](https://operate.dashboard.unity3d.com) of the Developer Dashboard, select **Statistics** from the left navigation bar.
-2. Under the **DOWNLOAD RAW DATA IN CSV FORMAT** section, configure the parameters of your report. Specify the date range, data split (by platform, country, and placement), and granularity of statistics reported.
-3. Click the **DOWNLOAD** button.
+* **Ads Revenue** shows the total revenue from ads.
+* **Impressions** shows the number of times a video ad played.
+* **eCPM** (effective cost per mille) shows the average revenue you generate per 1000 impressions.
+* **Fill Rate** shows the rate of available ads served divided by the number of ad requests. 
+* **Impressions/DAU** shows the average number of impressions per daily active user. 
 
-![Download Raw CSV File](https://github.com/Applifier/unity-ads/wiki/resources/DownloadRawCSV.png)
+The chart (top) provides a visualization of each performance metric. Use the dropdown menu to plot results by date, platform, country, Placement, or project. Click the chart icons to toggle between bar and line graphs.
 
-To generate a CSV report for a specific Project, select your Project from the **Operate** tab before following the same steps.
-
-## Configuring an automated report
-To create automated reports on a specified cadence: 
-
-1. From the [**Operate** tab](https://operate.dashboard.unity3d.com) of the Developer Dashboard, select **Statistics** from the left navigation bar.
-2. Under the **CONFIGURE AUTOMATED REPORTING** section, click the **ADD NEW REPORT** button. 
-
-![Create Automated Report](https://github.com/Applifier/unity-ads/wiki/resources/AutomatedReport.png)
-
-3. In the configuration prompt, name the report, then set how to split the data (by country, placement, or platform) and how often you want to generate the report. Finally, enter the email addresses (separated by commas) to receive the reports.
-
-![Ad content filters](https://github.com/Applifier/unity-ads/wiki/resources/ConfigureAutomatedReport.png)
+The table (bottom) provides performance metric data as an exportable CSV file. Click the tabs to parse results by date, project, platform, country, Placement, or [content type](http://unityads.unity3d.com/help/monetization/content-types). Click the download icon to export the data into a CSV file.
 
 ## Using the Monetization Stats API
 The Monetization Stats API allows you to retrieve monetization data directly in CSV format. The API fetches the same statistics that are available on the developer dashboard, however you can use it to programmatically pull data for your own uses.
