@@ -134,17 +134,20 @@ Fitness and exercise data, including but not limited to the Motion and Fitness A
 
 
 
-<table>
+<table width="100%">
+  <col style="width:40%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <thead>
   <tr>
-   <td><strong>Financial data</strong>
-   </td>
-   <td><strong>Collected?</strong>
-   </td>
-   <td><strong>Linked to user?</strong>
-   </td>
-   <td><strong>Purpose</strong>
-   </td>
+   <th><strong>Financial data</strong></th>
+   <th><strong>Collected?</strong></th>
+   <th><strong>Linked to user?</strong></th>
+   <th><strong>Purpose</strong></th>
   </tr>
+  </thead>
+  <tbody>
   <tr>
    <td><strong>Payment Info</strong>
 <p>
@@ -181,21 +184,25 @@ Such as salary, income, assets, debts, or any other financial information.
    <td>Not applicable
    </td>
   </tr>
+  </tbody>
 </table>
 
 
 
-<table>
+<table width="100%">
+  <col style="width:40%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <thead>
   <tr>
-   <td><strong>Location data</strong>
-   </td>
-   <td><strong>Collected?</strong>
-   </td>
-   <td><strong>Linked to user?</strong>
-   </td>
-   <td><strong>Purpose</strong>
-   </td>
+   <th><strong>Location data</strong></th>
+   <th><strong>Collected?</strong></th>
+   <th><strong>Linked to user?</strong></th>
+   <th><strong>Purpose</strong></th>
   </tr>
+  </thead>
+  <tbody>
   <tr>
    <td><strong>Precise Location</strong>
 <p>
@@ -222,21 +229,25 @@ Information that describes the location of a user or device with lower resolutio
    <td>Third-party advertising, tracking, analytics, and product personalization
    </td>
   </tr>
+  </tbody>
 </table>
 
 
 
-<table>
+<table width="100%">
+  <col style="width:40%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <thead>
   <tr>
-   <td><strong>Sensitive data</strong>
-   </td>
-   <td><strong>Collected?</strong>
-   </td>
-   <td><strong>Linked to user?</strong>
-   </td>
-   <td><strong>Purpose</strong>
-   </td>
+   <th><strong>Sensitive data</strong></th>
+   <th><strong>Collected?</strong></th>
+   <th><strong>Linked to user?</strong></th>
+   <th><strong>Purpose</strong></th>
   </tr>
+  </thead> 
+  <tbody>
   <tr>
    <td><strong>Sensitive Info</strong>
 <p>
@@ -249,21 +260,25 @@ Such as racial or ethnic data, sexual orientation, pregnancy or childbirth infor
    <td>Not applicable
    </td>
   </tr>
+  </tbody>
 </table>
 
 
 
-<table>
+<table width="100%">
+  <col style="width:40%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <thead>
   <tr>
-   <td><strong>Contact data</strong>
-   </td>
-   <td><strong>Collected?</strong>
-   </td>
-   <td><strong>Linked to user?</strong>
-   </td>
-   <td><strong>Purpose</strong>
-   </td>
+   <th><strong>Contact data</strong></th>
+   <th><strong>Collected?</strong></th>
+   <th><strong>Linked to user?</strong></th>
+   <th><strong>Purpose</strong></th>
   </tr>
+  </thead>
+  <tbody>
   <tr>
    <td><strong>Contacts</strong>
 <p>
@@ -276,21 +291,25 @@ Such as a list of contacts in the user’s phone, address book, or social graph.
    <td>Not applicable
    </td>
   </tr>
+  </tbody>
 </table>
 
 
 
-<table>
+<table width="100%">
+  <col style="width:40%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <thead>
   <tr>
-   <td><strong>User content</strong>
-   </td>
-   <td><strong>Collected?</strong>
-   </td>
-   <td><strong>Linked to user?</strong>
-   </td>
-   <td><strong>Purpose</strong>
-   </td>
+   <th><strong>User content</strong></th>
+   <th><strong>Collected?</strong></th>
+   <th><strong>Linked to user?</strong></th>
+   <th><strong>Purpose</strong></th>
   </tr>
+  </thead>
+  <tbody>
   <tr>
    <td><strong>Emails or Text Messages</strong>
 <p>
@@ -351,23 +370,27 @@ Any other user-generated content.
    <td>Not applicable
    </td>
   </tr>
+  </tbody>
 </table>
 
 
 \*\* _Unity Ads may collect that information if a user submits a report of an ad creative._
 
 
-<table>
+<table width="100%">
+  <col style="width:40%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <thead>
   <tr>
-   <td><strong>Browsing data</strong>
-   </td>
-   <td><strong>Collected?</strong>
-   </td>
-   <td><strong>Linked to user?</strong>
-   </td>
-   <td><strong>Purpose</strong>
-   </td>
+   <th><strong>Browsing data</strong></th>
+   <th><strong>Collected?</strong></th>
+   <th><strong>Linked to user?</strong></th>
+   <th><strong>Purpose</strong></th>
   </tr>
+  </thead>
+  <tbody>
   <tr>
    <td><strong>Browsing History</strong>
 <p>
@@ -380,21 +403,25 @@ Information about the content the user has viewed that is not part of the app, s
    <td>Not applicable
    </td>
   </tr>
+  </tbody>
 </table>
 
 
 
-<table>
+<table width="100%">
+  <col style="width:40%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <thead>
   <tr>
-   <td><strong>Search data</strong>
-   </td>
-   <td><strong>Collected?</strong>
-   </td>
-   <td><strong>Linked to user?</strong>
-   </td>
-   <td><strong>Purpose</strong>
-   </td>
+   <th><strong>Search data</strong></th>
+   <th><strong>Collected?</strong></th>
+   <th><strong>Linked to user?</strong></th>
+   <th><strong>Purpose</strong></th>
   </tr>
+  </thead>
+  <tbody>
   <tr>
    <td><strong>Search History</strong>
 <p>
@@ -407,21 +434,25 @@ Information about searches performed in the app.
    <td>Not applicable
    </td>
   </tr>
+  </tbody>
 </table>
 
 
 
-<table>
+<table width="100%">
+  <col style="width:40%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <thead>
   <tr>
-   <td><strong>Identifier data</strong>
-   </td>
-   <td><strong>Collected?</strong>
-   </td>
-   <td><strong>Linked to user?</strong>
-   </td>
-   <td><strong>Purpose</strong>
-   </td>
+   <th><strong>Identifier data</strong></th>
+   <th><strong>Collected?</strong></th>
+   <th><strong>Linked to user?</strong></th>
+   <th><strong>Purpose</strong></th>
   </tr>
+  </thead>
+  <tbody>
   <tr>
    <td><strong>User ID</strong>
 <p>
@@ -446,21 +477,25 @@ Such as the device's advertising identifier, or other device-level ID.
    <td>Third-party advertising, tracking, analytics, and product personalization
    </td>
   </tr>
+  </tbody>
 </table>
 
 
 
-<table>
+<table width="100%">
+  <col style="width:40%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <thead>
   <tr>
-   <td><strong>Purchase data</strong>
-   </td>
-   <td><strong>Collected?</strong>
-   </td>
-   <td><strong>Linked to user?</strong>
-   </td>
-   <td><strong>Purpose</strong>
-   </td>
+   <th><strong>Purchase data</strong></th>
+   <th><strong>Collected?</strong></th>
+   <th><strong>Linked to user?</strong></th>
+   <th><strong>Purpose</strong></th>
   </tr>
+  </thead>
+  <tbody>
   <tr>
    <td><strong>Purchase History</strong>
 <p>
@@ -473,6 +508,7 @@ An account’s or individual’s purchases or purchase tendencies.
    <td>Third-party advertising, tracking, analytics, and product personalization
    </td>
   </tr>
+  </tbody>
 </table>
 
 
