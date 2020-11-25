@@ -10,17 +10,20 @@ Starting December 8, 2020, iOS publishers must define what data their apps colle
 For more information on Apple's data collection disclosure policies, including terminology definitions, please see the [Apple documentation](https://developer.apple.com/app-store/app-privacy-details/).
 
 
-<table>
+<table width="100%">
+  <col style="width:40%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <thead>
   <tr>
-   <td><strong>Contact info data</strong>
-   </td>
-   <td><strong>Collected?</strong>
-   </td>
-   <td><strong>Linked to user?</strong>
-   </td>
-   <td><strong>Purpose</strong>
-   </td>
+   <th><strong>Contact info data</strong></th>
+   <th><strong>Collected?</strong></th>
+   <th><strong>Linked to user?</strong></th>
+   <th><strong>Purpose</strong></th>
   </tr>
+  </thead>
+  <tbody>
   <tr>
    <td><strong>Name</strong>
 <p>
@@ -81,23 +84,27 @@ Any other information that can be used to contact the user outside the app.
    <td>Not applicable
    </td>
   </tr>
+  </tbody>
 </table>
 
 
 \* _Unity may collect this information if provided by a user solely to fulfill a data subject's access request under the CCPA._
 
 
-<table>
+<table width="100%">
+  <col style="width:40%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <col style="width:20%">
+  <thead>
   <tr>
-   <td><strong>Health and Fitness data</strong>
-   </td>
-   <td><strong>Collected?</strong>
-   </td>
-   <td><strong>Linked to user?</strong>
-   </td>
-   <td><strong>Purpose</strong>
-   </td>
+   <th><strong>Health and Fitness data</strong></th>
+   <th><strong>Collected?</strong></th>
+   <th><strong>Linked to user?</strong></th>
+   <th><strong>Purpose</strong></th>
   </tr>
+  </thead>
+  <tbody>
   <tr>
    <td><strong>Health</strong>
 <p>
@@ -122,6 +129,7 @@ Fitness and exercise data, including but not limited to the Motion and Fitness A
    <td>Not applicable
    </td>
   </tr>
+  </tbody>
 </table>
 
 
