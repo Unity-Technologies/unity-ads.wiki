@@ -5,7 +5,7 @@ Sort: 3
 
 Starting December 8, 2020, iOS publishers must define what data their apps collect, including the data collected by integrated third-party SDKs such as Unity Ads. For your convenience, Unity Ads provides information on its data collection practices below. 
 
-**Important**: The data disclosures below are for the Unity Ads SDK only. You are also responsible for providing any additional disclosures for your app, including other third-party SDKs used in your app. 
+**Important**: The data disclosures below are only for the Unity Ads SDK. You are also responsible for providing any additional disclosures for your app, including other third-party SDKs used in your app. 
 
 For more information on Apple's data collection disclosure policies, including terminology definitions, please see the [Apple documentation](https://developer.apple.com/app-store/app-privacy-details/).
 
