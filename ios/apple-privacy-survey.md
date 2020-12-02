@@ -226,7 +226,7 @@ Information that describes the location of a user or device with lower resolutio
    </td>
    <td>Linked to the user
    </td>
-   <td>Third-party advertising, tracking, analytics, and product personalization
+   <td>Third-party advertising, tracking, and analytics
    </td>
   </tr>
   </tbody>
@@ -474,7 +474,7 @@ Such as the device's advertising identifier, or other device-level ID.
    </td>
    <td>Linked to user
    </td>
-   <td>Third-party advertising, tracking, analytics, and product personalization
+   <td>Third-party advertising, tracking, and analytics
    </td>
   </tr>
   </tbody>
@@ -505,7 +505,7 @@ An account’s or individual’s purchases or purchase tendencies.
    </td>
    <td>Linked to user
    </td>
-   <td>Third-party advertising, tracking, analytics, and product personalization
+   <td>Third-party advertising, tracking, and analytics
    </td>
   </tr>
   </tbody>
@@ -536,7 +536,7 @@ Such as app launches, taps, clicks, scrolling information, music listening data,
    </td>
    <td>Linked to user
    </td>
-   <td>Third-party advertising, tracking, analytics, and product personalization
+   <td>Third-party advertising, tracking, and analytics
    </td>
   </tr>
   <tr>
@@ -548,7 +548,7 @@ Such as information about the advertisements the user has seen.
    </td>
    <td>Linked to user
    </td>
-   <td>Third-party advertising, tracking, analytics, and product personalization
+   <td>Third-party advertising, tracking, and analytics
    </td>
   </tr>
   <tr>
@@ -556,11 +556,11 @@ Such as information about the advertisements the user has seen.
 <p>
 Any other data about user activity in the app.
    </td>
-   <td>Yes
+   <td>No
    </td>
-   <td>Linked to user
+   <td>Not applicable
    </td>
-   <td>Third-party advertising, tracking, analytics, and product personalization
+   <td>Not applicable
    </td>
   </tr>
   </tbody>
@@ -603,7 +603,7 @@ Such as launch time, hang rate, or energy use.
    </td>
    <td>Linked to user
    </td>
-   <td>Tracking and analytics
+   <td>App functionality and analytics
    </td>
   </tr>
   <tr>
@@ -646,7 +646,7 @@ Any other data types not mentioned.
    </td>
    <td>Linked to user
    </td>
-   <td>App functionality
+   <td>App functionality, third-party advertising, and analytics
    </td>
   </tr>
   </tbody>
