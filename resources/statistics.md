@@ -3,37 +3,43 @@ Title: Monetization statistics
 Sort: 3
 */
 
-NOTE: This document is in the process of being updated to reflect the new centralized Unified Dashboard design. Refer to the [Unified Dashboard Guide](https://unityads.unity3d.com/help/resources/dashboard-guide) to learn about the highlights and how to navigate the unified dashboard. 
+Unity Ads provides robust reporting tools for analyzing your monetization metrics. You can either use the [dashboard reporting tools](#dashboard-statistics-reports), or the Monetization [stats API](#using-the-monetization-stats-api) to pull performance data.
 
-## Overview
-Unity Ads provides robust reporting tools for analyzing your monetization metrics. There are three reporting methods, outlined below:
+## Dashboard Statistics reports
+### Organization reports
+From the [Unity Dashboard](https://dashboard.unity3d.com), click the navigation menu (☰) and select **Monetize** > **Organization**/**Ads Data Export**, then select **Email & CSV** from the left navigation panel. If you're using the old dashboard interface, click the **Operate** tab, then select **Ads Data Export** > **Email & CSV** from the left navigation panel.
 
-* Downloading [raw CSV data](#downloading-raw-csv-data) through the Statistics section of the Developer Dashboard
-* Configuring [automated reports](#configuring-an-automated-report) through the Statistics section of the Developer Dashboard
-* Using the Monetization [stats API](#using-the-monetization-stats-api)
+You can either download data directly, or set up automated email reports for your Organization.
 
-## Downloading raw CSV data
-To generate a CSV report for your Organization:
+#### Raw data download
+Under the **Raw Data CSV Download** section, configure the parameters of your report. Specify the data split (by country, placement, and platform), granularity of statistics reported, and date range. When finished, click the **Download CSV** button to export.
 
-1. From the [**Operate** tab](https://operate.dashboard.unity3d.com) of the Developer Dashboard, select **Statistics** from the left navigation bar.
-2. Under the **DOWNLOAD RAW DATA IN CSV FORMAT** section, configure the parameters of your report. Specify the date range, data split (by platform, country, and placement), and granularity of statistics reported.
-3. Click the **DOWNLOAD** button.
+![](https://github.com/Applifier/unity-ads/wiki/resources/DownloadRawCSV.PNG)
 
-![Download Raw CSV File](https://github.com/Applifier/unity-ads/wiki/resources/DownloadRawCSV.png)
-
-To generate a CSV report for a specific Project, select your Project from the **Operate** tab before following the same steps.
-
-## Configuring an automated report
+#### Configuring an automated report
 To create automated reports on a specified cadence: 
 
-1. From the [**Operate** tab](https://operate.dashboard.unity3d.com) of the Developer Dashboard, select **Statistics** from the left navigation bar.
-2. Under the **CONFIGURE AUTOMATED REPORTING** section, click the **ADD NEW REPORT** button. 
+1. Under the **Email reporting** section, click the **Add** button. 
+2. In the configuration prompt, name the report, then set how to split the data (by country, placement, or platform) and how often you want to generate the report. Finally, enter the email addresses (separated by commas) to receive the reports.
 
-![Create Automated Report](https://github.com/Applifier/unity-ads/wiki/resources/AutomatedReport.png)
+![](https://github.com/Applifier/unity-ads/wiki/resources/ConfigureAutomatedReport.PNG)
 
-3. In the configuration prompt, name the report, then set how to split the data (by country, placement, or platform) and how often you want to generate the report. Finally, enter the email addresses (separated by commas) to receive the reports.
+### Project reports
+From the [Unity Dashboard](https://dashboard.unity3d.com), click the navigation menu (☰) and select **Monetize** > **Project**/**Reporting**. If you're using the old dashboard interface, click the **Operate** tab, then select **Reporting** > **Ad Revenue** from the left navigation. 
 
-![Ad content filters](https://github.com/Applifier/unity-ads/wiki/resources/ConfigureAutomatedReport.png)
+![](https://github.com/Applifier/unity-ads/wiki/resources/ProjectAdRevenue.png)
+
+Use the filters to isolate data by date range, platform, country, [Placement](http://unityads.unity3d.com/help/monetization/placements), or [content type](http://unityads.unity3d.com/help/monetization/content-types). 
+
+* **Ads Revenue** shows the total revenue from ads.
+* **Impressions** shows the number of times a video ad played.
+* **eCPM** (effective cost per mille) shows the average revenue you generate per 1000 impressions.
+* **Fill Rate** shows the rate of available ads served divided by the number of ad requests. 
+* **Impressions/DAU** shows the average number of impressions per daily active user. 
+
+The chart (top) provides a visualization of each performance metric. Use the dropdown menu to plot results by date, platform, country, Placement, or project. Click the chart icons to toggle between bar and line graphs.
+
+The table (bottom) provides performance metric data as an exportable CSV file. Click the tabs to parse results by date, project, platform, country, Placement, or [content type](http://unityads.unity3d.com/help/monetization/content-types). Click the download icon to export the data into a CSV file.
 
 ## Using the Monetization Stats API
 The Monetization Stats API allows you to retrieve monetization data directly in CSV format. The API fetches the same statistics that are available on the developer dashboard, however you can use it to programmatically pull data for your own uses.
@@ -41,7 +47,7 @@ The Monetization Stats API allows you to retrieve monetization data directly in 
 **Important**: Mediation partners need a Unity API key in order to gather accurate reporting for the Unity Ads network. If you already use the deprecated [Applifier Statistics API](#using-the-applifier-stats-api) in your mediated integration, please consult your mediation partner before [migrating](#migrating-from-the-applifier-api) to the Monetization Statistics API. Note that you can still use the Monetization Statistics API to ping Unity's network for reporting data directly. All unmediated customers can safely migrate to the new API.   
 
 ### Authentication
-The endpoint uses an API key from the [Operate dashboard](https://operate.dashboard.unity3d.com/). Select **Ads Data Export** > **API Access** on the left navigation bar, then copy the API key from the **Monetization API Access** section, or click **Create api key** if none exists.
+The endpoint uses an API key from the [**Monetize** dashboard](https://operate.dashboard.unity3d.com/). Select **Ads Data Export** > **API Access** from the navigation bar, then copy the API key from the **Monetization Stats API Access** section, or click **Create Api Key** if none exists.
 
 **Note**: The Monetization Statistics API generates a unique key for each user. For mediation integration purposes, any individual's key will work for the entire Organization.
 
@@ -120,10 +126,10 @@ The new API URL is:
 `coreOrganizationId` is your **Organization ID** (see section below).
 
 #### API key
-The old API uses a legacy API key that is not supported by the new API. The new API key is located in the [Operate dashboard](https://operate.dashboard.unity3d.com/) (see section on [Authentication](#authentication)).
+The old API uses a legacy API key that is not supported by the new API. The new API key is located in the [**Monetize** Dashboard](https://operate.dashboard.unity3d.com/) (see section on [Authentication](#authentication)).
 
 #### Organization ID
-The new API requires an Organization ID as part of the URL. To locate it, open the [Operate Dashboard](https://operate.dashboard.unity3d.com/), select **Settings**, and copy the **Organization core ID** field from the **Organization info** section.
+The new API requires an Organization ID as part of the URL. To locate it, open the [**Monetize** Dashboard](https://operate.dashboard.unity3d.com/), select **Settings**, and copy the **Organization core ID** field from the **Organization info** section.
 
 #### Changed query parameters
 The following table maps parameters from the old API to their equivalents in the new API. These changes apply to CSV column names as well.
@@ -162,27 +168,27 @@ The Applifier Statistics API is deprecated, but still works for mediated custome
 
 In order to update your API key in mediation, you'll need the following information:  
 
-* **Organization Core ID** (located in the [Operate dashboard](https://dashboard.unity3d.com/operate) under **Settings**).
-* **Monetization Stats API key** (located in the [Operate dashboard](https://dashboard.unity3d.com/operate) under **Ads Data Export** > **API Access**).
+* **Organization Core ID** (located in the [**Monetize** Dashboard](https://dashboard.unity3d.com/operate) under **Settings**).
+* **Monetization Stats API key** (located in the [**Monetize** Dashboard](https://dashboard.unity3d.com/operate) under **Ads Data Export** > **API Access**).
 
 #### Updating your API key in MAX
 1. In the MAX dashboard, select **Networks** from the left nav bar, then Unity **Settings**.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/MAXupdate1.png)
 2. Click the link to reconnect the network with new credentials.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/MAXupdate2.png)
-3. Input the **Organization core ID** and **Monetization Stats API key** from Unity's Operate dashboard, then click **Save**. <br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/MAXupdate3.png)
+3. Input the **Organization core ID** and **Monetization Stats API key** from Unity's **Monetize** Dashboard, then click **Save**. <br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/MAXupdate3.png)
 
 MAX will automatically switch to call the new Unity reporting API.
 
 #### Updating your API key in MoPub
 1. In the MoPub dashboard, edit the **Unity Ads** network settings.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/MoPubUpdate1.png) 
 2. In the "Network settings" tab, make sure the **Reporting access** toggle is enabled.
-3. Input the **Organization core ID** and **Monetization Stats API key** from Unity's Operate dashboard.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/MoPubUpdate2.png)
+3. Input the **Organization core ID** and **Monetization Stats API key** from Unity's **Monetize** Dashboard.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/MoPubUpdate2.png)
 
 MoPub will automatically switch to call the new Unity reporting API.
 
 #### Updating your API key in IronSource
 1. In the IronSource dashboard, select **Monetize** > **SETUP** > **SDK Networks**.
 2. Select **Unity Ads** from the list of available networks.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/IronsourceUpdate1.png)
-3. In the Account Settings modal, input the **Organization core ID** and **Monetization Stats API key** from Unity's Operate dashboard.
+3. In the Account Settings modal, input the **Organization core ID** and **Monetization Stats API key** from Unity's **Monetize** Dashboard.
 
 IronSource will automatically switch to call the new Unity reporting API.
 
@@ -190,7 +196,7 @@ IronSource will automatically switch to call the new Unity reporting API.
 1. In the AdMob dashboard, select **Mediation** from the left nav.
 2. Select the **AD SOURCES** tab. 
 3. Locate **Unity Ads** in the waterfall list, then select **Edit** in the Network Credentials column.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/AdmobUpdate1.png)
-4. In the edit modal, input the **Organization core ID** and **Monetization Stats API key** from Unity's Operate dashboard.
+4. In the edit modal, input the **Organization core ID** and **Monetization Stats API key** from Unity's **Monetize** Dashboard.
 
 AdMob will automatically switch to call the new Unity reporting API.
 
@@ -208,7 +214,7 @@ The Applifier API works in two stages:
 ### Authentication
 The API uses a key from the Developer Dashboard. To find it:
 
-1. From the [Operate dashboard](https://operate.dashboard.unity3d.com), ensure that you are viewing you Organization dashboard (in other words, no specific Project is selected).
+1. From the [**Monetize** Dashboard](https://operate.dashboard.unity3d.com), ensure that you are viewing your Organization dashboard (in other words, no specific Project is selected).
 2. Select **Ad Data Export** on the left navigation bar to expand its options, then select **API Access**.
 
 You must include the API Key in the authentication GET request, as the `apikey` parameter.
