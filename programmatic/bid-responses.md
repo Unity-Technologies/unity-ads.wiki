@@ -67,7 +67,7 @@ An object subclass extending the `bid` object.
 | `appname` | string | `"appname": "Example Game"` | App name of the app being advertised, if applicable. |
 | `storeurl` | string | `"storeurl": "https://itunes.apple.com/us/app/trash-dash/id1198634425?mt=8"` | App store URL of the app being advertised, if applicable.<br><br>**Note**: This attribute is a **unique Unified Auction requirement** for app advertisements. |
 | `length` | int | `"length": 15` | Length of the video in seconds, if applicable. |
-| `crtype` | string | `"crtype": "VAST 3.0"` | The creative type of the ad asset. The following types are valid:<br><br><ul><li>`VAST`</li><li>`VAST 2.0`</li><li>`VAST 3.0`</li><li>`VAST 4.0`</li><li>`VAST VPAID`</li><li>`VAST VPAID URL`</li><li>`MRAID playable`</li><li>`MRAID URL`</li><li>`MRAID 2.0`</li><li>`BANNER`</li><li>`HTML`</li><li>`HTML5`</li><li>`JS`HTML</li></ul>**Note**: These values are case-insensitive. This attribute is **required** in the response. |
+| `crtype` | string | `"crtype": "VAST 3.0"` | The creative type of the ad asset. The following types are valid:<br><br><ul><li>`VAST`</li><li>`VAST 2.0`</li><li>`VAST 3.0`</li><li>`VAST 4.0`</li><li>`VAST VPAID`</li><li>`VAST VPAID URL`</li><li>`MRAID playable`</li><li>`MRAID URL`</li><li>`MRAID 2.0`</li><li>`BANNER`</li><li>`HTML`</li><li>`HTML5`</li><li>`JS`</li></ul>**Note**: These values are case-insensitive. This attribute is **required** in the response. |
  
 ## Example bid responses 
 ### MRAID response 
