@@ -640,7 +640,7 @@ Any other data types not mentioned.
    </td>
    <td>Linked to user
    </td>
-   <td>App functionality, third-party advertising, and analytics<br><br><strong>Note</strong>: For example, Unity collects data like device language, make, model, screen size, and connection type, to deliver compatible advertisements.
+   <td>App functionality, third-party advertising, tracking, and analytics<br><br><strong>Note</strong>: For example, Unity collects data like device language, make, model, screen size, and connection type, to deliver compatible advertisements.
    </td>
   </tr>
   </tbody>
