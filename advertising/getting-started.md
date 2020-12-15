@@ -39,9 +39,9 @@ Once you’ve created and verified your account, you can start adding apps to th
 ## Creating campaigns
 To create a new campaign for your app: 
 
-1. From the [Acquire dashboard](https://acquire.dashboard.unity3d.com), select **Apps** from the left menu. Then, click the app that you want to work with. 
+1. From the [Acquire dashboard](https://acquire.dashboard.unity3d.com), select **Apps** from the left menu. Then, click an app. 
 
-2. The campaign page will appear. Select the campaign type. The default type is **Installs**, which focuses on getting more users into your app. For information on **Retention** or **ROAS** campaigns, see documentation on [Audience Pinpointer](https://unityads.unity3d.com/help/advertising/audience-pinpointer). 
+2. The app's campaign page will appear. Select the campaign type. The default type is **Installs**, which focuses on getting more users into your app. (For information on **ROAS** or **Retention** campaigns, see documentation on [Audience Pinpointer](https://unityads.unity3d.com/help/advertising/audience-pinpointer)). 
 
 <img src="https://github.com/Applifier/unity-ads/wiki/resources/ConfigCampCreateCampInstalls.png" width="400" height="400">
 
