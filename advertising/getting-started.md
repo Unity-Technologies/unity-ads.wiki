@@ -40,19 +40,18 @@ Once you’ve created and verified your account, you can start adding apps to th
 To create a new campaign for your app: 
 
 1. From the Apps page, click the app that you want to work with. 
-2. The campaign page will appear. Click the blue **Create** button.  
-3. Name your campaign. Unity recommends using a format that includes the app name, platform, and targeted region for clarity (for example, "_TrashDash_iOS_Tier1_"). 
-3. Select the campaign type. The default type is **Installs**, which focuses on getting more users into your app. For information on **Retention** or **ROAS** campaigns, see documentation on [Audience Pinpointer](https://unityads.unity3d.com/help/advertising/audience-pinpointer). 
+
+2. The campaign page will appear. Select the campaign type. The default type is **Installs**, which focuses on getting more users into your app. For information on **Retention** or **ROAS** campaigns, see documentation on [Audience Pinpointer](https://unityads.unity3d.com/help/advertising/audience-pinpointer). 
 
 <img src="https://github.com/Applifier/unity-ads/wiki/resources/ConfigCampCreateCampInstalls.png" width="400" height="400">
 
-4. Click **NEXT** to create the campaign.
+4. Click **NEXT** to begin creating the campaign.
 
-5. Enter a name. 
+5. Name your campaign. Unity recommends using a format that includes the app name, platform, and targeted region for clarity (for example, "_TrashDash_iOS_Tier1_"). 
 
 <img src="https://github.com/Applifier/unity-ads/wiki/resources/ConfigCampName.png" width="400" height="400">
 
-6. Click CREATE to save. 
+6. Click **CREATE** to save. 
 
 ## Campaign status
 Once you create a new campaign, its status appears in the **Campaigns** page for the associated app. Each campaign requires three minimum components to activate: 
