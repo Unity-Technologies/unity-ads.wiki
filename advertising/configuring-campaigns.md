@@ -71,7 +71,7 @@ Affected bids display strikethrough font. Select **DELETE** to confirm their rem
 
 There are maximum bid limits based on the country in which the campaign will appear. This means that your maximum bid in the chosen country cannot be above a certain limit. The table below shows the maximum bids in each country for iOS and Android campaigns. 
 
-#### **iOS maximum bids**                   
+#### iOS maximum bids                  
 
 | **Country**          | **CPI Bid limit** |
 |  ------------------------------------------------------------------------------------------- | ----------------- |
@@ -81,7 +81,7 @@ There are maximum bid limits based on the country in which the campaign will app
 | Other | **$10** |
 
 
-####**Android maximum bids**|
+#### Android maximum bids
 
 | **Country** | **CPI Bid limit** |
 |  ------------------------------------------------------------------------------------------- | ----------------- |
