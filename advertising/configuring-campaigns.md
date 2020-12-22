@@ -80,12 +80,11 @@ There are maximum bid limits based on the country in which the campaign will app
 | AE, AL, AM, AW, BB, BD, BH, BZ, CM, CO, CR, FJ, GE, IQ, JO, KZ, LB, LC, LI, MA, MG, MM, MN, MU, NC, NE, NI, OM, PK, PS, RE, RW, SN, TZ, UA, UG, VC, VN, YE | **$10**
 | Other | **$10** |
 
-
 #### Android maximum bids
 
 | **Country** | **CPI Bid limit** |
 |  ------------------------------------------------------------------------------------------- | ----------------- |
-| AU, CH, HK, JP, MO, NO, TW, USS | **$40** |
+| AU, CH, HK, JP, MO, NO, TW, US | **$40** |
 | AT, AW, BB, BE, BZ, CA, CD, CM, CN, CZ, DE, DK, FI, FJ, FR, GB, GH, GR, HR, IE, IL, IS, IT, KR, LC, LI, LT, LU, MG, MU, MY, NC, NE, NG, NI, NL, NZ, PL, QA, RE, RW, SE, SG, SK, TT, TZ, UG, VC, YE, ZA, ZM | **$20**.| 
 | AE, AF, AL, AM, AR, AZ, BA, BD, BG, BH, BJ, BR, BY, CI, CL, CO, CR, CY, DO, DZ, EC, EE, EG, ES, GE, GT, GY, HU, ID, IN, IQ, JE, JO, KH, KW, KZ, LA, LB, LK, LV, MA, ML, MM, MN, MR, MX, OM, PA, PE, PH, PK, PR, PS, PT, RO, RS, RU, SA, SL, SN, SO, TH, TJ, TR, UA, UY, UZ, VE, VN, ZW| **$10**
 | Other |**$10** |
