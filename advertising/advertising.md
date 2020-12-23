@@ -8,7 +8,7 @@ Sort: 100
 ### Billing FAQs 
 * [What is Cost-per-impression (CPM) billing?](#what-is-cost-per-impression-(cpm)-billing-)
 * [Why am I being moved to CPM billing?](#why-am-I-being-moved-to-cpm-billing-)
-* [How Does Unity CPM billing differ from traditional industry CPM?](#how-does-unity-cpm-billing-differ-from-traditional-industry-cpm-)
+* [How does Unity CPM billing differ from traditional industry CPM?](#how-does-unity-cpm-billing-differ-from-traditional-industry-cpm-)
 * [What is Target CPI (tCPI)?](what-is-target-cpi-(tcpi)-)
 
 ### Reach Extension FAQs
@@ -51,6 +51,8 @@ The most probable reason is that Unity is no longer receiving non-aggregated ins
 In a traditional industry CPM campaign, you pay a predefined amount per thousand impressions (cost per mille) that your ad receives. With this type of CPM, you are serving impressions to anyone matching the targeting criteria of your campaign and you pay the same amount for each impression.
  
 Unity’s Cost-per-impression (CPM) billing on the other hand, allows you to pay a unique price per individual impression. With Cost-per-impression, you are serving impressions to users who are most likely to install your app, which allows you to pay a dynamic price depending on the potential value of the player. The price is tied to the probability that the impression will convert to an install as well as your campaign goals. 
+
+This example illustrates the differences. 
 
 [![CPM vs CPM](https://github.com/Applifier/unity-ads/wiki/advertising/CPIExampleCPM.png)
 
