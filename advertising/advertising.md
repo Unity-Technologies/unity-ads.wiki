@@ -44,7 +44,7 @@ Sort: 100
 ### What is cost per impression billing?
 This is a billing method where you will be charged based on the number of impressions your campaign receives. Regardless of the billing method, your campaigns will still be optimized for installs. 
 
-### Why am I being moved to CPM billing? 
+### Why am I being moved to CPM billing?
 The most probable reason is that Unity is no longer receiving non-aggregated install attribution data from you or your MMP. Because of this, we cannot correctly charge you based on installs, therefore, you are being moved to impression-based billing.
 
 ### How does Unity CPM billing differ from traditional industry CPM?
