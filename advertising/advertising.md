@@ -6,7 +6,7 @@ Sort: 100
 # Quick links
 
 ### Billing FAQs 
-* [What is Cost-per-impression (CPM) billing?](#what-is-cost-per-impression-billing-)
+* [What is cost-per-impression (CPM) billing?](#what-is-cost-per-impression-billing-)
 * [Why am I being moved to CPM billing?](#why-am-I-being-moved-to-cpm-billing-)
 * [How does Unity CPM billing differ from traditional industry CPM?](#how-does-unity-cpm-billing-differ-from-traditional-industry-cpm-)
 * [What is Target CPI?](#what-is-target-cpi-)
