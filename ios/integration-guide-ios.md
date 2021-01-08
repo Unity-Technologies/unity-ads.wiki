@@ -51,7 +51,7 @@ Download the Unity Ads framework [here](https://github.com/Unity-Technologies/un
 #import <UIKit/UIKit.h>
 #import <UnityAds/UnityAds.h>
 
-@interface ViewController : UIViewController<UnityAdsDelegate>
+@interface ViewController : UIViewController <UnityAdsInitializationDelegate, UnityAdsDelegate, UnityAdsBannerDelegate>
 @end
 ```
 
@@ -106,7 +106,8 @@ In your `ViewController` implementation (`.m`), you’ll need to implement the [
 // Initialize the SDK:
 - (void) viewDidLoad {
     [super viewDidLoad];
-    [UnityAds initialize : @"1234567" delegate : self testMode : true];
+    [UnityAds addDelegate:self];
+    [UnityAds initialize:gameId testMode:self.testMode initializationDelegate:self];
 }
 
 // Implement the ads listener callback methods:
