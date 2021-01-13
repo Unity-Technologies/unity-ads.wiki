@@ -41,6 +41,9 @@ Sort: 100
 * [Why did my install volume change?](#why-did-my-install-volume-change-)
 
 # Billing FAQs
+
+**Note: ** This feature is only available for iOS 14 and above. 
+
 ### What is cost per impression billing?
 This is a billing method where you will be charged based on the number of impressions your campaign receives. Regardless of the billing method, your campaigns will still be optimized for installs. 
 
@@ -55,7 +58,7 @@ Unity’s Cost-per-impression (CPM) billing allows you to pay a unique price per
 
 This example illustrates the differences. 
 
-![CPM vs CPM](https://github.com/Applifier/unity-ads/wiki/advertising/CPIExampleCPM.png)
+![CPM vs CPM](https://github.com/Applifier/unity-ads/wiki/advertising/CPIExampleCPMDiff.png)
 
 ### What is Target CPI? 
 Target CPI (tCPI) is the average amount you wish to pay per install. Target CPI is a bidding strategy that sets bids to help you get as many conversions as possible within a tight range of the target cost-per-install you set. This strategy automatically optimizes bidding for your ad each time it is eligible to appear. 
@@ -122,7 +125,6 @@ There shouldn’t be any other changes.
 
 ### How does this impact stats API?
 If you are using the `source_game_id` or `source_id` field from Stats API to retrieve cost and other data, you can redirect your API to use the new `source_app_id` field post migration.
-
 
 # Advertising account FAQs
 ### Can I access the new dashboard with the same login credentials as before?
