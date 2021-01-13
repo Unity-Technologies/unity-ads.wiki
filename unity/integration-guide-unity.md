@@ -248,6 +248,10 @@ Banner ads require a specific type of dedicated banner Placement.
 ### Script implementation
 In your Placement script header, declare the `UnityEngine.Advertisements` namespace, which contains the `Banner` class. Next, initialize the SDK and use `Banner.Show` to display a banner ad. 
 
+### app-ads.txt
+
+app-ads.txt is an IAB initiative to combat fraud and create transparency in the advertising ecosystem. Be sure to implement [app-ads.txt](https://unityads.unity3d.com/help/resources/app-ads-txt-support) as described. Otherwise,  banner demand may be significantly decreased. 
+
 #### Banner ad example
 
 ```
