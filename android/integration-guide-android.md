@@ -332,6 +332,10 @@ public class MainActivity extends AppCompatActivity {
 ### Placement configuration
 Banner ads require a specific type of dedicated [banner Placement](#creating-a-placement).
 
+### app-ads.txt
+
+app-ads.txt is an IAB initiative to combat fraud and create transparency in the advertising ecosystem. Be sure to implement [app-ads.txt](https://unityads.unity3d.com/help/resources/app-ads-txt-support) as described. Otherwise, banner demand may be significantly decreased. 
+
 ### Script implementation
 **Note**: You must initialize Unity Ads before displaying a banner ad.
 
