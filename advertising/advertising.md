@@ -42,7 +42,7 @@ Sort: 100
 
 # Billing FAQs
 
-**Note:** This feature is only available for iOS 14 and above. 
+**Note:** Cost per impression (CPM) billing is only available for iOS 14 and above. 
 
 ### What is cost per impression billing?
 This is a billing method where you will be charged based on the number of impressions your campaign receives. Regardless of the billing method, your campaigns will still be optimized for installs. 
@@ -54,11 +54,13 @@ The most probable reason is that Unity is no longer receiving non-aggregated ins
 
 In a traditional industry CPM campaign, you pay a predefined amount per thousand impressions (cost per mille) that your ad receives. With this type of CPM, you are serving impressions to anyone matching the targeting criteria of your campaign and you pay the same amount for each impression.
  
-Unity’s Cost-per-impression (CPM) billing allows you to pay a unique price per individual impression. With Unity's CPM, you are serving impressions to users who are most likely to install your app. You pay a dynamic price depending on the potential value of the player. The price is tied to the probability that the impression will convert to an install as well as your campaign goals. 
+Unity’s Cost-per-iMpression (CPM) billing allows you to pay a unique price per individual impression. With Unity's CPM, you are serving impressions to users who are most likely to install your app. You pay a dynamic price depending on the potential value of the player. The price is tied to the probability that the impression will convert to an install as well as your campaign goals. 
 
 This example illustrates the differences. 
 
 ![CPM vs CPM](https://github.com/Applifier/unity-ads/wiki/advertising/CPIExampleCPMDiff.png)
+
+This feature is only available for iOS 14 and above. 
 
 ### What is Target CPI? 
 Target CPI (tCPI) is the average amount you wish to pay per install. Target CPI is a bidding strategy that sets bids to help you get as many conversions as possible within a tight range of the target cost-per-install you set. This strategy automatically optimizes bidding for your ad each time it is eligible to appear. 
