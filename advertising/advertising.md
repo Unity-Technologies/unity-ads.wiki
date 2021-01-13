@@ -42,7 +42,7 @@ Sort: 100
 
 # Billing FAQs
 
-**Note: ** This feature is only available for iOS 14 and above. 
+**Note:** This feature is only available for iOS 14 and above. 
 
 ### What is cost per impression billing?
 This is a billing method where you will be charged based on the number of impressions your campaign receives. Regardless of the billing method, your campaigns will still be optimized for installs. 
