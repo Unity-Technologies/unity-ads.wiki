@@ -287,6 +287,9 @@ You can block store ids, bundles, and domains at the account level. If enabled, 
 **Note**: While ad filters are often advantageous, blocking content categories, blocking domains or specific games, or applying age limits can negatively impact your revenue by creating a smaller pool of bidders. For more information on this trade off, please read our [best practices guide](https://unityads.unity3d.com/help/resources/best-practices).
 
 * **Blocking**: Blocking allows you to block ad content, ensuring a safe experience for your players. Any content that matches the fields will be blocked from appearing in your game. You can block by app store ID, creative pack ID, Unity Organization, or advertiser domain. To bulk-update settings, click **Download** to download a CSV template, then **Upload** to the revised template to update the dashboard. Changes to these settings only apply to the selected project.  Use the tabs at the top to block by Apple App Store ID , Google Play Store ID, or Advertiser Domain. 
+
+![](https://github.com/Applifier/unity-ads/wiki/resources/ContentFilters2.png)
+
 * **Category filtering**: Click the edit icon to edit category exclusions for each platform. Check the categories you wish to include, then click **Save** to confirm your settings.
 * **Age limits**: Click the edit icon to specify the appropriate age limit for your game on each platform. Unity rates ad creatives as part of its [moderation](https://unityads.unity3d.com/help/advertising/campaign-design-guide#moderation) process. Advertisements targeting older audiences will not be allowed to bid on your impressions. Click **Save** to confirm your settings.
 
