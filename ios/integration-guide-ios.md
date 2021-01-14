@@ -96,7 +96,11 @@ For more information, see Apple's [developer documentation](https://developer.ap
 ### Initializing the Unity Ads SDK
 To initialize the SDK, you must reference your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Monetize Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Project Settings** from the navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details).
 
-In your `ViewController` implementation (`.m`), you’ll need to implement the [`UnityAdsDelegate` interface](https://unityads.unity3d.com/help/ios/api-ios#unityadsdelegate) that handles ad callbacks, and reference it as a parameter in the `initialize` method. Initialize the SDK early in your game’s run-time life cycle, before you need to show ads. For example:
+In your `ViewController` implementation (`.m`), you’ll need to implement the following delegates:
+* `UnityAdsDelegate` [interface](https://unityads.unity3d.com/help/ios/api-ios#unityadsdelegate) that handles ad callbacks, and reference it as a parameter in the `addDelegate` method of UnityAds. 
+* `UnityAdsInitializationDelegate` interface that handles Unity Ads initialization callbacks, and references it as a parameter in the `initialize` method.
+
+Initialize the SDK early in your game’s run-time life cycle, before you need to show ads. For example:
 
 ```
 #import "ViewController.h"
@@ -108,6 +112,15 @@ In your `ViewController` implementation (`.m`), you’ll need to implement the [
     [super viewDidLoad];
     [UnityAds addDelegate:self];
     [UnityAds initialize:gameId testMode:self.testMode initializationDelegate:self];
+}
+
+// Implement the initialization listener callback methods:
+- (void)initializationComplete {
+    // Perform logic for ads initialization succeeded.
+}
+
+- (void)initializationFailed:(UnityAdsInitializationError)error withMessage:(NSString *)message {
+    // Perform logic for ads initialization failed.
 }
 
 // Implement the ads listener callback methods:
@@ -127,6 +140,7 @@ withFinishState:(UnityAdsFinishState)state {
 - (void)unityAdsDidError:(UnityAdsError)error withMessage:(NSString *)message {
     // Perform logic for a Unity Ads service error.   
 }
+
 @end
 ```
 
