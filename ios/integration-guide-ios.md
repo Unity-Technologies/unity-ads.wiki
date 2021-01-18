@@ -51,7 +51,7 @@ Download the Unity Ads framework [here](https://github.com/Unity-Technologies/un
 #import <UIKit/UIKit.h>
 #import <UnityAds/UnityAds.h>
 
-@interface ViewController : UIViewController <UnityAdsInitializationDelegate, UnityAdsDelegate, UnityAdsBannerDelegate>
+@interface ViewController : UIViewController <UnityAdsInitializationDelegate, UnityAdsDelegate>
 @end
 ```
 
