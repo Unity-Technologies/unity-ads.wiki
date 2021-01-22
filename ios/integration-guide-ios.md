@@ -63,7 +63,7 @@ Games targeting users running iOS 14 or above must implement Unity Ads' network 
 2. Click the add button (**+**) beside any key in the property list editor to create a new property key.
 3. Enter the key name `SKAdNetworkItems`.
 4. For the value type, select **Array**.
-5. Add a **dictionary** to the array, with the `SKAdNetworkIdentifier` key and `4DZT52R2T5.skadnetwork` Unity Ads network ID string.
+5. Add a **dictionary** to the array, with the `SKAdNetworkIdentifier` key and `4dzt52r2t5.skadnetwork` Unity Ads network ID string.
 6. Include an additional dictionary to the array for each additional network in the [list of available SKAdNetwork IDs](https://unityads.unity3d.com/help/ios/skadnetwork-ids) (note that Unity will periodically update the list).    
 
 For more information on editing the property list, see the [Xcode documentation](https://help.apple.com/xcode/mac/current/#/dev3f399a2a6).
