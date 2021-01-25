@@ -55,3 +55,49 @@ Include the following optional components with your event query to help improve 
 
 #### Purchase event example android
 ` https://ads-secondary-conversion.unityads.unity3d.com/v1/events?ifa=ae06df78-ca5a-46c3-bd44-1d3b6aa4d6e9&tracking_enabled=1&campaign_id=546b9257365339e0031572bd&game_id=UNITY_ADS_GAME_ID&platform=android&store_id=com.example.store&event=purchase&value=1.0&currency=USD&ts=1466637860812&install_ts=1466637800175&was_conversion_attributed=1&gamer_id=88b48a1c94822c47b3458da3dd7aa42e9d0138a9d7036f05986fe9f763784d6887a215b69a83ca45e7b007399db6ccef20fe910b3758dd23d1cb318029d636e76428b0296d3f046f098eea964a4a711a1ce9559bcd159de21182d9f3`
+
+## SKAdNetwork postback integration for MMPs
+This section describes the process and reference Unity will use for the SKAdNetwork postback integration for Mobile Measurement Partners (MMP), if they have registered their endpoint with us.
+
+Upon receiving the postback from a device, the postback integration process for the SKAdNetwork is the following:
+1. Unity will make sure the signature is valid, then translate the SKAdNetwork `campaign-id` field back to our internal campaign id.
+2. Unity will then send it to the respective MMP as a JSON document in a POST HTTP request with the fields referenced in the table below.
+
+| **JSON field name** | **Type** | **Description** | 
+| :-------- | :------- | :-------------- | 
+| ip | String | The IP address of the device sending the postback. iPv4 and IPv6 addresses possible.<br />Example: "ip":"198.51.100.1" | 
+| version | String | SKAdNetwork version.<br />Example: "version":"2.0" | 
+| ad-network-id | String | Ad network ID.<br />Example: "ad-network-id":"1232" | 
+| campaign-id | Integer | SKAdNetwork campaign ID.<br />Example: "campaign-id":23 | 
+| ad-network-campaign-id | String | Unity’s internal campaign ID | 
+| ad-network-campaign-name | String | Unity’s internal campaign name | 
+| transaction-id | String | SKAdNetwork postback transaction ID | 
+| app-id | Integer | Target app ID | 
+| attribution-signature | String | Attribution signature | 
+| redownloaded | Boolean | When redownload is true, it means the user downloaded the app from the app store again. | 
+| source-app-id | Integer | Source App ID (publisher). This field might not be present if the privacy threshold was not met. | 
+| conversion-value | Integer | Conversion value set in the target app. This field might not be present if the privacy threshold was not met. | 
+| timestamp | String | Time SKAdNetwork postback is received. 10-digit UNIX timestamp.<br />Example: August 4, 2020, 07:25 UTC translates to "timestamp": "1596525944" | 
+
+Here is an example HTTP request being sent for an MMP registered with “https://mmp.example.com/skadnetwork-postback” as their endpoint:
+```
+POST /skadnetwork-postback HTTP/1.1 
+Host: mmp.example.com 
+Content-Type: application/json
+
+{
+    "version":"2.0",
+    "app-id": 123456789,
+    "ip": "1.1.1.1",
+    "ad-network-campaign-name": "skadnetwork_campaign_1",
+    "source-app-id": 888707074,
+    "ad-network-id": "example123.skadnetwork",
+    "transaction-id": "868eb3d91-15f5-44ee-9267-25c7655c20b6",
+    "redownload": false,
+    "attribution-signature": "MDYCGQCsQ4y8d4BlYU9b8Qb9BPWPi+ixk/OiRysCGQDZZ8fpJnuqs9my8iSQVbJO/oU1AXUROYU=",
+    "timestamp": "1597156649200",
+    "ad-network-campaign-id": "222222",
+    "conversion-value": 23,
+    "campaign-id": 99
+}
+```
