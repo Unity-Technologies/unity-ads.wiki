@@ -15,7 +15,6 @@ This guide covers integration for implementing Unity Ads in your made-with-Unity
 * [Basic ads implementation](#basic-ads-implementation)
 * [Rewarded ads](#rewarded-video-ads)
 * [Banner ads](#banner-ads)
-* [Integration for Personalized Placements](#integration-for-personalized-placements)
 * [Testing your implementation](#testing)
 
 ## Basic ads implementation
