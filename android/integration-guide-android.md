@@ -11,8 +11,6 @@ This guide covers basic integration for implementing Unity Ads in your native An
 * If you are a Unity developer using C#, [click here](https://unityads.unity3d.com/help/unity/integration-guide-unity). 
 * [Click here](https://unityads.unity3d.com/help/android/api-android) for the Android (Java) API reference.
 
-**Note**: If you only intend to implement video, interstitial, and banner ads for your monetization strategy, Unity recommends using the [`UnityAds` API](https://unityads.unity3d.com/help/android/api-android#unityads) for a simpler integration experience. However, if you plan to implement [Personalized Placements](https://unityads.unity3d.com/help/android/personalized-placements-android), you must integrate Unity Ads with the [`UnityMonetization` API](https://unityads.unity3d.com/help/android/api-android#unitymonetization). For more information, please see the [**Integration for Personalized Placements**](#integration-for-personalized-placements) section. 
-
 #### In this guide:
 * [Basic ads implementation](#basic-ads-implementation)
 * [Rewarded ads](#rewarded-video-ads)
