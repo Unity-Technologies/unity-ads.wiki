@@ -278,8 +278,6 @@ public class BannerAdScript : MonoBehaviour {
 }
 ```
 
-**Important**! The `Banner` class is part of the [`Advertisements` API](https://unityads.unity3d.com/help/unity/api-unity#advertisements). When using banner ads in conjunction with the [`Monetization` API](https://unityads.unity3d.com/help/unity/api-unity#monetization) (see section on **Integration for Personalized Placements**, below), you must initialize the Monetization SDK before accessing any classes or members of the `Advertisements` API. Accessing the `Advertisements` API prior to initializing the Monetization SDK will cause content retrieval to fail.
-
 #### Banner position
 By default, banner ads display anchored on the bottom-center of the screen, supporting 320 x 50 or 728 x 90 pixel resolution. To specify the banner achor, use the [`Banner.SetPosition`](https://unityads.unity3d.com/help/unity/api-unity#set-position) API. For example:
 
