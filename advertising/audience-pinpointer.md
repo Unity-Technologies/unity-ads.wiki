@@ -128,3 +128,154 @@ Optimal:
 
 * At least 50 depositors in the past 30 days cohorted per country
 
+## UA SDK Audience Pinpointer Integration Guide
+
+### Why should I install the UA SDK?
+
+The consumer privacy changes released in iOS 14 will make it more complex to scale User Acquisition (UA) campaigns moving forward. 
+
+Unity’s UA SDK, built on top of the deltaDNA SDK, allows you to continue to optimize your User Acquisition campaigns in a privacy-centric manner, while supporting Apple’s ATT privacy framework and SKAD integration. 
+
+This guide assumes that you have already installed and set up the deltaDNA SDK for either Unity or iOS. For details on how to set up the deltaDNA SDK, see the documentation for reference:
+
+**iOS**: https://docs.deltadna.com/advanced-integration/ios-sdk/ 
+<br />
+**Unity**: https://docs.deltadna.com/advanced-integration/unity-sdk/ 
+
+
+Note: the Pinpointer methods, designed for iOS 14, will only send events in iOS 12+. If used on another iOS version (or on another platform in the case of the Unity SDK) they will do nothing.
+
+### Setting up the UA SDK
+
+Once you have set up and configured the deltaDNA SDK following the above documentation, register the Apple Store ID and Apple Developer ID for your game in the UA SDK. 
+
+The best place to do this is just after you start the deltaDNA SDK. The code snippets below show the properties you need to set.
+
+#### Unity SDK
+```
+DDNA.Instance.AppleDeveloperID = "yourappleId@example.com";
+DDNA.Instance.AppStoreID = "1234567890";
+```
+
+#### iOS SDK (Objective-C)
+```
+[DDNASDK sharedInstance].appStoreId = @"1234567890";
+[DDNASDK sharedInstance].appleDeveloperId = @"test@example.com";
+```
+
+#### iOS SDK (Swift)
+```
+DDNASDK.sharedInstance()?.appStoreId = @"1234567890"
+DDNASDK.sharedInstance()?.appleDeveloperId = @"test@example.com"
+```
+
+You will also need to import the required events into your deltaDNA project on the web portal. To do this:
+* Navigate to the **Setup** > **Manage Events** screen <br />
+![deltaDNA Manage Events screen](https://github.com/Applifier/unity-ads/wiki/advertising/ddnamanageevents.PNG)
+
+* Click **Create Event** <br />
+![deltaDNA Create Event](https://github.com/Applifier/unity-ads/wiki/advertising/ddnacreateevents.PNG)
+
+* Choose the `unitySignalInstall` event from the template event dropdown menu
+
+* Click **Import** <br />
+![deltaDNA Import](https://github.com/Applifier/unity-ads/wiki/advertising/ddnaimport.PNG)
+
+* Scroll down and click **Save** <br />
+![deltaDNA Import](https://github.com/Applifier/unity-ads/wiki/advertising/ddnasave.PNG)
+
+* Repeat for the `unitySignalPurchase` and `unitySignalSession` events
+
+### Using the UA SDK
+There are 3 helper methods provided by the SDK to send the pinpointer events required: `unitySignallInstall`, `unitySignalSession`, and `unitySignalPurchase`.
+
+#### unitySignalInstall
+This event should only be sent on the first startup of the game. To send the `unitySignalInstall` event, add the following code snippets to the startup code of the game. 
+
+**Unity SDK**
+```
+DeltaDNA.AudiencePinpointer.RecordInstallEvent();
+```
+
+**iOS SDK (Objective-C)**
+```
+[[DDNASDK sharedInstance] recordSignalTrackingInstallEvent];
+```
+
+**iOS SDK (Swift)**
+```
+DDNASDK.sharedInstance()?.recordSignalTrackingInstallEvent()
+```
+
+#### Data Included
+The `unitySignalInstall` event contains the following data:
+* _deviceModel_: The device model as reported by iOS
+* _connectionType_: Whether the device is connected to WiFi, cellular, or otherwise
+* _sdkVersion_: The version of the UA SDK that sent the event
+* _appStoreId_: The iTunes Connect ID for the game
+* _appBundleId_: The bundle ID for the application
+* _appDeveloperId_: The Apple developer ID for the game developer
+* _idfv_: The IDFV for the user’s device
+* _idfa_: The IDFA for the user, if the user has granted permission to use it
+
+#### unitySignalSession
+This event should be sent every time the user starts a new game session. The following code samples show how to use this event.
+
+**Unity SDK**
+```
+DeltaDNA.AudiencePinpointer.RecordSessionEvent();
+```
+
+**iOS SDK (Objective-C)**
+```
+[[DDNASDK sharedInstance] recordSignalTrackingSessionEvent];
+```
+
+**iOS SDK (Swift)**
+```
+DDNASDK.sharedInstance()?.recordSignalTrackingSessionEvent()
+```
+
+#### Data Included
+The `unitySignalSession` event contains the following data:
+* _deviceModel_: The device model as reported by iOS
+* _connectionType_: Whether the device is connected to WiFi, cellular, or otherwise
+* _sdkVersion_: The version of the UA SDK that sent the event
+* _appStoreId_: The iTunes Connect ID for the game
+* _appBundleId_: The bundle ID for the application
+* _appDeveloperId_: The Apple developer ID for the game developer
+* _idfv_: The IDFV for the user’s device
+* _idfa_: The IDFA for the user, if the user has granted permission to use it
+
+#### unitySignalPurchase
+This event should be sent every time the user makes a transaction or purchase within the application. It requires a currency amount (as an integer), a currency type (as a string, for example, GBP for British pounds, or USD for US dollars), as well as the developer ID and store ID required for the other two events.
+
+**Unity SDK**
+```
+DeltaDNA.AudiencePinpointer.RecordPurchaseEvent(1000, “USD”);
+```
+
+**iOS SDK (Objective-C)**
+```
+[[DDNASDK sharedInstance] 
+recordSignalTrackingPurchaseEventWithRealCurrencyAmount :@100 
+realCurrencyType:@"GBP"];
+```
+
+**iOS SDK (Swift)**
+```
+DDNASDK.sharedInstance()?.recordSignalTrackingPurchaseEvent(realCurrencyAmount: 1000, realCurrencyType: “USD”)
+```
+
+#### Data Included
+The `unitySignalPurchase` event contains the following data:
+* _deviceModel_: The device model as reported by iOS
+* _connectionType_: Whether the device is connected to WiFi, cellular, or otherwise
+* _sdkVersion_: The version of the UA SDK that sent the event
+* _appStoreId_: The iTunes Connect ID for the game
+* _appBundleId_: The bundle ID for the application
+* _appDeveloperId_: The Apple developer ID for the game developer
+* _idfv_: The IDFV for the user’s device
+* _idfa_: The IDFA for the user, if the user has granted permission to use it
+* _realCurrencyAmount_: The amount the user spent in the purchase
+* _realCurrencyType_: The currency code which the user spent in the purchase (for example, GBP for British Pounds)
