@@ -72,7 +72,7 @@ The following example shows an array with the dictionaries that represent Unity 
 <array>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>4DZT52R2T5.skadnetwork</string>
+        <string>4dzt52r2t5.skadnetwork</string>
     </dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
