@@ -11,6 +11,15 @@ Sort: 100
 * [How does Unity CPM billing differ from traditional industry CPM?](#how-does-unity-cpm-billing-differ-from-traditional-industry-cpm-)
 * [What is Target CPI?](#what-is-target-cpi-)
 
+### SDKs for User Acquisition
+
+* [What are SDK's for User Acquisition?](#what-are-sdks-for-user acquisition-)
+* [Which SDK do I use if I am only advertising with Unity?](#which-sdk-do-i-use-if-i-am-only-advertising-with-unity-)
+* [Which SDK do I use if I am advertising and monetizing with unity?](#which-sdk-do-i-use-if-i-am-advertising-monetizing-with-unity-)
+* [What information is the SDK collecting?](#what-information-is-the-sdk-collecting?-)
+* [Can I use Unity SDK with an adaptor from my mediation partner?](#can-i-use-unity-sdk-with-an-adaptor-from-my-mediation-partner-)
+* [Will the SDK still work if I do not initialize at app start?](#will-the-sdk-still-work-if-i-do-not-initialize-at-app-start-)
+
 ### Reach Extension FAQs
 * [What is reach extension?](#what-is-reach-extension-)
 * [Can I convert an existing campaign into a reach extension campaign?](#can-i-convert-an-existing-campaign-into-a-reach-extension-campaign-)
@@ -65,17 +74,17 @@ This feature is only available for iOS 14 and above.
 ### What is Target CPI? 
 Target CPI (tCPI) is the average amount you wish to pay per install. Target CPI is a bidding strategy that sets bids to help you get as many conversions as possible within a tight range of the target cost-per-install you set. This strategy automatically optimizes bidding for your ad each time it is eligible to appear. 
 
-#SDKs for user acquisition
+# SDKs for user acquisition
 
-### What are SDK's for User Acquisition? 
+### What are SDKs for user acquisition? 
 Due to privacy changes relating to iOS 14, Unity recommends upgrading to   one of our SDK’s that provide additional User Acquisition signals, allowing increased optimization on your ROAS and Retention campaigns. If you are Advertising and Monetizing with Unity, upgrade to the latest Ads SDK version. If you are only Advertising with us, then you need to integrate our deltaDNA SDK (deltaDNA is a company Unity recently acquired). 
-
-### Which SDK do I use if I am ONLY advertising with Unity?
-If you are only Advertising and NOT monetizing with Unity, then you need to integrate to our deltaDNA SDK (a company Unity recently acquired). You can find the information about the SDK and the integration guide [here](https://docs.deltadna.com/advanced-integration/unity-audience-pinpointer-integration-guide/). 
 
 ### Which SDK do I use if I am advertising and monetizing with unity?
 
 If you are monetizing with Unity, then you are already integrated to our Ads SDK. You need to ensure that you are using version 3.7 or above which is our iOS 14 compliant SDK. To effectively collect the data from both source and target games, the latest Ads SDK should be initialized independently from the mediation waterfall (during the first gaming session). In addition, you need to give permission to Unity to activate the general purpose analytics collection within the SDK. This allows Unity to collect information for postbacks not attributed to the Unity network. You can find the integration guide [here](https://unityads.unity3d.com/help/unity/integration-guide-unity). 
+
+### Which SDK do I use if I am only advertising with Unity?
+If you are only Advertising and NOT monetizing with Unity, then you need to integrate to our deltaDNA SDK (a company Unity recently acquired). You can find the information about the SDK and the integration guide [here](https://docs.deltadna.com/advanced-integration/unity-audience-pinpointer-integration-guide/). 
 
 ### What information is the SDK collecting?
 We will collect the session and IAP (In App Purchase) data which is similar to that being collected by MMP’s.
@@ -83,9 +92,9 @@ We will collect the session and IAP (In App Purchase) data which is similar to t
 ### Can I use Unity SDK with an adaptor from my mediation partner?
 Yes our SDK works whether it is installed via an adaptor or without one.  Clients who are working with a mediation partner will use an adaptor. 
 
-### Will the SDK still work if I do not initialize at app start, as recommended? 
-We recommend initializing at app start for all users since this gives a view of the entire user base and can improve your optimization. However, you can also initialize only for users attributed to Unity. One thing to note is that once Apple’s ATT Framework is enforced, you will not be able to identify which user is attributed to each network.
+### Will the SDK still work if I do not initialize at app start?
 
+We recommend initializing at app start for all users since this gives a view of the entire user base and can improve your optimization. However, you can also initialize only for users attributed to Unity. Note that that once Apple’s ATT Framework is enforced, you will not be able to identify which user is attributed to each network.
 
 # Reach Extension FAQs
 
