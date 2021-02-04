@@ -77,6 +77,10 @@ splitBy=[(campaignSet|creativePack|adType|campaign|target|sourceAppId|store|coun
 platform|osVersion|reachExtension)]
 ```
 
+## Fields
+
+### Basic fields
+
 The following allows you to specify comma-separated fields to display in your report:
 
 ```
@@ -84,9 +88,25 @@ fields=[(timestamp|campaignSet|creativePack|adType|campaign|target|sourceAppId|s
 |country|platform|osVersion|starts|views|clicks|installs|spend)] (default:all)
 ```
 
-**Note**: If you omit the fields parameter, all fields will be output.
+**Note**: If you omit the fields parameter, all fields will be output. The **default fields** are: 
+`timestamp|starts|views|clicks|installs|spend|cvr|ctr|ecpm|cpi`
 
 **Note**: The identifiers `source_id` and `source_game_id` have been deprecated. They have been replaced with `SourceAppID` (`source_app_id`). While the deprecated source_game_id was an integer, the identifier `SourceAppID` (`source_app_id`)is a case-sensitive, 12-character, alphanumeric string. For more information, please see the [FAQs] (https://unityads.unity3d.com/help/advertising/advertising#migration-to-source-app-id-faqs).
+
+### SKAD specific fields
+
+skadInstalls 
+ 
+| **Field** | **Description** |
+| :---------- | :-------------- |
+| **skadInstalls** | 
+Installs from Apple’s SKAdNetwork.|
+| **skadCpi** | CPI calculated based on installs from Apple’s SKAdNetwork.| 
+| **skadConversion** | Conversion calculated based on installs from Apple’s SKAdNetwork.|
+
+Notes:
+* SKAd specific fields are not available by default in the response and therefore should be explicitly specified in the **fields** parameter if required. 
+* In addition, fields above will not be available for the _creativePack_, _adType_ and _osVersion_ **filters** since we do not get this granularity of data within the SKAd postbacks.
 
 ## Response
 The data returns in CSV format, with the following delimiters:
