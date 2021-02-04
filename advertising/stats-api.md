@@ -99,8 +99,7 @@ skadInstalls
  
 | **Field** | **Description** |
 | :---------- | :-------------- |
-| **skadInstalls** | 
-Installs from Apple’s SKAdNetwork.|
+| **skadInstalls** | Installs from Apple’s SKAdNetwork.|
 | **skadCpi** | CPI calculated based on installs from Apple’s SKAdNetwork.| 
 | **skadConversion** | Conversion calculated based on installs from Apple’s SKAdNetwork.|
 
