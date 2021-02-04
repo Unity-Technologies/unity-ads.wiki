@@ -1,9 +1,7 @@
 /*  
 Title: iOS 14 advertiser guide   
-Sort: 11 
+Sort: 110 
 */
-
-iOS 14 Advertisers Guide 
 
 # Preparing for iOS 14 
 Apple’s iOS 14 release brings key changes to the advertising ecosystem. The iOS 14’s new privacy guidelines will not be fully implemented until early 2021.  Please complete the following actions to prepare. They will ensure that your efforts continue with minimal disruption. 
@@ -12,11 +10,9 @@ Apple’s iOS 14 release brings key changes to the advertising ecosystem. The iO
 
 With the ATT (App Tracking Transparency consent) enforcement in early 2021, SKAdNetwork is a new framework introduced by Apple that will become a dominant tool for install attribution.
 
-Unity advises all advertisers to configure their app for SKAd install attribution by calling one of the following methods: 
+Unity advises all advertisers to [configure their app](https://unityads.unity3d.com/help/advertising/stats-api) for SKAd install attribution by calling one of the following methods: 
 * `registerAppForAdNetworkAttribution()` or 
 * `updateConversionValue(_:)`
-
-# ADD LINK TO STATS FIELDS
 
 Unity supports SKAdNetwork attribution install postbacks by:
 
