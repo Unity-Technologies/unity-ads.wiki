@@ -13,7 +13,7 @@ Sort: 100
 
 ### SDKs for User Acquisition
 
-* [What are SDK's for User Acquisition?](#what-are-sdks-for-user acquisition-)
+* [What are SDKs for User Acquisition?](#what-are-sdks-for-user-acquisition-)
 * [Which SDK do I use if I am only advertising with Unity?](#which-sdk-do-i-use-if-i-am-only-advertising-with-unity-)
 * [Which SDK do I use if I am advertising and monetizing with unity?](#which-sdk-do-i-use-if-i-am-advertising-monetizing-with-unity-)
 * [What information is the SDK collecting?](#what-information-is-the-sdk-collecting?-)
@@ -77,6 +77,7 @@ Target CPI (tCPI) is the average amount you wish to pay per install. Target CPI 
 # SDKs for user acquisition
 
 ### What are SDKs for user acquisition? 
+
 Due to privacy changes relating to iOS 14, Unity recommends upgrading to   one of our SDK’s that provide additional User Acquisition signals, allowing increased optimization on your ROAS and Retention campaigns. If you are Advertising and Monetizing with Unity, upgrade to the latest Ads SDK version. If you are only Advertising with us, then you need to integrate our deltaDNA SDK (deltaDNA is a company Unity recently acquired). 
 
 ### Which SDK do I use if I am advertising and monetizing with unity?
