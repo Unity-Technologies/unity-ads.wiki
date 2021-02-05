@@ -1,6 +1,6 @@
 /*  
 Title: iOS 14 advertiser guide   
-Sort: 110 
+Sort: 16 
 */
 
 # Preparing for iOS 14 
