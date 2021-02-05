@@ -33,8 +33,6 @@ Find information about the latest Unity Ads SDK here, and information about upda
 
 **Note:** If you are using mediation, the Unity Ads SDK needs to be initialized independently from the mediation process. This will ensure effective data collection for both user acquisition and monetization purposes.  
 
-In addition, Unity will request your permission to activate the general-purpose analytics collection within the Ads SDK. When you allow permission, it lets Unity collect information for postbacks not attributed to the Unity network. 
-
 We plan to keep updating our SDKs and any other related items as quickly and effectively as we can, to continue enabling our developers for success. We will continue to be transparent with updates as more is known about iOS14.
  
 If you need further support with updating your Unity Ads SDK:
