@@ -42,7 +42,7 @@ Use the **Target** field to set the desired eCPM for each corresponding Geo Targ
 
 The following example shows an Ad Unit configuration for a single Placement, targeting the United States and Canada with one price, and a global target for all other regions.
 
-![Adding an Ad Unit Placement.](https://github.com/Applifier/unity-ads/wiki/resources/AdUnitsAddPlacement.png)
+![Adding an Ad Unit Placement.](https://github.com/Applifier/unity-ads/wiki/monetization/AdUnitsAddPlacement.png)
 
 ### Configuring eCPM targets in a CSV
 You can import a .csv file to bulk-add or -edit eCPM targets. You can download the template can from the dashboard help text, or export your existing configuration by clicking the **Download** button.
