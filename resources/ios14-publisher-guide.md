@@ -1,6 +1,6 @@
 /*  
 Title: iOS 14 publisher guide   
-Sort: 6  
+Sort: 13  
 */
 
 # Preparing for iOS 14 
@@ -25,7 +25,6 @@ For example, you will be able to serve Apple’s user permissions popup in your 
 This allows you to test the user experience in advance of iOS 14, and to be fully prepared once the update is live.
 
 ### We're with you on this journey 
-
 This is a major change affecting the industry at large, and we are already seeing significant changes from key players in response. Please be assured that Unity is prepared, and committed to meet the needs of our publisher and advertiser communities as a top prioirty. Unity will provide resources through and beyond Apple’s official release, including monitoring tools that will provide insight into the impact of the new settings.
 
 Please bookmark this and related documents so that you can note updates as they occur. We will also communicate any updates directly as needed. 

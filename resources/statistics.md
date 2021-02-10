@@ -74,7 +74,7 @@ The API supports various ways to split your data. Some are required for a succes
 | :------------ | :-------------- | :----------- |
 | `apikey` | The API authentication key retrieved from the Acquire dashboard. | No (you may use the Authentication header instead) |
 | `fields` | A comma-separated list that defines the columns of available fields:<br><br><ul><li>`adrequest_count`</li><li>`start_count`</li><li>`view_count`</li><li>`available_sum`</li><li>`revenue_sum`</li></ul> | Yes |
-| `groupBy` | A comma-separated list that expands the rows, splitting data by the following fields:<br><br><ul><li>`placement`</li><li>`country`</li><li>`platform`</li><li>`game` (game ID)</li></ul> | No |
+| `groupBy` | A comma-separated list that expands the rows, splitting data by the following fields:<br><br><ul><li>`placement` (splits data by [Placement ID or Ad Unit ID](https://unityads.unity3d.com/help/monetization/ad-units))</li><li>`country`</li><li>`platform`</li><li>`game` (game ID)</li></ul> | No |
 | `scale` | A value that splits data by time resolution. Each day splits at 00:00 UTC. Supported options include:<br><br><ul><li>`hour`</li><li>`day`</li><li>`week`</li><li>`month`</li><li>`year`</li><li>`all`</li></ul> | Yes |
 | `start` | The start time of data set, in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format. | Yes |
 | `end` | The end time of data set, in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format. | Yes |

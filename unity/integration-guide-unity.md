@@ -39,16 +39,32 @@ Install the latest version of Unity Ads through the [Unity Package Manager](http
 2. Select the **Advertisements** package from the list, then select the most recent verified version.
 3. Click the **Install** or **Update** button.
 
-### Creating a Placement
-[Placements](https://unityads.unity3d.com/help/monetization/placements) are triggered events within your game that display monetization content. Manage Placements from the [Monetize Dashboard](https://operate.dashboard.unity3d.com/) by selecting your Project, then selecting **Monetization** > **Placements** from the navigation bar.
+### Creating surfacing points in your game
+A surfacing point is an event in your game that will trigger ad content. These are represented by [legacy Placements](https://unityads.unity3d.com/help/monetization/placements) or [Ad Units](https://unityads.unity3d.com/help/monetization/ad-units-management). During Unity’s phased rollout of Ad Units, certain customers will use the legacy Placement system, while some customers will use the new Ad Units system. For more information about which applies to you, see documentation on the Ad Units [transitional period](https://unityads.unity3d.com/help/monetization/ad-units#transitional-period). 
 
-Click the **Add Placement** button to bring up the Add new placement creation prompt. Enter your Placement ID and select its type:
+#### Creating legacy Placements
+Create and manage Placements from the [Monetize Dashboard](https://operate.dashboard.unity3d.com/) by selecting your Project, then selecting **Monetization** > **Placements** from the navigation bar.
+
+Click the **Add Placement** button to bring up the creation modal. Enter your Placement ID and select its type:
 
 * Select **Rewarded video** to allow players to opt-in to viewing ads in exchange for incentives. Rewarded Placements do not allow the player to skip the ad.
 * Select **Interstitial video** to show basic interstitial ads or promotional content. Interstitial Placements allow players to skip the ad after a specified period of time.
 * Select **Banner** to create a dedicated Banner ad Placement. 
 
 Every Unity Ads-enabled project has a (non-rewarded) ‘`video`’ and (rewarded) ‘`rewardedVideo`’ Placement by default. Feel free to use one of these for your first implementation if they suit your needs, or create your own.
+
+#### Creating Ad Units
+Create and manage Ad Units from the [Monetize Dashboard](https://operate.dashboard.unity3d.com/) by selecting your project, then selecting **Monetization** > **Ad Units** from the navigation bar.
+
+Click the **Add Ad Unit** button to bring up the creation modal. Enter your Ad Unit ID and select its type:
+
+* Select **Rewarded video** to allow players to opt-in to viewing ads in exchange for incentives. Rewarded Ad Units do not allow the player to skip the ad.
+* Select **Interstitial video** to show basic interstitial ads or promotional content. Interstitial Placements allow players to skip the ad after a specified period of time.
+* Select **Banner** to create a dedicated Banner Ad Unit.
+
+Every Unity Ads-enabled project has one Ad Unit for each format (rewarded, interstitial, and banner) per platform by default. Feel free to use one of these for your first implementation if they suit your needs, or create your own.
+
+For more information, see documentation on [Ad Units](https://unityads.unity3d.com/help/monetization/ad-units-management).
 
 ### Initializing the SDK
 To initialize the SDK, you must reference your Project’s Game ID for the appropriate platform. You can locate the ID in the [Monetize Dashboard](https://operate.dashboard.unity3d.com/) by selecting **Project Settings** from the navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details). 
@@ -105,6 +121,15 @@ Rewarding players for watching ads increases user engagement, resulting in highe
 
 To reward players for completing a video ad, implement a callback method using the [`ShowResult` result](https://unityads.unity3d.com/help/unity/api-unity#showresult) to check if the user finished the ad and should be rewarded.
 
+**Important**: Rewarded ads require you to pass a surfacing point ID into the `Show` method and result callback methods. Customers using [Ad Units](https://unityads.unity3d.com/help/monetization/ad-units-management) and Unity as their exclusive ads provider must use **Ad Unit IDs**. All other customers must use **Placement IDs**.   
+
+| **Ad Units or legacy Placements** | **Ads provider** | **Surfacing point ID** | 
+| :-------------------------------- | :--------------- | :--------------------- |
+| Ad Units | Unity exclusive | Ad Unit ID |
+| Ad Units | 3rd-party mediated | Placement ID |
+| Legacy Placements | Unity exclusive | Placement ID |
+| Legacy Placements | 3rd-party mediated | Placement ID |
+
 #### Rewarded video example
 ```
 using UnityEngine;
@@ -113,7 +138,7 @@ using UnityEngine.Advertisements;
 public class RewardedAdsScript : MonoBehaviour, IUnityAdsListener { 
 
     string gameId = "1234567";
-    string myPlacementId = "rewardedVideo";
+    string mySurfacingId = "rewardedVideo";
     bool testMode = true;
 
     // Initialize the Ads listener and service:
@@ -124,8 +149,8 @@ public class RewardedAdsScript : MonoBehaviour, IUnityAdsListener {
 
     public void ShowRewardedVideo() {
         // Check if UnityAds ready before calling Show method:
-        if (Advertisement.IsReady(myPlacementId)) {
-        	Advertisement.Show(myPlacementId);
+        if (Advertisement.IsReady(mySurfacingId)) {
+        	Advertisement.Show(mySurfacingId);
         } 
         else {
         	Debug.Log("Rewarded video is not ready at the moment! Please try again later!");
@@ -133,7 +158,7 @@ public class RewardedAdsScript : MonoBehaviour, IUnityAdsListener {
     }
     
     // Implement IUnityAdsListener interface methods:
-    public void OnUnityAdsDidFinish (string placementId, ShowResult showResult) {
+    public void OnUnityAdsDidFinish (string surfacingId, ShowResult showResult) {
         // Define conditional logic for each ad completion status:
         if (showResult == ShowResult.Finished) {
             // Reward the user for watching the ad to completion.
@@ -144,10 +169,10 @@ public class RewardedAdsScript : MonoBehaviour, IUnityAdsListener {
         }
     }
     
-    public void OnUnityAdsReady (string placementId) {
-        // If the ready Placement is rewarded, show the ad:
-        if (placementId == myPlacementId) {
-            // Optional actions to take when the placement becomes ready(For example, enable the rewarded ads button)
+    public void OnUnityAdsReady (string surfacingId) {
+        // If the ready Ad Unit or legacy Placement is rewarded, show the ad:
+        if (surfacingId == mySurfacingId) {
+            // Optional actions to take when theAd Unit or legacy Placement becomes ready (for example, enable the rewarded ads button)
         }
     }
 
@@ -155,7 +180,7 @@ public class RewardedAdsScript : MonoBehaviour, IUnityAdsListener {
         // Log the error.
     }
 
-    public void OnUnityAdsDidStart (string placementId) {
+    public void OnUnityAdsDidStart (string surfacingId) {
         // Optional actions to take when the end-users triggers an ad.
     } 
 
@@ -188,13 +213,13 @@ public class RewardedAdsButton : MonoBehaviour, IUnityAdsListener {
     #endif
     
     Button myButton;
-    public string myPlacementId = "rewardedVideo";
+    public string mySurfacingId = "rewardedVideo";
 
     void Start () {   
         myButton = GetComponent <Button> ();
 
-        // Set interactivity to be dependent on the Placement’s status:
-        myButton.interactable = Advertisement.IsReady (myPlacementId); 
+        // Set interactivity to be dependent on the Ad Unit or legacy Placement’s status:
+        myButton.interactable = Advertisement.IsReady (mySurfacingId); 
         
         // Map the ShowRewardedVideo function to the button’s click listener:
         if (myButton) myButton.onClick.AddListener (ShowRewardedVideo);
@@ -206,18 +231,18 @@ public class RewardedAdsButton : MonoBehaviour, IUnityAdsListener {
 
     // Implement a function for showing a rewarded video ad:
     void ShowRewardedVideo () {
-        Advertisement.Show (myPlacementId);
+        Advertisement.Show (mySurfacingId);
     }
 
     // Implement IUnityAdsListener interface methods:
-    public void OnUnityAdsReady (string placementId) {
-        // If the ready Placement is rewarded, activate the button: 
-        if (placementId == myPlacementId) {        
+    public void OnUnityAdsReady (string surfacingId) {
+        // If the ready Ad Unit or legacy Placement is rewarded, activate the button: 
+        if (surfacingId == mySurfacingId) {        
             myButton.interactable = true;
         }
     }
 
-    public void OnUnityAdsDidFinish (string placementId, ShowResult showResult) {
+    public void OnUnityAdsDidFinish (string surfacingId, ShowResult showResult) {
         // Define conditional logic for each ad completion status:
         if (showResult == ShowResult.Finished) {
             // Reward the user for watching the ad to completion.
@@ -232,20 +257,19 @@ public class RewardedAdsButton : MonoBehaviour, IUnityAdsListener {
         // Log the error.
     }
 
-    public void OnUnityAdsDidStart (string placementId) {
+    public void OnUnityAdsDidStart (string surfacingId) {
         // Optional actions to take when the end-users triggers an ad.
     } 
 }
 ```
 
 ## Banner ads
-### Placement configuration
-Banner ads require a specific type of dedicated banner Placement. 
+Banner ads require a specific type of dedicated banner Ad Unit or legacy Placement. 
 
 ![Example of a banner ad in-game](https://github.com/Applifier/unity-ads/wiki/unity/BannerExample.png)
 
 ### Script implementation
-In your Placement script header, declare the `UnityEngine.Advertisements` namespace, which contains the `Banner` class. Next, initialize the SDK and use `Banner.Show` to display a banner ad. 
+In your script header, declare the `UnityEngine.Advertisements` namespace, which contains the `Banner` class. Next, initialize the SDK and use `Banner.Show` to display a banner ad. 
 
 ### app-ads.txt
 
@@ -261,7 +285,7 @@ using UnityEngine.Advertisements;
 public class BannerAdScript : MonoBehaviour {
 
     public string gameId = "1234567";
-    public string placementId = "bannerPlacement";
+    public string surfacingId = "bannerPlacement";
     public bool testMode = true;
 
     void Start () {
@@ -273,7 +297,7 @@ public class BannerAdScript : MonoBehaviour {
         while (!Advertisement.isInitialized) {
             yield return new WaitForSeconds(0.5f);
         }
-        Advertisement.Banner.Show (placementId);
+        Advertisement.Banner.Show (surfacingId);
     }
 }
 ```

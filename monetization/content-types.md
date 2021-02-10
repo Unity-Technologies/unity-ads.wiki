@@ -1,13 +1,11 @@
 /*
-Title: Monetization content types
-Description: An overview of the various content types you can show through Placements  
-Sort: 3 
+Title: Ad content types
+Description: An overview of the various content types you can show through Ad Units or Placements.  
+Sort: 10 
 */
 
-NOTE: This document is in the process of being updated to reflect the new centralized Unified Dashboard design. Refer to the [Unified Dashboard Guide](https://unityads.unity3d.com/help/resources/dashboard-guide) to learn about the highlights and how to navigate the unified dashboard. 
-
 ## Overview
-Unity’s [Personalized Placements](https://unityads.unity3d.com/help/monetization/placements#personalized-placements) optimize revenue by intelligently serving a mix of engaging content to the right player at the right time. Get to know the various content types, and learn how to deploy them in your monetization strategy.   
+Unity Ads allows you to serve a mix of engaging content to your players through [Ad Units or Placements](https://unityads.unity3d.com/help/monetization/ad-units). Get to know the various content types, and learn how to deploy them in your monetization strategy.   
 
 ### Augmented Reality (AR) ads
 AR ads offer players a fully immersive and interactive experience, by incorporating digital content directly into their physical world. Players can make new, memorable experiences, while feeling a sense of agency by creating their own narratives.
@@ -17,7 +15,7 @@ AR ads offer players a fully immersive and interactive experience, by incorporat
 To implement AR ads in your game, see the [integration guide](#ar-ads-integration) below.
 
 ### Banner ads
-Banners remain a consistent source of ad revenue within mobile ad spend. Unity Ads now supports Banner Placements for all publishers looking to integrate them into their games. 
+Banners remain a consistent source of ad revenue within mobile ad spend. You must implement banner ads through Banner Ad Units or Placements. 
 
 * [Implement Banner ads (Unity developers)](https://unityads.unity3d.com/help/unity/integration-guide-unity#implementing-banner-ads)
 * [Implement Banner ads (native iOS developers)](https://unityads.unity3d.com/help/ios/integration-guide-ios#implementing-banner-ads)
@@ -26,7 +24,7 @@ Banners remain a consistent source of ad revenue within mobile ad spend. Unity A
 ![Example of a banner ad](https://github.com/Applifier/unity-ads/wiki/monetization/BannerExample.png)
 
 ### Display ads
-Display ads are the basic full-screen interstitials that persist until the player dismisses them. These are most effectively implemented strategically at natural pauses or breaks in gameplay, such as a load or level change.
+Display ads are the basic full-screen interstitials that persist until the player dismisses them. These are most effectively implemented strategically at natural pauses or breaks in gameplay, such as a load or level change. You can implement display ads through Rewarded and Interstitial Ad Units or Placements.
 
 * [Implement Unity Ads (Unity developers)](https://unityads.unity3d.com/help/unity/integration-guide-unity)
 * [Implement Unity Ads (native iOS developers)](https://unityads.unity3d.com/help/ios/integration-guide-ios)
@@ -36,17 +34,16 @@ Display ads are the basic full-screen interstitials that persist until the playe
 ![Example of a Display ad](https://github.com/Applifier/unity-ads/wiki/monetization/DisplayAd.png)
 
 ### Playable ads
-Playable ads are ad units that enable the player to engage with the ad content through interaction. You can implement Playable ads through both rewarded and non-rewarded Placements.
+Playable ads are ad units that enable the player to engage with the ad content through interaction. You can implement playable ads through Rewarded and Interstitial Ad Units or Placements.
 
 * [Implement Unity Ads (Unity developers)](https://unityads.unity3d.com/help/unity/integration-guide-unity)
 * [Implement Unity Ads (native iOS developers)](https://unityads.unity3d.com/help/ios/integration-guide-ios)
 * [Implement Unity Ads (native Android developers)](https://unityads.unity3d.com/help/android/integration-guide-android)
-* [Learn about Placements](https://unityads.unity3d.com/help/monetization/placements)
 
 ![Example of a Playable ad](https://github.com/Applifier/unity-ads/wiki/monetization/PlayableAd.png)
 
 ### Video ads
-Video ads are the most common form of advertising, and recommended in our best practices guide. They create opportunities to implement rewarded ads, where players receive incentives for viewing the ad in its entirety. 
+Video ads are the most common form of advertising, and recommended in our best practices guide. They create opportunities to implement rewarded ads, where players receive incentives for viewing the ad in its entirety. You can implement video ads through Rewarded and Interstitial Ad Units or Placements.
 
 * [Implement Unity Ads (Unity developers)](https://unityads.unity3d.com/help/unity/integration-guide-unity#implementing-rewarded-ads)
 * [Implement Unity Ads (native iOS developers)](https://unityads.unity3d.com/help/ios/integration-guide-ios#implementing-rewarded-ads)
@@ -62,7 +59,7 @@ Cross-Promotion is an open beta feature that allows publishers to backfill their
 - There is no opportunity cost, because Cross-Promotions only appear when there are no other ads available to fill.
 - Boost your impressions and ad requests, which can lead to additional installs.
 
-See the [Cross-Promotion setup guide](#cross-promotion-guide) below for more information.
+You can implement cross-promotional ads through Rewarded and Interstitial Ad Units or Placements. See the [Cross-Promotion setup guide](#cross-promotion-guide) below for more information.
 
 ## Setup guides
 ### AR ads integration

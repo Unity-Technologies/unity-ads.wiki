@@ -1,9 +1,17 @@
 /*
-Title: Placements
-Sort: 2
+Title: Legacy Placements
+Sort: 5
 */
 
-NOTE: This document is in the process of being updated to reflect the new centralized Unified Dashboard design. Refer to the [Unified Dashboard Guide](https://unityads.unity3d.com/help/resources/dashboard-guide) to learn about the highlights and how to navigate the unified dashboard.
+**Important**: This article is for existing customers using legacy Placements instead of Ad Units. Customers using Ad Units should refer to the [Ad Units and Placements](https://unityads.unity3d.com/help/monetization/ad-units) documentation. 
+
+If you see the following Monetization options in the dashboard, your project has legacy Placements enabled and this documentation applies to you:
+
+![](https://github.com/Applifier/unity-ads/wiki/monetization/LegacyPlacementsNav.png)
+
+If you see the following Monetization options in the dashboard, please read the Ad Units and Placements documentation:
+
+![](https://github.com/Applifier/unity-ads/wiki/monetization/AdUnitsNav.png)
 
 ## Overview
 __Placements__ are triggered events within your game that display monetization content. In this guide, you’ll learn how to configure, implement, and personalize Placements. 
