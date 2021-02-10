@@ -3,6 +3,8 @@ Title: eCPM targets
 Sort: 6
 */
 
+**Note**: This page applies to customers using [legacy Placements](https://unityads.unity3d.com/help/monetization/placements). If you use Ad Units, please see the [Placements management and eCPM targets](https://unityads.unity3d.com/help/monetization/placements-management) documentation.
+
 eCPM ([effective cost per mille](https://en.wikipedia.org/wiki/Cost_per_mille)) is the average price your game earns from advertisers per thousand impressions. When setting eCPM targets, Unity will target that price and optimize to deliver the maximum demand at the desired eCPM.
 
 **Important**: While this can help drive your desired eCPM, implementing these restrictions will limit delivery and potentially impact your overall revenue. Higher targets have a higher risk of decreasing overall revenue by filling less.
