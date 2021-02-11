@@ -11,7 +11,7 @@ Sort: 100
 * [How does Unity CPM billing differ from traditional industry CPM?](#how-does-unity-cpm-billing-differ-from-traditional-industry-cpm-)
 * [What is Target CPI?](#what-is-target-cpi-)
 
-#### User acquisition SDKs
+### User acquisition SDKs
 * [What are SDKs for User Acquisition?](#what-are-sdks-for-user-acquisition-)
 * [Which SDK do I use if I am only advertising with Unity?](#which-sdk-do-i-use-if-i-am-only-advertising-with-unity-)
 * [Which SDK do I use if I am both advertising and monetizing with unity?](#which-sdk-do-i-use-if-i-am-both-advertising-and-monetizing-with-unity-)
