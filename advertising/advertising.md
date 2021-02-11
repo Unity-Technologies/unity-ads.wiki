@@ -76,11 +76,11 @@ Target CPI (tCPI) is the average amount you wish to pay per install. Target CPI 
 
 ### What are SDKs for user acquisition? 
 
-Due to privacy changes relating to iOS 14, Unity recommends upgrading to one of our SDK’s that help optimize your campaigns' performance and insights. If you are advertising and monetizing with Unity, upgrade to the latest Ads SDK version. If you are only advertising with us, then you need to integrate our deltaDNA SDK (deltaDNA is a company Unity recently acquired). 
+Due to privacy changes relating to iOS 14, Unity recommends upgrading to one of our SDKs that help optimize your campaigns' performance and insights. If you are advertising and monetizing with Unity, upgrade to the latest Ads SDK version. If you are only advertising with us, then you need to integrate our deltaDNA SDK (deltaDNA is a company Unity recently acquired). 
 
 ### Which SDK do I use if I am both advertising and monetizing with unity?
 
-If you are monetizing with Unity, then have already integrated our Ads SDK. You need to ensure that you are using version 3.7 or above which is our iOS 14 compliant SDK. To help optimize performance, the latest Ads SDK should be initialized independently from the mediation waterfall (during the first gaming session). In addition, give permission to Unity to activate the general purpose analytics collection within the SDK. This allows Unity to help optimize your campigns.  
+If you are monetizing with Unity, then have already integrated our Ads SDK. You need to ensure that you are using version 3.7 or above which is our iOS 14 compliant SDK. To help optimize performance, the latest Ads SDK should be initialized independently from the mediation waterfall (during the first gaming session). In addition, give permission to Unity to activate the general purpose analytics collection within the SDK. This allows Unity to help optimize your campaigns.  
 
 ### Which SDK do I use if I am only advertising with Unity?
 If you are only Advertising and NOT monetizing with Unity, then you need to integrate to our deltaDNA SDK (a company Unity recently acquired). You can find the information about the SDK and the integration guide [here](https://docs.deltadna.com/advanced-integration/unity-audience-pinpointer-integration-guide/). 
@@ -90,13 +90,12 @@ Yes our SDK works whether it is installed via an adaptor or without one.  Client
 
 ### Will the SDK still work if I do not initialize at app start?
 
-We recommend initializing at app start for all users since this allows us to helpimprove your optimization. Once Apple’s ATT Framework is enforced, you will not be able to identify which user is attributed to each network.
+We recommend initializing at app start for all users since this allows us to help improve your optimization. Once Apple’s ATT Framework is enforced, you will not be able to identify which user is attributed to each network.
 
 # Reach Extension FAQs
 
 ### What is reach extension?
 [Reach Extension](https://unityads.unity3d.com/help/advertising/getting-started#reach-extension) gives you access to more supply, reaching valuable users from other exchanges while leveraging Unity’s optimization tools and mobile advertising expertise.
-
 
 ### Can I convert an existing campaign into a reach extension campaign?
 You can either recreate your existing campaign to automatically enable reach extension inventory, or contact support with your request.
