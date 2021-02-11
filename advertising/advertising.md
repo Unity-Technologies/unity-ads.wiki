@@ -11,6 +11,13 @@ Sort: 100
 * [How does Unity CPM billing differ from traditional industry CPM?](#how-does-unity-cpm-billing-differ-from-traditional-industry-cpm-)
 * [What is Target CPI?](#what-is-target-cpi-)
 
+#### User acquisition SDKs
+* [What are SDKs for User Acquisition?](#what-are-sdks-for-user-acquisition-)
+* [Which SDK do I use if I am only advertising with Unity?](#which-sdk-do-i-use-if-i-am-only-advertising-with-unity-)
+* [Which SDK do I use if I am both advertising and monetizing with unity?](#which-sdk-do-i-use-if-i-am-both-advertising-and-monetizing-with-unity-)
+* [Can I use Unity SDK with an adaptor from my mediation partner?](#can-i-use-unity-sdk-with-an-adaptor-from-my-mediation-partner-)
+* [Will the SDK still work if I do not initialize at app start?](#will-the-sdk-still-work-if-i-do-not-initialize-at-app-start-)
+
 ### Reach Extension FAQs
 * [What is reach extension?](#what-is-reach-extension-)
 * [Can I convert an existing campaign into a reach extension campaign?](#can-i-convert-an-existing-campaign-into-a-reach-extension-campaign-)
@@ -64,6 +71,26 @@ This feature is only available for iOS 14 and above.
 
 ### What is Target CPI? 
 Target CPI (tCPI) is the average amount you wish to pay per install. Target CPI is a bidding strategy that sets bids to help you get as many conversions as possible within a tight range of the target cost-per-install you set. This strategy automatically optimizes bidding for your ad each time it is eligible to appear. 
+
+# SDKs for user acquisition
+
+### What are SDKs for user acquisition? 
+
+Due to privacy changes relating to iOS 14, Unity recommends upgrading to one of our SDK’s that help optimize your campaigns' performance and insights. If you are advertising and monetizing with Unity, upgrade to the latest Ads SDK version. If you are only advertising with us, then you need to integrate our deltaDNA SDK (deltaDNA is a company Unity recently acquired). 
+
+### Which SDK do I use if I am both advertising and monetizing with unity?
+
+If you are monetizing with Unity, then have already integrated our Ads SDK. You need to ensure that you are using version 3.7 or above which is our iOS 14 compliant SDK. To help optimize performance, the latest Ads SDK should be initialized independently from the mediation waterfall (during the first gaming session). In addition, give permission to Unity to activate the general purpose analytics collection within the SDK. This allows Unity to help optimize your campigns.  
+
+### Which SDK do I use if I am only advertising with Unity?
+If you are only Advertising and NOT monetizing with Unity, then you need to integrate to our deltaDNA SDK (a company Unity recently acquired). You can find the information about the SDK and the integration guide [here](https://docs.deltadna.com/advanced-integration/unity-audience-pinpointer-integration-guide/). 
+
+### Can I use Unity SDK with an adaptor from my mediation partner?
+Yes our SDK works whether it is installed via an adaptor or without one.  Clients who are working with a mediation partner will use an adaptor. 
+
+### Will the SDK still work if I do not initialize at app start?
+
+We recommend initializing at app start for all users since this allows us to helpimprove your optimization. Once Apple’s ATT Framework is enforced, you will not be able to identify which user is attributed to each network.
 
 # Reach Extension FAQs
 
