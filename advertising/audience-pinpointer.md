@@ -134,16 +134,15 @@ Optimal:
 
 The consumer privacy changes released in iOS 14 will make it more complex to scale User Acquisition (UA) campaigns moving forward. 
 
-Unity’s UA SDK, built on top of the deltaDNA SDK, allows you to continue to optimize your User Acquisition campaigns in a privacy-centric manner, while supporting Apple’s ATT privacy framework and SKAD integration. 
+Unity’s UA SDK, built on top of the deltaDNA SDK, helps you to continue to optimize your User Acquisition campaigns for Apple's ATT privacy framework and SKAD integration. 
 
-This guide assumes that you have already installed and set up the deltaDNA SDK for either Unity or iOS. For details on how to set up the deltaDNA SDK, see the documentation for reference:
+This guide assumes that you have already installed and set up the deltaDNA SDK for either Unity or iOS. For details on how to set up the deltaDNA SDK, see this documentation for reference:
 
-**iOS**: https://docs.deltadna.com/advanced-integration/ios-sdk/ 
+* [**iOS advanced integration**](https://docs.deltadna.com/advanced-integration/ios-sdk/)
 <br />
-**Unity**: https://docs.deltadna.com/advanced-integration/unity-sdk/ 
+* [**Unity advanced integration**](https://docs.deltadna.com/advanced-integration/ios-sdk/)
 
-
-Note: the Pinpointer methods, designed for iOS 14, will only send events in iOS 12+. If used on another iOS version (or on another platform in the case of the Unity SDK) they will do nothing.
+**Note:** the Pinpointer methods, designed for iOS 14, will only send events in iOS 12+. If used on another iOS version (or on another platform in the case of the Unity SDK) they will do nothing.
 
 ### Setting up the UA SDK
 
