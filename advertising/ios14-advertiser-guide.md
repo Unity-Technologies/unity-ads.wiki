@@ -68,7 +68,7 @@ To learn more about cost per impression billing, visit our [FAQ](https://unityad
 ## Reporting and Stats API
 We will be expanding our reporting capabilities to support SKAd postback information such as Installs, CPI and Conversion values coming from the SKAdNetwork. These will be available in dashboard reporting and the [report builder](https://unityads.unity3d.com/help/advertising/reportbuilder) within the Acquire dashboard. 
 
-If you are using our Stats API,  refer to our [Stats API page](https://unityads.unity3d.com/help/advertising/stats) to see which fields you will need to update in order to gather additional SKAd postback data. 
+If you are using our Stats API,  refer to our [Stats API page](https://unityads.unity3d.com/help/advertising/stats-api) to see which fields you will need to update in order to gather additional SKAd postback data. 
 
 ### We're with you on this journey 
 
