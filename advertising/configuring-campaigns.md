@@ -388,7 +388,7 @@ Here is a comparison of two snapshots from the last 24 hours of a test account. 
 
 ![MMP Campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/MMPMasked.png)
 
-![SKAD Campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/AcquireSKAD.png)
+![SKAD Campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/AcquireSkad.png)
 
 Note that the number of installs differs in the examples. This discrepancy will gradually change as SKAdNetworks are adopted. See [this doc](https://unityads.unity3d.com/help/advertising/advertising#why-are-the-number-of-skadnetwork-and-mmp-installs-different-) for details. 
 
