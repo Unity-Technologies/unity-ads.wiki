@@ -11,6 +11,9 @@ Sort: 100
 * [How does Unity CPM billing differ from traditional industry CPM?](#how-does-unity-cpm-billing-differ-from-traditional-industry-cpm-)
 * [What is Target CPI?](#what-is-target-cpi-)
 
+### SKadNetwork Reporting
+* [Why are the number of SkadNetwork and MMP installs different?](#why-are-the-number-of-skadnetwork-and-mmp-installs-different-)
+
 ### User acquisition SDKs
 * [What are SDKs for User Acquisition?](#what-are-sdks-for-user-acquisition-)
 * [Which SDK do I use if I am only advertising with Unity?](#which-sdk-do-i-use-if-i-am-only-advertising-with-unity-)
@@ -71,6 +74,17 @@ This feature is only available for iOS 14 and above.
 
 ### What is Target CPI? 
 Target CPI (tCPI) is the average amount you wish to pay per install. Target CPI is a bidding strategy that sets bids to help you get as many conversions as possible within a tight range of the target cost-per-install you set. This strategy automatically optimizes bidding for your ad each time it is eligible to appear. 
+
+# SKadNetwork Reporting
+### Why are the number of SkadNetwork and MMP installs different?
+
+In order to be counted as SKAdNetwork installs:
+
+* Source games and target games must both support the [SKAdNetwork](https://developer.apple.com/documentation/storekit/skadnetwork).
+* Source games must be using SDK 3.1 and above. 
+* Source games that target users running iOS 14 or above must also implement Unity Ads' network ID in the information property list file [info.plist](https://unityads.unity3d.com/help/ios/integration-guide-ios#modifying-the-properties-list)
+
+Please note that this apparent discrepancy will begin to narrow once more supply is SKadNetwork-enabled.
 
 # SDKs for user acquisition
 
