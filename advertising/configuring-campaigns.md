@@ -378,7 +378,7 @@ To learn more about attribution links, see [Server to server install tracking](h
 
 When looking at a campaign, you might notice a menu choice that allows you to switch between metrics for Mobile Measurement Partners (MMP) and the [SKAdnetwork](https://developer.apple.com/documentation/storekit/skadnetwork). 
 
-Note: This toggle is only available on iOS campaigns, and will only appear if Unity is receiving SKAdNetwork postbacks. If we are not receiving [SKAdNetwork postbacks](https://unityads.unity3d.com/help/advertising/stats-api#fields), then you will not see this feature on the dashboard. 
+Note: This toggle is only available on iOS campaigns, and will only appear if Unity is receiving SKAdNetwork postbacks. If we are not receiving SKAdNetwork postbacks, then you will not see this feature on the dashboard. 
 
 Use this toggle to update measures such as installs, conversion rate, and average CPI according to your selection.  
 
@@ -401,7 +401,9 @@ As you will note, certain details, such as conversion statistics, don't appear f
 ### For more information please see: 
 
 * [SKAdnetwork](https://developer.apple.com/documentation/storekit/skadnetwork). 
-* [SKAdNetwork postbacks](https://unityads.unity3d.com/help/advertising/stats-api#fields)
+* [SKAdNetwork fields](https://unityads.unity3d.com/help/advertising/stats-api#fields)
 * [iOS 14 Advertiser Guide](https://unityads.unity3d.com/help/advertising/ios14-advertiser-guide)
+* [Modifying the properties list](https://unityads.unity3d.com/help/ios/integration-guide-ios#modifying-the-properties-list)
+* [SKAdNetwork IDs](https://unityads.unity3d.com/help/ios/skadnetwork-ids)
 
 
