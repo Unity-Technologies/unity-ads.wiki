@@ -405,6 +405,6 @@ As you will note, certain details, such as conversion statistics, don't appear f
 * [iOS 14 Advertiser Guide](https://unityads.unity3d.com/help/advertising/ios14-advertiser-guide)
 * [Modifying the properties list](https://unityads.unity3d.com/help/ios/integration-guide-ios#modifying-the-properties-list)
 * [SKAdNetwork IDs](https://unityads.unity3d.com/help/ios/skadnetwork-ids)
-* [SKAdNetwork postback integration for MMPs]    (https://unityads.unity3d.com/help/advertising/post-install-events#purchase-event-example-android)
+* [SKAdNetwork postback integration](https://unityads.unity3d.com/help/advertising/post-install-events#purchase-event-example-android)
 
 
