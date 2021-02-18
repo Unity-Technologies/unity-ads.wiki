@@ -11,8 +11,8 @@ Sort: 100
 * [How does Unity CPM billing differ from traditional industry CPM?](#how-does-unity-cpm-billing-differ-from-traditional-industry-cpm-)
 * [What is Target CPI?](#what-is-target-cpi-)
 
-### SKadNetwork Reporting
-* [Why are the number of SkadNetwork and MMP installs different?](#why-are-the-number-of-skadnetwork-and-mmp-installs-different-)
+### SKAdNetwork Reporting
+* [Why are the number of SKAdNetwork and MMP installs different?](#why-are-the-number-of-skadnetwork-and-mmp-installs-different-)
 
 ### User acquisition SDKs
 * [What are SDKs for User Acquisition?](#what-are-sdks-for-user-acquisition-)
@@ -75,8 +75,8 @@ This feature is only available for iOS 14 and above.
 ### What is Target CPI? 
 Target CPI (tCPI) is the average amount you wish to pay per install. Target CPI is a bidding strategy that sets bids to help you get as many conversions as possible within a tight range of the target cost-per-install you set. This strategy automatically optimizes bidding for your ad each time it is eligible to appear. 
 
-# SKadNetwork Reporting
-### Why are the number of SkadNetwork and MMP installs different?
+# SKAdNetwork Reporting
+### Why are the number of SKAdNetwork and MMP installs different?
 
 In order to be counted as SKAdNetwork installs:
 
