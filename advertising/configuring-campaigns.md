@@ -15,6 +15,7 @@ This article provides a comprehensive look at each setting for your campaigns. A
 * [App targeting](#app-targeting)
 * [Device targeting](#device-targeting)
 * [Attribution links](#attribution-links)
+* [SKAdNetwork reporting](#skadnetwork-reporting)
 
 ## Creative packs
 Creative packs are the content of your ad campaign. For a comprehensive guide about managing your creatives, including creating, assigning, and removing them, see [creative packs](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creative-packs). 
@@ -373,4 +374,34 @@ Try the following:
 #### Where to learn more
 To learn more about attribution links, see [Server to server install tracking](https://unityads.unity3d.com/help/advertising/s2s-install-tracking).
 
- 
+## SKAdNetwork reporting 
+
+When looking at a campaign, you might notice a menu choice that allows you to switch between metrics for Mobile Measurement Partners (MMP) and the [SKAdnetwork](https://developer.apple.com/documentation/storekit/skadnetwork). 
+
+Note: This toggle is only available on iOS campaigns, and will only appear if Unity is receiving SKAdNetwork postbacks. If we are not receiving [SKAdNetwork postbacks](https://unityads.unity3d.com/help/advertising/stats-api#fields), then you will not see this feature on the dashboard. 
+
+Use this toggle to update measures such as installs, conversion rate, and average CPI according to your selection.  
+
+![MMP Toggle.](https://github.com/Applifier/unity-ads/wiki/advertising/AcquireCampListMMP.png)
+
+Here is a comparison of two snapshots from the last 24 hours of a test account.  One is showing MMP metrics, and the other is showing SKadNetwork metrics. 
+
+![MMP Campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/MMPmasked.png)
+
+![SKAD Campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/SKADmasked.png)
+
+Note that the number of installs differs in the examples. This discrepancy will gradually change as SKAdNetworks are adopted. See [this doc](https://unityads.unity3d.com/help/advertising/advertising#why-are-the-number-of-skadnetwork-and-mmp-installs-different-) for details. 
+
+### Displaying Creative Pack details
+
+As you will note, certain details, such as conversion statistics, don't appear for SKAdNetwork selections as we do not receive creative pack granularity on SKAdNetwork postbacks. 
+
+![MMP Campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/AcquireCreativesComparison.png)
+
+### For more information please see: 
+
+* [SKAdnetwork](https://developer.apple.com/documentation/storekit/skadnetwork). 
+* [SKAdNetwork postbacks](https://unityads.unity3d.com/help/advertising/stats-api#fields)
+* [iOS 14 Advertiser Guide](https://unityads.unity3d.com/help/advertising/ios14-advertiser-guide)
+
+
