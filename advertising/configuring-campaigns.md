@@ -386,9 +386,9 @@ Use this toggle to update measures such as installs, conversion rate, and averag
 
 Here is a comparison of two snapshots from the last 24 hours of a test account.  One is showing MMP metrics, and the other is showing SKadNetwork metrics. 
 
-![MMP Campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/MMPmasked.png)
+![MMP Campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/MMPMasked.png)
 
-![SKAD Campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/SKADmasked.png)
+![SKAD Campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/AcquireSKAD.png)
 
 Note that the number of installs differs in the examples. This discrepancy will gradually change as SKAdNetworks are adopted. See [this doc](https://unityads.unity3d.com/help/advertising/advertising#why-are-the-number-of-skadnetwork-and-mmp-installs-different-) for details. 
 
@@ -396,7 +396,7 @@ Note that the number of installs differs in the examples. This discrepancy will 
 
 As you will note, certain details, such as conversion statistics, don't appear for SKAdNetwork selections as we do not receive creative pack granularity on SKAdNetwork postbacks. 
 
-![MMP Campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/AcquireCreativesComparison.png)
+![MMP Campaign1](https://github.com/Applifier/unity-ads/wiki/advertising/AcquireCreativesComparison.png)
 
 ### For more information please see: 
 
