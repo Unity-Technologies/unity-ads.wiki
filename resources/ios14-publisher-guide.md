@@ -9,7 +9,7 @@ Apple’s iOS 14 release brings key changes to the advertising ecosystem. The iO
 ## Upgrade your Ads SDK to 3.5.1 or higher
 Unity advises that all Unity publishers integrate Unity Ads 3.5.1 or higher into their apps for iOS 14. Apps using older versions of Unity Ads will not be able to accurately report the App Tracking Transparency status to advertisers, which may impact performance. 
 
-While version 3.5.1 has remedied the SKAdNetwork bug for iOS14 that was present in versions 3.4.8 and 3.5, we understand that the eventual postback verification with SKAdNetwork changes come with unknowns. We plan to continue to update our SDKs and any other related items as quickly and effectively as we can, to continue enabling our developers for success. We will continue to be transparent with updates through January as more is known about iOS14.
+While version 3.5.1 has remedied the SKAdNetwork bug for iOS14 that was present in versions 3.4.8 and 3.5, we understand that the eventual postback verification with SKAdNetwork changes come with unknowns. We plan to continue to update our SDKs and any other related items as quickly and effectively as we can, to continue enabling our developers for success. We will continue to be transparent with updates as we learn more.
 
 Find information about the latest Unity Ads SDK [here](https://unityads.unity3d.com/help/monetization/getting-started), and information about updating the SDK in the  [iOS integration guide](https://unityads.unity3d.com/help/ios/integration-guide-ios).
 
