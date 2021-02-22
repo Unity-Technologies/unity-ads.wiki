@@ -23,8 +23,10 @@ Some common examples of behavior that may lead to suspension include:
 * Promoting incentivized clicks to end-users
 * Promoting real world rewards such as cash, gift cards, or cryptocurrencies
 * Copyright infringement
+
 #### What are the requirements for participating in the Google Designed for Families program or the Apple Kids Category?
 You must configure your [**Age designation** setting](https://unityads.unity3d.com/help/resources/dashboard-guide#project-info) to **This app is directed to children under the age of 13**, and your [age limit filters](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-filters) to **Do not show ads rated 13+** or stricter.
+
 #### Why are Personalized Placements and IAP Promo being deprecated?
 Unity has deprecated Personalized Placements and IAP Promo in order to reallocate resources for two recent live ops acquisitions, deltaDNA and ChilliConnect. Incorporating these companies will provide a holistic platform with which to engage players, improve user experiences, increase retention, and build robust, profitable businesses. If you've already implemented IAP Promo or Personalized Placements, they will continue to function normally until March 31, 2020. This allows ample time to remove them from your game. After March 31st, these features will be removed from the developer dashboard.
 
