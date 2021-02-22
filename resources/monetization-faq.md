@@ -13,6 +13,16 @@ Sort: 100
 #### [Is it possible to block ads from certain developers?](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-content-filters)
 #### [Can the daily number of available ads be limited?](https://unityads.unity3d.com/help/resources/statistics#fill-rate)
 #### [Can Unity Ads be implemented through mediation?](https://unityads.unity3d.com/help/monetization/getting-started)
+#### How do I appeal if my organization is blocked for a violation of Unity’s Terms of Service or Content Policy?
+If your Organization exhibits behavior that appears to violate Unity’s [Monetization Services Terms of Service](https://unity3d.com/legal/monetization-services-terms-of-service) or [Content Policy](https://unity3d.com/legal/content-policy), its account will be banned and dashboard access revoked. If you believe this is a mistake, you can submit an [appeal form](https://support.unity.com/hc/en-us/requests/new?ticket_form_id=360001391531) from the dashboard.
+
+Some common examples of behavior that may lead to suspension include:
+
+* Abnormal and continuous ad engagement patterns being detected from specific subset of users
+* Testing with live ads and triggering clicks and installs
+* Promoting incentivized clicks to end-users
+* Promoting real world rewards such as cash, gift cards, or cryptocurrencies
+* Copyright infringement
 #### What are the requirements for participating in the Google Designed for Families program or the Apple Kids Category?
 You must configure your [**Age designation** setting](https://unityads.unity3d.com/help/resources/dashboard-guide#project-info) to **This app is directed to children under the age of 13**, and your [age limit filters](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-filters) to **Do not show ads rated 13+** or stricter.
 #### Why are Personalized Placements and IAP Promo being deprecated?
