@@ -81,7 +81,7 @@ Target CPI (tCPI) is the average amount you wish to pay per install. Target CPI 
 In order to be counted as SKAdNetwork installs:
 
 * Source games and target games must both support the [SKAdNetwork](https://developer.apple.com/documentation/storekit/skadnetwork).
-* Source games must be using SDK 3.1 and above. 
+* Source games must be using SDK 3.5.1 and above. 
 * Source games that target users running iOS 14 or above must also implement Unity Ads' network ID in the information property list file [info.plist](https://unityads.unity3d.com/help/ios/integration-guide-ios#modifying-the-properties-list)
 
 Please note that this apparent discrepancy will begin to narrow once more supply is SKadNetwork-enabled.
