@@ -11,7 +11,7 @@ This page illustrates the journey towards maximizing your revenue with Unity Ads
 ## Preparation
 New to Unity Ads? Take care of these basics before implementation:
 
-1. Download and import the latest Unity Ads Asset package or SDK: [Unity (C#)](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123) | [iOS (Objective-C)](https://github.com/Unity-Technologies/unity-ads-ios) | [Android (Java)](https://github.com/Unity-Technologies/unity-ads-android/releases)
+1. Download and import the latest Unity Ads Asset package or SDK: [Unity (C#)](https://assetstore.unity.com/packages/add-ons/services/unity-ads-66123) | [iOS (Objective-C)](https://github.com/Unity-Technologies/unity-ads-ios/releases) | [Android (Java)](https://github.com/Unity-Technologies/unity-ads-android/releases)
 2. [Create](https://id.unity.com/) a Unity Developer ID.
 3. Use the [Monetization Dashboard](https://dashboard.unity3d.com/monetization) to configure [Ad Units](https://unityads.unity3d.com/help/monetization/ad-units) or [legacy Placements](https://unityads.unity3d.com/help/monetization/placements) to surface ad content in your game. 
 4. Review our [Best practices guide](https://unityads.unity3d.com/help/resources/best-practices), complete with case studies, to better understand your monetization strategy before diving in.
