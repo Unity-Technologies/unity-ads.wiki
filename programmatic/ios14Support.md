@@ -54,9 +54,3 @@ If a bid request includes a `BidRequest.imp.ext.skadn`, a DSP can send a `BidRes
 | :------- | :--------- | :------- | :-------------- | :---------- |
 | `IDFA` | `Device.ifa` | string | Preferred device advertising identifier. It has a value of `00000000-0000-0000-0000-000000000000` when permission to track has not been granted. | `ABC123AB-1234-5678-A1B2-123ABCBCD789` |
 | `IFV` | `Device.ext.ifv` | string | IDFV of the device in the publisher. This is a unique identifier across apps from the same vendor. | `ABCDEFGH-ABCD-1234-1234-ABCDEFGHABCD` |
-
-### For more information about iOS 14 resources
-
-[iOS Privacy Dashboard Tools](https://github.com/Unity-Technologies/unity-ads/wiki/dashboard-guide#ios-privacy-report)
-
-[iOS 14 Publisher Guide](https://github.com/Unity-Technologies/unity-ads/wiki/ios14-publisher-guide)
