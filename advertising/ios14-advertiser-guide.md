@@ -18,7 +18,7 @@ Unity supports SKAdNetwork attribution install postbacks by:
 
 * Receiving data from Apple
 * Sharing data received from Apple with participating Mobile Measurement Partners (MMPs).  (See [Unity SKAdNetwork Postback integration guide for MMPs](https://unityads.unity3d.com/help/advertising/post-install-events#purchase-event-example-android).
-* Using SKAd data in [reporting](https://unityads.unity3d.com/help/advertising/reportb). This allows you to track SKAd-specific postbacks and compare to other non-SKAD campaigns.
+* Using SKAd data in [reporting](https://unityads.unity3d.com/help/advertising/reportbuilder). This allows you to track SKAd-specific postbacks and compare to other non-SKAD campaigns.
 
 # Continue to Optimize Performance with our SDKs
 
