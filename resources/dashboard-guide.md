@@ -356,7 +356,7 @@ This setting will allow Unity to collect  session data that enhances Audience Pi
 
 ![GPA](https://github.com/Applifier/unity-ads/wiki/advertising/AnalyticsOptimize.png)
 
-6. Select Enable Unity Analytics Collection for one or both stores by clicking the box.
+6. Select **Enable Unity Analytics Collection** for one or both stores.
 
 ![CloseUp](https://github.com/Applifier/unity-ads/wiki/advertising/OptimizationCloseUp.png)
 
