@@ -277,3 +277,11 @@ The `unitySignalPurchase` event contains the following data:
 * _idfa_: The IDFA for the user, if the user has granted permission to use it
 * _realCurrencyAmount_: The amount the user spent in the purchase
 * _realCurrencyType_: The currency code which the user spent in the purchase (for example, GBP for British Pounds)
+
+#### Unity analytics optimization
+
+To allow Unity to collect session data that enhances the Audience Pinpointer, enable the Unity Analytics Optimization project setting from the Monetize dashboard.
+
+![GPA](https://github.com/Applifier/unity-ads/wiki/advertising/AnalyticsOptimize.png)
+
+This setting allows Unity to better define the value of new users in your game, as well as similar users in other games in network.  To learn how to enable this setting, [see this page](https://unityads.unity3d.com/help/resources/dashboard-guide#unity-analytics-optimization).
