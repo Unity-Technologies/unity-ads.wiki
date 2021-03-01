@@ -33,7 +33,7 @@ The header menu persists throughout the dashboard, so you can access its tools a
 
 Have you ever made a series of changes, then noticed a revenue difference, but you weren't sure which change might have led to that? Or, if you are in an organization with multiple users, have you ever needed to learn details about changes made by other members? 
 
-With the new change history setting, you can look through recent activity to  confirm or troubleshoot changes so that you can correlate them with changes that may lead to useful insights.
+With the new change history setting, you can look through recent activity to confirm or troubleshoot changes so that you can correlate them to different results, leading to useful insights.
 
 To access this feature,  click the clock icon at the top of the Monetization dashboard. 
 
@@ -43,7 +43,7 @@ After you access **Change history**, you can further refine results by selecting
 
 ![One row](https://github.com/Applifier/unity-ads/wiki/advertising/ChangeLogOneRow.png)
 
-For example, if you select the tab **Item:Geo collections**, you'll see what has been added, removed, or edited: 
+For example, if you select the tab **Item:Geo collections**, you'll see additions, changes, and edits. 
 
 ![Change Log geo](https://github.com/Applifier/unity-ads/wiki/advertising/ChangeLogEdited.png)
 
