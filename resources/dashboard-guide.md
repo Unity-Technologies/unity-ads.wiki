@@ -33,7 +33,7 @@ The header menu persists throughout the dashboard, so you can access its tools a
 
 Have you ever made a series of changes, then noticed a revenue difference, but you weren't sure which change might have led to that? Or, if you are in an organization with multiple users, have you ever needed to learn details about changes made by other members? 
 
-With the new change history setting, you can look through recent activity to  confirm or troubleshoot changes so that you can correlate them with changes such as modifications to your floors or accounts. You can also use this feature to track other types of changes. 
+With the new change history setting, you can look through recent activity to  confirm or troubleshoot changes so that you can correlate them with changes that may lead to useful insights.
 
 To access this feature,  click the clock icon at the top of the Monetization dashboard. 
 
