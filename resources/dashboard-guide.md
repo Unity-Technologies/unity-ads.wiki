@@ -29,6 +29,24 @@ For example, if you select **Backend** from the ribbon, the landing page only di
 #### Header menu
 The header menu persists throughout the dashboard, so you can access its tools at any time, from anywhere in your workflow.
 
+#### Change History
+
+Have you ever made a series of changes, then noticed a revenue difference, but you weren't sure which change might have led to that? Or, if you are in an organization with multiple users, have you ever needed to learn details about changes made by other members? 
+
+With the new change history setting, you can look through recent activity to  confirm or troubleshoot changes so that you can correlate them with changes such as modifications to your floors or accounts. You can also use this feature to track other types of changes. 
+
+To access this feature,  click the clock icon at the top of the Monetization dashboard. 
+
+![Change clock](https://github.com/Applifier/unity-ads/wiki/advertising/ChangeLogClock.png)
+
+After you access **Change history**, you can further refine results by selecting a tab at the top. 
+
+![One row](https://github.com/Applifier/unity-ads/wiki/advertising/ChangeLogOneRow.png)
+
+For example, if you select the tab **Item:Geo collections**, you'll see what has been added, removed, or edited: 
+
+![Change Log geo](https://github.com/Applifier/unity-ads/wiki/advertising/ChangeLogEdited.png)
+
 #### Navigation menu
 The overflow menu (☰) now includes navigation to all services from anywhere in the dashboard, organized by service category. The navigation menu offers more intuitive workflows with project-level navigation to distinguish between Organization- and project-level operations. Select any service to expand its context menu and choose an operation specific to your Organization or desired project.
 
