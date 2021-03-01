@@ -343,5 +343,26 @@ Test mode allows you to test your integration without serving live ads. Use this
 
 ![](https://github.com/Applifier/unity-ads/wiki/resources/TestMode.png)
 
+#### Unity analytics optimization
+To potentially increase UA campaign performance, set permissions so that Unity can collect revenue-optimizing data. To do this, enable Unity Analytics Optimization from the Project Settings dashboard.   
+
+This setting will allow Unity to collect  session data that enhances Audience Pinpointer campaigns, so that they can better define the value of new users in your game, as well as similar users in other games in our network. 
+
+1. Ensure that the project has an active Audience Pinpointer campaign.
+2. Ensure that the Ads SDK is integrated into the game from which you want to collect data.
+3. Open the project in the Monetize dashboard.
+4. Choose Project Settings, then scroll down to Unity Analytics Optimization.
+5. Click the pencil to enable edit the setting. 
+
+![GPA](https://github.com/Applifier/unity-ads/wiki/advertising/AnalyticsOptimize.png)
+
+6. Select Enable Unity Analytics Collection for one or both stores by clicking the box.
+
+![CloseUp](https://github.com/Applifier/unity-ads/wiki/advertising/OptimizationCloseUp.png)
+
+7. Click **Save**. 
+
+For more information, reach out to your Unity representative.
+
 #### Ad delivery status
 The **Enable ad delivery** toggle allows you to temporarily stop serving ads to your application.
