@@ -8,6 +8,14 @@ Sort: 20
 
 The Statistics API is an HTTP interface that allows advertisers to retrieve acquisition statistics data in CSV format.
 
+### SKAdNetwork conversion value data
+
+The Stats API now allows advertisers to start to receive SKadNetwork conversion value data. This supports using SKAd conversion values:
+* as a `splitBy` dimension as `skadConversionValue`
+* as a filter via the `skadConversionValues` parameter. 
+
+This functionality is in addition to the recently launched SKAdNetwork install reporting. It's provided to assist advertisers who wish to test the new SKAdNetwork conversion values throughout March 2021, to prepare for Apple's anticipated roll-out of the Apple ATT for iOS14. 
+
 ## Authentication
 Using the Unity Ads Statistics API requires an API key token. You can generate an API key
 token from [dashboard](https://acquire.dashboard.unity3d.com/) by selecting **Settings** from the left navigation bar.
@@ -69,12 +77,13 @@ You can apply the following list of filters to your request:
 | `creativePacks` | A comma-separated list of creative packs to filter. | `creativePack=[:creativePack_id]` |
 | `sourceAppIds` | A comma-separated list of source app IDs to filter. This ID is an identifier derived from the game's app store page. Prior to migration, this was called `source_id` or `source_game_id`. This identifier is an alphanumeric, 12-character case-sensitive string. See notes.  | `sourceAppIds=[:source_app_id]` |
 | `reachExtension` | A comma-separated list indicating external supply sources to filter. Possible values are `unity` and `exchanges`.  | `reachExtension=[exchanges]`|
+| `skadConversionValues` | A comma-separated list of SKAdNetwork conversion values to filter. These values must be integers between 0 and 63. | `skadConversionValues=[:skad_conversion_value]`|
 
 In addition, you can specify a comma-separated list of dimensions by which to split data:
 
 ```
 splitBy=[(campaignSet|creativePack|adType|campaign|target|sourceAppId|store|country|
-platform|osVersion|reachExtension)]
+platform|osVersion|reachExtension|skadConversionValue)]
 ```
 
 ## Fields
