@@ -40,7 +40,7 @@ We plan to keep updating our SDKs and any other related items as quickly and eff
 If you need further support with updating your Unity Ads SDK:
 
 * Browse the Unity Ads [community forums](https://forum.unity.com/forums/unity-ads.67/).
-* Contact [Unity support](mailto: email-support@unity3d.com) with your inquiry.
+* Contact [Unity support](mailto:email-support@unity3d.com) with your inquiry.
 
 ## Integrate your game with the deltaDNA SDK 
 
