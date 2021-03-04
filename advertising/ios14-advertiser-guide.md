@@ -57,7 +57,7 @@ The deltaDNA SDK for Unity integration guide also covers many useful topics, inc
 If you need further support to integrate your deltaDNA SDK:
 
 * Browse the official [deltaDNA FAQ section](https://docs.deltadna.com/faqs/) for troubleshooting.
-* Contact [Unity support](mailto:email-support@unity3d.com). 
+* Contact [Unity support](mailto:unityads-support@unity3d.com). 
 
 ## Introducing Cost Per Impression Billing
 
