@@ -75,7 +75,7 @@ Upon receiving the postback from a device, the postback integration process for 
 | app-id | Integer | Target app ID | 
 | attribution-signature | String | Attribution signature | 
 | redownloaded | Boolean | When redownload is true, it means the user downloaded the app from the app store again. | 
-| source-app-id | Integer | Unity’s internal source app id. | 
+| source-app-id | Integer | Unity’s internal source app id. This field might not be present if the privacy threshold was not met.| 
 | conversion-value | Integer | Conversion value set in the target app. This field might not be present if the privacy threshold was not met. | 
 | timestamp | String | Time SKAdNetwork postback is received. 10-digit UNIX timestamp.<br />Example: August 4, 2020, 07:25 UTC translates to "timestamp": "1596525944" | 
 
