@@ -29,7 +29,7 @@ Specifically, if you advertise and monetize with Unity, update your Ads SDK to t
 
 Unity advises that all Unity publishers who advertise and monetize with Unity integrate the latest version of Unity Ads in order to work with ios 14.  Apps using older versions of Unity Ads will not be able to accurately report the App Tracking Transparency status to advertisers, which may impact performance. 
 
-Find information about the latest Unity Ads SDK here, and information about updating the SDK in the iOS integration guide.
+Find information about the latest Unity Ads SDK [here](https://unityads.unity3d.com/help/monetization/getting-started), and information about updating the SDK in the [iOS integration guide](https://unityads.unity3d.com/help/ios/integration-guide-ios).
 
 **Note:** If you are using mediation, the Unity Ads SDK needs to be initialized independently from the mediation process. This will help ensure effective performance for both user acquisition and monetization purposes.  
 
