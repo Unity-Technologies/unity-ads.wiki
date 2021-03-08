@@ -40,7 +40,7 @@ We plan to keep updating our SDKs and any other related items as quickly and eff
 If you need further support with updating your Unity Ads SDK:
 
 * Browse the Unity Ads [community forums](https://forum.unity.com/forums/unity-ads.67/).
-* Contact [Unity support](mailto:email-support@unity3d.com) with your inquiry.
+* Contact [Unity support](mailto:unityads-support@unity3d.com) with your inquiry.
 
 ## Integrate your game with the deltaDNA SDK 
 
@@ -57,7 +57,7 @@ The deltaDNA SDK for Unity integration guide also covers many useful topics, inc
 If you need further support to integrate your deltaDNA SDK:
 
 * Browse the official [deltaDNA FAQ section](https://docs.deltadna.com/faqs/) for troubleshooting.
-* Contact [Unity support](mailto:unityads-support@unity3d.com). 
+* Contact [Unity support](mailto:support@deltadna.com). 
 
 ## Introducing Cost Per Impression Billing
 
