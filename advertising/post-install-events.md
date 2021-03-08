@@ -75,9 +75,9 @@ Upon receiving the postback from a device, the postback integration process for 
 | app-id | Integer | Target app ID | 
 | attribution-signature | String | Attribution signature | 
 | redownloaded | Boolean | When redownload is true, it means the user downloaded the app from the app store again. | 
-| source-app-id | Integer | Unity’s internal source app id. This field might not be present if the privacy threshold was not met.| 
 | conversion-value | Integer | Conversion value set in the target app. This field might not be present if the privacy threshold was not met. | 
 | timestamp | String | Time SKAdNetwork postback is received. 10-digit UNIX timestamp.<br />Example: August 4, 2020, 07:25 UTC translates to "timestamp": "1596525944" | 
+| ad-network-source-app-id | String | Unity’s internal Source App ID. Only available if `source-app-id` is available in the original postback based on the privacy threshold.| 
 
 Here is an example HTTP request being sent for an MMP registered with “https://mmp.example.com/skadnetwork-postback” as their endpoint:
 ```
@@ -90,7 +90,7 @@ Content-Type: application/json
     "app-id": 123456789,
     "ip": "1.1.1.1",
     "ad-network-campaign-name": "skadnetwork_campaign_1",
-    "source-app-id": 888707074,
+    "ad-network-source-app-id": "h4sH3d",
     "ad-network-id": "example123.skadnetwork",
     "transaction-id": "868eb3d91-15f5-44ee-9267-25c7655c20b6",
     "redownload": false,
