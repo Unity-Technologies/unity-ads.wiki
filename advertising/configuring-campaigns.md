@@ -193,6 +193,8 @@ Edit the campaign **Name** and **Bid type**. Currently the only supported bid ty
 ## Budgets
 Your campaign budget dictates how much marketing spend the campaign could consume. The default value is **unlimited**. To specify a budget limit, select the edit icon, then check **Limit campaign budget**. You can either select an existing budget or create a new one.
 
+**Note**: The budget limit serves as a rough estimate. Unity does not guarantee to invoice you according to the budget limit amount.
+
 ### Creating a new budget
 Select the **Choose budget** dropdown, then select **ADD BUDGET**.
 
