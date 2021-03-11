@@ -78,7 +78,7 @@ This is a major change affecting the industry at large, and we are already seein
 
 Please bookmark this and related documents so that you can note updates as they occur. We will also communicate any updates directly as needed. 
 
-##### More information 
+#### More information 
 * [User Privacy, App Privacy, and Data Use](https://developer.apple.com/app-store/user-privacy-and-data-use/)
 * [SKADNetwork details](https://developer.apple.com/documentation/storekit/skadnetwork)
 * [Configuring apps for SKADNetwork](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_participating_apps)
