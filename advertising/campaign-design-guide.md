@@ -141,7 +141,7 @@ Follow these steps to delete a creative for an app:
 ### Moderation
 All new creative packs undergo a human moderation process when their associated campaigns go live for the first time. Moderators ensure that creatives adhere to Unity's advertising [content policies](https://unity3d.com/legal/advertising-content-policy). They also age rate creatives according to app store publisher guidelines based on scary, violent, or otherwise inappropriate content for an age category. Publishers can [filter the ads](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-filters) that show in their apps based on these ratings.
 
-#### Rejections
+##### Rejections
 If Unity rejects your creative pack, the status in the **Moderation** column will be **Rejected**.
 
 For information on why Unity rejected a creative pack, hover over its name. Some examples include:
