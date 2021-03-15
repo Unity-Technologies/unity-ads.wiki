@@ -169,22 +169,22 @@ You can also click **Show QR code** to [test](https://apps.apple.com/app/ad-test
 The Creative Performance tool is an insight tool in the Acquire dashboard campaign details page. It uses a traffic-light system to signal a performance status in a campaign. You can see the tool in the Acquire dashboard, next to each creative pack.
 
 #### Creative pack status
-After the creative pack has been accepted in moderation, you will see a status cue next to it. These are the cues:
+After the creative pack has been accepted in moderation, you will see a status cue next to it. Each status is explained below. 
 
-##### Exploration
+#### Exploration
 The creative pack has been accepted in moderation and is now being explored to find the audiences it works best for. The CVR and pace of accumulating impressions are not reliable until the exploration phase is complete. You will be charged for the installs you accumulate during this phase. 
 
 The exploration phase happens automatically and does not require any action from you. The best thing to do while there is a creative pack in the exploration phase in your campaign is to just let it run its course uninterrupted. This can take on average up to 12 days. Making changes to the campaign targeting during this phase may affect the pace of the exploration process; wider targeting can speed up the exploration, narrower or simply completely changing your targeting may slow it down. Adding new creative packs to the campaign will not affect the exploration process. 
 
 If you wish to accelerate the exploration process, you can try increasing your CPI. You can do this by increasing the CPI in the already existing campaign either for the duration of the exploration process or permanently, or by placing the new creative pack in a separate campaign with a higher CPI if you do not wish to increase your CPI for all the creative packs you’re running. You can also try different, lower cost targeting in a separate campaign and see if you can lower the CPI again after the exploration phase is complete. 
 
-##### Live
+#### Live
 The creative pack has been accepted in moderation and passed the exploration phase. It is live when the campaign is live.
 
-##### Paused
+#### Paused
 The creative pack has been accepted in moderation but is paused because the campaign is paused.
 
-##### Attention
+#### Attention
 The creative pack has been accepted in moderation but seems to be accumulating impressions quite slowly . This is not necessarily negative, but this creative pack might benefit from a little extra attention. 
 
 Check the number and quality of installs this creative is bringing you; maybe this creative pack finds the best quality of users for you, but there just aren’t that many of them. If you’re happy with the exposure and results you’re getting, you do not need to do anything about this creative pack. Let it run normally. 
@@ -197,7 +197,7 @@ If you do want to give this creative pack a boost, you can try some of the follo
 
 If none of the above brings you the results you’re hoping for, consider stopping this creative in this campaign. Note that the creative pack may be performing well in other campaigns, so deleting it completely may not be the right thing to do. 
 
-##### Tips
+#### Tips
 
 * If the creative pack is in an Audience Pinpointer ROAS campaign, the chosen ROAS goal may be too high or the max bid may be too low for the creative pack to accumulate more starts. Try changing these a little and see if you get more starts.
 * If the creative pack is in an Audience Pinpointer Retention campaign, the base bid or max bid may be too low. Try a higher bid. 
