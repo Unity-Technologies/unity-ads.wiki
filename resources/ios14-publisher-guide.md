@@ -30,7 +30,16 @@ This is a major change affecting the industry at large, and we are already seein
 Please bookmark this and related documents so that you can note updates as they occur. We will also communicate any updates directly as needed. 
 
 #### More information 
-* [User Privacy, App Privacy, and Data Use](https://developer.apple.com/app-store/user-privacy-and-data-use/)
-* [SKADNetwork details](https://developer.apple.com/documentation/storekit/skadnetwork)
-* [Configuring apps for SKADNetwork](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_participating_apps)
-* [ios14 Privacy Dashboard Tools](https://github.com/Unity-Technologies/unity-ads/wiki/dashboard-guide#ios-privacy-report)
+
+* [IOS14 Publisher Guide](https://unityads.unity3d.com/help/resources/ios14-publisher-guide)
+* [info.plist file](https://unityads.unity3d.com/help/resources/ios14-publisher-guide#update-your-plist-file)
+* [Tracking permissions](https://unityads.unity3d.com/help/resources/ios14-publisher-guide#test-apple-s-permission-flow)
+* [Tracking permissions]https://unityads.unity3d.com/help/ios/integration-guide-ios#user-tracking-description
+* [iOS 14 Privacy](https://unityads.unity3d.com/help/resources/dashboard-guide#ios-privacy-report)
+* [SKAdnetwork basics](https://unityads.unity3d.com/help/ios/skadnetwork-ids)
+* [Ad network IDs](https://unityads.unity3d.com/help/ios/integration-guide-ios#ad-network-ids)
+* [Programmatic](https://unityads.unity3d.com/help/programmatic/ios14Support#bid-response-change)
+* [Apple doc  _User Privacy, App Privacy, and Data Use_](https://developer.apple.com/app-store/user-privacy-and-data-use/)
+* [Apple doc _ SKADNetwork details_](https://developer.apple.com/documentation/storekit/skadnetwork)
+* [Apple doc  _Configuring apps for SKADNetwork_](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_participating_apps)
+
