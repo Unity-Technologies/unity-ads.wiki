@@ -5,9 +5,7 @@ Sort: 2
 
 ## Overview
 
-This guide represents our current proposed changes to Unity Ads auction logic for our programmatic partners. Please note that this proposal is subject to change, as we are working closely with the IAB and other key stakeholders on any necessary modifications leading up to Apple’s release of iOS14 in September 2020. You may start seeing these changes in August on a limited scale, enabling you to test and validate prior to Apple's release of iOS 14. 
-
- **Note:** This page will continually be updated with useful information regarding signals and workflows between now and the release of iOS 14. As a result, we encourage you to revisit this documentation periodically to ensure that you have the most up-to-date guidance.
+This guide represents our current proposed changes to Unity Ads auction logic for our programmatic partners. We encourage you to revisit this documentation periodically to ensure that you have the most up-to-date guidance.
 
 **Note:** All fields and names are case-sensitive. 
 
@@ -21,7 +19,7 @@ If a DSP has at least one `SKAdNetworkItem` in the publisher app’s `Info.plist
 | :-------- | :------- | :-------------- | :--------- |
 | `version` | string | Version of `skadnetwork` supported, which is always `1.0`, `2.0`, or higher. Depends on both the OS version and the SDK version. | `"version":"2.0"` |
 | `sourceapp` | string | Publisher app ID in Apple’s App Store. Should match app.bundle value in the bid request. | `"sourceapp":"123456789"` |
-| `skadnetids` | string array | A list of  DSP-specific `SKAdNetworkItem` entries that appear in the publisher app’s _Info.plist_ file. | `"skadnetids": ["dsp1.skadnetwork"]` |
+| `skadnetids` | string array | A list of  DSP-specific `SKAdNetworkItem` entries that appear in the publisher app’s Info.plist_ file. | `"skadnetids": ["dsp1.skadnetwork"]` |
 
 ### BidRequest.device.ext.atts
 Unity will include the status for app tracking authorization in the `BidRequest.device.ext.atts` field. For more information about this field, please refer to [Apple’s API documentation.](https://developer.apple.com/documentation/apptrackingtransparency/attrackingmanager/authorizationstatus) 
