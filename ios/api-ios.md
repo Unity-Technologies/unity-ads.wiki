@@ -55,19 +55,27 @@ You can check whether the current platform is supported by the SDK with the foll
 #### load
 Loads ad content for a specified Placement, allowing for more accurate fill request reporting that is consistent with the standards of most mediation providers. If you initialized the SDK with `enablePerPlacementLoad` enabled, you must call `load` before calling `show`.
 
-**Note**: The `load` API is in closed beta and available upon invite only. If you would like to be considered for the beta, please [contact Unity Ads](mailto:ads-support@unity3d.com).
-
 ```
 + (void)load:(NSString *)placementId;
+loadDelegate:(nullable id<UnityAdsLoadDelegate>)loadDelegate;
 ```
+
+| **Parameter** | **Data type** | **Description** |
+| ------------- | ------------- | --------------- |
+| `placementId` | NSString | The [Placement ID](https://unityads.unity3d.com/help/monetization/placements#placement-settings), located on the [Monetization dashboard](https://dashboard.unity3d.com/monetization). |
+| `loadDelegate` | `UnityAdsLoadDelegate` | A listener for [`UnityAdsLoadDelegate`](#UnityAdsLoadDelegate) callbacks. |
 
 #### show
 Shows content in the specified Placement, if it is ready.
 
 ```
-+ (void)show:(UIViewController *)viewController placementId: (NSString *)placementId;
++ (void)show:(UIViewController *)viewController placementId:(NSString *)placementId showDelegate:(nullable id<UnityAdsShowDelegate>)showDelegate;
 ```
 
+| **Parameter** | **Data type** | **Description** |
+| ------------- | ------------- | --------------- |
+| `placementId` | NSString | The [Placement ID](https://unityads.unity3d.com/help/monetization/placements#placement-settings), located on the [Monetization dashboard](https://dashboard.unity3d.com/monetization). |
+| `showDelegate` | `UnityAdsShowDelegate` | A listener for [`UnityAdsShowDelegate`](#UnityAdsShowDelegate) callbacks. |
 
 #### isReady
 Returns whether an ad is ready to be shown for the specified [Placement](https://unityads.unity3d.com/help/monetization/placements). 
@@ -136,6 +144,45 @@ An interface for handling various states of an ad. Implement this listener deleg
 | `unityAdsDidFinish` | Handles logic for an ad finishing. Define conditional behavior for different finish states by accessing the `FinishState` result from the listener delegate (documented below). For example:<br><br><pre>- (void)unityAdsDidFinish: (NSString *)placementId<br>withFinishState: (UnityAdsFinishState)state {<br>&nbsp;&nbsp;if (state == kUnityAdsFinishStateCompleted) {<br>&nbsp;&nbsp;&nbsp;&nbsp;// Reward the user for watching the ad to completion.<br>&nbsp;&nbsp;} else if (state == kUnityAdsFinishStateSkipped) {<br>&nbsp;&nbsp;&nbsp;&nbsp;// Do not reward the user for skipping the ad.<br>&nbsp;&nbsp;} else if (state == kUnityAdsFinishStateError) {<br>&nbsp;&nbsp;&nbsp;&nbsp;// Log an error message.<br>&nbsp;&nbsp;}<br>}<br></pre> |
 | `unityAdsDidError` | Handles logic for ad content failing to display because of an [error](#unityadserror). |
 
+#### UnityAdsLoadDelegate
+An interface for executing logic when an ad either loads or fails to load.
+
+```
+@protocol UnityAdsLoadDelegate <NSObject>
+- (void)unityAdsAdLoaded:(NSString *)placementId;
+- (void)unityAdsAdFailedToLoad:(NSString *)placementId
+                     withError:(UnityAdsLoadError)error
+                   withMessage:(NSString *)message;
+@end
+```
+
+| **Interface method** | **Description** | 
+| -------------------- | --------------- |
+| `unityAdsAdLoaded` | Executes logic for ad content successfully loading to a specified [Placement](https://unityads.unity3d.com/help/monetization/placements). |
+| `unityAdsAdFailedToLoad` | Executes logic for ad content failing to load. This callback provides the Placement that failed to load, along with a [`UnityAdsLoadError`](#unityadsloaderror) error code and message. |
+
+#### IUnityAdsShowDelegate
+An interface for executing logic when an ad either shows or fails to show.
+
+```
+@protocol UnityAdsShowDelegate <NSObject>
+- (void)unityAdsShowFailed:(NSString *)placementId 
+                 withError:(UnityAdsShowError)error 
+               withMessage:(NSString *)message;
+- (void)unityAdsShowStart:(NSString *)placementId;
+- (void)unityAdsShowClick:(NSString *)placementId;
+- (void)unityAdsShowComplete:(NSString *)placementId 
+             withFinishState:(UnityAdsShowCompletionState)state;
+@end
+```
+
+| **Interface method** | **Description** | 
+| -------------------- | --------------- |
+| `unityAdsShowFailed` | Executes logic for an ad failing to show. This callback provides the Placement that failed to show content, along with a [`UnityAdsShowError`](#unityadsshowerror) error code and message. |
+| `unityAdsShowStart` | Executes logic for an ad successfully showing. |
+| `unityAdsShowClick` | Executes logic for a user clicking an ad while it is showing. |
+| `unityAdsShowComplete` | Executes logic for the ad finishing in its entirety. |
+
 ### Enums
 #### UnityAdsFinishState
 The enumerated states of the end-user’s interaction with the ad. The SDK passes this value to the `unityAdsDidFinish` callback after the ad completes.
@@ -187,6 +234,29 @@ The enumerated causes of a Unity Ads error.
 | `kUnityAdsErrorShowError` | An error occurred when attempting to show an ad. |
 | `kUnityAdsErrorInternalError` | An internal Unity Ads service error occurred. |
 
+#### UnityAdsLoadError
+The enumerated causes of an ad failing to load. 
+
+| **Value** | **Description** |
+| --------- | --------------- |
+| `kUnityAdsLoadErrorInitializeFailed` | The SDK is not properly initialized. |
+| `kUnityAdsLoadErrorInvalidArgument` | Load failed due to invalid parameters. |
+| `kUnityAdsLoadErrorNoFill` | No ad content was available to load. |
+| `kUnityAdsLoadErrorInternal` | An internal Unity Ads service error occurred. |
+| `kUnityAdsLoadErrorTimeout` | The ad did not load within a specified timeframe. |
+
+#### UnityAdsShowError
+The enumerated causes of an ad failing to show. 
+
+| **Value** | **Description** |
+| --------- | --------------- |
+| `kUnityShowErrorNotInitialized` | The SDK is not properly initialized. |
+| `kUnityShowErrorNotReady` | The Placement was not ready to show an ad. |
+| `kUnityShowErrorAlreadyShowing` | An ad is already showing in the specified Placement. |
+| `kUnityShowErrorVideoPlayerError` | An error occured related to the media player. |
+| `kUnityShowErrorInvalidArgument` | Show failed due to invalid parameters. |
+| `kUnityShowErrorNoConnection` | An error occured due to the device's internet connection. |
+| `kUnityShowErrorInternalError` | An internal Unity Ads service error occurred. |
 
 ## UADSBannerView
 Use this namespace to [implement banner ads](https://unityads.unity3d.com/help/ios/integration-guide-ios#banner-ads). Unity Ads version 3.3 and above supports multiple banner instances through a single Placement.

@@ -56,25 +56,27 @@ public static boolean isSupported ()
 #### load
 Loads ad content for a specified Placement, allowing for more accurate fill request reporting that is consistent with the standards of most mediation providers. If you initialized the SDK with `enablePerPlacementLoad` enabled, you must call `load` before calling `show`.
 
-**Note** The `load` API is in closed beta and available upon invite only. If you would like to be considered for the beta, please [contact Unity Ads](mailto:ads-support@unity3d.com).
+```
+public static void load(final String placementId, final IUnityAdsLoadListener loadListener) 
+```
 
-```
-public static void load (final String placementId) {
-    UnityAdsImplementation.load (placementId);
-}
-```
+| **Parameter** | **Data type** | **Description** |
+| ------------- | ------------- | --------------- |
+| `placementId` | String | The [Placement ID](https://unityads.unity3d.com/help/monetization/placements#placement-settings), located on the [Monetization dashboard](https://dashboard.unity3d.com/monetization). |
+| `loadListener` | `IUnityAdsLoadListener` | A listener for [`IUnityAdsLoadListener`](#IUnityAdsLoadListener) callbacks. |
 
 #### show
 Shows content in the specified Placement, if it is ready.
 
 ```
-public static void show (final Activity activity, final String placementId)
+public static void show(final Activity activity, final String placementId, final IUnityAdsShowListener showListener)
 ```
 
 | **Parameter** | **Data type** | **Description** |
 | ------------- | ------------- | --------------- |
 | `activity` | Activity | The current activity of the Android device calling the app. |
 | `placementId` | String | The [Placement ID](https://unityads.unity3d.com/help/monetization/placements#placement-settings), located on the [developer dashboard](https://operate.dashboard.unity3d.com/). |
+| `showListener` | `IUnityAdsShowListener` | A listener for [`IUnityAdsShowListener`](#IUnityAdsShowListener) callbacks.  |
 
 You can check whether an ad is ready to be shown for the specified Placement by calling: 
 
@@ -149,6 +151,40 @@ public interface IUnityAdsListener {
 | `OnUnityAdsFinish` | Handles logic for an ad finishing. Define conditional behavior for different finish states by accessing the `FinishState` result from the listener (documented below). For example:<br><br><pre>void OnUnityAdsDidFinish (string placementId, ShowResult showResult) {<br>&nbsp;&nbsp;if (showResult == ShowResult.Finished) {<br>&nbsp;&nbsp;&nbsp;&nbsp;// Reward the user for watching the ad to completion.<br>&nbsp;&nbsp;} else if (showResult == ShowResult.Skipped) {<br>&nbsp;&nbsp;&nbsp;&nbsp;// Do not reward the user for skipping the ad.<br>&nbsp;&nbsp;} else if (showResult == ShowResult.Failed) {<br>&nbsp;&nbsp;&nbsp;&nbsp;Debug.LogWarning (“The ad did not finish due to an error.);<br>&nbsp;&nbsp;}<br>}<br></pre> |
 | `onUnityAdsError` | Handles logic for ad content failing to display because of an [error](#unityadserror). |
 
+#### IUnityAdsLoadListener
+An interface for executing logic when an ad either loads or fails to load.
+
+```
+public interface IUnityAdsLoadListener {
+	void onUnityAdsAdLoaded(String placementId);
+    void onUnityAdsFailedToLoad(String placementId, UnityAds.UnityAdsLoadError error, String message);
+}
+```
+
+| **Interface method** | **Description** | 
+| -------------------- | --------------- |
+| `onUnityAdsLoaded` | Executes logic for ad content successfully loading to a specified [Placement](https://unityads.unity3d.com/help/monetization/placements). |
+| `onUnityAdsFailedToLoad` | Executes logic for ad content failing to load. This callback provides the Placement that failed to load, along with a [`UnityAdsLoadError`](#unityadsloaderror) error code and message. |
+
+#### IUnityAdsShowListener
+An interface for executing logic when an ad either shows or fails to show.
+
+```
+public interface IUnityAdsShowListener {
+	void onUnityAdsShowFailure(String placementId, UnityAds.UnityAdsShowError error, String message);
+    void onUnityAdsShowStart(String placementId);
+    void onUnityAdsShowClick(String placementId);
+    void onUnityAdsShowComplete(String placementId, UnityAds.UnityAdsShowCompletionState state);
+}
+```
+
+| **Interface method** | **Description** | 
+| -------------------- | --------------- |
+| `onUnityAdsShowFailure` | Executes logic for an ad failing to show. This callback provides the Placement that failed to show content, along with a [`UnityAdsShowError`](#unityadsshowerror) error code and message. |
+| `onUnityAdsShowStart` | Executes logic for an ad successfully showing. |
+| `onUnityAdsShowClick` | Executes logic for a user clicking an ad while it is showing. |
+| `onUnityAdsShowComplete` | Executes logic for the ad finishing in its entirety. |
+
 ### Enums
 #### FinishState
 The enumerated states of the end-user’s interaction with the ad. The SDK passes this value to the `onUnityAdsFinish` callback after the ad completes.
@@ -200,6 +236,29 @@ The enumerated causes of a Unity Ads error.
 | `SHOW_ERROR` | An error occurred when attempting to show an ad. |
 | `INTERNAL_ERROR` | An internal Unity Ads service error occurred. |
 
+#### UnityAdsLoadError
+The enumerated causes of an ad failing to load. 
+
+| **Value** | **Description** |
+| --------- | --------------- |
+| `INITIALIZE_FAILED` | The SDK is not properly initialized. |
+| `INVALID_ARGUMENT` | Load failed due to invalid parameters. |
+| `NO_FILL` | No ad content was available to load. |
+| `INTERNAL_ERROR` | An internal Unity Ads service error occurred. |
+| `TIMEOUT` | The ad did not load within a specified timeframe. |
+
+#### UnityAdsShowError
+The enumerated causes of an ad failing to show. 
+
+| **Value** | **Description** |
+| --------- | --------------- |
+| `NOT_INITIALIZED` | The SDK is not properly initialized. |
+| `NOT_READY` | The Placement was not ready to show an ad. |
+| `ALREADY_SHOWING` | An ad is already showing in the specified Placement. |
+| `VIDEO_PLAYER_ERROR` | An error occured related to the media player. |
+| `INVALID_ARGUMENT` | Show failed due to invalid parameters. |
+| `NO_CONNECTION` | An error occured due to the device's internet connection. |
+| `INTERNAL_ERROR` | An internal Unity Ads service error occurred. |
 
 ## BannerView
 Use this namespace to [implement banner ads](https://unityads.unity3d.com/help/android/integration-guide-android#banner-ads). Unity Ads version 3.3 and above supports multiple banner instances through a single Placement. 
