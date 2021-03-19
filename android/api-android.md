@@ -63,7 +63,7 @@ public static void load(final String placementId, final IUnityAdsLoadListener lo
 | **Parameter** | **Data type** | **Description** |
 | ------------- | ------------- | --------------- |
 | `placementId` | String | The [Placement ID](https://unityads.unity3d.com/help/monetization/placements#placement-settings), located on the [Monetization dashboard](https://dashboard.unity3d.com/monetization). |
-| `loadListener` | `IUnityAdsLoadListener` | A listener for [`IUnityAdsLoadListener`](#IUnityAdsLoadListener) callbacks. |
+| `loadListener` | `IUnityAdsLoadListener` | A listener for `[IUnityAdsLoadListener](#IUnityAdsLoadListener)` callbacks. |
 
 #### show
 Shows content in the specified Placement, if it is ready.
