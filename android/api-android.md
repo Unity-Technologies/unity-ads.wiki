@@ -63,7 +63,7 @@ public static void load(final String placementId, final IUnityAdsLoadListener lo
 | **Parameter** | **Data type** | **Description** |
 | ------------- | ------------- | --------------- |
 | `placementId` | String | The [Placement ID](https://unityads.unity3d.com/help/monetization/placements#placement-settings), located on the [Monetization dashboard](https://dashboard.unity3d.com/monetization). |
-| `loadListener` | `IUnityAdsLoadListener` | A listener for `[IUnityAdsLoadListener](#IUnityAdsLoadListener)` callbacks. |
+| `loadListener` | `IUnityAdsLoadListener` | A listener for [`IUnityAdsLoadListener`](#iunityadsloadlistener) callbacks. |
 
 #### show
 Shows content in the specified Placement, if it is ready.
@@ -76,7 +76,7 @@ public static void show(final Activity activity, final String placementId, final
 | ------------- | ------------- | --------------- |
 | `activity` | Activity | The current activity of the Android device calling the app. |
 | `placementId` | String | The [Placement ID](https://unityads.unity3d.com/help/monetization/placements#placement-settings), located on the [developer dashboard](https://operate.dashboard.unity3d.com/). |
-| `showListener` | `IUnityAdsShowListener` | A listener for [`IUnityAdsShowListener`](#IUnityAdsShowListener) callbacks.  |
+| `showListener` | `IUnityAdsShowListener` | A listener for [`IUnityAdsShowListener`](#iunityadsshowlistener) callbacks.  |
 
 You can check whether an ad is ready to be shown for the specified Placement by calling: 
 
