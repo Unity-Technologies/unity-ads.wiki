@@ -63,7 +63,7 @@ loadDelegate:(nullable id<UnityAdsLoadDelegate>)loadDelegate;
 | **Parameter** | **Data type** | **Description** |
 | ------------- | ------------- | --------------- |
 | `placementId` | NSString | The [Placement ID](https://unityads.unity3d.com/help/monetization/placements#placement-settings), located on the [Monetization dashboard](https://dashboard.unity3d.com/monetization). |
-| `loadDelegate` | `UnityAdsLoadDelegate` | A listener for [`UnityAdsLoadDelegate`](#UnityAdsLoadDelegate) callbacks. |
+| `loadDelegate` | `UnityAdsLoadDelegate` | A listener for [`UnityAdsLoadDelegate`](#unityadsloaddelegate) callbacks. |
 
 #### show
 Shows content in the specified Placement, if it is ready.
@@ -75,7 +75,7 @@ Shows content in the specified Placement, if it is ready.
 | **Parameter** | **Data type** | **Description** |
 | ------------- | ------------- | --------------- |
 | `placementId` | NSString | The [Placement ID](https://unityads.unity3d.com/help/monetization/placements#placement-settings), located on the [Monetization dashboard](https://dashboard.unity3d.com/monetization). |
-| `showDelegate` | `UnityAdsShowDelegate` | A listener for [`UnityAdsShowDelegate`](#UnityAdsShowDelegate) callbacks. |
+| `showDelegate` | `UnityAdsShowDelegate` | A listener for [`UnityAdsShowDelegate`](#unityadsshowdelegate) callbacks. |
 
 #### isReady
 Returns whether an ad is ready to be shown for the specified [Placement](https://unityads.unity3d.com/help/monetization/placements). 
