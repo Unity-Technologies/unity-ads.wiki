@@ -70,7 +70,7 @@ This example illustrates the differences.
 
 ![CPM vs CPM](https://github.com/Applifier/unity-ads/wiki/advertising/CPIExampleCPMDiff.png)
 
-This feature is only available for iOS 14 and above. 
+This feature is only available for iOS. 
 
 ### What is Target CPI? 
 Target CPI (tCPI) is the average amount you wish to pay per install. Target CPI is a bidding strategy that sets bids to help you get as many conversions as possible within a tight range of the target cost-per-install you set. This strategy automatically optimizes bidding for your ad each time it is eligible to appear. 
