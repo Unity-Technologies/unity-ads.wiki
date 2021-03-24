@@ -14,6 +14,14 @@ Sort: 100
 ### SKAdNetwork Reporting
 * [Why are the number of SKAdNetwork and MMP installs different?](#why-are-the-number-of-skadnetwork-and-mmp-installs-different-)
 
+### Support for Appsflyer Advanced Privacy
+* [Who will be affected?](#who-will-be-affected-)
+* [What is Appsflyer Advanced Privacy mode?](#what-is-appsflyer-advanced-privacy-mode-)
+* [What will happen to these campaigns?](#what-will-happen-to-these-campaigns-)
+* [Which attribution links in Unity Ads campaigns will be updated?](#which-attribution-links-in-unity-ads-campaigns-will-be-updated-)
+* [What if I don't enable Advanced Privacy mode?](#what-if-i-don-t-enable-advanced-privacy-mode-)
+* [Will the tracking URLs for Android campaigns also be updated?](#will-the-tracking-urls-for-android-campaigns-also-be-updated-)
+
 ### User acquisition SDKs
 * [What are SDKs for User Acquisition?](#what-are-sdks-for-user-acquisition-)
 * [Which SDK do I use if I am only advertising with Unity?](#which-sdk-do-i-use-if-i-am-only-advertising-with-unity-)
@@ -86,6 +94,38 @@ In order to be counted as SKAdNetwork installs:
 
 Please note that this apparent discrepancy will begin to narrow once more supply is SKadNetwork-enabled.
 
+# Support for Appsflyer Advanced Privacy
+
+### Who will be affected?
+All campaigns (both iOS and Android) on Unity Ads that use Appsflyer as an attribution provider will be automatically updated to append new mandatory parameters to attribution (tracking) URLs. This will enable all advertisers to use Appsflyer’s _**Advanced Privacy**_ mode.
+
+### What is Appsflyer Advanced Privacy mode?
+Advanced Privacy mode is Appsflyer’s solution to provide end-user privacy and to help advertisers comply with Apple iOS 14 updated privacy controls. When Advanced Privacy is enabled in Appsflyer’s settings, attribution data is stripped of identifiers and postbacks are available on an aggregated level only. 
+
+### What will happen to these campaigns?
+All campaigns will continue to run, uninterrupted. For all campaigns using Appsflyer, the attribution links for each campaign will have the following four mandatory parameters appended to each URL, so that the campaigns will automatically support Appsflyer’s Advanced Privacy, if an advertiser wishes to enable this mode.
+
+| **Parameter name** | **Macro required** | **Explanation** |
+| --------- | --------------- | ----------- |
+| `af_siteid` | {source_app_id}] |Source app / game identifier |
+| `af_ad_id` | {creative_pack_id} | Unity Acquire dashboard creative pack identifier |
+| `af_ad_orientation` | {video_orientation} | The replaced values will be "landscape"/"portrait"|
+| `af_channel` | {exchange} | The replaced values will be "unity"/"others"|
+ 
+### Which attribution links in Unity Ads campaigns will be updated?
+This applies to all three tracking URLs for Appsflyer, or any subset that is used:
+* Click URL - required for all Unity campaigns
+* Start (Impression) URL - recommended for Unity campaigns
+* Completed view URL - optional
+
+In order to cover as many scenarios as possible, any Appsflyer tracking URLs present in a campaign will be automatically updated, to pass through these required macros as parameters in the URL.
+
+### What if I don’t enable Advanced Privacy mode?
+All Appsflyer attribution URLs will be updated, whether Advanced Privacy is currently enabled or not.  
+
+### Will the tracking URLs for Android campaigns also be updated?
+Yes, all Appsflyer attribution URLs for both iOS and Android campaigns will be updated.
+
 # SDKs for user acquisition
 
 ### What are SDKs for user acquisition? 
@@ -103,7 +143,6 @@ If you are only Advertising and NOT monetizing with Unity, then you need to inte
 Yes our SDK works whether it is installed via an adaptor or without one.  Clients who are working with a mediation partner will use an adaptor. 
 
 ### Will the SDK still work if I do not initialize at app start?
-
 We recommend initializing at app start for all users since this allows us to help improve your optimization. Once Apple’s ATT Framework is enforced, you will not be able to identify which user is attributed to each network.
 
 # Reach Extension FAQs
