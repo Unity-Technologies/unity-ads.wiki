@@ -7,7 +7,6 @@ Sort: 100
 
 ### Billing FAQs 
 * [What is cost-per-impression (CPM) billing?](#what-is-cost-per-impression-billing-)
-* [Why am I being moved to CPM billing?](#why-am-I-being-moved-to-cpm-billing-)
 * [How does Unity CPM billing differ from traditional industry CPM?](#how-does-unity-cpm-billing-differ-from-traditional-industry-cpm-)
 * [What is Target CPI?](#what-is-target-cpi-)
 
@@ -65,9 +64,6 @@ Sort: 100
 ### What is cost per impression billing?
 This is a billing method where you will be charged based on the number of impressions your campaign receives. Regardless of the billing method, your campaigns will still be optimized for installs. 
 
-### Why am I being moved to CPM billing?
-The most probable reason is that Unity is no longer receiving non-aggregated install attribution data from you or your MMP. Because of this, we cannot correctly charge you based on installs, therefore, you are being moved to impression-based billing.
-
 ### How does Unity CPM billing differ from traditional industry CPM?
 
 In a traditional industry CPM campaign, you pay a predefined amount per thousand impressions (cost per mille) that your ad receives. With this type of CPM, you are serving impressions to anyone matching the targeting criteria of your campaign and you pay the same amount for each impression.
@@ -77,8 +73,6 @@ Unity’s Cost-per-iMpression (CPM) billing allows you to pay a unique price per
 This example illustrates the differences. 
 
 ![CPM vs CPM](https://github.com/Applifier/unity-ads/wiki/advertising/CPIExampleCPMDiff.png)
-
-This feature is only available for iOS. 
 
 ### What is Target CPI? 
 Target CPI (tCPI) is the average amount you wish to pay per install. Target CPI is a bidding strategy that sets bids to help you get as many conversions as possible within a tight range of the target cost-per-install you set. This strategy automatically optimizes bidding for your ad each time it is eligible to appear. 
