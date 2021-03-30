@@ -66,7 +66,7 @@ To ensure a smooth transition for affected campaigns, we will introduce cost per
 
 To learn more about cost per impression billing, visit our [FAQ](https://unityads.unity3d.com/help/advertising/advertising#billing-faqs)
 
-# SKAdNetwork Campaign ID Limits
+# SKAdNetwork Campaign ID limits
 
 Unity Ads strongly recommends that you limit the number of iOS campaigns that you run simultaneously for any app to strictly 50 campaigns or fewer, due to the new limitations introduced by Apple’s SKAdNetwork.
 
