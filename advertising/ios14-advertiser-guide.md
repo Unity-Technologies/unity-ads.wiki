@@ -58,7 +58,7 @@ If you need further support to integrate your deltaDNA SDK:
 * Browse the official [deltaDNA FAQ section](https://docs.deltadna.com/faqs/) for troubleshooting.
 * Contact [Unity support](mailto:support@deltadna.com). 
 
-## Introducing Cost Per Impression Billing
+## Introducing Cost Per Impression billing
 
 In many cases, the introduction of the ATT framework will remove non-aggregated postback data. This means that Unity may be unable to collect certain data that allows us to offer install-based billing.
 
