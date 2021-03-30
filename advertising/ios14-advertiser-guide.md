@@ -67,6 +67,27 @@ To ensure a smooth transition for affected campaigns, we will introduce cost per
 
 To learn more about cost per impression billing, visit our [FAQ](https://unityads.unity3d.com/help/advertising/advertising#billing-faqs)
 
+# SKAdNetwork Campaign ID Limits
+
+## Limit the number of iOS campaigns for your app
+
+Unity Ads strongly recommends that you limit the number of campaigns that you run simultaneously for any app to strictly 50 campaigns or fewer, due to the new limitations introduced by Apple’s SKAdNetwork.
+
+### Details of the SKAdNetwork Campaign ID limits
+
+If an advertiser has more than 50 iOS campaigns live at any time:
+
+* the reporting based on SKAdNetwork postbacks will become less accurate. 
+* the conversion rate predictions on Unity Ads for all campaigns will become less accurate. 
+ 
+This limitation is per target app and country. 
+
+### Consolidate the number of Organizations that target a app
+
+Due to the limited number of Campaign IDs in SKAdNetwork, Unity also recommends that you consolidate the Organizations that target any specific app (App Store ID). Ideally, all campaigns for a given target app should be within one Organization, applying the recommended limit of 50 campaigns per target app and country (see above).
+
+Be sure to inform agencies and other third parties who manage campaigns using separate Organization accounts that there are only 50 Campaign IDs available per app.
+
 ## Reporting and Stats API
 We will be expanding our reporting capabilities to support SKAd postback information such as Installs, CPI and Conversion values coming from the SKAdNetwork. These will be available in [dashboard reporting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#skadnetwork-reporting) and the [report builder](https://unityads.unity3d.com/help/advertising/reportbuilder) within the Acquire dashboard. 
 
