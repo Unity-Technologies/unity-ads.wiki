@@ -59,22 +59,25 @@ Include the following optional components with your event query to help improve 
 ## SKAdNetwork postback integration for MMPs
 This section describes the process and reference Unity will use for the SKAdNetwork postback integration for Mobile Measurement Partners (MMP), if they have registered their endpoint with us.
 
-Upon receiving the postback from a device, the postback integration process for the SKAdNetwork is the following:
-1. Unity will make sure the signature is valid, then translate the SKAdNetwork `campaign-id` field back to our internal campaign id.
-2. Unity will then send it to the respective MMP as a JSON document in a POST HTTP request with the fields referenced in the table below.
+Upon receiving the postback from a device, this is the postback integration process for the SKAdNetwork:
+1. Unity will ensure that the signature is valid, then translate the SKAdNetwork `campaign-id` field back to our internal campaign id.
+2. Unity will then send a JSON document to the respective MMP in a POST HTTP request,  with the fields referenced in the table below.
 
 | **JSON field name** | **Type** | **Description** | 
 | :-------- | :------- | :-------------- | 
 | ip | String | The IP address of the device sending the postback. iPv4 and IPv6 addresses possible.<br />Example: "ip":"198.51.100.1" | 
 | version | String | SKAdNetwork version.<br />Example: "version":"2.0" | 
+| app-id | Integer | Target app ID | 
 | ad-network-id | String | Ad network ID.<br />Example: "ad-network-id":"1232" | 
 | campaign-id | Integer | SKAdNetwork campaign ID.<br />Example: "campaign-id":23 | 
 | ad-network-campaign-id | String | Unity’s internal campaign ID | 
 | ad-network-campaign-name | String | Unity’s internal campaign name | 
+| ad-network-id | String | Ad network ID. Example: "ad-network-id":"1232" | 
+| ad-network-source-app-id | String | Unity's internal Source App ID. Only available if `source-app-id` is available in the original postback based on the privacy threshold.| 
+| source-app-id |Integer | Source App Id (publisher). This field might not be present if the privacy threshold was not met.|
 | transaction-id | String | SKAdNetwork postback transaction ID | 
-| app-id | Integer | Target app ID | 
 | attribution-signature | String | Attribution signature | 
-| redownloaded | Boolean | When redownload is true, it means the user downloaded the app from the app store again. | 
+| redownload | Boolean | When redownload is true, it means the user downloaded the app from the app store again. | 
 | conversion-value | Integer | Conversion value set in the target app. This field might not be present if the privacy threshold was not met. | 
 | timestamp | String | Time SKAdNetwork postback is received. 10-digit UNIX timestamp.<br />Example: August 4, 2020, 07:25 UTC translates to "timestamp": "1596525944" | 
 | ad-network-source-app-id | String | Unity’s internal Source App ID. Only available if `source-app-id` is available in the original postback based on the privacy threshold.| 
@@ -92,6 +95,7 @@ Content-Type: application/json
     "ad-network-campaign-name": "skadnetwork_campaign_1",
     "ad-network-source-app-id": "h4sH3d",
     "ad-network-id": "example123.skadnetwork",
+    "source-app-id": 525463029",
     "transaction-id": "868eb3d91-15f5-44ee-9267-25c7655c20b6",
     "redownload": false,
     "attribution-signature": "MDYCGQCsQ4y8d4BlYU9b8Qb9BPWPi+ixk/OiRysCGQDZZ8fpJnuqs9my8iSQVbJO/oU1AXUROYU=",
