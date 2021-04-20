@@ -36,6 +36,27 @@ End cards are creative assets displayed at the end of an ad with a call to actio
 ### Playables
 Playable ads allow users to play a quick interactive demo of your game. See below for the [playable requirements](#playable-ads-requirements).
 
+### Video and Playable end cards
+
+#### Video
+
+* Format: H.264-encoded MP4 format
+* Duration: 15-30 seconds
+* Recommended File Size is 10 MB; maximum file size is 100MB. 
+* 9:16 or 16:9 
+* Portrait and Landscape type requires at least one video in a particular orientation. 
+
+#### Playable end card
+
+* A single, inline, responsive HTML file up to 5MB
+* Respect isViewable state
+* Playable can otherwise start along with video, see page 21 on this [IAB doc](https://www.iab.com/wp-content/uploads/2015/08/IAB_MRAID_v2_FINAL.pdf)
+* CTA button, leading to play store/app store
+* Must adhere to MRAID 2.0 specification.
+* It must be minified. 
+
+Note: Do not use auto-redirecting playables. See below for additional [playable requirements](#playable-ads-requirements).
+
 ## Managing creative packs
 
 **Creative packs**  are the set of files (**creatives**) that you use to create your ad campaign. This section describes how to work with creative packs and how to manage creatives. 
@@ -54,7 +75,7 @@ This **Creative packs** page displays a summary of all your creative packs, incl
 
 ### Adding new creative packs
 
-When you click **Create**, you will be able to choose between `Video & End card`, and `Playable`. 
+When you click **Create**, you will be able to choose between `Video & End card`,  `Playable`, and `Video & Playable end card`.
 
 **Note:** You can preload Creatives prior to creating creative packs, or you can add creatives as you create the creative pack. 
 
@@ -89,6 +110,22 @@ Your new creative pack now appears in the campaign’s creative packs list with 
 **Note**: You can also add new creative packs from the [campaign configuration](https://unityads.unity3d.com/help/advertising/configuring-campaigns#adding-a-new-creative-pack) page.
 
 **Note**: Playable ads are limited to 15 per month.  If you need to upload more than 15 playable ads in a month, [contact us](mailto:adops-support@unity3d.com). 
+
+#### Adding a new video and playable end card 
+
+Before you begin:
+
+Review the creative requirements [above](https://unityads.unity3d.com/help/advertising/campaign-design-guide#video-and-playable-end-cards).
+
+From the Creative packs page:
+1. Click **Create**. Choose **Video & Playable end card**.
+2.Check the creative requirements on screen in case there have been updates. 
+3. Follow the [link](https://unityads.unity3d.com/help/advertising/campaign-design-guide#testing-playable-ad-implementation) to test the playable in a Unity Ad testing app. 
+4. Select **Choose existing** or **Choose upload new creatives**. 
+5. Assign a language for new creatives. 
+6. Add a creative pack name and click Create. 
+
+Your new creative pack now appears in the campaign’s creative packs list with moderation Pending (see section on Moderation below). Note: You can also add new creative packs from the campaign configuration page.
 
 ### Managing creatives
 
