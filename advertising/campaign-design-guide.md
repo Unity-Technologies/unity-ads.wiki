@@ -283,7 +283,6 @@ To get started, download the test app for the appropriate platform, then follow 
 
 * [iOS](https://apps.apple.com/us/app/ad-testing/id1463016906)
 * [Android](https://play.google.com/store/apps/details?id=com.unity3d.auicreativetestapp)
-
 <br><br>![Working with playable end card test.](https://github.com/Applifier/unity-ads/wiki/advertising/playableendcard-adtest.png)
 
 ## Playable ads requirements
