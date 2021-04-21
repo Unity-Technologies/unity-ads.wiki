@@ -134,7 +134,7 @@ From the Creative packs page:
 
 #### Reporting
 
-You will now be able to track the perforamnce of Video & Playable End Cards through the CreativeType dimension  `video+playable`.
+Track the performance of Video & Playable End Cards through the `CreativeType` dimension  `video+playable`.
  
 ### Managing creatives
 
@@ -362,7 +362,7 @@ To get started, download the test app for the appropriate platform, then follow 
 * [Android](https://play.google.com/store/apps/details?id=com.unity3d.auicreativetestapp)
 
 ### Additional notes
-* The Unity Ads SDK controls the skippability of the ad.
+* The Unity Ads SDK controls the ability to skip through an the ad.
 * Any start/view/click attribution is handled server-side.
 * A Unity Ads loading screen overlay will appear when the ad starts, and display for a minimum of 2 seconds. This allows for SDK initialization and prepares the player for the playable ad.
 * For more information and FAQs about playable ads, see [Playable Ads on Unity](http://images.response.unity3d.com/Web/Unity/%7B0af0d351-f672-4aad-aa90-d356fea762fa%7D_UnityAds_Playable_guide_v1.6_(1%29.pdf) .
