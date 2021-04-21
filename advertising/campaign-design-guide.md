@@ -8,13 +8,14 @@ Creative packs are the content of your ad campaigns. This article covers the fol
 * [Creative asset specs](#creative-asset-specs)
 * [Managing creative packs](#managing-creative-packs)
 * [Managing creatives](#managing-creatives)
-* [Playable ads](#playable-ads)
+* [Playable ads](#adding-a-new-playable)
+* [Video & Playable end cards](#adding-a-new-video-and-playable-end-card)
 
 ## Creative asset specs
 **Important**: Please review Unity's [advertising content policy](https://unity3d.com/legal/advertising-content-policy). Due to the sensitive nature of gambling ads across many of our publishers, Unity requires gambling advertisers to be managed accounts. Gambling creatives from unmanaged partners will be rejected in moderation. To become a managed partner or learn more about Unity's gambling ad policies, please [contact us](mailto:adops-support@unity3d.com). 
 
 ### Videos
-Video ad assets marketing your app. While only one video is required, uploading a video for each orientation yields better optimization. When a creative contains both, Unity’s valuation algorithm selects the best orientation to display.
+While only one video is required, uploading a video for each orientation yields better optimization. When a creative contains both, Unity’s valuation algorithm selects the best orientation to display.
 
 - 30 seconds or less.
 - H.264-encoded MP4 format.
@@ -23,7 +24,7 @@ Video ad assets marketing your app. While only one video is required, uploading 
 - (Apple only) Due to Apple requirements, Unity recommends only depicting the Apple app store logo. See [Apple marketing guidelines](https://developer.apple.com/app-store/marketing/guidelines/#badges) for more information.
 
 ### End cards
-End cards are creative assets displayed at the end of an ad with a call to action for users to download the advertised product. 
+End cards are creative assets displayed at the end of an ad with a call to action for users to download the advertised product. In a later section of this doc, note that Unity now supports [Video & Playable end cards](#adding-a-new-video-and-playable-end-card). 
  
 * Use JPG, PNG, or GIF format.
 * Use one of the following dimension formats: 
@@ -38,24 +39,28 @@ Playable ads allow users to play a quick interactive demo of your game. See belo
 
 ### Video and Playable end cards
 
-#### Video
+Interactive playable end cards add a layer of engagement at the end of your regular 15-30 second video ad, giving the end user a feel for the game before they choose to download.
 
-* Format: H.264-encoded MP4 format
-* Duration: 15-30 seconds
-* Recommended File Size is 10 MB; maximum file size is 100MB. 
-* 9:16 or 16:9 
-* Portrait and Landscape type requires at least one video in a particular orientation. 
+#### Video
+While only one video is required, uploading a video for each orientation yields better optimization. When a creative contains both, Unity’s valuation algorithm selects the best orientation to display.
+
+- 30 seconds or less.
+- H.264-encoded MP4 format.
+- 16:9 pixel ratio for landscape videos, or 9:16 pixel ratio for portrait videos.
+- Recommended file size is 10MB. Maximum file size is 100MB. Videos are re-encoded to be suitable for various bitrates. The final video shown will be optimized for the user's available network speed and cache settings.
+- (Apple only) Due to Apple requirements, Unity recommends only depicting the Apple app store logo. See [Apple marketing guidelines](https://developer.apple.com/app-store/marketing/guidelines/#badges) for more information.
 
 #### Playable end card
 
 * A single, inline, responsive HTML file up to 5MB
 * Respect isViewable state
-* Playable can otherwise start along with video, see page 21 on this [IAB doc](https://www.iab.com/wp-content/uploads/2015/08/IAB_MRAID_v2_FINAL.pdf)
+* Playable can otherwise start along with video, see [IAB page 21](https://www.iab.com/wp-content/uploads/2015/08/IAB_MRAID_v2_FINAL.pdf)
 * CTA button, leading to play store/app store
 * Must adhere to MRAID 2.0 specification.
 * It must be minified. 
+* End cards must be provided for both portrait and landscape versions. 
 
-Note: Do not use auto-redirecting playables. See below for additional [playable requirements](#playable-ads-requirements).
+Note: Do not use auto-redirecting playables. See these additional [playable requirements](#playable-ads-requirements). Also see [MRAID details](#mraid-methods) below.
 
 ## Managing creative packs
 
@@ -115,18 +120,22 @@ Your new creative pack now appears in the campaign’s creative packs list with 
 
 Before you begin:
 
-Review the creative requirements [above](https://unityads.unity3d.com/help/advertising/campaign-design-guide#video-and-playable-end-cards).
+Review the [specs](#video-and-playable-end-cards) plus the additional [playable ad requirements](#playable-ad-requirements). 
 
 From the Creative packs page:
-1. Click **Create**. Choose **Video & Playable end card**.
-2.Check the creative requirements on screen in case there have been updates. 
-3. Follow the [link](https://unityads.unity3d.com/help/advertising/campaign-design-guide#testing-playable-ad-implementation) to test the playable in a Unity Ad testing app. 
-4. Select **Choose existing** or **Choose upload new creatives**. 
-5. Assign a language for new creatives. 
-6. Add a creative pack name and click Create. 
+1. Click **Create**. 
+2. Choose **Video & Playable end card**.
+3. Review the creative requirements on screen in case there have been updates. 
+4. Select **Choose existing** or **Choose upload new creatives**.
+5. Assign a language for new creatives.
+6. Add a create pack name and click **Create**. 
+7. A message will appear reminding you to test your playable.
+8. Follow the [links] to the testing app to preview the playable. See [Unity Ad testing app](#testing-playable-ad-implementation) for more information. 
 
-Your new creative pack now appears in the campaign’s creative packs list with moderation Pending (see section on Moderation below). Note: You can also add new creative packs from the campaign configuration page.
+### Reporting
 
+You will now be able to track the perforamnce of video & playable end cards through the CreativeType dimension  `video+playable`.
+ 
 ### Managing creatives
 
 To easily keep track of multiple creatives, you can now upload them in bulk, simultaneously tracking  many files,  creative packs,  and campaigns. You can preload files, easily fine tuning creative packs by mixing and matching files more dynamically. 
@@ -296,14 +305,14 @@ MRAID is the common API for mobile rich media ads running in mobile apps. MRAID 
 
 The following methods are particularly useful for working with playable ads.
 
-### Linking to app store pages
+#### Linking to app store pages
 Use the `mraid.open` method to link to the game's app store page.
 
 `case "Android":mraid.open("https://play.google.com/store/apps/details?id=yourgame"); break;` 
 
 `case "iOS":mraid.open("https://itunes.apple.com/us/yourgame?mt=8");`
 
-### Bootstrapping
+#### Bootstrapping
 Use this method to wait for the SDK to become ready:
 
 ```
@@ -345,8 +354,8 @@ function viewableChangeHandler(viewable) {
 ```
 
 ### Testing playable ad implementation
-Unity provides an app for testing and debugging playables in a real ad unit, instead of a desktop browser or simulator.
-					
+
+We recommend testing and previewing all creative packs with the **Ad Testing for Unity Ads App**.
 To get started, download the test app for the appropriate platform, then follow the provided instructions.
 
 * [iOS](https://apps.apple.com/us/app/ad-testing/id1463016906)
