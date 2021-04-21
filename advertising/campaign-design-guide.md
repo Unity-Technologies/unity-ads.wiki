@@ -10,6 +10,7 @@ Creative packs are the content of your ad campaigns. This article covers the fol
 * [Managing creatives](#managing-creatives)
 * [Playable ads](#adding-a-new-playable)
 * [Video & Playable End Cards](#adding-a-new-video-and-playable-end-card)
+* [Testing your ads](#testing-playable-ad-implementation)
 
 ## Creative asset specs
 **Important**: Please review Unity's [advertising content policy](https://unity3d.com/legal/advertising-content-policy). Due to the sensitive nature of gambling ads across many of our publishers, Unity requires gambling advertisers to be managed accounts. Gambling creatives from unmanaged partners will be rejected in moderation. To become a managed partner or learn more about Unity's gambling ad policies, please [contact us](mailto:adops-support@unity3d.com). 
@@ -280,6 +281,8 @@ Upon deletion, the selected creative packs will no longer appear on the **Creati
 
 We recommend testing and previewing all creative packs with the **Ad Testing for Unity Ads App**.
 To get started, download the test app for the appropriate platform, then follow the provided instructions.
+
+For example, you can click **Show QR code** to [test](https://apps.apple.com/app/ad-testing/id1463016906) how the ad appears on an IOS mobile device.
 
 * [iOS](https://apps.apple.com/us/app/ad-testing/id1463016906)
 * [Android](https://play.google.com/store/apps/details?id=com.unity3d.auicreativetestapp)
