@@ -60,7 +60,7 @@ While only one video is required, uploading a video for each orientation yields 
 * It must be minified. 
 * End cards must be provided for both portrait and landscape versions. 
 
-Note: Do not use auto-redirecting playables. See these additional [playable requirements](#playable-ads-requirements). Also see [MRAID details](#mraid-methods) below.
+Note: Do not use auto-redirecting playables. See these additional [playable requirements](#playable-ads-requirements). Also see [MRAID methods](#mraid-methods) below.
 
 ## Managing creative packs
 
@@ -128,11 +128,11 @@ From the Creative packs page:
 3. Review the creative requirements on screen in case there have been updates. 
 4. Select **Choose existing** or **Choose upload new creatives**.
 5. Assign a language for new creatives.
-6. Add a create pack name and click **Create**. 
+6. Add a name and click **Create**. 
 7. A message will appear reminding you to test your playable.
 8. Follow the [links] to the testing app to preview the playable. See [Unity Ad testing app](#testing-playable-ad-implementation) for more information. 
 
-### Reporting
+#### Reporting
 
 You will now be able to track the perforamnce of Video & Playable End Cards through the CreativeType dimension  `video+playable`.
  
