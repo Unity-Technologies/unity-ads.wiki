@@ -130,7 +130,7 @@ From the Creative packs page:
 5. Assign a language for new creatives.
 6. Add a name and click **Create**. 
 7. A message will appear reminding you to test your playable.
-8. Follow the onscreen links to the testing app to preview the playable. See [Unity Ad testing app](#testing-playable-ad-implementation) for more information. 
+8. Follow the onscreen links to the testing app to preview the playable. See the [Unity Ad testing app](#testing-playable-ad-implementation) for more information. 
 
 #### Reporting
 
