@@ -124,12 +124,15 @@ Review the [specs](#video-and-playable-end-cards) plus the additional [playable 
 From the Creative packs page:
 1. Click **Create**. 
 2. Choose **Video & Playable end card**.
-3. Review the creative requirements on screen in case there have been updates. 
+3. Review the creative requirements on screen in case there have been updates. <br><br>
+![Adding playable end card.](https://github.com/Applifier/unity-ads/wiki/advertising/PlayableEndCard.png)
+
 4. Select **Choose existing** or **Choose upload new creatives**.
 5. Assign a language for new creatives.
 6. Add a name and click **Create**. 
 7. A message will appear reminding you to test your playable.
-8. Follow the [links] to the testing app to preview the playable. See [Unity Ad testing app](#testing-playable-ad-implementation) for more information. 
+8. Follow the [links] to the testing app to preview the playable. See [Unity Ad testing app](#testing-playable-ad-implementation) for more information. <br><br>
+![Adding playable end card.](https://github.com/Applifier/unity-ads/wiki/advertising/PlayableEndCard-AdTest.png)
 
 #### Reporting
 
