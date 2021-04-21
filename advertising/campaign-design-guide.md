@@ -130,7 +130,7 @@ From the Creative packs page:
 5. Assign a language for new creatives.
 6. Add a name and click **Create**. 
 7. A message will appear reminding you to test your playable.
-8. Follow the to the testing app to preview the playable. See [Unity Ad testing app](#testing-playable-ad-implementation) for more information. <br><br>![Adding playable end card test.](https://github.com/Applifier/unity-ads/wiki/advertising/playableendcard-adtest.png)
+8. Follow the onscreen links to the testing app to preview the playable. See [Unity Ad testing app](#testing-playable-ad-implementation) for more information. 
 
 #### Reporting
 
@@ -276,6 +276,16 @@ Upon deletion, the selected creative packs will no longer appear on the **Creati
 ![](/https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksDeleteWarning.png)
 <img src="https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksDeleteWarning.png" width="400" height="400">
 
+## Testing playable ad implementation
+
+We recommend testing and previewing all creative packs with the **Ad Testing for Unity Ads App**.
+To get started, download the test app for the appropriate platform, then follow the provided instructions.
+
+* [iOS](https://apps.apple.com/us/app/ad-testing/id1463016906)
+* [Android](https://play.google.com/store/apps/details?id=com.unity3d.auicreativetestapp)
+
+<br><br>![Adding playable end card test.](https://github.com/Applifier/unity-ads/wiki/advertising/playableendcard-adtest.png)
+
 ## Playable ads requirements
 
 Playable ads have the following required specifications:
@@ -352,14 +362,6 @@ function viewableChangeHandler(viewable) {
     }
 }
 ```
-
-### Testing playable ad implementation
-
-We recommend testing and previewing all creative packs with the **Ad Testing for Unity Ads App**.
-To get started, download the test app for the appropriate platform, then follow the provided instructions.
-
-* [iOS](https://apps.apple.com/us/app/ad-testing/id1463016906)
-* [Android](https://play.google.com/store/apps/details?id=com.unity3d.auicreativetestapp)
 
 ### Additional notes
 * The Unity Ads SDK controls the ability to skip through an the ad.
