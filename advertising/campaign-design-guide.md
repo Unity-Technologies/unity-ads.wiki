@@ -9,7 +9,7 @@ Creative packs are the content of your ad campaigns. This article covers the fol
 * [Managing creative packs](#managing-creative-packs)
 * [Managing creatives](#managing-creatives)
 * [Playable ads](#adding-a-new-playable)
-* [Video & Playable end cards](#adding-a-new-video-and-playable-end-card)
+* [Video & Playable End Cards](#adding-a-new-video-and-playable-end-card)
 
 ## Creative asset specs
 **Important**: Please review Unity's [advertising content policy](https://unity3d.com/legal/advertising-content-policy). Due to the sensitive nature of gambling ads across many of our publishers, Unity requires gambling advertisers to be managed accounts. Gambling creatives from unmanaged partners will be rejected in moderation. To become a managed partner or learn more about Unity's gambling ad policies, please [contact us](mailto:adops-support@unity3d.com). 
@@ -24,7 +24,7 @@ While only one video is required, uploading a video for each orientation yields 
 - (Apple only) Due to Apple requirements, Unity recommends only depicting the Apple app store logo. See [Apple marketing guidelines](https://developer.apple.com/app-store/marketing/guidelines/#badges) for more information.
 
 ### End cards
-End cards are creative assets displayed at the end of an ad with a call to action for users to download the advertised product. In a later section of this doc, note that Unity now supports [Video & Playable end cards](#adding-a-new-video-and-playable-end-card). 
+End cards are creative assets displayed at the end of an ad with a call to action for users to download the advertised product. In a later section of this doc, note that Unity now supports [Video & Playable End Cards](#adding-a-new-video-and-playable-end-card). 
  
 * Use JPG, PNG, or GIF format.
 * Use one of the following dimension formats: 
@@ -37,7 +37,7 @@ End cards are creative assets displayed at the end of an ad with a call to actio
 ### Playables
 Playable ads allow users to play a quick interactive demo of your game. See below for the [playable requirements](#playable-ads-requirements).
 
-### Video and Playable end cards
+### Video and Playable End Cards
 
 Interactive playable end cards add a layer of engagement at the end of your regular 15-30 second video ad, giving the end user a feel for the game before they choose to download.
 
@@ -88,7 +88,7 @@ When you click **Create**, you will be able to choose between `Video & End card`
 
 From the **Creative packs** page: 
 
-1. Click the **Create **button. Choose **Video & End card**.
+1. Click the **Create **button. Choose **Video & End Card**.
 2. Enter a **creative pack name**. 
 3. Upload **end card** or **video** assets or select **Choose existing** if this applies.  Be sure to provide the information requested (to learn more, see [creative asset specs](#creative-asset-specs).
 4. Click the **Create** button to progress.<br><br>![Adding a new end card or video.](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePacksNewCreative.png)
@@ -116,7 +116,7 @@ Your new creative pack now appears in the campaign’s creative packs list with 
 
 **Note**: Playable ads are limited to 15 per month.  If you need to upload more than 15 playable ads in a month, [contact us](mailto:adops-support@unity3d.com). 
 
-#### Adding a new video and playable end card 
+#### Adding a new Video and Playable End Card 
 
 Before you begin:
 
@@ -134,7 +134,7 @@ From the Creative packs page:
 
 ### Reporting
 
-You will now be able to track the perforamnce of video & playable end cards through the CreativeType dimension  `video+playable`.
+You will now be able to track the perforamnce of Video & Playable End Cards through the CreativeType dimension  `video+playable`.
  
 ### Managing creatives
 
