@@ -132,7 +132,7 @@ From the Creative packs page:
 6. Add a name and click **Create**. 
 7. A message will appear reminding you to test your playable.
 8. Follow the [links] to the testing app to preview the playable. See [Unity Ad testing app](#testing-playable-ad-implementation) for more information. <br><br>
-![Adding playable end card.](https://github.com/Applifier/unity-ads/wiki/advertising/PlayableEndCard-AdTest.png)
+![Adding playable end card test.](https://github.com/Applifier/unity-ads/wiki/advertising/PlayableEndCard-AdTest.png)
 
 #### Reporting
 
