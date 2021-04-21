@@ -48,7 +48,6 @@ While only one video is required, uploading a video for each orientation yields 
 - H.264-encoded MP4 format.
 - 16:9 pixel ratio for landscape videos, or 9:16 pixel ratio for portrait videos.
 - Recommended file size is 10MB. Maximum file size is 100MB. Videos are re-encoded to be suitable for various bitrates. The final video shown will be optimized for the user's available network speed and cache settings.
-- (Apple only) Due to Apple requirements, Unity recommends only depicting the Apple app store logo. See [Apple marketing guidelines](https://developer.apple.com/app-store/marketing/guidelines/#badges) for more information.
 
 #### Playable end card
 
