@@ -217,7 +217,7 @@ For more about refining filter results, see [Using filters](#using-filters).
   </tr>
   <tr>
     <td>Creative Type </td>
-    <td>The type of creative (video or playable) </td>
+    <td>The type of creative (video 'video', playable 'playable`, or video & playable end card `video+playable`) </td>
   </tr>
   <tr>
     <td>Video Orientation </td>
