@@ -117,7 +117,8 @@ public class InterstitialAdsScript : MonoBehaviour {
 }
 ```
 
-**Note:** As of SDK version 3.7.0 you are now required to pass a placementId into your Advertisement.Show() call. Failing to do so will result in a 'Show() invocation error`.
+**Note:** As of SDK version 3.7.0 you are now required to pass a placementId into your Advertisement.Show() call. Failing to do so will result in a `Show() invocation` error.
+
 ### Rewarded video ads
 Rewarding players for watching ads increases user engagement, resulting in higher revenue. For example, games may reward players with in-game currency, consumables, additional lives, or experience-multipliers. For more information on how to effectively design your rewarded ads, see documentation on [Ads best practices](https://unityads.unity3d.com/help/resources/best-practices).
 
