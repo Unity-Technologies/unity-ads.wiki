@@ -28,13 +28,12 @@ Install the latest version of Unity Ads through the [Unity Package Manager](http
 #### Installing iOS 14 support package
 If your iOS application is made with Unity, installing the iOS 14 support package provides utilities for  Apple's [SKAdNetwork](https://developer.apple.com/documentation/storekit/skadnetwork) and [AppTrackingTransparency](https://developer.apple.com/documentation/apptrackingtransparency) frameworks by aggregating proper ad network IDs and providing access to relevant Apple developer APIs. It also provides a convenient and customizable context screen, which allows you to encourage users to opt-in to ad tracking on their iOS device.
 
-The Unity iOS 14 Support package is currently a preview release. There are two ways to install it, depending on the version of Unity you use.
+There are two ways to install the Unity iOS 14 Support package, depending on the version of Unity you use.
 
 _If you use Unity version 2018.1 or greater, follow these steps_:
 
 1. In the Unity Editor, select **Window** > **Package Manager** to open the Package Manager window.
-2. In the Package Manager window, select the **Advanced** dropdown, then **Show Preview Packages** to expand the list of available packages. 
-3. Select the **iOS 14 Support Advertising Support** package, then click **Install**. 
+2. In the Package Manager window, select the **iOS 14 Support Advertising Support** package, then click **Install**. 
 
 _If you use any other version of Unity, follow these steps_:
 
@@ -43,7 +42,7 @@ _If you use any other version of Unity, follow these steps_:
 3. Select the **+** button, then **Add package from disk...**
 4. Navigate to your local copy of the package repo and select the package JSON (_..\com.unity.ads.ios-support-master\com.unity.ads.ios-support\package.json_), then click **Open** to install the package. 
 
-If successful, the iOS 14 Support package will appear in the Package Manager list when **Show Preview Packages** is enabled. For more information, see documentation on [installing packages](https://docs.unity3d.com/2019.4/Documentation/Manual/PackagesList.html). 
+If successful, the iOS 14 Support package will appear in the Package Manager list. For more information, see documentation on [installing packages](https://docs.unity3d.com/2019.4/Documentation/Manual/PackagesList.html). 
 
 The package provides access to the following Apple developer APIs:
 
@@ -161,10 +160,9 @@ Unity’s iOS 14 Support package includes an example context screen Scene, compl
 Newer versions of the Unity Editor support sample imports from the Package Manager window.
 
 1. In the Unity Editor, select **Window** > **Package Manager** to open the Package Manager window.
-2. In the Package Manager window, select the **Advanced** dropdown, then **Show Preview Packages** to expand the list of available packages. 
-3. Select the **iOS 14 Support Advertising Support** package.
-4. At the bottom of the package description, find **01 Context Screen** in the samples section and click **Import Into Project**.
-5. In the Project window, select **Assets** > **Samples** > **iOS 14 Advertising Support** > **01 Context Screen Scenes** > **Context Screen Sample** to open the _Context Screen Sample_ Scene.
+2. In the Package Manager window, select the **iOS 14 Support Advertising Support** package.
+3. At the bottom of the package description, find **01 Context Screen** in the samples section and click **Import Into Project**.
+4. In the Project window, select **Assets** > **Samples** > **iOS 14 Advertising Support** > **01 Context Screen Scenes** > **Context Screen Sample** to open the _Context Screen Sample_ Scene.
 
 Once you’ve imported the sample Scene, you can copy and modify it, or copy the prefab for use in one of your existing Scenes.
 
