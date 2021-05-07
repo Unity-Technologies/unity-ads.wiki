@@ -19,7 +19,7 @@ If a DSP has at least one `SKAdNetworkItem` in the publisher app’s `Info.plist
 | :-------- | :------- | :-------------- | :--------- |
 | `version` | string | Version of `skadnetwork` supported, which is always `1.0`, `2.0`, or higher. Depends on both the OS version and the SDK version. | `"version":"2.0"` |
 | `sourceapp` | string | Publisher app ID in Apple’s App Store. Should match app.bundle value in the bid request. | `"sourceapp":"123456789"` |
-| `skadnetids` | string array | A list of  DSP-specific `SKAdNetworkItem` entries that appear in the publisher app’s Info.plist_ file. | `"skadnetids": ["dsp1.skadnetwork"]` |
+| `skadnetids` | string array | A lowercase list of DSP-specific `SKAdNetworkItem` entries that appear in the publisher app’s info.plist_ file. | `"skadnetids": ["dsp1.skadnetwork"]` |
 
 ### BidRequest.device.ext.atts
 Unity will include the status for app tracking authorization in the `BidRequest.device.ext.atts` field. For more information about this field, please refer to [Apple’s API documentation.](https://developer.apple.com/documentation/apptrackingtransparency/attrackingmanager/authorizationstatus) 
