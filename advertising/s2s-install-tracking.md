@@ -138,16 +138,19 @@ This troubleshooting guideline goes through the most common problems related to 
 
 ### Install postback
 Q. Why don't I see installs on Unity’s dashboard?
+
 A. If you see installs appearing on your MMP's dashboard, but not on the Unity dashboard, this indicates that we are not receiving the correct install postbacks for your campaign. There can be several reasons for this:
 * You may have entered the wrong game ID into your MMP dashboard. Double check that this is correct.
 * The MMP is either not sending the postback, or it contains an error. Check with them that they are following this guide when sending the postbacks.
 
 Q. Why don't I see installs on the MMP’s dashboard?
+
 A. If the MMP has no install data, but your campaign is receiving traffic, check the following:
 * Your app might not have integrated the MMP SDK correctly, or there may be something blocking the SDK from sending the correct events. Your MMP will be able to help resolve this.
 * Your tracking URLs may not be providing the information that your MMP requires. This guide contains information on how to use our tracking URL system.
 
 Q. I fixed my MMP integration but now I'm not getting traffic. What can I do?
+
 A. If a campaign launches with a broken integration, our data models will have an inaccurate estimate of the campaign's conversion rate, since we were not being notified about installs that were happening. This will need to be compensated for.
 The easiest way to do this is for you to temporarily boost your campaign's bid amount by 2-3x (or potentially more) to force our systems to deliver traffic again. Once we start receiving install data, you can lower the bid amount back down to a level you are happy with. Here are some examples that can cause problems:
 * missing AF SDK.
@@ -156,10 +159,12 @@ The easiest way to do this is for you to temporarily boost your campaign's bid a
 * lack of Adjust SDK.
 
 Q. Why does my install postback receive "install: false" in the response?
+
 A. This may indicate an error in your postback parameters, but valid postbacks can sometimes also return this. We return an install status of false if the user has already been attributed (to avoid repeat charges for a single user), or if we were not able to attribute the user to a campaign view. If you would like us to investigate this, please contact support with the exact postback URL used along with the timestamp of when it was sent, and we can query the exact resolution of that postback]( due to lack of attributed=1)
 
 #### Data discrepancy
 Q. Is there a time delay for reporting under campaign and report builder? How many hours? What does it mean if Unity has fewer installs than the MMP dashboard? 
+
 A. These problems can happen: 
 * due to repeat postbacks
 * due to postback timestamp vs install timestamp
