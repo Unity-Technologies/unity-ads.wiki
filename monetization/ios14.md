@@ -112,29 +112,12 @@ If you also have the Unity Advertisement package installed, then this will happe
 2. Open the file with a text editor and paste the [SKAdNetwork URL](https://skan.mz.unity3d.com/v3/partner/skadnetworks.plist.json) into your file, then save it. Unity will periodically update the list at this address to make sure the ad network IDs in your project updates each time you build your application.   
 
 ### Including ad network IDs in Xcode
-To manually update ad network IDs in Xcode:
+To automatically include ad network IDs in Xcode:
 
-1. Copy the XML for missing ad network IDs from the Monetize dashboard (see above). 
-2. In the Xcode project navigator or file explorer, open the project’s Info.plist file.
-3. Paste the XML code into the plist file.
-4. Save and close the file.
+1. Create a new file anywhere in the Assets folder of your Xcode project and name it _SKAdNetworks_ with no extension.
+2. Open the file with a text editor and paste the [SKAdNetwork URL](https://skan.mz.unity3d.com/v3/partner/skadnetworks.plist.json) into your file, then save it. Unity will periodically update the list at this address to make sure the ad network IDs in your project updates each time you build your application.  
 
 For more information on editing the property list, see the [Xcode documentation](https://help.apple.com/xcode/mac/current/#/dev3f399a2a6).
-
-As an example, the following XML shows an array with dictionaries that represent Unity Ads:
-
-```
-<array>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>4dzt52r2t5.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>bvpn9ufa9b.skadnetwork</string>
-    </dict>
-</array>
-```
 
 ## Advertiser Tracking Transparency
 iOS 14 and above requires publishers to obtain permission to track the user's device across applications. This device setting is called Advertiser Tracking Transparency, or ATT. Unity recommends implementing a custom permission flow.
