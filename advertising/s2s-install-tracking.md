@@ -152,11 +152,7 @@ A. If the MMP has no install data, but your campaign is receiving traffic, check
 Q. I fixed my MMP integration but now I'm not getting traffic. What can I do?
 
 A. If a campaign launches with a broken integration, our data models will have an inaccurate estimate of the campaign's conversion rate, since we were not being notified about installs that were happening. This will need to be compensated for.
-The easiest way to do this is for you to temporarily boost your campaign's bid amount by 2-3x (or potentially more) to force our systems to deliver traffic again. Once we start receiving install data, you can lower the bid amount back down to a level you are happy with. Here are some examples that can cause problems:
-* Missing AF SDK.
-* Incorrect click tracking url.
-* Incorrect install postback.
-* Lack of Adjust SDK.
+The easiest way to do this is for you to temporarily boost your campaign's bid amount by 2-3x (or potentially more) to force our systems to deliver traffic again. Once we start receiving install data, you can lower the bid amount back down to a level you are happy with.
 
 Q. Why does my install postback receive "install: false" in the response?
 
