@@ -14,6 +14,8 @@ Unity advises all advertisers to [configure their app](https://unityads.unity3d.
 * `registerAppForAdNetworkAttribution()` or 
 * `updateConversionValue(_:)`
 
+See how to set the SKAd conversion value [here](https://unityads.unity3d.com/help/advertising/post-install-events#how-to-set-the-SKAdNetwork-conversion-value). 
+
 Unity supports SKAdNetwork attribution install postbacks by:
 
 * Receiving data from Apple
@@ -102,3 +104,4 @@ Please bookmark this and related documents so that you can note updates as they 
 * [Configuring apps for SKADNetwork](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_participating_apps)
 * [ios14 Privacy Dashboard Tools](https://unityads.unity3d.com/help/resources/dashboard-guide#ios-privacy-report)
 * [SKAdNetwork Reporting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#skadnetwork-reporting)
+* [Setting the SKAdNetwork Conversion value](https://unityads.unity3d.com/help/advertising/post-install-events#how-to-set-the-SKAdNetwork-conversion-value). 
