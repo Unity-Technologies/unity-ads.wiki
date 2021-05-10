@@ -156,12 +156,4 @@ The easiest way to do this is for you to temporarily boost your campaign's bid a
 
 Q. Why does my install postback receive "install: false" in the response?
 
-A. This may indicate an error in your postback parameters, but valid postbacks can sometimes also return this. We return an install status of false if the user has already been attributed (to avoid repeat charges for a single user), or if we were not able to attribute the user to a campaign view. If you would like us to investigate this, please contact support with the exact postback URL used along with the timestamp of when it was sent, and we can query the exact resolution of that postback]. (One potential cause is that you are missing the setting `attributed=1`).
-
-#### Data discrepancy
-Q. Is there a time delay for reporting under campaign and report builder? How many hours? What does it mean if Unity has fewer installs than the MMP dashboard? 
-
-A. These problems can happen due to: 
-* Repeat postbacks
-* Postback timestamp vs install timestamp
-* iPad User Agent tricking Adjust into thinking devices are running MacOS
+A. This may indicate an error in your postback parameters, but valid postbacks can sometimes also return this. We return an install status of false if the user has already been attributed (to avoid repeat charges for a single user), or if we were not able to attribute the user to a campaign view. If you would like us to investigate this, please contact support with the exact postback URL used along with the timestamp of when it was sent, and we can query the exact resolution of that postback. 
