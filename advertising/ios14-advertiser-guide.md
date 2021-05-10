@@ -68,6 +68,51 @@ To ensure a smooth transition for affected campaigns, we will introduce cost per
 
 To learn more about cost per impression billing, visit our [FAQ](https://unityads.unity3d.com/help/advertising/advertising#billing-faqs)
 
+## How to set the SKAdNetwork conversion value
+
+With SKAdNetwork postbacks, the primary measure for your campaign performance is the conversion value. This is an integer from 0 to 63.
+
+Assign the conversion value based on the user’s in-game behaviour to evaluate your campaign performance across different ad networks and source apps. There is a 24-hour postback timer that resets with each conversion value update - the longer the tracking window, the more difficult it will be to act swiftly regarding campaign performance.
+
+Most MMPs provide templates and tools for mapping in-game events or revenue to the conversion value. User acquisition with Unity does not require adhering to a specific conversion model, and there is no one-size-fits-all-advertisers solution. However, for advertisers in search of guidance Unity recommends the following best practices.
+
+### Conversion values should be incremental
+Events associated with each conversion value should be ordered from lowest to highest according to some key metric. For example, if tracking player value, then a player who makes an in-app purchase is usually associated with a higher average value than a player who watches a rewarded ad.
+
+### Limit conversion value updates to the 48-hour period after install
+
+The measurement period should be fairly brief, with the last update to conversion value occurring within 48 hours of install. Typically by this time your retention curve is already flattening, and 50-70% of your paying users have made their first purchase. This should be enough time for you to rank ad network and campaign performance, and to identify the most valuable sources.
+
+### Simplify
+More granular measurement is not necessarily better.
+
+The SKAdNetwork privacy threshold means that source app IDs and conversion values will only be provided when they cannot be used to identify individual users.
+
+This means you must have enough users with each source app ID and conversion value combination in order to receive these two fields in the SKAdNetwork postbacks. Therefore, tracking events that your users are unlikely to perform will be difficult, unless you have very high volumes of installs. Unity recommends that your conversion value mapping tracks relatively common events that split your user base approximately into groupings of the top 10%-20%, the next 20-40%, and so on.
+
+### Experiment
+As far as SKAdNetwork and Apple’s AppTrackingTransparency framework are concerned, the industry is still in a transition and learning phase. We believe that the best way forward is to start with something simple and follow an experimental, iterative approach along the following steps:
+
+At first, advertisers will start using the conversion value for reporting, alongside more traditional and granular metrics. Users who give their permission for tracking will provide a reliable benchmark for the conversion value based reporting. With the basics in place, advertisers will experiment to find the best way to set the conversion value to optimize their user acquisition budgets based on user value and return on investment. Ad networks will build on the initial learnings and start using the conversion values to encode source app quality into their automated optimization algorithms.
+
+### Baseline recommendation
+
+If you don’t have a preference or you’re unsure about where to start with the conversion value, Unity recommends the following example baseline setup using the conversion value to track the number of sessions within the first 48 hours.
+
+Event	Conversion value	Session#	Share of installs
+Install	0	1	33%
+Second Session	1	2	23%
+Third Session	1	3	13%
+Fourth & Fifth session	3	4 and 5	15%
+Six+ session	4	6	16%
+
+**Notes about this table:**
+
+* Events are within 48 hours of install
+* At Install, the app calls registerApforAdNetworkAttribution
+* For the second and additional sessions, the app calls updateConversionValue
+Higher numbers of sessions in the first 48 hours are correlated with higher retention and LTV, so this is a good starting point for you to track the quality of installs you are receiving. Of course, you can continue to experiment and build on this to find a conversion value setup that is optimal for you.
+
 ## SKAdNetwork campaign limits
 
 Unity Ads strongly recommends that you limit the number of iOS campaigns that you run simultaneously for any app to strictly 50 campaigns or fewer, due to the new limitations introduced by Apple’s SKAdNetwork.
@@ -103,5 +148,4 @@ Please bookmark this and related documents so that you can note updates as they 
 * [SKADNetwork details](https://developer.apple.com/documentation/storekit/skadnetwork)
 * [Configuring apps for SKADNetwork](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_participating_apps)
 * [ios14 Privacy Dashboard Tools](https://unityads.unity3d.com/help/resources/dashboard-guide#ios-privacy-report)
-* [SKAdNetwork Reporting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#skadnetwork-reporting)
-* [Setting the SKAdNetwork Conversion value](https://unityads.unity3d.com/help/advertising/post-install-events#how-to-set-the-SKAdNetwork-conversion-value). 
+* [SKAdNetwork Reporting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#skadnetwork-reporting) 
