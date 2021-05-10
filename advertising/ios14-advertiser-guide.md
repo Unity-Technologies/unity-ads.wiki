@@ -110,9 +110,9 @@ If you don’t have a preference or you’re unsure about where to start with th
 
 **Notes about this table:**
 
-* Events are within 48 hours of install
-* At Install, the app calls registerApforAdNetworkAttribution
-* For the second and additional sessions, the app calls updateConversionValue
+* Events are within 48 hours of install.
+* At Install, the app calls `registerApforAdNetworkAttribution`.
+* For the second and additional sessions, the app calls `updateConversionValue`.
 Higher numbers of sessions in the first 48 hours are correlated with higher retention and LTV, so this is a good starting point for you to track the quality of installs you are receiving. Of course, you can continue to experiment and build on this to find a conversion value setup that is optimal for you.
 
 ## SKAdNetwork campaign limits
