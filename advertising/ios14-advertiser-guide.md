@@ -68,7 +68,7 @@ To ensure a smooth transition for affected campaigns, we will introduce cost per
 
 To learn more about cost per impression billing, visit our [FAQ](https://unityads.unity3d.com/help/advertising/advertising#billing-faqs)
 
-## How to set the SKAdNetwork conversion value
+## Set the SKAdNetwork conversion value
 
 With SKAdNetwork postbacks, the primary measure for your campaign performance is the conversion value. This is an integer from 0 to 63.
 
