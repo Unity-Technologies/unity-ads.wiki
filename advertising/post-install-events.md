@@ -141,4 +141,19 @@ Ad networks will build on the initial learnings and start using the conversion v
 
 If you don’t have a preference or you’re unsure about where to start with the conversion value,  Unity recommends the following example baseline setup using the conversion value to track the number of sessions within the first 48 hours.
 
+
+| **Event** | **Conversion value** | **Session#** | **Share of installs**|
+| :------ | :---------- | :---------------------- | :--------------------- |
+ Install |0 |1|33%|
+|Second Session |1 |2| 23%|
+|Third Session |1 |3| 13%|
+|Fourth & Fifth session| 3 |4 and 5| 15%|
+| Six+ session| 4 |6|16%|
+
+**Notes about this table:**
+
+* Events are within 48 hours of install
+* At Install, the app calls `registerApforAdNetworkAttribution`
+* For the second and additional sessions, the app calls `updateConversionValue`
+
 Higher numbers of sessions in the first 48 hours are correlated with higher retention and LTV, so this is a good starting point for you to track the quality of installs you are receiving. Of course, you can continue to experiment and build on this to find a conversion value setup that is optimal for you.
