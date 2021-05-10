@@ -160,4 +160,4 @@ Higher numbers of sessions in the first 48 hours are correlated with higher rete
 
 ### For more information
 
-Please also see the [ios14 Advertiser Guide](https://unityads.unity3d.com/help/advertising/ios14-advertiser-guide).
+Please also see the [ios14 Advertiser Guide](https://unityads.unity3d.com/help/advertising/ios14-advertiser-guide) to learn how to set SKAdNetwork conversion values. 
