@@ -99,12 +99,14 @@ At first, advertisers will start using the conversion value for reporting, along
 
 If you don’t have a preference or you’re unsure about where to start with the conversion value, Unity recommends the following example baseline setup using the conversion value to track the number of sessions within the first 48 hours.
 
-Event	Conversion value	Session#	Share of installs
-Install	0	1	33%
-Second Session	1	2	23%
-Third Session	1	3	13%
-Fourth & Fifth session	3	4 and 5	15%
-Six+ session	4	6	16%
+
+| **Event** | **Conversion value** | **Session#** | **Share of installs**|
+| --------- | -------------------- |--------------|----------------------|
+|Install |0 |1|33%|
+|Second Session |1 |2| 23%|
+|Third Session |1 |3| 13%|
+|Fourth & Fifth session| 3 |4 and 5| 15%|
+|Six+ session| 4 |6|16%|
 
 **Notes about this table:**
 
