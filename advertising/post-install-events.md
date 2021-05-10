@@ -143,12 +143,12 @@ If you don’t have a preference or you’re unsure about where to start with th
 
 
 | **Event** | **Conversion value** | **Session#** | **Share of installs**|
-| :------ | :---------- | :---------------------- | :--------------------- |
- Install |0 |1|33%|
+| --------- | -------------------- |--------------|----------------------|
+|Install |0 |1|33%|
 |Second Session |1 |2| 23%|
 |Third Session |1 |3| 13%|
 |Fourth & Fifth session| 3 |4 and 5| 15%|
-| Six+ session| 4 |6|16%|
+|Six+ session| 4 |6|16%|
 
 **Notes about this table:**
 
@@ -157,3 +157,7 @@ If you don’t have a preference or you’re unsure about where to start with th
 * For the second and additional sessions, the app calls `updateConversionValue`
 
 Higher numbers of sessions in the first 48 hours are correlated with higher retention and LTV, so this is a good starting point for you to track the quality of installs you are receiving. Of course, you can continue to experiment and build on this to find a conversion value setup that is optimal for you.
+
+### For more information
+
+Please also see the [ios14 Advertiser Guide](https://unityads.unity3d.com/help/advertising/ios14-advertiser-guide).
