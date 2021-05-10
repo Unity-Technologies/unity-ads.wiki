@@ -14,7 +14,7 @@ Unity advises all advertisers to [configure their app](https://unityads.unity3d.
 * `registerAppForAdNetworkAttribution()` or 
 * `updateConversionValue(_:)`
 
-See how to set the SKAd conversion value [here](https://unityads.unity3d.com/help/advertising/post-install-events#how-to-set-the-SKAdNetwork-conversion-value). 
+See how to set the SKAdNetwork conversion value [here](https://unityads.unity3d.com/help/advertising/post-install-events#how-to-set-the-SKAdNetwork-conversion-value). 
 
 Unity supports SKAdNetwork attribution install postbacks by:
 
