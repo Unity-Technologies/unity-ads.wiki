@@ -109,13 +109,13 @@ When you build your application in the Unity Editor, the iOS 14 Support package 
 If you also have the Unity Advertisement package installed, then this will happen without any action needed by you. However, if you aren't using the Unity Advertising package, then you'll need to follow these steps:
 
 1. Create a new file anywhere in the Assets folder of your Unity project and name it _SKAdNetworks_ with no extension.
-2. Open the file with a text editor and paste the [SKAdNetwork URL](https://skan.mz.unity3d.com/v3/partner/skadnetworks.plist.json) into your file, then save it. Unity will periodically update the list at this address to make sure the ad network IDs in your project updates each time you build your application.   
+2. Open the file with a text editor and paste the SKAdNetwork URL `https://skan.mz.unity3d.com/v3/partner/skadnetworks.plist.json` into your file, then save it. Unity will periodically update the list at this address to make sure the ad network IDs in your project updates each time you build your application.   
 
 ### Including ad network IDs in Xcode
 To automatically include ad network IDs in Xcode:
 
 1. Create a new file anywhere in the Assets folder of your Xcode project and name it _SKAdNetworks_ with no extension.
-2. Open the file with a text editor and paste the [SKAdNetwork URL](https://skan.mz.unity3d.com/v3/partner/skadnetworks.plist.json) into your file, then save it. Unity will periodically update the list at this address to make sure the ad network IDs in your project updates each time you build your application.  
+2. Open the file with a text editor and paste the SKAdNetwork URL `https://skan.mz.unity3d.com/v3/partner/skadnetworks.plist.json` into your file, then save it. Unity will periodically update the list at this address to make sure the ad network IDs in your project updates each time you build your application.  
 
 For more information on editing the property list, see the [Xcode documentation](https://help.apple.com/xcode/mac/current/#/dev3f399a2a6).
 
