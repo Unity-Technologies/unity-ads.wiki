@@ -33,7 +33,7 @@ There are two ways to install the Unity iOS 14 Support package, depending on the
 _If you use Unity version 2018.1 or greater, follow these steps_:
 
 1. In the Unity Editor, select **Window** > **Package Manager** to open the Package Manager window.
-2. In the Package Manager window, select the **iOS 14 Support Advertising Support** package, then click **Install**. 
+2. In the Package Manager window, select the **iOS 14 Advertising Support** package, then click **Install**. 
 
 _If you use any other version of Unity, follow these steps_:
 
