@@ -68,8 +68,8 @@ The following dynamically replaced tokens are available in the Tracking URL.
 | `{device_make}` | The device maker. | <ul><li>`Apple` (iOS)</li><li>`samsung` (Android)</li></ul> |
 | `{device_model}` | The device model. | <ul><li>`iPhone7,2` (iOS)</li><li>`SM-G900F` (Android)</li></ul> |
 | `{cpi}` | The cost per install that will be charged if this impression/view/click results in an install in CPI-billed campaigns. For CPM billed campaigns, the value represents the target cost per install, the [tCPI](https://unityads.unity3d.com/help/advertising/advertising#what-is-target-cpi-). | `2.85` |
-| `{cost-type}` | The billing type of the Unity Ads campaign. | `cpi` or `cpm`. Currently, for iOS, this is always `cpm`|
-| `{cost-amount}` | The CPI in Unity Ads campaigns with CPI billing type. Or, the CPM for Unity Ads campaigns with CPM billing type. For impression tracking URLs this is greater than 0.  | `4.9537`. Divide by 1000 for actual spend accrual in CPM Unity Ads campaign. |
+| `{cost_type}` | The billing type of the Unity Ads campaign. | `cpi` or `cpm`. Currently, for iOS, this is always `cpm`|
+| `{cost_amount}` | The CPI in Unity Ads campaigns with CPI billing type. Or, the CPM for Unity Ads campaigns with CPM billing type. For impression tracking URLs this is greater than 0.  | `4.9537`. Divide by 1000 for actual spend accrual in CPM Unity Ads campaign. |
 | `{video_orientation}` | The orientation of the creative shown in the ad. | <ul><li>`portrait`</li><li>`landscape`</li></ul> |
 | `{screen_size}` | The screen size based on the targeting available in the [Acquire dashboard](https://acquire.dashboard.unity3d.com/).<br><br>**Note**: Screen size is only available for Android devices. | <ul><li>`small`</li><li>`normal`</li><li>`large`</li><li>`xlarge`</li></ul> |
 | `{screen_density}` | Only available on Android devices. The screen density based on the targeting available in the [Acquire dashboard](https://acquire.dashboard.unity3d.com/).<br><br>**Note**: Screen size is only available for Android devices. | <ul><li>`ldpi`</li><li>`mdpi`</li><li>`hdpi`</li><li>`xhdpi`</li><li>`xxhdpi`</li><li>`xxxhdpi`</li></ul> |
