@@ -41,7 +41,9 @@ Make sure all your tracking URLs comply with the following requirements, otherwi
 If you use a tracking provider that does not support HTTPS, please [contact us](mailto:adops-support@unity3d.com) for assistance. 
 
 ### Dynamic custom tracking URL tokens
-The following dynamically replaced tokens are available in the Tracking URL:
+The following dynamically replaced tokens are available in the Tracking URL. 
+
+**Note: ** Costs are always reported in U.S. dollars.
 
 | **Token** | **Description** | **Example** |
 | --------- | --------------- | ----------- |
@@ -65,7 +67,9 @@ The following dynamically replaced tokens are available in the Tracking URL:
 | `{user_agent}` | The device user agent. | <ul><li>`Mozilla/5.0` (iPhone; CPU iPhone OS 9_3_5 like Mac OS X)</li><li>`AppleWebKit/601.1.46` (KHTML, like Gecko)</li><li>`Mobile/13G36` (iOS)</li><li> `Mozilla/5.0` (Linux; Android 6.0.1; SM-G920V Build/MMB29K)</li><li>`AppleWebKit/537.36` (KHTML, like Gecko)</li><li>`Chrome/52.0.2743.98 Mobile Safari/537.36` (Android)</li></ul> |
 | `{device_make}` | The device maker. | <ul><li>`Apple` (iOS)</li><li>`samsung` (Android)</li></ul> |
 | `{device_model}` | The device model. | <ul><li>`iPhone7,2` (iOS)</li><li>`SM-G900F` (Android)</li></ul> |
-| `{cpi}` | The cost per install in U.S. dollars that will be charged if this impression/view/click results in an install in CPI-billed campaigns. For CPM billed campaigns, the value represents the target cost per install, the [tCPI](https://unityads.unity3d.com/help/advertising/advertising#what-is-target-cpi-). | `2.85` |
+| `{cpi}` | The cost per install that will be charged if this impression/view/click results in an install in CPI-billed campaigns. For CPM billed campaigns, the value represents the target cost per install, the [tCPI](https://unityads.unity3d.com/help/advertising/advertising#what-is-target-cpi-). | `2.85` |
+| `{cost-type}` | The billing type of the Unity Ads campaign. | `cpi` or `cpm`. Currently, for iOS, this is always `cpm`|
+| `{cost-amount}` | The CPI in Unity Ads campaigns with CPI billing type. Or, the CPM for Unity Ads campaigns with CPM billing type. For impression tracking URLs this is greater than 0.  | `4.9537`. Divide by 1000 for actual spend accrual in CPM Unity Ads campaign. |
 | `{video_orientation}` | The orientation of the creative shown in the ad. | <ul><li>`portrait`</li><li>`landscape`</li></ul> |
 | `{screen_size}` | The screen size based on the targeting available in the [Acquire dashboard](https://acquire.dashboard.unity3d.com/).<br><br>**Note**: Screen size is only available for Android devices. | <ul><li>`small`</li><li>`normal`</li><li>`large`</li><li>`xlarge`</li></ul> |
 | `{screen_density}` | Only available on Android devices. The screen density based on the targeting available in the [Acquire dashboard](https://acquire.dashboard.unity3d.com/).<br><br>**Note**: Screen size is only available for Android devices. | <ul><li>`ldpi`</li><li>`mdpi`</li><li>`hdpi`</li><li>`xhdpi`</li><li>`xxhdpi`</li><li>`xxxhdpi`</li></ul> |
