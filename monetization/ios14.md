@@ -119,8 +119,8 @@ To automatically include ad network IDs in Xcode:
 
 For more information on editing the property list, see the [Xcode documentation](https://help.apple.com/xcode/mac/current/#/dev3f399a2a6).
 
-## Advertiser Tracking Transparency
-iOS 14 and above requires publishers to obtain permission to track the user's device across applications. This device setting is called Advertiser Tracking Transparency, or ATT. Unity recommends implementing a custom permission flow.
+## App Tracking Transparency
+iOS 14 and above requires publishers to obtain permission to track the user's device across applications. This device setting is called App Tracking Transparency, or ATT. Unity recommends implementing a custom permission flow.
 
 Publishers should trigger the ATT permission request before initializing any SDKs intended to receive the IDFA setting. 
 
