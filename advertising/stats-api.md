@@ -149,20 +149,13 @@ Split `target` data results in three fields:
 ### Example response
 ```
 $ curl -L
-"https://stats.unityads.unity3d.com/organizations/:organizationId/reports/acquisitions?split
-By=campaignSet,country&fields=timestamp,campaignSet,country,clicks,installs,spend&apik
-ey=<token>"
-timestamp,campaign set id,campaign set name,country,clicks,installs,spend
+"https://stats.unityads.unity3d.com/organizations/:organizationId/reports/acquisitions splitBy=campaignSet,country&fields=timestamp,campaignSet,country,clicks,installs,spend&apikey=<token>"
+timestamp,campaign set id,campaign set name,country,clicks,installs,spend 
 2013-03-01T00:00:00.000Z,50ed569d57fe1f324a15fbf7,"Campaign set #5",AU,71,30,45
 2013-03-01T00:00:00.000Z,50ed569d57fe1f324a15fbf7,"Campaign set #5",CA,129,88,132
-CONFIDENTIAL, Unity Technologies 2017
-Advertiser Stats API
-2013-03-01T00:00:00.000Z,50ed569d57fe1f324a15fbf7,"Campaign set
-#5",US,1745,855,1282.5
-2013-03-01T00:00:00.000Z,50eeb7339e10c9d21c0225cb,"Campaign set
-#6",AT,39,19,28.5
-2013-03-01T00:00:00.000Z,50eeb7339e10c9d21c0225cb,"Campaign set #6",AU,16,10,15
-2013-03-01T00:00:00.000Z,50eeb7339e10c9d21c0225cb,"Campaign set
-#6",BE,209,120,180
+CONFIDENTIAL, Unity Technologies 2017 Advertiser Stats API2013-03-01T00:00:00.000Z,50ed569d57fe1f324a15fbf7,"Campaign set#5",US,1745,855,1282.5
+2013-03-01T00:00:00.000Z,50eeb7339e10c9d21c0225cb,"Campaign set#6",AT,39,19,28.5
+2013-03-01T00:00:00.000Z,50eeb7339e10c9d21c0225cb,"Campaign set #6",AU,16,10,15 
+2013-03-01T00:00:00.000Z,50eeb7339e10c9d21c0225cb,"Campaign set #6",BE,209,120,180
 ```
 
