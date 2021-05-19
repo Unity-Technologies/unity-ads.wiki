@@ -287,7 +287,7 @@ Add your banner code in the `ViewController` implementation (`.m`). The followin
 ​
 // Example method for creating and loading the bottom banner view object: 
 - (void)loadBottomBanner{
-    self.bottomBannerView = [[UADSBannerView alloc] initWithSurfacingId: _surfacingId size: CGSizeMake(320, 50)];
+    self.bottomBannerView = [[UADSBannerView alloc] initWithPlacementId: _surfacingId size: CGSizeMake(320, 50)];
     self.bottomBannerView.delegate = self;
     [self addBannerViewToTopView:self.bottomBannerView];
     [_bottomBannerView load];
@@ -321,7 +321,7 @@ Add your banner code in the `ViewController` implementation (`.m`). The followin
                                                              constant:0],
                                [NSLayoutConstraint constraintWithItem:bannerView
                                                             attribute:NSLayoutAttributeCenterX
-                                                         r   elatedBy:NSLayoutRelationEqual
+                                                            relatedBy:NSLayoutRelationEqual
                                                                toItem:self.view
                                                             attribute:NSLayoutAttributeCenterX
                                                            multiplier:1
