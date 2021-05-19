@@ -289,7 +289,7 @@ Add your banner code in the `ViewController` implementation (`.m`). The followin
 - (void)loadBottomBanner{
     self.bottomBannerView = [[UADSBannerView alloc] initWithPlacementId: _surfacingId size: CGSizeMake(320, 50)];
     self.bottomBannerView.delegate = self;
-    [self addBannerViewToTopView:self.bottomBannerView];
+    [self addBannerViewToBottomView:self.bottomBannerView];
     [_bottomBannerView load];
 }
 ​
