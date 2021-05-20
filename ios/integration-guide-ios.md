@@ -145,7 +145,7 @@ To display a full-screen interstitial ad using the [`UnityAds` API](https://unit
 // Implement a function to display an ad for the specified Ad Unit or Placement if available:
 - (void)showAd:(NSString *)surfacingId {
     if ([UnityAds isReady:surfacingId]) {
-        [UnityAds show:self surfacingId:surfacingId];
+        [UnityAds show:self placementId:surfacingId];
     }
 }
 
@@ -205,7 +205,7 @@ To reward players for completing a video ad, add logic for the `unityAdsDidFinis
     if ([self.surfacingId isEqualToString:surfacingId]) {
         // Show an ad if the Ad Unit or Placement has content available:
         if ([UnityAds isReady:surfacingId]) {
-            [UnityAds show:self surfacingId:surfacingId];
+            [UnityAds show:self placementId:surfacingId];
         }
     }
 }
