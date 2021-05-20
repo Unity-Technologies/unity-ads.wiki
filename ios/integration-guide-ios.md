@@ -21,7 +21,7 @@ This guide covers basic integration for implementing Unity Ads in your made-with
 ### Creating a Project in the Unity Developer Dashboard
 If you don't have a Unity Developer (UDN) account yet, create one [here](https://id.unity.com/). When you have an account, follow these steps to create a Unity Project:
 
-1. Log in to the [Unififed Dashboard](https://operate.dashboard.unity3d.com/).
+1. Log in to the [Unified Dashboard](https://operate.dashboard.unity3d.com/).
 2. From the landing page, navigate to the **Monetize** service. Click **Explore** to launch the **Monetize** Dashboard. 
 3. Select **Projects** from the navigation bar.
 4. Click the **New Project** button.
