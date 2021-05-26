@@ -65,7 +65,7 @@ To create a new Audience Pinpointer campaign:
 
 **Note**: If Unity has not validated post-install event data for your game, these options will be unavailable.
 
-![Creating a new Audience Pinpointer campaign.](https://github.com/Applifier/unity-ads/wiki/resources/CreateAPPCampaign.png)
+![Creating a new Audience Pinpointer campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/CreateAPPCampaign.png)
 
 ### Configuring campaign parameters
 Scroll to the **Countries and Bids** section of the campaign configuration menu to view eligible countries to target for retention. Click **Adjust** to edit the parameters of each geo. 
