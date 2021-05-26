@@ -46,7 +46,7 @@ For example:
 ## Getting started
 Dynamic Audience Pinpointer campaigns work very well alongside standard ones, because they each look at different levels of data to optimize. Implement Audience Pinpointer campaigns in three basic steps:
 
-1. Enable the passing of post-install session and purchase events to Unity.
+1. Enable the passing of post-install session and purchase events and add user-level ad revenue to Unity.
 2. Unity confirms ingestion and validation of events.
 3. Configure a retention or ROAS campaign in the [Acquire dashboard](https://acquire.dashboard.unity3d.com/).
 
@@ -80,11 +80,13 @@ You can edit these values individually, or check multiple geos to execute bulk c
 For more information, see section on [optimizing for retention](#optimizing-for-retention). 
 
 #### Revenue campaigns
+For Android ROAS campaigns you are able to choose whether you are optimizing for IAP revenue ROAS, ad revenue ROAS, or both. Your campaign target and maximum bid should reflect the optimization type you have chosen.
+
 Specify the **D7 ROAS goal** and your **Max** bid for each geo you want to target. The **D7 ROAS goal** is a realistic return on ad spend (%) you’d like to see for a new user after 7 days in your game, while the **Max** bid is the absolute most you are willing to spend to acquire a high-quality user. You can edit these values individually, or check multiple geos to execute bulk changes (increase or decrease by value, increase or decrease by percent, or set to a value).
 
 ![Configuring a revenue campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/APPRevenueCampaign.png)
 
-**Tip**: Base your D7 ROAS goal on a gross revenue figure to achieve realistic RAS performance with Audience Pinpointer. 
+**Tip**: Base your D7 ROAS goal on a gross revenue figure to achieve realistic ROAS performance with Audience Pinpointer. 
 
 Audience Pinpointer calculates bids based on estimated user value and your day-7 ROAS goal. Nothing changes on the reporting side, as you still get the CPI value per user for each install. You will not pay for the install until it takes place. 
 
@@ -92,6 +94,8 @@ Audience Pinpointer calculates bids based on estimated user value and your day-7
 Look at the 7-day ROAS you’ve historically achieved with similar static CPI campaigns. The ROAS target should be similar to what you’ve observed so far. If you set the target too high, unrealistic user criteria may limit scale and lead to reduced traffic. In general, the higher your ROAS target, the lower your CPI bids, so setting extremely high ROAS targets yields very low CPI bids that are unlikely to win many impressions. Similarly, because Audience Pinpointer dynamically prices bids based on predicted value, setting low maximum CPI bids can cause you to miss out on high-value users. Low CPI caps typically yield less installs and lower value installs.
 
 Audience Pinpointer predicts 7-day retention and ROAS, so allow at least a full week or two using the provided guidelines to let the data mature before adjusting the target up or down based on campaign performance.
+
+Adjust your ROAS target also according to which revenue you are optimizing for (IAP, ad revenue, or both).
 
 **Note**: Unity has lowered the data requirements threshold to create an Audience Pinpointer campaign. While lowering these data limits enables you to start and expand these campaigns faster, new campaigns and new geos still require time to mature and collect more data to improve their prediction accuracy. For new campaigns or eligible geos, Unity recommends starting with a lower max CPI and observing performance before increasing it.
 
@@ -120,6 +124,8 @@ Optimal:
 
 **Note: ** Depositors must come from Unity-attributed installs. 
 
+#### IAP ROAS:
+
 Base (minimum): 
 
 * At least 10 depositors in the past 30 days cohorted per country
@@ -127,6 +133,16 @@ Base (minimum):
 Optimal:
 
 * At least 50 depositors in the past 30 days cohorted per country
+
+#### Ad revenue ROAS:
+
+Base (minimum):
+
+* At least 200 installs and generated non-zero D7 ad revenue for the last 30 days 
+
+Optimal:
+
+* At least 400 installs and generated non-zero D7 ad revenue for the last 30 days
 
 ## UA SDK Audience Pinpointer Integration Guide
 

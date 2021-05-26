@@ -33,7 +33,7 @@ There are two ways to install the Unity iOS 14 Support package, depending on the
 _If you use Unity version 2018.1 or greater, follow these steps_:
 
 1. In the Unity Editor, select **Window** > **Package Manager** to open the Package Manager window.
-2. In the Package Manager window, select the **iOS 14 Support Advertising Support** package, then click **Install**. 
+2. In the Package Manager window, select the **iOS 14 Advertising Support** package, then click **Install**. 
 
 _If you use any other version of Unity, follow these steps_:
 
@@ -109,18 +109,36 @@ When you build your application in the Unity Editor, the iOS 14 Support package 
 If you also have the Unity Advertisement package installed, then this will happen without any action needed by you. However, if you aren't using the Unity Advertising package, then you'll need to follow these steps:
 
 1. Create a new file anywhere in the Assets folder of your Unity project and name it _SKAdNetworks_ with no extension.
-2. Open the file with a text editor and paste the [SKAdNetwork URL](https://skan.mz.unity3d.com/v3/partner/skadnetworks.plist.json) into your file, then save it. Unity will periodically update the list at this address to make sure the ad network IDs in your project updates each time you build your application.   
+2. Open the file with a text editor and paste the SKAdNetwork URL `https://skan.mz.unity3d.com/v3/partner/skadnetworks.plist.json` into your file, then save it. Unity will periodically update the list at this address to make sure the ad network IDs in your project updates each time you build your application.   
 
 ### Including ad network IDs in Xcode
-To automatically include ad network IDs in Xcode:
+To include network IDs in your Xcode project:
 
-1. Create a new file anywhere in the Assets folder of your Xcode project and name it _SKAdNetworks_ with no extension.
-2. Open the file with a text editor and paste the [SKAdNetwork URL](https://skan.mz.unity3d.com/v3/partner/skadnetworks.plist.json) into your file, then save it. Unity will periodically update the list at this address to make sure the ad network IDs in your project updates each time you build your application.  
+1. In the Xcode project navigator, select **Info.plist**.
+2. Click the add button (**+**) beside any key in the property list editor to create a new property key.
+3. Enter the key name _SKAdNetworkItems_.
+4. For the value type, select **Array**.
+5. For each network ID you want to include, add a key-value pair to the array where the key is `SKAdNetworkIdentifier` and the value is the network ID string. Unity maintains a complete [list of recommended network IDs](https://partner.dashboard.unity3d.com/skadnetworkids) that provides these key-value pairs.
 
 For more information on editing the property list, see the [Xcode documentation](https://help.apple.com/xcode/mac/current/#/dev3f399a2a6).
 
-## Advertiser Tracking Transparency
-iOS 14 and above requires publishers to obtain permission to track the user's device across applications. This device setting is called Advertiser Tracking Transparency, or ATT. Unity recommends implementing a custom permission flow.
+#### Updating network IDs in Xcode
+The [Monetize dashboard](https://dashboard.unity3d.com/monetization) has a feature that detects whether your live game is missing any recommended network IDs. This can save you time and effort cross-referencing your project’s _plist_ settings against the updated list of IDs.
+
+1. With your project selected, select **Project Settings** in the left navigation menu.
+2. Scroll to the **Missing SKAdNetwork IDs** setting, then click **Copy missing SKAdNetwork IDs**.
+3. Open your project’s _Info.plist_ file in a text or code editor.
+4. In the plist file, locate the `SKAdNetworkItems` key and paste the XML you copied from the dashboard into the array. For example:
+
+```
+<key>SKAdNetworkItems</key>
+<array>
+  <! -- paste copied XML dictionaries here-->  
+</array>
+```
+
+## App Tracking Transparency
+iOS 14 and above requires publishers to obtain permission to track the user's device across applications. This device setting is called App Tracking Transparency, or ATT. Unity recommends implementing a custom permission flow.
 
 Publishers should trigger the ATT permission request before initializing any SDKs intended to receive the IDFA setting. 
 

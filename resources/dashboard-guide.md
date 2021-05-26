@@ -361,24 +361,21 @@ Test mode allows you to test your integration without serving live ads. Use this
 
 ![](https://github.com/Applifier/unity-ads/wiki/resources/TestMode.png)
 
-#### Unity analytics optimization
-To potentially increase UA campaign performance, set permissions so that Unity can collect revenue-optimizing data. To do this, enable Unity Analytics Optimization from the Project Settings dashboard.   
+#### Acquire optimization
+For publishers that also advertise with Unity, allowing Unity to collect revenue-optimizing data can increase Unified Auction campaign performance. Enabling this setting allows Unity to collect session data that enhances your Acquire campaigns, to better define the value of new users in your game and similar users from other games in Unity’s network.
 
-This setting will allow Unity to collect  session data that enhances Audience Pinpointer campaigns, so that they can better define the value of new users in your game, as well as similar users in other games in our network. 
+To do so, ensure that your project has the Ads SDK installed, and an active Acquire campaign. Select **Project Settings** from the left navigation menu, then scroll to **Acquire Optimization** and enable the setting for each platform.
 
-1. Ensure that the project has an active Audience Pinpointer campaign.
-2. Ensure that the Ads SDK is integrated into the game from which you want to collect data.
-3. Open the project in the Monetize dashboard.
-4. Choose Project Settings, then scroll down to Unity Analytics Optimization.
-5. Click the pencil to enable edit the setting. 
+**Note**: Unity recommends including an app-specific shared secret key for games on the Apple app store, so that Unity can verify subscription purchases. To locate your secret key:
 
-![GPA](https://github.com/Applifier/unity-ads/wiki/advertising/AnalyticsOptimize.png)
+1. Sign in to your [Apple developer account](https://developer.apple.com/account/#/welcome) and select **App Store Connect** from the left navigation menu.
+2. Click **Go to App Store Connect**.
+3. On the App Store Connect page, click **My Apps**. If you don't have an app, click the **+** button to create a new app.
+4. Select **In-App Purchases** > **Manage** from the left navigation menu.
+5. Click **App-Specific Shared Secret** to display the key.
+6. Copy the key and paste it into your Acquire Optimization setting in the Monetize dashboard, in the **App-Specific Shared Secret** field for the Apple App Store.
 
-6. Select **Enable Unity Analytics Collection** for one or both stores.
-
-![CloseUp](https://github.com/Applifier/unity-ads/wiki/advertising/OptimizationCloseUp.png)
-
-7. Click **Save**. 
+![](https://github.com/Applifier/unity-ads/wiki/resources/AcquireOptimization.png)
 
 For more information, reach out to your Unity representative.
 

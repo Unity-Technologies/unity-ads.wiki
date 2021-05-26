@@ -28,26 +28,21 @@ You can use the key token in two ways:
 1. Place the key token in the GET request URL `apikey` parameter. For example:
 
 ```
-https://stats.unityads.unity3d.com/organizations/:organization_id/reports/acquisiti
-ons?apikey=<token>
+https://stats.unityads.unity3d.com/organizations/:organization_id/reports/acquisitions?apikey=<token>
 ```
 
-2. Place the key token in the `Authorization` header of the GET request, prefixed with
-`Bearer`. For example:
+2. Place the key token in the `Authorization` header of the GET request, prefixed with `Bearer`. For example:
 
 ```
 curl
-https://stats.unityads.unity3d.com/organizations/:organization_id/reports/acquisiti
-ons -H "Authorization: Bearer <token>"
+https://stats.unityads.unity3d.com/organizations/:organization_id/reports/acquisitions -H "Authorization: Bearer <token>"
 ```
 
 ## GET request
 Make a GET request to the following example URL:
 
 ```
-https://stats.unityads.unity3d.com/organizations/:organizationId/reports/acquisition
-s?splitBy=campaignSet,country&fields=timestamp,campaignSet,country,clicks,install
-s,spend&apikey=<token>
+https://stats.unityads.unity3d.com/organizations/:organizationId/reports/acquisitions?splitBy=campaignSet,country&fields=timestamp,campaignSet,country,clicks,installs,spend&apikey=<token>
 ```
 
 ### Parameters
@@ -82,8 +77,7 @@ You can apply the following list of filters to your request:
 In addition, you can specify a comma-separated list of dimensions by which to split data:
 
 ```
-splitBy=[(campaignSet|creativePack|adType|campaign|target|sourceAppId|store|country|
-platform|osVersion|reachExtension|skadConversionValue)]
+splitBy=[(campaignSet|creativePack|adType|campaign|target|sourceAppId|store|country|platform|osVersion|reachExtension|skadConversionValue)]
 ```
 
 ## Fields
@@ -149,20 +143,13 @@ Split `target` data results in three fields:
 ### Example response
 ```
 $ curl -L
-"https://stats.unityads.unity3d.com/organizations/:organizationId/reports/acquisitions?split
-By=campaignSet,country&fields=timestamp,campaignSet,country,clicks,installs,spend&apik
-ey=<token>"
-timestamp,campaign set id,campaign set name,country,clicks,installs,spend
+"https://stats.unityads.unity3d.com/organizations/:organizationId/reports/acquisitions splitBy=campaignSet,country&fields=timestamp,campaignSet,country,clicks,installs,spend&apikey=<token>"
+timestamp,campaign set id,campaign set name,country,clicks,installs,spend 
 2013-03-01T00:00:00.000Z,50ed569d57fe1f324a15fbf7,"Campaign set #5",AU,71,30,45
 2013-03-01T00:00:00.000Z,50ed569d57fe1f324a15fbf7,"Campaign set #5",CA,129,88,132
-CONFIDENTIAL, Unity Technologies 2017
-Advertiser Stats API
-2013-03-01T00:00:00.000Z,50ed569d57fe1f324a15fbf7,"Campaign set
-#5",US,1745,855,1282.5
-2013-03-01T00:00:00.000Z,50eeb7339e10c9d21c0225cb,"Campaign set
-#6",AT,39,19,28.5
-2013-03-01T00:00:00.000Z,50eeb7339e10c9d21c0225cb,"Campaign set #6",AU,16,10,15
-2013-03-01T00:00:00.000Z,50eeb7339e10c9d21c0225cb,"Campaign set
-#6",BE,209,120,180
+CONFIDENTIAL, Unity Technologies 2017 Advertiser Stats API2013-03-01T00:00:00.000Z,50ed569d57fe1f324a15fbf7,"Campaign set#5",US,1745,855,1282.5
+2013-03-01T00:00:00.000Z,50eeb7339e10c9d21c0225cb,"Campaign set#6",AT,39,19,28.5
+2013-03-01T00:00:00.000Z,50eeb7339e10c9d21c0225cb,"Campaign set #6",AU,16,10,15 
+2013-03-01T00:00:00.000Z,50eeb7339e10c9d21c0225cb,"Campaign set #6",BE,209,120,180
 ```
 

@@ -41,7 +41,9 @@ Make sure all your tracking URLs comply with the following requirements, otherwi
 If you use a tracking provider that does not support HTTPS, please [contact us](mailto:adops-support@unity3d.com) for assistance. 
 
 ### Dynamic custom tracking URL tokens
-The following dynamically replaced tokens are available in the Tracking URL:
+The following dynamically replaced tokens are available in the Tracking URL. 
+
+**Note: ** Costs are always reported in U.S. dollars.
 
 | **Token** | **Description** | **Example** |
 | --------- | --------------- | ----------- |
@@ -65,7 +67,9 @@ The following dynamically replaced tokens are available in the Tracking URL:
 | `{user_agent}` | The device user agent. | <ul><li>`Mozilla/5.0` (iPhone; CPU iPhone OS 9_3_5 like Mac OS X)</li><li>`AppleWebKit/601.1.46` (KHTML, like Gecko)</li><li>`Mobile/13G36` (iOS)</li><li> `Mozilla/5.0` (Linux; Android 6.0.1; SM-G920V Build/MMB29K)</li><li>`AppleWebKit/537.36` (KHTML, like Gecko)</li><li>`Chrome/52.0.2743.98 Mobile Safari/537.36` (Android)</li></ul> |
 | `{device_make}` | The device maker. | <ul><li>`Apple` (iOS)</li><li>`samsung` (Android)</li></ul> |
 | `{device_model}` | The device model. | <ul><li>`iPhone7,2` (iOS)</li><li>`SM-G900F` (Android)</li></ul> |
-| `{cpi}` | The cost per install in U.S. dollars that will be charged if this impression/view/click results in an install in CPI-billed campaigns. For CPM billed campaigns, the value represents the target cost per install, the [tCPI](https://unityads.unity3d.com/help/advertising/advertising#what-is-target-cpi-). | `2.85` |
+| `{cpi}` | The cost per install that will be charged if this impression/view/click results in an install in CPI-billed campaigns. For CPM billed campaigns, the value represents the target cost per install, the [tCPI](https://unityads.unity3d.com/help/advertising/advertising#what-is-target-cpi-). | `2.85` |
+| `{cost_type}` | The billing type of the Unity Ads campaign. | `cpi` or `cpm`. Currently, for iOS, this is always `cpm`|
+| `{cost_amount}` | The CPI in Unity Ads campaigns with CPI billing type. Or, the CPM for Unity Ads campaigns with CPM billing type. For impression tracking URLs this is greater than 0.  | `4.9537`. Divide by 1000 for actual spend accrual in CPM Unity Ads campaign. |
 | `{video_orientation}` | The orientation of the creative shown in the ad. | <ul><li>`portrait`</li><li>`landscape`</li></ul> |
 | `{screen_size}` | The screen size based on the targeting available in the [Acquire dashboard](https://acquire.dashboard.unity3d.com/).<br><br>**Note**: Screen size is only available for Android devices. | <ul><li>`small`</li><li>`normal`</li><li>`large`</li><li>`xlarge`</li></ul> |
 | `{screen_density}` | Only available on Android devices. The screen density based on the targeting available in the [Acquire dashboard](https://acquire.dashboard.unity3d.com/).<br><br>**Note**: Screen size is only available for Android devices. | <ul><li>`ldpi`</li><li>`mdpi`</li><li>`hdpi`</li><li>`xhdpi`</li><li>`xxhdpi`</li><li>`xxxhdpi`</li></ul> |
@@ -139,33 +143,21 @@ This troubleshooting guideline goes through the most common problems related to 
 ### Install postback
 Q. Why don't I see installs on Unity’s dashboard?
 
-A. If you see installs appearing on your MMP's dashboard, but not on the Unity dashboard, this indicates that we are not receiving the correct install postbacks for your campaign. There can be several reasons for this:
+A. If you see installs appearing on your MMP's dashboard, but not on the Unity dashboard, this indicates that Unity is not receiving the correct install postbacks for your campaign. There can be several reasons for this:
 * You may have entered the wrong game ID into your MMP dashboard. Double check that this is correct.
 * The MMP is either not sending the postback, or it contains an error. Check with them that they are following this guide when sending the postbacks.
 
 Q. Why don't I see installs on the MMP’s dashboard?
 
-A. If the MMP has no install data, but your campaign is receiving traffic, check the following:
-* Your app might not have integrated the MMP SDK correctly, or there may be something blocking the SDK from sending the correct events. Your MMP will be able to help resolve this.
-* Your tracking URLs may not be providing the information that your MMP requires. This guide contains information on how to use our tracking URL system.
+A. If the MMP has no install data, but your campaign is receiving traffic, check if:
+* Your app integrated the MMP SDK correctly, or there is something blocking the SDK from sending the correct events. Your MMP will be able to help resolve this.
+* Your tracking URLs are not be providing the information that your MMP requires. This guide contains information on how to use our tracking URL system.
 
 Q. I fixed my MMP integration but now I'm not getting traffic. What can I do?
 
 A. If a campaign launches with a broken integration, our data models will have an inaccurate estimate of the campaign's conversion rate, since we were not being notified about installs that were happening. This will need to be compensated for.
-The easiest way to do this is for you to temporarily boost your campaign's bid amount by 2-3x (or potentially more) to force our systems to deliver traffic again. Once we start receiving install data, you can lower the bid amount back down to a level you are happy with. Here are some examples that can cause problems:
-* missing AF SDK.
-* incorrect click tracking url.
-* incorrect install postback.
-* lack of Adjust SDK.
+The easiest way to do this is for you to temporarily boost your campaign's bid amount by 2-3x (or potentially more) to force our systems to deliver traffic again. Once we start receiving install data, you can lower the bid amount back down to a level you are happy with.
 
 Q. Why does my install postback receive "install: false" in the response?
 
-A. This may indicate an error in your postback parameters, but valid postbacks can sometimes also return this. We return an install status of false if the user has already been attributed (to avoid repeat charges for a single user), or if we were not able to attribute the user to a campaign view. If you would like us to investigate this, please contact support with the exact postback URL used along with the timestamp of when it was sent, and we can query the exact resolution of that postback]( due to lack of attributed=1)
-
-#### Data discrepancy
-Q. Is there a time delay for reporting under campaign and report builder? How many hours? What does it mean if Unity has fewer installs than the MMP dashboard? 
-
-A. These problems can happen: 
-* due to repeat postbacks
-* due to postback timestamp vs install timestamp
-* due to iPad User Agent tricking Adjust into thinking devices are running MacOS
+A. This may indicate an error in your postback parameters, but valid postbacks can sometimes also return this. We return an install status of false if the user has already been attributed (to avoid repeat charges for a single user), or if we were not able to attribute the user to a campaign view. If you would like us to investigate this, please contact support with the exact postback URL used along with the timestamp of when it was sent, and we can query the exact resolution of that postback. 

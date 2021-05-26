@@ -21,7 +21,7 @@ This guide covers basic integration for implementing Unity Ads in your made-with
 ### Creating a Project in the Unity Developer Dashboard
 If you don't have a Unity Developer (UDN) account yet, create one [here](https://id.unity.com/). When you have an account, follow these steps to create a Unity Project:
 
-1. Log in to the [Unififed Dashboard](https://operate.dashboard.unity3d.com/).
+1. Log in to the [Unified Dashboard](https://operate.dashboard.unity3d.com/).
 2. From the landing page, navigate to the **Monetize** service. Click **Explore** to launch the **Monetize** Dashboard. 
 3. Select **Projects** from the navigation bar.
 4. Click the **New Project** button.
@@ -145,7 +145,7 @@ To display a full-screen interstitial ad using the [`UnityAds` API](https://unit
 // Implement a function to display an ad for the specified Ad Unit or Placement if available:
 - (void)showAd:(NSString *)surfacingId {
     if ([UnityAds isReady:surfacingId]) {
-        [UnityAds show:self surfacingId:surfacingId];
+        [UnityAds show:self placementId:surfacingId];
     }
 }
 
@@ -205,7 +205,7 @@ To reward players for completing a video ad, add logic for the `unityAdsDidFinis
     if ([self.surfacingId isEqualToString:surfacingId]) {
         // Show an ad if the Ad Unit or Placement has content available:
         if ([UnityAds isReady:surfacingId]) {
-            [UnityAds show:self surfacingId:surfacingId];
+            [UnityAds show:self placementId:surfacingId];
         }
     }
 }
@@ -287,9 +287,9 @@ Add your banner code in the `ViewController` implementation (`.m`). The followin
 ​
 // Example method for creating and loading the bottom banner view object: 
 - (void)loadBottomBanner{
-    self.bottomBannerView = [[UADSBannerView alloc] initWithSurfacingId: _surfacingId size: CGSizeMake(320, 50)];
+    self.bottomBannerView = [[UADSBannerView alloc] initWithPlacementId: _surfacingId size: CGSizeMake(320, 50)];
     self.bottomBannerView.delegate = self;
-    [self addBannerViewToTopView:self.bottomBannerView];
+    [self addBannerViewToBottomView:self.bottomBannerView];
     [_bottomBannerView load];
 }
 ​
@@ -321,7 +321,7 @@ Add your banner code in the `ViewController` implementation (`.m`). The followin
                                                              constant:0],
                                [NSLayoutConstraint constraintWithItem:bannerView
                                                             attribute:NSLayoutAttributeCenterX
-                                                         r   elatedBy:NSLayoutRelationEqual
+                                                            relatedBy:NSLayoutRelationEqual
                                                                toItem:self.view
                                                             attribute:NSLayoutAttributeCenterX
                                                            multiplier:1
