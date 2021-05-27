@@ -70,7 +70,7 @@ To create a new Audience Pinpointer campaign:
 ### Configuring campaign parameters
 Scroll to the **Countries and Bids** section of the campaign configuration menu to view eligible countries to target for retention. Click **Adjust** to edit the parameters of each geo. 
 
-![Adjust](https://github.com/Applifier/unity-ads/wikiadvertising/audiencepinpointeraddadjust.png)
+![Adjust](https://github.com/Applifier/unity-ads/wiki/advertising/audiencepinpointeraddadjust.png)
 
 #### Retention campaigns
 Specify **Base** and **Max** bids for each geo you want to target. The base bid is the CPI you are willing to pay for the average user eligible for this campaign, and the max bid is the highest CPI you are willing to pay for a user who is likely to stay in your game. The bidding algorithm uses this information to dynamically set your bid for each user based on their predicted retention. While the bid may fluctuate slightly above our below the base bid, it will never exceed the max bid. 
@@ -84,11 +84,11 @@ For more information, see section on [optimizing for retention](#optimizing-for-
 #### Revenue campaigns
 For Android ROAS campaigns you are able to choose whether you are optimizing for IAP revenue ROAS, ad revenue ROAS, or both. Your campaign target and maximum bid should reflect the optimization type you have chosen.
 
-![Detailst](https://github.com/Applifier/unity-ads/wikiadvertising/AdPinpointerCampaignDetails.png)
+![Detailst](https://github.com/Applifier/unity-ads/wiki/advertising/AdPinpointerCampaignDetails.png)
 
 Specify the **D7 ROAS goal** and your **Max** bid for each geo you want to target. The **D7 ROAS goal** is a realistic return on ad spend (%) you’d like to see for a new user after 7 days in your game, while the **Max** bid is the absolute most you are willing to spend to acquire a high-quality user. You can edit these values individually, or check multiple geos to execute bulk changes (increase or decrease by value, increase or decrease by percent, or set to a value).
 
-![ChangeValue](https://github.com/Applifier/unity-ads/wikiadvertising/AdsPinpointerChangetoValue.png)
+![ChangeValue](https://github.com/Applifier/unity-ads/wiki/advertising/AdsPinpointerChangetoValue.png)
 
 
 **Tip**: Base your D7 ROAS goal on a gross revenue figure to achieve realistic ROAS performance with Audience Pinpointer. 
@@ -102,7 +102,7 @@ Audience Pinpointer predicts 7-day retention and ROAS, so allow at least a full 
 
 Adjust your ROAS target according to which revenue you are optimizing for (IAP, ad revenue, or both).
 
-![Adjust](https://github.com/Applifier/unity-ads/wikiadvertising/AudiencePinpointerAddAdjust.png)
+![Adjust](https://github.com/Applifier/unity-ads/wiki/advertising/AudiencePinpointerAddAdjust.png)
 
 
 **Note**: Unity has lowered the data requirements threshold to create an Audience Pinpointer campaign. While lowering these data limits enables you to start and expand these campaigns faster, new campaigns and new geos still require time to mature and collect more data to improve their prediction accuracy. For new campaigns or eligible geos, Unity recommends starting with a lower max CPI and observing performance before increasing it.
