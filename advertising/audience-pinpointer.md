@@ -53,7 +53,7 @@ Dynamic Audience Pinpointer campaigns work very well alongside standard ones, be
 Note: You must meet [minimum levels](#eligibility-for-roas-and-retention) in order to be eligible. 
 
 ### Passing post-install events
-Audience Pinpointer requires you to pass post-install session events (indicating retention) and in-app purchase events, which allows Unity to dynamically find the right users. For instructions on how to do this, see documentation on [passing post-install events to Unity](https://unityads.unity3d.com/help/advertising/post-install-events#required-audience-pinpointer-event-parameters).
+Audience Pinpointer requires you to pass post-install session events (indicating retention) and in-app purchase events, which allows Unity to dynamically find the right users. Most attribution partners support forwarding these events. For instructions to attribution partners about how to do this, see documentation on [passing post-install events to Unity](https://unityads.unity3d.com/help/advertising/post-install-events#required-audience-pinpointer-event-parameters).
 
 After Unity validates your post-install events, you will be able to create Audience Pinpointer campaigns in the dashboard.
 
@@ -65,10 +65,12 @@ To create a new Audience Pinpointer campaign:
 
 **Note**: If Unity has not validated post-install event data for your game, these options will be unavailable.
 
-![Creating a new Audience Pinpointer campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/CreateAPPCampaign.png)
+![CreateCampaign](https://github.com/Applifier/unity-ads/wiki/advertising/AdPinpointerCreateCampaignUpdate.png)
 
 ### Configuring campaign parameters
 Scroll to the **Countries and Bids** section of the campaign configuration menu to view eligible countries to target for retention. Click **Adjust** to edit the parameters of each geo. 
+
+![Adjust](https://github.com/Applifier/unity-ads/wikiadvertising/AudiencePinpointerAddAdjust.png)
 
 #### Retention campaigns
 Specify **Base** and **Max** bids for each geo you want to target. The base bid is the CPI you are willing to pay for the average user eligible for this campaign, and the max bid is the highest CPI you are willing to pay for a user who is likely to stay in your game. The bidding algorithm uses this information to dynamically set your bid for each user based on their predicted retention. While the bid may fluctuate slightly above our below the base bid, it will never exceed the max bid. 
@@ -76,15 +78,18 @@ Specify **Base** and **Max** bids for each geo you want to target. The base bid 
 You can edit these values individually, or check multiple geos to execute bulk changes (increase or decrease by value, increase or decrease by percent, or set to a value).  
 
 ![Configuring a retention campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/APPRetentionCampaign.png)
-
+![Countries](https://github.com/Applifier/unity-ads/wikiadvertising/AdPinpointerCountries.png)
 For more information, see section on [optimizing for retention](#optimizing-for-retention). 
 
 #### Revenue campaigns
 For Android ROAS campaigns you are able to choose whether you are optimizing for IAP revenue ROAS, ad revenue ROAS, or both. Your campaign target and maximum bid should reflect the optimization type you have chosen.
 
+![Detailst](https://github.com/Applifier/unity-ads/wikiadvertising/AdPinpointerCampaignDetails.png)
+
 Specify the **D7 ROAS goal** and your **Max** bid for each geo you want to target. The **D7 ROAS goal** is a realistic return on ad spend (%) you’d like to see for a new user after 7 days in your game, while the **Max** bid is the absolute most you are willing to spend to acquire a high-quality user. You can edit these values individually, or check multiple geos to execute bulk changes (increase or decrease by value, increase or decrease by percent, or set to a value).
 
-![Configuring a revenue campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/APPRevenueCampaign.png)
+![ChangeValue](https://github.com/Applifier/unity-ads/wikiadvertising/AdsPinpointerChangetoValue.png)
+
 
 **Tip**: Base your D7 ROAS goal on a gross revenue figure to achieve realistic ROAS performance with Audience Pinpointer. 
 
@@ -95,14 +100,16 @@ Look at the 7-day ROAS you’ve historically achieved with similar static CPI ca
 
 Audience Pinpointer predicts 7-day retention and ROAS, so allow at least a full week or two using the provided guidelines to let the data mature before adjusting the target up or down based on campaign performance.
 
-Adjust your ROAS target also according to which revenue you are optimizing for (IAP, ad revenue, or both).
+Adjust your ROAS target according to which revenue you are optimizing for (IAP, ad revenue, or both).
+
+![Adjust](https://github.com/Applifier/unity-ads/wikiadvertising/AudiencePinpointerAddAdjust.png)
+
 
 **Note**: Unity has lowered the data requirements threshold to create an Audience Pinpointer campaign. While lowering these data limits enables you to start and expand these campaigns faster, new campaigns and new geos still require time to mature and collect more data to improve their prediction accuracy. For new campaigns or eligible geos, Unity recommends starting with a lower max CPI and observing performance before increasing it.
 
 You will also be able to view suggested D7 ROAS goals based on the last 30 days from all campaigns of this storeId. Lastly, you will be able to view the D7 ROAS Last 30 Days which is the GEO-specific D7 ROAS of the past 30 days for that campaign under the campaign-view.
 
-### Allowlists and Blocklists
-Note that Unity recommends that you clear any allowlisted or blocklisted games for dynamic campaigns, as they are purely optimized towards users. This is considered a best practice, but you may speak to your Unity representative if you wish to retain these lists for your dynamic campaign(s). For more information, see [App Targeting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#app-targeting). 
+
 
 ## Eligibility for ROAS and Retention
 
@@ -301,3 +308,9 @@ To allow Unity to collect session data that enhances the Audience Pinpointer, en
 ![GPA](https://github.com/Applifier/unity-ads/wiki/advertising/AnalyticsOptimize.png)
 
 This setting allows Unity to better define the value of new users in your game, as well as similar users in other games in network.  To learn how to enable this setting, [see this page](https://unityads.unity3d.com/help/resources/dashboard-guide#unity-analytics-optimization).
+
+### Allowlists and Blocklists
+Note that Unity recommends that you clear any allowlisted or blocklisted games for dynamic campaigns, as they are purely optimized towards users. This is considered a best practice, but you may speak to your Unity representative if you wish to retain these lists for your dynamic campaign(s). For more information, see [App Targeting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#app-targeting). 
+
+![AllowList](https://github.com/Applifier/unity-ads/wiki/advertising/AdPinpointerAllowlist.png)
+
