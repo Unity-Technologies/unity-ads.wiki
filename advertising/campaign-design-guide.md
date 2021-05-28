@@ -213,17 +213,19 @@ From the **Creative packs** page, click any creative pack’s name, or its chevr
 You can also click **Show QR code** to [test](https://apps.apple.com/app/ad-testing/id1463016906) how the ad appears on a mobile device.  
 
 ### Creative Performance Tool 
-The Creative Performance tool is an insight tool in the Acquire dashboard campaign details page. It uses a traffic-light system to signal a performance status in a campaign. You can see the tool in the Acquire dashboard, next to each creative pack.
+The Creative Performance tool is an insight tool in the Acquire dashboard campaign details page. It uses a traffic-light system to signal the performance status of creative packs in a campaign. You can see the tool in the Acquire dashboard, next to each creative pack.
 
 #### Creative pack status
-After the creative pack has been accepted in moderation, you will see a status cue next to it. Each status is explained below. 
+After a creative pack has been accepted in moderation, you will see the status cue next to it. The status reflects the current performance of the creative pack, and will change if the performance of the creative pack changes. The creative performance status is only valid on the level of the particular campaign the status is shown in, as a creative pack can perform very differently in different campaigns. 
+
+Each status is explained below.
 
 #### Exploration
-The creative pack has been accepted in moderation and is now being explored to find the audiences it works best for. The CVR and pace of accumulating impressions are not reliable until the exploration phase is complete. You will be charged for the installs you accumulate during this phase. 
+The creative pack has been accepted in moderation and is now being explored to find the audiences it works best for. The CVR and pace of accumulating impressions are not reliable until the exploration phase is complete. On CPI billed campaigns, you will be charged for the installs you accumulate during this phase. On CPM billed campaigns, you will be charged for the impressions you accumulate during this phase. 
 
-The exploration phase happens automatically and does not require any action from you. The best thing to do while there is a creative pack in the exploration phase in your campaign is to just let it run its course uninterrupted. This can take on average up to 12 days. Making changes to the campaign targeting during this phase may affect the pace of the exploration process; wider targeting can speed up the exploration, narrower or simply completely changing your targeting may slow it down. Adding new creative packs to the campaign will not affect the exploration process. 
+The exploration phase happens automatically and does not require any action from you. The best thing to do while there is a creative pack in the exploration phase in your campaign is to just let it run its course uninterrupted. This phase may last from a few hours to up to 12 days. Making changes to the campaign targeting during this phase may affect the pace of the exploration process; wider targeting can speed up the exploration, narrower or simply completely changing your targeting may slow it down. Adding new creative packs to the campaign will not affect the exploration process of existing creative packs unless the campaign budget becomes a limiting factor due to additional spend from the new creative packs.
 
-If you wish to accelerate the exploration process, you can try increasing your CPI. You can do this by increasing the CPI in the already existing campaign either for the duration of the exploration process or permanently, or by placing the new creative pack in a separate campaign with a higher CPI if you do not wish to increase your CPI for all the creative packs you’re running. You can also try different, lower cost targeting in a separate campaign and see if you can lower the CPI again after the exploration phase is complete. 
+If you wish to accelerate the exploration process, you can try increasing your CPI. You can do this by increasing the CPI in the already existing campaign either for the duration of the exploration process or permanently, or by placing the new creative pack in a separate campaign with a higher CPI if you do not wish to increase your CPI for all the creative packs you’re running. You can also try different, lower cost targeting in a separate campaign. As exploration is done on campaign level, you will see the “Exploration” cue next to the creative pack when you assign it to a campaign, regardless of whether it has been explored in another campaign before. Previous exploration in another campaign may help speed up the exploration process in the new campaign. 
 
 #### Live
 The creative pack has been accepted in moderation and passed the exploration phase. It is live when the campaign is live.
@@ -242,9 +244,7 @@ If you do want to give this creative pack a boost, you can try some of the follo
 * Move this creative pack to a different campaign so you can set a higher CPI and/or different, lower cost target audience just for this one creative.  
 * Try some other creatives in this campaign. The creative pack may not be engaging enough for the audience of the campaign to gain impressions with the chosen CPI. Check our [guidelines](https://unityads.unity3d.com/help/advertising/video-ads-best-practices). 
 
-If none of the above brings you the results you’re hoping for, consider stopping this creative in this campaign. Note that the creative pack may be performing well in other campaigns, so deleting it completely may not be the right thing to do. 
-
-#### Tips
+**Note**: If none of the above brings you the results you’re hoping for, consider stopping this creative in this campaign. Note that the creative pack may be performing well in other campaigns, so deleting it completely may not be the right thing to do. 
 
 * If the creative pack is in an Audience Pinpointer ROAS campaign, the chosen ROAS goal may be too high or the max bid may be too low for the creative pack to accumulate more starts. Try changing these a little and see if you get more starts.
 * If the creative pack is in an Audience Pinpointer Retention campaign, the base bid or max bid may be too low. Try a higher bid. 
