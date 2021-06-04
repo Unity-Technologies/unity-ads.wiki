@@ -105,7 +105,9 @@ Once you’ve completed the Worldpay form, you will return to the **Add Payout M
 #### PayPal
 To set up PayPal deposits, all you need to provide is the minimum payout amount (see section below) and your registered PayPal email address.
 
-**Note**: For every 20,000 USD in revenue paid out through Paypal, Unity deducts a transaction fee of 2% (up to 14 USD in the E.U., and 90 USD outside of the E.U.).
+**Note**: Our entity was moved from Finland to the US from January 1, 2019, fees were applied differently.
+ * Finland: For every 20,000 USD in revenue paid out through Paypal, Unity deducts a transaction fee of 2% (up to 14 USD in the E.U., and 90 USD outside of the E.U.). 
+* US: For every 20,000 USD in revenue paid out through Paypal, Unity deducts a transaction fee of 2% (up to 1 USD in the US, and 20 USD outside of the US).
 
 #### Minimum payout amount and fulfillment
 Set a minimum amount of accrued earnings for which to receive a payment. Unity processes payments at the end of each month on a net 60 cadence, which means that your outstanding balance is paid in full and received within 60 days of each payment period, so long as your earnings met or exceeded the minimum payout amount. 
