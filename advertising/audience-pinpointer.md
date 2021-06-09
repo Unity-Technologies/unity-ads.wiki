@@ -213,7 +213,7 @@ You will also need to import the required events into your deltaDNA project on t
 There are 3 helper methods provided by the SDK to send the pinpointer events required: `unitySignallInstall`, `unitySignalSession`, and `unitySignalPurchase`.
 
 #### unitySignalInstall
-This event should only be sent on the first startup of the game. To send the `unitySignalInstall` event, add the following code snippets to the startup code of the game. 
+This event should only be sent on the first startup of the game. To send the `unitySignalInstall` event, add the following code snippets to the startup code of the game.   
 
 **Unity SDK**
 ```
