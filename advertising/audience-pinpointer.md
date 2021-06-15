@@ -36,7 +36,7 @@ For maximum impact, Unity recommends running revenue-optimized campaigns alongsi
 
 For example:
 
-* Your target 7-day ROAS is 10%, meaning a user should spend 10% of the amount you bid to acquire them during their first 7 days in the game.
+* Your target 7-day ROAS is 10%, meaning that, during their first 7 days in the game, a user should spend 10% of the amount you bid to acquire them.
 * Your maximum CPI bid is $20.
 * Audience Pinpointer predicts Potential User 1 will generate $1 of revenue during their first 7 days in the game. 
     * The CPI bid for Potential User 1 is $10 ($1 / 0.1 = $10, which is within your maximum bid range).
