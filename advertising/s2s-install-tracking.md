@@ -24,8 +24,7 @@ A third party or in-house attribution service provider is needed to correctly ru
 * [Create an install campaign](https://support.kochava.com/campaign-management/create-an-install-campaign)
 * [Kochava support](https://support.kochava.com)
 
-## Winner-only transmission install tracking
-If you already use an external mobile install tracking service, such as [Kochava](https://www.kochava.com/unity/) (a preferred Unity [Asset store partner](https://assetstore.unity.com/packages/add-ons/services/analytics/kochava-attribution-analytics-130522)), [AppsFlyer](https://www.appsflyer.com/), [Adjust](https://www.adjust.com/), or [Mobile App Tracking by Tune](https://www.tune.com/), you can easily configure [attribution tracking links](http://unityads.unity3d.com/help/advertising/configuring-campaigns#attribution-links) in Unity Ads to notify your install tracking service of the views (or clicks), then configure a Unity Ads postback URL in your install tracking service to notify Unity Ads about the install conversions.
+If you already use a third party install tracking service provider such as the above, it's easy to configure attribution tracking links in Unity Ads to notify your install tracking service of views (or clicks), then configure a Unity Ads postback URL in your install tracking service to notify Unity Ads about the install conversions.
 
 ## Tracking URLs
 The [Acquire dashboard](https://acquire.dashboard.unity3d.com/) lets you define a custom tracking URL for your campaigns. This URL reports the user’s identification at the time of impressions (or clicks) from the campaign to your install tracking service. The service then uses this information to attribute any subsequent installs to the correct ad network and make a callback to that network with the proper user details.
@@ -53,7 +52,7 @@ The following dynamically replaced tokens are available in the Tracking URL.
 | `{ifa_md5}` (on Android) | The [Google Advertising ID](https://developer.android.com/google/play-services/id.html) MD5-hashed from its original lowercase form. | `1234567890ABCDEFGHIJK123456ABCDEF` |
 | `{android_id_md5}` | The MD5 hashed [Android ID](https://developer.android.com/reference/android/provider/Settings.Secure.html#ANDROID_ID) of the Android devices, in MD5 hashed form. This should only be used when the Google Advertising ID `{ifa}` is not available, such as instances when Google Play Services is not installed on the Android device. | MD5 `12345678ABCDEFGH` = `123ABC456DEF789GHI012JKL345MNO67890` |
 | `{ip}` | The IP address of the user. This is provided for informational purposes only, and is not suitable for user identification in install tracking. | `123.123.123.123` |
-| `{country_code}` | The user’s ISO 3166-1 alpha-2 country code in lower case.<br><br>**Note**: `"GB"` indicates the United Kingdom of Great Britain and Northern Ireland. | `GB` |
+| `{country_code}` | The user’s ISO 3166-1 alpha-2 country code in upper case.<br><br>**Note**: `"GB"` indicates the United Kingdom of Great Britain and Northern Ireland. | `GB` |
 | `{campaign_id}` | The Unity Ads campaign ID. | `12345678abcdefgh9012ijkl` |
 | `{campaign_name}` | The Unity Ads campaign name. | `my_ad_campaign` |
 | `{game_id}` | The Unity Ads Game ID of the advertised game (the game being advertised). | `1234567` |
@@ -74,7 +73,7 @@ The following dynamically replaced tokens are available in the Tracking URL.
 | `{is_skadnetwork_supported}` | The status of the SKAdNetwork support. Note: Only available for iOS devices. | `true` or empty.|
 | `{video_orientation}` | The orientation of the creative shown in the ad. | <ul><li>`portrait`</li><li>`landscape`</li></ul> |
 | `{screen_size}` | The screen size based on the targeting available in the [Acquire dashboard](https://acquire.dashboard.unity3d.com/).<br><br>**Note**: Screen size is only available for Android devices. | <ul><li>`small`</li><li>`normal`</li><li>`large`</li><li>`xlarge`</li></ul> |
-| `{screen_density}` | Only available on Android devices. The screen density based on the targeting available in the [Acquire dashboard](https://acquire.dashboard.unity3d.com/).<br><br>**Note**: Screen size is only available for Android devices. | <ul><li>`ldpi`</li><li>`mdpi`</li><li>`hdpi`</li><li>`xhdpi`</li><li>`xxhdpi`</li><li>`xxxhdpi`</li></ul> |
+| `{screen_density}` | Only available on Android devices. The screen density based on the targeting available in the [Acquire dashboard](https://acquire.dashboard.unity3d.com/).<br><br>**Note**: Screen density is only available for Android devices. | <ul><li>`ldpi`</li><li>`mdpi`</li><li>`hdpi`</li><li>`xhdpi`</li><li>`xxhdpi`</li><li>`xxxhdpi`</li></ul> |
 
 As an example, the following AppsFlyer tracking URL:
 
@@ -90,8 +89,12 @@ https://app.appsflyer.com/id1234567890?idfa=1234ABCD-1234-5678-ABCD-1A2B3C4D5E6F
 
 **Note**: The identifier `Source` (`source_id`) has been deprecated. It was replaced with `SourceAppID` (`source_App_Id`). The corresponding token has also been replaced, as shown in the table above.
 
-## Server responses to Impressions or Clicks
-The tracking URL can fire from an impression (when the user watches an ad) or a click (when the user clicks the download link from the ad). In both cases, the URL should not redirect to the Apple App Store or Google play, and the server should respond with an `HTTP 200 OK` message. Unity Ads will load the respective store page in an app sheet to avoid directing the player outside of the game.
+## Server responses to impressions or clicks
+The tracking URL can fire from an *impression* (when the user watches an ad) or a *click* (when the user clicks the download link from the ad). The server should respond with an `HTTP 200 OK` message
+
+**WARNING:**  Do not use a destination URL when generating the tracking URL from the 3rd-party attribution provider dashboard; the URL should not redirect to the Apple App Store or Google play. The tracking URL is only intended to track the ad impression on the click event. If the tracking URL redirects to the store, tracking will fail.
+
+Unity Ads will load the respective store page in an app sheet to avoid directing the player outside of the game.
 
 ## Postback URL request
 Converted users who install the advertised game as a result of the campaign are reported via a Postback URL. You can retrieve this reporting with HTTP GET requests. 
@@ -121,11 +124,11 @@ The following identification parameters must be relayed in the Postback URL requ
 | `advertisingTrackingIdMD5` (iOS) | The [Identifier for Advertising](https://developer.apple.com/library/ios/#documentation/AdSupport/Reference/ASIdentifierManager_Ref/ASIdentifierManager.html) (IDFA) in MD5 hashed, lowercase form. This is compulsory for all installs (either raw form or MD5 hashed form). | |
 | `advertisingTrackingId` (Android) | The [Google Advertising ID](https://developer.android.com/google/play-services/id.html) in lowercase form.  This is compulsory for all installs (either raw form or MD5 hashed form). | `XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX` |
 | `advertisingTrackingIdMD5` (Android)| The [Google Advertising ID](https://developer.android.com/google/play-services/id.html) in MD5 hashed, lowercase form. This is compulsory for all installs (either raw form or MD5 hashed form). | |
-| `gamerId` | The unique Unity Ads identifier used for attributing users that have Limited Ad Tracking (LAT) on, where the value of the advertising identifier is `00000000-0000-0000-0000-000000000000`. This is mandatory when attributing iOS fingerprinted users. | `58c116080dbe250047a2a398` |
+| `gamerId` | The unique Unity Ads identifier that is mandatory for attributing users that have Limited Ad Tracking (LAT) on, where the value of the advertising identifier is `00000000-0000-0000-0000-000000000000`. If gamerID is not found in this case, you will see a `malformed` error, response code 400. `Malformed or missing input data`| `58c116080dbe250047a2a398` |
 | `installTimeEpoch` | Install time in seconds since epoch. This is mandatory for certain campaign types. | `1615973128` |
 | `rawAndroidId` | The [Android ID](https://developer.android.com/reference/android/provider/Settings.Secure.html#ANDROID_ID) in its original lowercase form.<br><br>**Note**: This is not recommended, as it is not required if the Android device has correctly integrated Google Play Services and has Google Play installed. It is, however, compulsory for all Android installs which don't have a Google Advertising ID. | |
 | `androidId` | The [Android ID](https://developer.android.com/reference/android/provider/Settings.Secure.html#ANDROID_ID) in MD5 hashed form.<br><br>**Note**: This is not recommended, as it is not required if the Android device has correctly integrated Google Play Services and has Google Play installed. It is, however, compulsory for all Android installs which don't have a Google Advertising ID. | |
-| `attributed` | A flag denoting whether this install is attributed to Unity Ads and can be charged. The default value (`attributed=1`) indicates that the condition is true. If the condition is false (`attributed=0`), the install will only be marked to the player, and will not be charged.<br><br>**Note**: this parameter should only used if using Blanket Transmission, when all installs are sent instead of just attributed. | <ul><li>`attributed=1`</li><li>`attributed=0`</li></ul> |
+| `attributed` | A flag denoting whether this install is attributed to Unity Ads and can be charged. The default value (`attributed=1`) indicates that the condition is true. If the condition is false (`attributed=0`), the install will only be marked to the player, and will not be charged.<br><br>**Note**: this parameter should only used if all installs are sent instead of just attributed to Unity. | <ul><li>`attributed=1`</li><li>`attributed=0`</li></ul> |
 
 #### Postback URL response format
 Responses from Unity Ads' install tracking server are output as JSON files. If the message was received successfully, the server responds with a `status` field, with a value of `ok`. The server also always outputs its HTTP response code.
