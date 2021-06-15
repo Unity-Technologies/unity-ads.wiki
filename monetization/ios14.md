@@ -263,7 +263,7 @@ using UnityEngine;
 using Unity.Advertisement.IosSupport;
 #endif
 
-public class AttPermissionRequest : Monobehaviour {
+public class AttPermissionRequest : MonoBehaviour {
     void Awake() {
 #if UNITY_IOS
         // Check the user's consent status.
