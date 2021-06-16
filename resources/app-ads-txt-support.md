@@ -23,7 +23,7 @@ For more information, read the [IAB Teach Lab spec](https://iabtechlab.com/wp-co
 1. Click **Monetize** from the unity [Dashboard](https://dashboard.unity3d.com).
 1. From the **Monetize** menu, select **Setup**, then choose **Organization**.
 1. Find **Developer Website** in **Organization info**. 
-1. Enter the URL of the website where your game is listed on the App Store. This is usually simple, for example, `https://www.unity3d.com`. This field should contain only the root of the Publisher/Developers website. For example, you can find this website on the Developer page of Google Play, and in settings on the Apple store.** Tip:** sometimes the root is not where you expect it; see [this document](https://www.seobility.net/en/wiki/Root_Directory) for details. 
+1. Enter the URL of the website where your game is listed on the App Store. This is usually simple, for example, `https://www.unity3d.com`. This field should contain only the root of the Publisher/Developers website. For example, you can find this website on the Developer page of Google Play, and in settings on the Apple store. **Tip:** sometimes the root is not where you expect it; see [this document](https://www.seobility.net/en/wiki/Root_Directory) for details. 
 1. Scroll to the next panel, **App-ads.txt**.
 1. The** App-Ads URL** should be filled in. For example, `https://www.unity3d.com/app-ads.txt`. 
 1. You'll see a list of authorized digital sellers, presented in the format that the file requires. 
