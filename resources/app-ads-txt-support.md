@@ -52,7 +52,7 @@ Check that the **developer website** field in the **Monetization\Organization In
 
 `You are missing some app-ads.txt entries. Please include the missing strings below in your app-ads.txt file.`
 
-**Solution: **
+**Solution:**
 
 1. Navigate to **Monetize\Setup\Organization Info\App-ads.txt**.
 2. Find your app-ads.txt file and open it.
