@@ -43,7 +43,9 @@ Here are some issues that can happen, and how to fix them.
 
 **Issue: Missing/Incorrect Website/Not implemented app-ads.txt**
 
-`We could not find your app-ads.txt at the given App-Ads URL. Review your Developer Website field in the Organization Info section above. If you haven't already, please create your app-ads.txt file.`
+`We could not find your app-ads.txt at the given App-Ads URL.`
+`Review your Developer Website field in the Organization Info section above.`
+`If you haven't already, please create your app-ads.txt file.`
 
 **Solution: **
 Check that the **developer website** field in the **Monetization\Organization Info* section is accurate. Ensure that the correct [root](https://www.seobility.net/en/wiki/Root_Directory) is listed as well. 
