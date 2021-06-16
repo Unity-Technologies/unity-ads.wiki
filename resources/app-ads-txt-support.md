@@ -7,7 +7,7 @@ Sort: 14
 
 The app-ads.txt file consists of a list of authorized digital sellers. This file was created by [IAB](https://www.iab.com/), to combat fraud and to create transparency in the advertising ecosystem. The file verifies the legitimacy of sellers, protecting against fraud and misrepresented domains. 
 
-Developers must host this file in the root of the **developer website**. Brand advertisers and demand-side platforms (DSPs) scrape this file and cross-reference it when they buy ad inventory programmatically via exchanges, supply-side platforms (SSPs), and ad networks. Tip: sometimes the root is not where you expect it; see [this document](https://www.seobility.net/en/wiki/Root_Directory) for details. 
+Developers must host this file in the root of the **developer website**. Brand advertisers and demand-side platforms (DSPs) scrape this file and cross-reference it when they buy ad inventory programmatically via exchanges, supply-side platforms (SSPs), and ad networks.
 
 While implementing app-ads.txt is not mandatory in most cases, failing to do so will cause developers to lose significant ad revenue for the following reasons:
 * DSPs use this file to understand the supply chain of inventory they are buying. 
@@ -23,13 +23,13 @@ For more information, read the [IAB Teach Lab spec](https://iabtechlab.com/wp-co
 1. Click **Monetize** from the unity [Dashboard](https://dashboard.unity3d.com).
 1. From the **Monetize** menu, select **Setup**, then choose **Organization**.
 1. Find **Developer Website** in **Organization info**. 
-1. Enter the URL of the website where your game is listed on the App Store. This is usually simple, for example, `https://www.unity3d.com`. This field should contain only the root of the Publisher/Developers website. For example, you can find this website on the Developer page of Google Play, and in settings on the Apple store.  
+1. Enter the URL of the website where your game is listed on the App Store. This is usually simple, for example, `https://www.unity3d.com`. This field should contain only the root of the Publisher/Developers website. For example, you can find this website on the Developer page of Google Play, and in settings on the Apple store.** Tip:** sometimes the root is not where you expect it; see [this document](https://www.seobility.net/en/wiki/Root_Directory) for details. 
 1. Scroll to the next panel, **App-ads.txt**.
-1. The** App-Ads URL** should be filled in. For example, `https://www.unity3d.com/app-ads.txt`. If this field is blank, be sure that the developer website field is populated as described.. 
+1. The** App-Ads URL** should be filled in. For example, `https://www.unity3d.com/app-ads.txt`. 
 1. You'll see a list of authorized digital sellers, presented in the format that the file requires. 
 1. Open a text editor, then use the copy icon to copy the list to your clipboard. 
 1. Create an app-ads.txt file from this list.
-1. Copy the app-ads.txt file to the root of the developer website. 
+1. Copy the app-ads.txt file to the root of the developer website so that it's findable in the location listed in the app-ads URL field. 
 
 If everything worked correctly, you'll see a message informing you that no action is needed at this time. 
 
@@ -46,17 +46,18 @@ Here are some issues that can happen, and how to fix them.
 `Error message: We could not find your app-ads.txt at the given App-Ads URL. Review your Developer Website field in the Organization Info section above. If you haven't already, please create your app-ads.txt file.`
 
 **Solution: **
-Check that the developer website field in the **Monetization\Organization Info* section is accurate. Ensure that app-ads.txt has been copied to the [root](https://www.seobility.net/en/wiki/Root_Directory) of [this website](#setting-up-app-ads.txt-for-the-first-time). 
+Check that the **developer website** field in the **Monetization\Organization Info* section is accurate. Ensure that the correct [root](https://www.seobility.net/en/wiki/Root_Directory) is listed as well. 
 
-To solve this, [read the prior section](#setting-up-app-ads.txt-for-the-first-time).
+**Issue:  Missing some app-ads.txt entries**
 
-1. Click **Monetize** from the [unity Dashboard](https://dashboard.unity3d.com/landing). 
-2. From the Monetize menu, select **Settings**\**Organization Info" , then scroll to the **app-ads.txt** section. 
-3. Copy the list of sellers from the dashboard.
-4. If you already have an _app-ads.txt_ file, open it, then append the copied list to your existing file. If you don't already have one, create a new file and save it with the name _app-ads.txt, then paste the copied list in the file you created.
-5. Place the _app-ads.txt_ file in the root of your developer website (the website you defined in the "developer website" field on the store pages that host your apps).
+`You are missing some app-ads.txt entries. Please include the missing strings below in your app-ads.txt file.`
 
-**Important**: This list may change over time. Please check the settings page monthly, or whenever you are notified.
+**Solution: **
+
+1. Navigate to **Monetize\Setup\Organization Info\App-ads.txt**.
+2. Find your app-ads.txt file and open it.
+3. Use the copy icon to copy,  then add, the authorized digital sellers to your app-ads.txt file. 
+4. If you'd rather recreate the entire app-ads.txt file, click **Show Full List**, then copy that into the app-ads.txt. 
 
 ## Frequently asked questions
 #### Is this new? How does it differ from ads.txt?
