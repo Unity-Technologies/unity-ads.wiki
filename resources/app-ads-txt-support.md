@@ -5,7 +5,7 @@ Sort: 14
 
 ## Overview
 
-The app-ads.txt file consists of a list of authorized digital sellers. This file was created by [IAB](https://www.iab.com/), to combat fraud and to create transparency in the advertising ecosystem. The file verifies the legitimacy of sellers, protecting against fraud and misrepresented domains. 
+The [app-ads.txt](https://iabtechlab.com/wp-content/uploads/2019/03/app-ads.txt-v1.0-final-.pdf) file consists of a list of authorized digital sellers. This file was created by [IAB](https://www.iab.com/), to combat fraud and to create transparency in the advertising ecosystem. The file verifies the legitimacy of sellers, protecting against fraud and misrepresented domains. 
 
 Developers must host this file in the root of the **developer website**. Brand advertisers and demand-side platforms (DSPs) scrape this file and cross-reference it when they buy ad inventory programmatically via exchanges, supply-side platforms (SSPs), and ad networks.
 
