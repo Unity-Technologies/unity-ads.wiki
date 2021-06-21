@@ -52,14 +52,14 @@ Dynamic Audience Pinpointer campaigns work very well alongside standard ones, be
 2. Unity confirms ingestion and validation of events.
 3. Configure a retention or ROAS campaign in the [Acquire dashboard](https://acquire.dashboard.unity3d.com/).
 
-Note: You must meet [minimum levels](#eligibility-for-roas-and-retention) in order to be eligible. 
+**Note**: You must meet [minimum levels](#eligibility-for-roas-and-retention) in order to be eligible. 
 
 ### Passing post-install events
 Audience Pinpointer requires you to pass post-install session events (indicating retention) and in-app purchase events, which allows Unity to dynamically find the right users. Most attribution partners support forwarding these events. For instructions to attribution partners about how to do this, see documentation on [passing post-install events to Unity](https://unityads.unity3d.com/help/advertising/post-install-events#required-audience-pinpointer-event-parameters).
 
 After Unity validates your post-install events, you will be able to create Audience Pinpointer campaigns in the dashboard.
 
-Note: You can pass post-install events via an [SDK](https://unityads.unity3d.com/help/advertising/s2s-install-tracking) for [iOS](https://unityads.unity3d.com/help/ios/integration-guide-ios).
+**Note**: You can pass post-install events via an [SDK](https://unityads.unity3d.com/help/advertising/s2s-install-tracking) for [iOS](https://unityads.unity3d.com/help/ios/integration-guide-ios).
 
 ### Creating Audience Pinpointer campaigns
 To create a new Audience Pinpointer campaign:
