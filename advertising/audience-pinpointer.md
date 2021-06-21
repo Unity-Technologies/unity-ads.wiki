@@ -16,28 +16,30 @@ Unity’s machine-learning model utilizes real-time valuation of the user at the
 Audience Pinpointer offers two models to choose from:
 
 * [**Retention**](#optimizing-for-retention): Optimize for retention to acquire users who are more likely to play your game for 7 or more days.
-* [**ROAS**](#optimizing-for-revenue): Optimize for revenue to acquire users based on their predicted spend and maximize return on ad spend (ROAS) during their first 7 days in your game.
+* [**ROAS**](#optimizing-for-revenue): Optimize for revenue to acquire users based on their predicted revenue in your game and maximize return on ad spend (ROAS) during their first 7 days in your game.
 
 #### Optimizing for retention
 This campaign strategy targets users that are likely to remain in your game 7 days after install. Audience Pinpointer uses dynamic pricing so you can pay the right price across the entire user base. This approach has proven to be most successful for games that mainly monetize from ads.
 
+You are required to set a base bid (CPI bid) that will be adjusted based on the individual user's expected retention in your game.
+
 For example:
 
-* Your game’s median D7 Retention is 10%.
-* Potential User 1's predicted D7 Retention for your game is 20%, or twice the median.
-    * The bid for Potential User 1 is base CPI x2
-* Potential User 2's predicted D7 Retention for your game is 5%, or half the median.
-    * The bid for Potential User 2 is base CPI x0.5.
+* The average D7 retention for your target audience is 10% (this is automatically determined by Audience Pinpointer - your campaign can have a higher retention because of the optimization). 
+* Potential User 1's predicted D7 Retention for your game is 20%, or twice the average.
+    * The bid for Potential User 1 is base bid x2
+* Potential User 2's predicted D7 Retention for your game is 5%, or half the average.
+    * The bid for Potential User 2 is base bid x0.5.
 
 #### Optimizing for revenue
-This campaign strategy targets users that are predicted to spend, and uses dynamic bids to acquire them at the right price. Revenue optimization campaigns help you achieve your return on ad spend (ROAS) goals, which is expressed as the revenue a player generates in their first 7 days playing your game, divided by your cost to acquire them.
+This campaign strategy targets users that are predicted to generate revenue through in-app purachases or watching ads, and uses dynamic bids to acquire them at the right price. Revenue optimization campaigns help you achieve your return on ad spend (ROAS) goals, which is expressed as the revenue a player generates in their first 7 days playing your game, divided by your cost to acquire them.
 
 For maximum impact, Unity recommends running revenue-optimized campaigns alongside retention-optimized campaigns and standard CPI campaigns that optimize towards the best install conversion rates.
 
 For example:
 
 * Your target 7-day ROAS is 10%, meaning that, during their first 7 days in the game, a user should spend 10% of the amount you bid to acquire them.
-* Your maximum CPI bid is $20.
+* Your maximum bid is $20.
 * Audience Pinpointer predicts Potential User 1 will generate $1 of revenue during their first 7 days in the game. 
     * The CPI bid for Potential User 1 is $10 ($1 / 0.1 = $10, which is within your maximum bid range).
 * Audience Pinpointer predicts Potential User 2 will generate $5 of revenue during their first 7 days in the game.
@@ -57,6 +59,8 @@ Audience Pinpointer requires you to pass post-install session events (indicating
 
 After Unity validates your post-install events, you will be able to create Audience Pinpointer campaigns in the dashboard.
 
+Note: You can pass post-install events via an [SDK]](https://unityads.unity3d.com/help/advertising/s2s-install-tracking) for [iOS](https://unityads.unity3d.com/help/ios/integration-guide-ios).
+
 ### Creating Audience Pinpointer campaigns
 To create a new Audience Pinpointer campaign:
 
@@ -73,7 +77,7 @@ Scroll to the **Countries and Bids** section of the campaign configuration menu 
 ![Adjust](https://github.com/Applifier/unity-ads/wiki/advertising/AudiencePinpointerAddAdjust.png)
 
 #### Retention campaigns
-Specify **Base** and **Max** bids for each geo you want to target. The base bid is the CPI you are willing to pay for the average user eligible for this campaign, and the max bid is the highest CPI you are willing to pay for a user who is likely to stay in your game. The bidding algorithm uses this information to dynamically set your bid for each user based on their predicted retention. While the bid may fluctuate slightly above our below the base bid, it will never exceed the max bid. 
+Specify **Base** and **Max** bids for each geo you want to target. The base bid is the CPI you are willing to pay for the average user eligible for this campaign, and the max bid is the highest CPI you are willing to pay for a user who is likely to stay in your game. The bidding algorithm uses this information to dynamically set your bid for each user based on their predicted retention. While the bid may fluctuate slightly above or below the base bid, it will generally never exceed the max bid. Max bid is the **intended** upper limit for what you wish to pay for users depending on their expected retention in your game. Your average effective cost per install (eCPI) could sometimes exceed this. It is a good practice to set the max bid at 2-3x base bid.
 
 ![Configuring a retention campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/APPRetentionCampaign.png)
 
@@ -92,13 +96,12 @@ Specify the **D7 ROAS goal** and your **Max** bid for each geo you want to targe
 
 ![ChangeValue](https://github.com/Applifier/unity-ads/wiki/advertising/AdsPinpointerChangetoValue.png)
 
-
 **Tip**: Base your D7 ROAS goal on a gross revenue figure to achieve realistic ROAS performance with Audience Pinpointer. 
 
-Audience Pinpointer calculates bids based on estimated user value and your day-7 ROAS goal. Nothing changes on the reporting side, as you still get the CPI value per user for each install. You will not pay for the install until it takes place. 
+Audience Pinpointer calculates bids based on estimated user value and your day-7 ROAS goal. For CPI-billed campaigns, you will only pay the CPI bid if an install happens. For CPM-billed campaigns, your average spend per install should be close to the average CPI bid.  Nothing changes on the reporting side, as you will still see the average spend per install reported as CPI.
 
 #### Setting ROAS targets and max CPI
-Look at the 7-day ROAS you’ve historically achieved with similar static CPI campaigns. The ROAS target should be similar to what you’ve observed so far. If you set the target too high, unrealistic user criteria may limit scale and lead to reduced traffic. In general, the higher your ROAS target, the lower your CPI bids, so setting extremely high ROAS targets yields very low CPI bids that are unlikely to win many impressions. Similarly, because Audience Pinpointer dynamically prices bids based on predicted value, setting low maximum CPI bids can cause you to miss out on high-value users. Low CPI caps typically yield less installs and lower value installs.
+Look at the 7-day ROAS you’ve historically achieved with similar static CPI campaigns. The ROAS target should be similar to what you’ve observed so far. If you set the target too high, unrealistic user criteria may limit scale and lead to reduced traffic. In general, the higher your ROAS target, the lower your bids, so setting extremely high ROAS targets yields very low bids that are unlikely to win many impressions. Similarly, because Audience Pinpointer dynamically prices bids based on predicted value, setting low maximum bids can cause you to miss out on high-value users. Low bid caps typically yield less installs and lower value installs.
 
 Audience Pinpointer predicts 7-day retention and ROAS, so allow at least a full week or two using the provided guidelines to let the data mature before adjusting the target up or down based on campaign performance.
 
@@ -106,12 +109,9 @@ Adjust your ROAS target according to which revenue you are optimizing for (IAP, 
 
 ![Adjust](https://github.com/Applifier/unity-ads/wiki/advertising/AudiencePinpointerAddAdjust.png)
 
-
-**Note**: Unity has lowered the data requirements threshold to create an Audience Pinpointer campaign. While lowering these data limits enables you to start and expand these campaigns faster, new campaigns and new geos still require time to mature and collect more data to improve their prediction accuracy. For new campaigns or eligible geos, Unity recommends starting with a lower max CPI and observing performance before increasing it.
+**Note**: Unity has lowered the data requirements threshold to create an Audience Pinpointer campaign. While lowering these data limits enables you to start and expand these campaigns faster, new campaigns and new geos still require time to mature and collect more data to improve their prediction accuracy. For new campaigns or eligible geos, Unity recommends starting with a lower max bid and observing performance before increasing it.
 
 You will also be able to view suggested D7 ROAS goals based on the last 30 days from all campaigns of this storeId. Lastly, you will be able to view the D7 ROAS Last 30 Days which is the GEO-specific D7 ROAS of the past 30 days for that campaign under the campaign-view.
-
-
 
 ## Eligibility for ROAS and Retention
 
