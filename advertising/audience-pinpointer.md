@@ -59,7 +59,7 @@ Audience Pinpointer requires you to pass post-install session events (indicating
 
 After Unity validates your post-install events, you will be able to create Audience Pinpointer campaigns in the dashboard.
 
-Note: You can pass post-install events via an [SDK]](https://unityads.unity3d.com/help/advertising/s2s-install-tracking) for [iOS](https://unityads.unity3d.com/help/ios/integration-guide-ios).
+Note: You can pass post-install events via an [SDK](https://unityads.unity3d.com/help/advertising/s2s-install-tracking) for [iOS](https://unityads.unity3d.com/help/ios/integration-guide-ios).
 
 ### Creating Audience Pinpointer campaigns
 To create a new Audience Pinpointer campaign:
