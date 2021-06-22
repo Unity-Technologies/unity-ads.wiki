@@ -32,7 +32,7 @@ For example:
     * The bid for Potential User 2 is base bid x0.5.
 
 #### Optimizing for revenue
-This campaign strategy targets users that are predicted to generate revenue through in-app purachases or watching ads, and uses dynamic bids to acquire them at the right price. Revenue optimization campaigns help you achieve your return on ad spend (ROAS) goals, which is expressed as the revenue a player generates in their first 7 days playing your game, divided by your cost to acquire them.
+This campaign strategy targets users that are predicted to generate revenue through in-app purchases or watching ads, and uses dynamic bids to acquire them at the right price. Revenue optimization campaigns help you achieve your return on ad spend (ROAS) goals, which is expressed as the revenue a player generates in their first 7 days playing your game, divided by your cost to acquire them.
 
 For maximum impact, Unity recommends running revenue-optimized campaigns alongside retention-optimized campaigns and standard CPI campaigns that optimize towards the best install conversion rates.
 
