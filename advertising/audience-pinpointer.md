@@ -43,7 +43,7 @@ For example:
 * Audience Pinpointer predicts Potential User 1 will generate $1 of revenue during their first 7 days in the game. 
     * The CPI bid for Potential User 1 is $10 ($1 / 0.1 = $10, which is within your maximum bid range).
 * Audience Pinpointer predicts Potential User 2 will generate $5 of revenue during their first 7 days in the game.
-    * The CPI bid for Potential User 2 is $20 ($5 / 0.1 = $50, which exceeds the $20 maximum bid cap).
+    * The CPI bid for Potential User 2 is $20 ($5 / 0.1 = $50, which exceeds the $20 maximum bid cap, therefore the campaign bids at maximum bid instead of the calculated bid).
 
 ## Getting started
 Dynamic Audience Pinpointer campaigns work very well alongside standard ones, because they each look at different levels of data to optimize. Implement Audience Pinpointer campaigns in three basic steps:
