@@ -6,10 +6,10 @@ Sort: 18
 ## Introduction
 
 The Unity *Advertising Management API* allows advertisers to programmatically manage advertising campaigns through a RESTful API. The API currently offers endpoints to:
-List [Apps](https://services.docs.unity.com/advertise/v1/index.html#tag/Apps) and [Campaigns](https://services.docs.unity.com/advertise/v1/index.html#tag/Campaigns)
-Manage [Bids and Source Bids](https://services.docs.unity.com/advertise/v1/index.html#tag/Bids) for Installs campaign type.
-Manage [Budgets](https://services.docs.unity.com/advertise/v1/index.html#tag/Budgets)
-Manage [Creatives](https://services.docs.unity.com/advertise/v1/index.html#tag/Creatives) and [Creative Packs](https://services.docs.unity.com/advertise/v1/index.html#tag/Creative-Packs).
+* List [Apps](https://services.docs.unity.com/advertise/v1/index.html#tag/Apps) and [Campaigns](https://services.docs.unity.com/advertise/v1/index.html#tag/Campaigns)
+* Manage [Bids and Source Bids](https://services.docs.unity.com/advertise/v1/index.html#tag/Bids) for Installs campaign type.
+* Manage [Budgets](https://services.docs.unity.com/advertise/v1/index.html#tag/Budgets)
+* Manage [Creatives](https://services.docs.unity.com/advertise/v1/index.html#tag/Creatives) and [Creative Packs](https://services.docs.unity.com/advertise/v1/index.html#tag/Creative-Packs).
 
 ## API Documentation
 
@@ -42,8 +42,8 @@ To authenticate your API requests, you need to:
 1. To obtain the required API access keys, first create a service account:
 2. Go to **Growth > User Acquisition > API Management**.
 3. Click  **Service Account**.
-4. From the Service Accounts panel, click Create service account.
-5. Add a service account name, a service account description, then click Create.
+4. From the Service Accounts panel, click **Create service account**.
+5. Add a service account name, a service account description, then click **Create**.
 
 The new service account will appear in the list of service accounts.
 
@@ -79,7 +79,7 @@ This strategy automatically optimizes bidding for your ad each time it is eligib
 
 ## Managing budgets with APIs
 
-Programmatically manage campaign budtes with [these APIs](https://services.docs.unity.com/advertise/v1/index.html#tag/Budgets).
+Programmatically manage campaign budgets with [these APIs](https://services.docs.unity.com/advertise/v1/index.html#tag/Budgets).
 
 <table>
   <tr>
