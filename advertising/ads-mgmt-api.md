@@ -66,7 +66,7 @@ The new service account will appear in the list of service accounts.
 
 # API Overview
 
-## Managing bids and source bids for Installs campaign types
+## Managing bids and source bids
 
 To programmatically manage bids and source bids for `installs` [campaign types](https://services.docs.unity.com/advertise/v1/index.html#tag/Bids), use [these APIs](https://services.docs.unity.com/advertise/v1/index.html#tag/Bids).
 
