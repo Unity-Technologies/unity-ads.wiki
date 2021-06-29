@@ -75,6 +75,8 @@ Shows content in the specified Placement, if it is ready.
 static void Show (string placementId) 
 ```
 
+**Note**: If you do not specify a Placement as a function argument, the API will use the [Unity Standard Placement](https://unityads.unity3d.com/help/monetization/ad-units-management#unity-standard-placements) by default.
+
 ### IUnityAdsListener
 An interface for handling various states of an ad. Implement this listener in your script to define logic for rewarded ads. The interface has the following methods: 
 
