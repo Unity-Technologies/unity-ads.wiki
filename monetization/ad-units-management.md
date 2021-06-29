@@ -63,3 +63,8 @@ For comprehensive code integration instructions, read the documentation for your
 * [Unity developers (C#)](https://unityads.unity3d.com/help/unity/integration-guide-unity)
 * [iOS developers (Objective-C)](https://unityads.unity3d.com/help/ios/integration-guide-ios)
 * [Android developers (Java)](https://unityads.unity3d.com/help/android/integration-guide-android)
+
+### Unity Standard Placements
+If you call the `Show` API without specifying an Ad Unit (games using Unity Ads exclusively) or Placement (games using Unity Ads in a third-party mediation stack) in the function, the API defaults to showing the Unity Standard Placement. Unity Standard Placements do not appear in the dashboard, but will appear in reporting as *Unity_Standard_Placement* if there is applicable data to show.
+
+**Note**: As of July 12, 2021, you will no longer be able to choose or edit a default Ad Unit or Placement for this functionality. If you have already done so, Unity will create a *Unity_Standard_Placement* with identical settings on this date.
