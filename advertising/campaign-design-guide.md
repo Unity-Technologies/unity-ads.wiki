@@ -426,7 +426,8 @@ case "iOS":mraid.open("https://itunes.apple.com/us/yourgame?mt=8");
 
 #### Bootstrapping
 
-```// Wait for the SDK to become ready: 
+```
+// Wait for the SDK to become ready: 
 if (mraid.getState()==='loading'){
 
     // If the SDK is still loading, add a listener for the 'ready' event:
@@ -475,7 +476,8 @@ function viewableChangeHandler(viewable) {
 
 Download Button in Playable Ads - How to open the store:
 
-```// Detect platform from user agent
+```
+// Detect platform from user agent
 
 var userAgent = navigator.userAgent || navigator.vendor;
 
