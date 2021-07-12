@@ -427,67 +427,49 @@ case "iOS":mraid.open("https://itunes.apple.com/us/yourgame?mt=8");
 #### Bootstrapping
 
 ```// Wait for the SDK to become ready: 
-
-if (mraid.getState() === 'loading') {
+if (mraid.getState()==='loading'){
 
     // If the SDK is still loading, add a listener for the 'ready' event:
-
-    mraid.addEventListener('ready', onSdkReady); 
-
-} else {
+mraid.addEventListener(‘ready’, onSdkReady);
 
     // Otherwise, if the SDK is ready, execute your function:
-
+} else {
     onSdkReady(); 
-
 }
 
 // Implement a function that shows the ad when it first renders:
-
-function  onSdkReady() {
+function onSdkReady() {
 
     // The viewableChange event fires if the ad container's viewability status changes.
 
     // Add a listener for the viewabilityChange event, to handle pausing and resuming: 
-
-    mraid.addEventListener('viewableChange', viewableChangeHandler);
+    mraid.addEventListener('viewableChange',viewableChangeHandler);
 
     // The isViewable method returns whether the ad container is viewable on the screen.
-
     if (mraid.isViewable()) {
 
-        // If the ad container is visible, play the ad:
-
+    // If the ad container is visible, play the ad:
         showMyAd(); 
-
     }
-
 }
 
 // Implement a function for executing the ad:
-
-function  showMyAd() {
+function showMyAd() {
 
     // Insert code for showing your playable ad. 
-
 }
 
 // Implement a function that handles pausing and resuming the ad based on visibility:
 
-function  viewableChangeHandler(viewable) {
-
+function viewableChangeHandler(viewable) {
     if(viewable) {
 
         // If the ad is viewable, show the ad:
-
         showMyAd(); 
-
 } else {
 
         // If not, pause the ad.
-
     }
-
 }
 ```
 
