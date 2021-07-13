@@ -140,7 +140,7 @@ The Creative packs page displays a summary of all your creative packs, including
 
 4.  To view a creative pack's details, click any creative pack's name, or its chevron icon. Click the overflow icon to rename or delete the pack. 
 -   Note: Before deleting a creative pack, please read the section on [deleting creative packs](https://unityads.unity3d.com/help/advertising/campaign-design-guide#deleting-creative-packs) below.
--   Note: You can also click Show QR code to [test](https://apps.apple.com/app/ad-testing/id1463016906) how the ad appears on a mobile device.
+-   Note: You can also click **Show QR code** to [test](https://apps.apple.com/app/ad-testing/id1463016906) how the ad appears on a mobile device.
 
 ![Creatives Creative pack details](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesCreativepackdetails.png)
 
@@ -395,14 +395,13 @@ We recommend testing and previewing all of your creative packs. You can do so wi
 To get started, follow the instructions within the app. Click **Show QR code** to test how the ad appears on a mobile device.
 
 Important tips:
--   Upload and host the playable .html file where it can be accessed with a URL. Or, upload it to the Unity Acquire Dashboard. 
+-   Upload and host the ad .html file where it can be accessed with a URL. Or, upload it to the Unity Acquire Dashboard. 
 -   Make sure the URL ends in .html.
--   For iOS, the URL has to use secure https instead of just http due to Apple security protocols.
--   If uploading to your own hosted location, use any QR code generator (<http://www.qr-code-generator.com>) to generate a code from the URL of the playable.
--   You can then use the Test App to read the URL and view the ad. 
+-   For iOS, the URL has to use secure **https** instead of just **http** due to Apple security protocols.
+-   If uploading to your own hosted location, use any [QR code generator](http://www.qr-code-generator.com) to generate a code from the URL. You can then use the Test App to read the URL and view the ad. 
 -   Select the video quality to preview (High, Medium, and Low) so you can better test how your users with various devices and connection qualities view your ads.
--   When testing your ad, make sure the playable loads, correctly plays and has a stable performance. View it a few times to catch any bugs or functionality issues.
--   Make sure the playable is inlined in one HTML file and under 5 Mb.
+-   When testing your ad, make sure the ad loads, correctly plays and has a stable performance. View it a few times to catch any bugs or functionality issues.
+-   Make sure playable ads are inlined in one HTML file and under 5 Mb.
 
 Understanding MRAID methods
 ---------------------------
