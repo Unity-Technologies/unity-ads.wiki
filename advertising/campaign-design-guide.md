@@ -69,7 +69,7 @@ In addition, Unity requires the following specifications outside of MRAID:
 -   Ad call-to-actions should link directly to the app store using [mraid.open](https://unityads.unity3d.com/help/advertising/campaign-design-guide#linking-to-app-store-pages).
 -   Wait for the MRAID viewableChange event before starting the playable content.
 
-Note: For more detailed information about playables, see [Playable Ads on Unity](https://bit.ly/3hCax3C).
+Note: For more detailed information about playables, see [Playable Ads on Unity](https://bit.ly/3xHiiuz).
 
 For more information on MRAID methods, see [Understanding MRAID](https://unityads.unity3d.com/help/advertising/campaign-design-guide#understanding-mraid) below.
 
@@ -498,7 +498,7 @@ Note: Do not use automatic redirection to the App Store. The playable is not all
 -   The Unity Ads SDK controls the ability to skip through an ad.
 -   Any start/view/click attribution is handled server-side.
 -   A Unity Ads loading screen overlay will appear when the ad starts, and display for a minimum of 2 seconds. This allows for SDK initialization and prepares the player for the playable ad.
--   For more detailed information about playables, see [Playable Ads on Unity](https://bit.ly/3hCax3C).
+-   For more detailed information about playables, see [Playable Ads on Unity](https://bit.ly/3xHiiuz).
 
 What's next?
 ------------
