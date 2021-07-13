@@ -69,7 +69,7 @@ In addition, Unity requires the following specifications outside of MRAID:
 -   Ad call-to-actions should link directly to the app store using [mraid.open](https://unityads.unity3d.com/help/advertising/campaign-design-guide#linking-to-app-store-pages).
 -   Wait for the MRAID viewableChange event before starting the playable content.
 
-Note: See [Playable Ads on Unity](https://images.response.unity3d.com/Web/Unity/%7B0af0d351-f672-4aad-aa90-d356fea762fa%7D_UnityAds_Playable_guide_v1.6_(1%29.pdf?_ga=2.128825484.1830005665.1626054640-113361678.1621460481) for best practices, technical basics, and requirements.
+Note: See [Playable Ads on Unity](https://images.response.unity3d.com/Web/Unity/%7B0af0d351-f672-4aad-aa90-d356fea762fa%7D_UnityAds_Playable_guide_v1.6_(1%29.pdf?_ga=2.128825484.1830005665.1626054640-113361678.1621460481)) for best practices, technical basics, and requirements.
 
 For more information on MRAID methods, see [Understanding MRAID](https://unityads.unity3d.com/help/advertising/campaign-design-guide#understanding-mraid) below.
 
@@ -498,7 +498,7 @@ Note: Do not use automatic redirection to the App Store. The playable is not all
 -   The Unity Ads SDK controls the ability to skip through an ad.
 -   Any start/view/click attribution is handled server-side.
 -   A Unity Ads loading screen overlay will appear when the ad starts, and display for a minimum of 2 seconds. This allows for SDK initialization and prepares the player for the playable ad.
--   For more information and FAQs about playables, see [Playable Ads on Unity](https://images.response.unity3d.com/Web/Unity/%7B0af0d351-f672-4aad-aa90-d356fea762fa%7D_UnityAds_Playable_guide_v1.6_(1%29.pdf?_ga=2.128825484.1830005665.1626054640-113361678.1621460481).
+-   For more information and FAQs about playables, see [Playable Ads on Unity](https://images.response.unity3d.com/Web/Unity/%7B0af0d351-f672-4aad-aa90-d356fea762fa%7D_UnityAds_Playable_guide_v1.6_(1%29.pdf?_ga=2.128825484.1830005665.1626054640-113361678.1621460481)).
 
 What's next?
 ------------
