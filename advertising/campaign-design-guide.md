@@ -9,7 +9,7 @@ Creative packs are a bundle of creative assets included in an ad campaign. In th
 -   [Creative asset specifications ](https://unityads.unity3d.com/help/advertising/campaign-design-guide#creative-asset-specifications)
 -   [Managing creative packs](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creative-packs) 
 -   [Managing creatives](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creatives) 
--   [Managing creatives for multiple apps](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creatives-for-multiple-apps) 
+-   [Managing creatives for multiple apps](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creatives-for-multiple-apps)  
 -   [Moderating creatives](https://unityads.unity3d.com/help/advertising/campaign-design-guide#moderating-creatives) 
 -   [Testing your ads ](https://unityads.unity3d.com/help/advertising/campaign-design-guide#testing-your-ads)
 -   [Understanding MRAID](https://unityads.unity3d.com/help/advertising/campaign-design-guide#understanding-mraid)
@@ -29,7 +29,7 @@ Before we discuss configuring creatives and creative packs, let's go over a few 
 * **Playable**: A playable is an interactive ad and type of creative asset. For instance, a playable could allow users to play an interactive demo of a game. 
 * **Video and playable end card**: A video ad with an interactive-type end card. Video ads and interactive playable end cards add a layer of engagement at the end of a regular 15-30 second video ad. Because these include an end card type, they also typically include an interactive call to action for users.
 
-**Creative Uploads page**: The Creative Uploads page is a new feature which enables uploading video ads and end cards, playables, or video & playable end cards across multiple apps. Suitable for both iOS and Android apps.
+**Creatives Upload page**: The Creatives Upload page is a new feature which enables uploading video ads and end cards, playables, or video & playable end cards across multiple apps. Suitable for both iOS and Android apps.
 
 **Ad campaign**: A campaign includes a digital marketing strategy focused on user acquisition. Campaigns contain one or more creative packs, a bidding strategy, user segment targeting settings, and attribution links. For more information, see [Configuring campaigns](https://unityads.unity3d.com/help/advertising/configuring-campaigns). 
 
@@ -241,7 +241,7 @@ Manage creatives by bulk uploading creatives to one app, reviewing moderation st
 
 Upload creatives in bulk to easily keep track of multiple creatives, creative packs, and campaigns.
 
-Note that the bulk upload feature is for uploading multiple creatives for a single app. If you wish to upload creatives to multiple apps at once, use the Creative Uploads feature. See [Managing creatives for multiple apps](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creatives-for-multiple-apps).
+Note that the bulk upload feature is for uploading multiple creatives for a single app. If you wish to upload creatives to multiple apps at once, use the Creatives Upload feature. See [Managing creatives for multiple apps](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creatives-for-multiple-apps).
 
 To upload multiple video and end card images:
 1.  From the Acquire dashboard, select the app that you want to associate with the creatives you are uploading.
@@ -285,32 +285,32 @@ Follow these steps to delete a creative:
 Managing creatives for multiple apps 
 -------------------------------------
 
-If you wish to add creatives to multiple apps at once, use the new Creative Uploads page. This is a useful feature if you manage multiple apps and want to optimize your workflows. You can use the Creative Uploads page to create video and end card or video and playable end card creative packs for multiple iOS and Android apps.
+If you wish to add creatives to multiple apps at once, use the new Creatives Upload page. This is a useful feature if you manage multiple apps and want to optimize your workflows. You can use the Creatives Upload page to create video and end card or video and playable end card creative packs for multiple iOS and Android apps.
 
 ![Creatives creative uploads page beta](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesCreativeUploadspagebeta.png)
 
-Note: At this time, you can upload only new creative files when using the Creative Uploads feature. 
+Note: At this time, you can upload only new creative files when using the Creatives Upload feature. 
 
 ### Adding a **video ad and end card** creative pack:
 1.  Navigate to the [Acquire dashboard](https://dashboard.unity3d.com/).
-2.  From the main navigation menu of the Acquire dashboard, select **Creative Uploads**.
-3.  On the Creative Uploads page, click **Create creative pack**.
+2.  From the main navigation menu of the Acquire dashboard, select **Creatives Upload**.
+3.  On the Creatives Upload page, click **Create creative pack**.
 4.  Select **Video and end card**.
 5.  Select the apps you want to create and assign the video and end card creative pack to and then click **Next**.
 6.  On the **Create new Creative pack** window, enter a creative pack name.
 7.  Upload portrait and landscape video ads and square end card assets. Select the correct language for each. For more information on formatting your assets, see the [creative asset specifications](https://unityads.unity3d.com/help/advertising/campaign-design-guide#creative-asset-specs) above.
 8.  Click the **Create** button to confirm and upload your creative pack for the selected apps.
 
-![Creative Creative uploads page Video and end card](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesCreativeuploadspageVideoandendcard.png)
+![Creative Creatives upload page Video and end card](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesCreativeuploadspageVideoandendcard.png)
 
 ### Adding a **video ad and playable end card** creative pack
 
 Before you begin, review video ad and playable end card specifications, along with the additional [playable ad requirements](https://unityads.unity3d.com/help/advertising/campaign-design-guide#playable-ad-requirements) under MRAID.
 
 1.  Navigate to the [Acquire dashboard](https://dashboard.unity3d.com/).
-2.  From the left hand navigation menu, select **Creative Uploads**.
-3.  On the Creative Uploads page, click **Create creative pack**.
-4.  On the Creative Uploads page, click **Video and playable end card**.
+2.  From the left hand navigation menu, select **Creatives Upload**.
+3.  On the Creatives Upload page, click **Create creative pack**.
+4.  On the Creatives Upload page, click **Video and playable end card**.
 5.  Select the apps you want to create, assign the video ad and playable end card creative pack, and click **Next**.
 6.  On the **Create new Creative pack** window, enter a creative pack name.
 7.  For your video ads, **Upload** new creatives in both portrait and landscape mode.
@@ -318,9 +318,9 @@ Before you begin, review video ad and playable end card specifications, along wi
 9.  Assign a language for the new video and playable creatives.
 10. Confirm your changes and select **Create**.
 
-![Creatives Creative uploads playable end card](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesCreativeuploadspageVideoandplayableendcard.png)
+![Creatives upload playable end card](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesCreativeuploadspageVideoandplayableendcard.png)
 
-Creatives moderation
+Moderating creatives
 --------------------
 
 All new creative packs undergo a human moderation process when their associated campaigns go live for the first time. Moderators ensure that creatives adhere to Unity's advertising [content policies](https://unity3d.com/legal/advertising-content-policy). They also age rate creatives according to app store publisher guidelines based upon sexual, violent, or otherwise inappropriate content for an age category. Publishers can [filter the ads](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-filters) that show in their apps based on these ratings.
@@ -403,7 +403,7 @@ Important tips:
 -   When testing your ad, make sure the ad loads, correctly plays and has a stable performance. View it a few times to catch any bugs or functionality issues.
 -   Make sure playable ads are inlined in one HTML file and under 5 Mb.
 
-Understanding MRAID methods
+Understanding MRAID
 ---------------------------
 
 MRAID (Mobile Rich Media Ad Interface Definitions) is the common API for mobile rich media ads running in mobile apps. MRAID is injected by the Unity Ads webview, so you can use MRAID methods detailed in the guidelines.
