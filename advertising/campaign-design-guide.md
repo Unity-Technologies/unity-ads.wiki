@@ -120,7 +120,7 @@ Creative packs are the set of files (creatives) that you use to create your ad c
 
 ### Understanding the Creative packs page
 
-The Creative packs page displays a summary of all your creative packs, including their type, moderation status, and number of campaigns they're assigned to. You can use the search bar to filter creatives, click any column heading to sort by attribute, or click the chevron to expand a creative's details. Note that you can also [manage creative files](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creatives) individually rather than as part of a creative pack.
+The Creative packs page displays a summary of all your creative packs, including their type, moderation status, and number of campaigns they're assigned to. You can use the search bar to filter creatives, click any column heading to sort by attribute, or click the chevron to expand a creative pack's details. Note that you can also [manage creative files](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creatives) individually rather than as part of a creative pack.
 
 ![Creative Packs page](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePackspage.png)
 
@@ -177,10 +177,11 @@ From the Creative packs page:
 4.  From the drop-down menu, select **Playable**. A pop-up window will appear for configuring a playable ad creative pack. 
 - Note: If you don't see the control for adding playable ads, please [contact Support](https://unity.com/support-services).
 5.  From the pop-up window, enter a creative pack name.
-6.  Upload your playable assets. Enter the required information for each asset (see [playable specifications](https://unityads.unity3d.com/help/advertising/campaign-design-guide#playables) for more information).
-7.  Click **Upload** to upload a file, or **Add by URL** to add a file hyperlink. Toggle between **Responsive** or **Portrait & landscape** to indicate the shape of the playable ad. For a square ad, choose Responsive.
-8.  Select the playable languages, then click the **Create** button to save.
-9. Your new creative pack now appears in the campaign's creative packs list. While the ad is being approved, it is labelled as **Pending** (for more information on moderation statuses, see [Moderation](https://unityads.unity3d.com/help/advertising/campaign-design-guide#moderating-creatives)). 
+6.  Select a playable type: **Responsive** or **Portrait and Landscape**.
+7.  Upload your playable assets. Enter the required information for each asset (see [playable specifications](https://unityads.unity3d.com/help/advertising/campaign-design-guide#playables) for more information).
+8.  Click **Upload** to upload a file, or **Add by URL** to add a file hyperlink. Toggle between **Responsive** or **Portrait & landscape** to indicate the shape of the playable ad. For a square ad, choose Responsive.
+9.  Select the playable languages, then click the **Create** button to save.
+10. Your new creative pack now appears in the campaign's creative packs list. While the ad is being approved, it is labelled as **Pending** (for more information on moderation statuses, see [Moderation](https://unityads.unity3d.com/help/advertising/campaign-design-guide#moderating-creatives)). 
 
 ![Creatives Create playable](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesCreateplayable.png)
 
