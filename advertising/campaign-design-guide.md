@@ -9,7 +9,7 @@ Creative packs are a bundle of creative assets included in an ad campaign. In th
 -   [Creative asset specifications ](https://unityads.unity3d.com/help/advertising/campaign-design-guide#creative-asset-specifications)
 -   [Managing creative packs](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creative-packs) 
 -   [Managing creatives](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creatives) 
--   [Managing creatives for multiple apps](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creatives-for-multiple-apps)  
+-   [Managing creatives for multiple apps](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creatives-for-multiple-apps-)  
 -   [Moderating creatives](https://unityads.unity3d.com/help/advertising/campaign-design-guide#moderating-creatives) 
 -   [Testing your ads ](https://unityads.unity3d.com/help/advertising/campaign-design-guide#testing-your-ads)
 -   [Understanding MRAID](https://unityads.unity3d.com/help/advertising/campaign-design-guide#understanding-mraid)
@@ -242,7 +242,7 @@ Manage creatives by bulk uploading creatives to one app, reviewing moderation st
 
 Upload creatives in bulk to easily keep track of multiple creatives, creative packs, and campaigns.
 
-Note that the bulk upload feature is for uploading multiple creatives for a single app. If you wish to upload creatives to multiple apps at once, use the Creatives Upload feature. See [Managing creatives for multiple apps](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creatives-for-multiple-apps).
+Note that the bulk upload feature is for uploading multiple creatives for a single app. If you wish to upload creatives to multiple apps at once, use the Creatives Upload feature. See [Managing creatives for multiple apps](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creatives-for-multiple-apps-).
 
 To upload multiple video and end card images:
 1.  From the Acquire dashboard, select the app that you want to associate with the creatives you are uploading.
