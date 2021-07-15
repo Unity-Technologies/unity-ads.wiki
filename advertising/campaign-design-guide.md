@@ -122,27 +122,27 @@ Creative packs are the set of files (creatives) that you use to create your ad c
 
 The Creative packs page displays a summary of all your creative packs, including their type, moderation status, and number of campaigns they're assigned to. You can use the search bar to filter creatives, click any column heading to sort by attribute, or click the chevron to expand a creative pack's details. Note that you can also [manage creative files](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creatives) individually rather than as part of a creative pack.
 
-![Creative Packs page](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePackspage.png)
+![Creative Packs page](https://github.com/Applifier/unity-ads/wiki/advertising/CreativePackspage01.png)
 
 
 ### To access and manage creative packs:
 1.  From the Apps page of the [Acquire Dashboard](https://acquire.dashboard.unity3d.com/), select or search to find the app that you want to manage.
 
-![Creative Apps page](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesAppspage.png)
+![Creative Apps page](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesAppspage01.png)
 
 2.  After selecting the desired app, the Campaigns page appears and displays all campaigns for this app. For more information on managing ad campaigns, see [Configuring campaigns](https://unityads.unity3d.com/help/advertising/configuring-campaigns). 
 
-![Creatives Campaign page](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesCampaignspage.png)
+![Creatives Campaign page](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesCampaignspage01.png)
 
 3.  You'll notice once you're inside an app, the left hand navigation menu has slightly changed to reflect the actions for managing ads in your apps. The left hand navigation menu now displays **Campaigns**, **Creative Insights**, **Creative Packs** and **Creatives**. Click Creative packs from the left menu to create, assign, unassign, and delete creative packs across your campaigns.
 
-![Creatives Creative pack page](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesCreativePackspage.png)
+![Creatives Creative pack page](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesCreativePackspage01.png)
 
 4.  To view a creative pack's details, click any creative pack's name, or its chevron icon. Click the overflow icon to rename or delete the pack. 
 -   Note: Before deleting a creative pack, please read the section on [deleting creative packs](https://unityads.unity3d.com/help/advertising/campaign-design-guide#deleting-creative-packs) below.
 -   Note: You can also click **Show QR code** to [test](https://apps.apple.com/app/ad-testing/id1463016906) how the ad appears on a mobile device.
 
-![Creatives Creative pack details](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesCreativepackdetails.png)
+![Creatives Creative pack details](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesCreativepackdetails01.png)
 
 ### Adding new creative packs
 
@@ -209,7 +209,7 @@ To add a new video ad and playable end card: 
 
 To assign creative packs to a campaign from the Creative packs page, select the creative packs you want to assign, then click the **Assign** button.
 
-![Creatives Assign creative pack page](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesAssigncreativepackpage.png)
+![Creatives Assign creative pack page](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesAssigncreativepackpage01.png)
 
 A list of available campaigns appears. You can assign more than one creative pack to a single campaign. When a campaign contains multiple creative packs, an algorithm determines the optimal one to show for each user. This means you don't need to create multiple campaigns to run additional creative packs for the same campaign setup. Multiple campaigns can share the same creative packs, as long as they're for the same app. Check the campaigns you want to use with the selected creatives, then click **Assign**.
 
@@ -236,7 +236,7 @@ Managing creatives
 
 Manage creatives by bulk uploading creatives to one app, reviewing moderation status and creative packs, or deleting creative assets.
 
-![Creatives creative page](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesCreativespage.png)
+![Creatives creative page](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesCreativespage01.png)
 
 ### Uploading multiple creatives at once
 
@@ -288,7 +288,7 @@ Managing creatives for multiple apps 
 
 If you wish to add creatives to multiple apps at once, use the new Creatives Upload page. This is a useful feature if you manage multiple apps and want to optimize your workflows. You can use the Creatives Upload page to create video and end card or video and playable end card creative packs for multiple iOS and Android apps.
 
-![Creatives creative uploads page beta](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesCreativeUploadspagebeta.png)
+![Creatives creative uploads page beta](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesCreativeUploadspageGA.png)
 
 Note: At this time, you can upload only new creative files when using the Creatives Upload feature. 
 
