@@ -288,7 +288,7 @@ Managing creatives for multiple apps 
 
 If you wish to add creatives to multiple apps at once, use the new Creatives Upload page. This is a useful feature if you manage multiple apps and want to optimize your workflows. You can use the Creatives Upload page to create video and end card or video and playable end card creative packs for multiple iOS and Android apps.
 
-![Creatives creative uploads page beta](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesCreativeUploadspageGA.png)
+![Creatives creative uploads page beta](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesCreativeUploadspageGA.jpg)
 
 Note: At this time, you can upload only new creative files when using the Creatives Upload feature. 
 
