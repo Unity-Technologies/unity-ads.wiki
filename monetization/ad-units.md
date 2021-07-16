@@ -75,8 +75,5 @@ Yes. You can still [edit](https://unityads.unity3d.com/help/monetization/ad-unit
 #### Can my Ad Units be surfacing point-specific or format-specific?
 Both. Ad Units allow for customization and can be used both ways.
 
-#### Will this change reporting?
-Yes! Thanks to the standardized taxonomy, you will now see eCPMs and fill rates by ad format, which was not available before.
-
 #### What about the eCPM Targets page?
 Customers using Ad Units can use the [**Placements Management**](https://unityads.unity3d.com/help/monetization/placement-management) page to set eCPM targets. The previous eCPM Targets page will eventually be deprecated.
