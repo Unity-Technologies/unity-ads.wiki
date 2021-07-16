@@ -269,8 +269,7 @@ The enumerated causes for the ad to have finished.
 | **Value** | **Description** |
 | --------- | --------------- |
 | `kUnityShowCompletionStateSkipped` | Indicates that the user skipped the ad. |
-| `COMPLETED` | Indicates that the ad played in its entirety. This typically indicates that the user can be rewarded for watching the full ad. |
-| `kUnityShowCompletionStateCompleted` | The cause of the ad finishing is unknown. |
+| ``kUnityShowCompletionStateCompleted`` | Indicates that the ad played in its entirety. This typically indicates that the user can be rewarded for watching the full ad. |
 
 ### UnityAdsShowError
 ```
