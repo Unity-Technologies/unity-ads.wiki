@@ -321,7 +321,7 @@ The enumerated reasons for an Ad Unit failing to load.
 | `INVALID_ARGUMENT` | The ad failed to load due to invalid arguments in the `Load` method. |
 | `NO_FILL` | The ad failed to load because no content was available from the network. |
 | `TIMEOUT` | The ad failed to load within the specified timeframe. |
-| `UNKNOWN` } The ad failed to load for an unknown reason. |
+| `UNKNOWN` | The ad failed to load for an unknown reason. |
 
 ### UnityAdsShowCompletionState
 The enumerated causes for the ad to have finished. 
