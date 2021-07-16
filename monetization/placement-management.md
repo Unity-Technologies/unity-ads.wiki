@@ -3,8 +3,6 @@ Title: Placement management and eCPM targets
 Sort: 4
 */
 
-**Note**: It is important to understand the difference between Placements in the context of Ad Units, and the legacy Placements system, which represented the ad format settings as well and are now replaced by Ad Units. If your project uses Ad Units, please read on. Otherwise, see documentation on [legacy Placements](https://unityads.unity3d.com/help/monetization/placements) and [eCPM targeting](https://unityads.unity3d.com/help/resources/ecpm-targeting).
-
 Mediated customers can use Placements to set desired eCPM thresholds for advertisers to bid on [Ad Units](#bookmark=id.a3dt1tlmhtij). eCPM ([effective cost per mille](https://en.wikipedia.org/wiki/Cost_per_mille)) is the average price your game earns from advertisers per thousand impressions. When setting eCPM targets, Unity will target that price and optimize to deliver the maximum demand at the desired eCPM. 
 
 * A Placement always adheres to a single Ad Unit, and cannot exist without one. 

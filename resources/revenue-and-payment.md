@@ -9,7 +9,7 @@ Unity Ads generates revenue by displaying paid advertisements in your game. The 
 Unity Ads facilitates different campaign types with different billing points (for example, completed views, clicks, or installs), and always selects the highest-earning campaign to display to your users. 
 
 ### Monetization factors
-The average [eCPM](https://en.wikipedia.org/wiki/Cost_per_mille) for Unity Ads depends on many factors, such as platform, region, player demographics, and in-game placements. The biggest factor is the number of players engaging in your game. The Ads monetization [**Best practices guide**](https://unityads.unity3d.com/help/resources/best-practices) provides advice on maximizing revenue through strategic implementation.
+The average [eCPM](https://en.wikipedia.org/wiki/Cost_per_mille) for Unity Ads depends on many factors, such as platform, region, player demographics, and in-game Ad Units. The biggest factor is the number of players engaging in your game. The Ads monetization [**Best practices guide**](https://unityads.unity3d.com/help/resources/best-practices) provides advice on maximizing revenue through strategic implementation.
 
 ### Analyzing revenue
 You can view statistics on your Ads monetization on the [Ads Monetization Developer Dashboard](https://operate.dashboard.unity3d.com/). If your revenue displays as $0.00, you may need to be patient. Each time a video is started, it creates an impression. However, it may take around 5000 impressions for our targeting algorithms to determine the quality of users provided and start showing consistent revenue. 

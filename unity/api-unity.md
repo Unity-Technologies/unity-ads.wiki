@@ -4,141 +4,296 @@ Description:
 Sort: 5
 */
 
-## Overview
-This article documents API for the following namespaces:
-
-* [UnityEngine.Advertisements](#advertisements)
-  * [UnityEngine.Advertisements.Banner](#banner)
-* [UnityEngine.Monetization](#monetization)
-
-## Advertisements
-Use this namespace to implement basic ad content, such as rewarded or non-rewarded video, interstitial, or banner ads.  
+Use the `Advertisements` namespace to implement basic ad content, such as rewarded or non-rewarded video, interstitial, or banner ads.  
 
 ```
 using UnityEngine.Advertisements;
 ```
 
-### Initialize
-Initializes the ads service, with a specified Game ID, test mode status, and Placement load setting.
+This article contains the following API documentation:
 
+**Classes**
+* [Advertisement](#advertisement)
+* [Banner](#banner)
+* [BannerLoadOptions](#bannerloadoptions)
+* [BannerOptions](#banneroptions)
+* [ShowOptions](#showoptions)
+
+**Enums**
+* [PlacementState](#placementstate)
+* [ShowResult](#showresult)
+* [UnityAdsInitializationError](#unityadsinitializationerror)
+* [UnityAdsLoadError](#unityadsloaderror)
+* [UnityAdsShowError](#unityadsshowerror)
+* [UnityAdsShowCompletionState](#unityadsshowcompletionstate)
+* [UnityAdsShowError](#unityadsshowerror)
+* [BannerPosition](#bannerposition)
+
+**Interfaces**
+* [IUnityAdsInitializationListener](#iunityadsinitializationlistener)
+* [IUnityAdsLoadListener](#iunityadsloadlistener)
+* [IUnityAdsShowListener](#iunityadsshowlistener)
+* [IUnityAdsListener](#iunityadslistener)
+
+## Classes 
+### Advertisement
+#### Initialize
 ```
-public static void Initialize(string gameId, bool testMode, bool enablePerPlacementLoad)
+public static void Initialize(string gameId, bool testMode, bool enablePerPlacementLoad, IUnityAdsInitializationListener initializationListener)
 ```
+
+Initializes the ads service, with a specified Game ID, test mode status, and Ad Unit load setting.
 
 | **Parameter** | **Description** |
 | ------------- | --------------- |
-| `gameId` | The platform-specific Unity game identifier for your Project, found on the developer dashboard. |
+| `gameId` | The platform-specific Unity game identifier for your project, found on the developer dashboard. |
 | `testMode` | Test mode allows you to test your integration without serving live ads. Use true to initialize in test mode. |
-| `enablePerPlacementLoad` | Enables the [`Load` API](#load) lifecycle. |
+| `enablePerPlacementLoad` | Optionally enables the SDK with the `Load` API lifecycle (versions 3.5.0 and higher). |
+| [`initializationListener`](#iunityadsinitializationlistener) | Optionally enables the SDK with `IUnityAdsInitializationListener` callbacks (versions 3.7.0 and higher). |
 
-### Load
-Loads ad content for a specified Placement. If you initialized the SDK with `enablePerPlacementLoad` enabled, you must call `Load` before calling [`Show`](#show).
-
+#### Load
 ```
-public static void Load (string placementId)
-```
-
-**Note**: The `Load` API is in closed beta and available upon invite only. If you would like to be considered for the beta, please [contact Unity Ads support](mailto:ads-support@unity3d.com).
-
-### IsReady
-Returns whether an ad is ready to be shown for the specified Placement. 
-
-```
-static bool IsReady (string placementId) 
+public static void Load (string adUnitId, IUnityAdsLoadListener loadListener)
 ```
 
-#### PlacementState
-The enumerated states of a Unity Ads Placement.
+Loads ad content for a specified Ad Unit. If you initialized the SDK with `enablePerPlacementLoad` enabled, you must call `Load` before calling [`Show`](#show).
 
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) you want to load with ad content. |
+| [`loadListener`](#iunityadsloadlistener) | Optionally loads ad content with `IUnityAdsLoadListener` callbacks (versions 3.7.0 and higher).
+
+#### IsReady
 ```
-enum UnityEngine.Advertisements.PlacementState
+static bool IsReady (string adUnitId) 
 ```
+
+Returns `true` if an ad is ready to show in the specified Ad Unit. If you initialized the SDK with `enablePerPlacementLoad` enabled, you must call `Load` before calling [`Show`](#show).
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) you want to query. |
+
+**Note**: If you call `IsReady()` without specifying an Ad Unit ID, the method returns results for the [Unity Standard Placement](https://unityads.unity3d.com/help/monetization/ad-units-management#unity-standard-placements).
+
+#### Show
+```
+public static void Show(string adUnitId, ShowOptions showOptions, IUnityAdsShowListener showListener)
+```
+
+Displays loaded ad content in a specified Ad Unit.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) you want to show. |
+| [`showOptions`](#showoptions) | A collection of options, including `resultCallback`, for modifying ad behavior. |
+| [`showListener`](#iunityadsshowlistener) | Optionally shows content with `IUnityAdsShowListener` callbacks (versions 3.7.0 and higher). |
+
+**Note**: If you call `Show()` without specifying an Ad Unit ID, the method shows loaded content in the [Unity Standard Placement](https://unityads.unity3d.com/help/monetization/ad-units-management#unity-standard-placements).
+
+#### AddListener
+```
+public static void AddListener(IUnityAdsListener listener)
+```
+
+Adds a listener that will recieve Unity Ads callbacks. Versions 3.1.0 and higher allow you to register multiple listeners. This is especially helpful for mediation customers.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| [`listener`](#iunityadslistener) | A listener for Unity Ads callbacks. |
+
+#### RemoveListener
+```
+public static void RemoveListener(IUnityAdsListener listener)
+```
+
+Removes an active `IUnityAdsListener`.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| [`listener`](#iunityadslistener) | A listener for Unity Ads callbacks. |
+
+#### GetPlacementState
+```
+public static PlacementState GetPlacementState(string adUnitId)
+```
+
+Returns the [state](#placementstate) of a specified Ad Unit.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) you want to query. |
+
+#### isInitialized
+```
+public static bool isInitialized
+```
+
+Returns `true` if the SDK is initialized successfully, and `false` if it isn't.
+
+#### isSupported
+```
+public static bool isSupported
+```
+
+Returns `true` if the SDK is supported on the current platform, and `false` if it isn't.
+
+#### debugMode
+```
+public static bool debugMode
+```
+
+Returns `true` if the SDK is is in debug mode, and `false` if it isn't. Dubug mode controls the level of logging from the SDK.
+
+#### version
+```
+public static string version
+```
+
+Returns the current SDK version.
+
+#### isShowing
+```
+public static bool isShowing
+```
+
+Returns `true` if an ad is currently showing, and `false` if it isn't.
+
+
+
+
+### Banner
+Use this class to implement banner ads.
+
+#### Load
+```
+public static void Load(string adUnitId, BannerLoadOptions options)
+```
+
+Loads ad content for a specified Banner Ad Unit. If you initialized the SDK with `enablePerPlacementLoad` enabled, you must call `Load` before calling [`Show`](#show).
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the Banner [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) you want to load with ad content. |
+| [`options`](#bannerloadoptions) | A collection of options that notify the SDK of events when loading the banner. |
+
+#### Show
+```
+public static void Show(string adUnitId, BannerOptions options)
+```
+
+Shows ad content for a specified Banner Ad Unit. If you initialized the SDK with `enablePerPlacementLoad` enabled, you must call `Load` before calling [`Show`](#show).
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the Banner [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) you want to load with ad content. |
+| [`options`](#banneroptions) | A collection of options that notify the SDK of events when displaying the banner. |
+
+#### Hide
+```
+public static void Hide(bool destroy = false)
+```
+
+Allows you to hide a banner ad without destroying it altogether.
+
+#### SetPosition
+```
+public void SetPosition (BannerPosition bannerPosition)
+```
+
+Sets the position of the banner ad on the device.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| [`bannerPosition`](#bannerposition) | The position to use as an anchor for your banner ad. |
+
+#### isLoaded
+```
+public static bool isLoaded
+```
+
+Returns `true` if a banner ad is currently loaded to show, and `false` if it isn't.
+
+
+
+
+### ShowOptions
+Implement these options to notify the SDK of events when showing content in an Ad Unit. Use <c>ShowOptions.resultCallback</c> to pass a <a>ShowResult</a> enum back to <c>Show</c> when the ad finishes.
+
+#### resultCallback
+```
+public Action<ShowResult> resultCallback { get; set; }
+```
+
+This callback receives the result of an ad.
+
+**Obsolete**: Implement [`IUnityAdsListener`](#iunityadslistener) and call `Advertisement.AddListener()`.
+
+#### gamerSid
+```
+public string gamerSid { get; set; }
+```
+
+Specify an identifier for a specific user in the game.
+
+### BannerLoadOptions
+Implement these options to notify the SDK of events when loading a banner ad.
+
+#### loadCallback
+```
+public LoadCallback loadCallback { get; set; }
+```
+
+This callback fires when the Banner Ad Unit successfully loads content that is ready to show.
+
+#### errorCallback
+```
+public ErrorCallback errorCallback { get; set; }
+```
+
+This callback fires when the Banner Ad Unit failed to load content.
+
+### BannerOptions
+Implement these options to notify the SDK of events when displaying a banner ad.
+
+#### bannerCallback
+```
+public BannerCallback bannerCallback { get; set; }
+```
+
+This callback fires when the Banner is visible to the user.
+
+#### hideCallback
+```
+public BannerCallback hideCallback { get; set; }
+```
+
+This callback fires when the banner is hidden from the user.
+
+#### clickCallback
+```
+public BannerCallback clickCallback { get; set; }
+```
+
+This callback fires when the user clicks the banner.
+
+
+
+
+## Enums
+### PlacementState
+The enumerated states of an Ad Unit.
 
 | **Value** | **Description** |
 | --------- | --------------- |
-| `Ready` | The Placement is ready to show ads. |
-| `NotAvailable` | The Placement is not available. |
-| `Disabled` | The Placement has been disabled. |
-| `Waiting` | The Placement is waiting to be ready. |
-| `NoFill` | The Placement has no advertisements to show. |
+| `Ready` | The Ad Unit is ready to show ads. |
+| `NotAvailable` | The Ad Unit is not available. |
+| `Disabled` | The Ad Unit has been disabled. |
+| `Waiting` | The Ad Unit is waiting to be ready. |
+| `NoFill` | The Ad Unit has no advertisements to show. |
 
-Retrieve the `PlacementState` value with the following function: 
-
-```
-static PlacementState GetPlacementState (string PlacementId)
-```
-
-### Show
-Shows content in the specified Placement, if it is ready.
-
-```
-static void Show (string placementId) 
-```
-
-**Note**: If you do not specify a Placement as a function argument, the API will use the [Unity Standard Placement](https://unityads.unity3d.com/help/monetization/ad-units-management#unity-standard-placements) by default.
-
-### IUnityAdsListener
-An interface for handling various states of an ad. Implement this listener in your script to define logic for rewarded ads. The interface has the following methods: 
-
-```
-public interface IUnityAdsListener {
-    void OnUnityAdsReady (string placementId);
-    void OnUnityAdsDidError (string message);
-    void OnUnityAdsDidStart (string placementId);
-    void OnUnityAdsDidFinish (string placementId, ShowResult showResult);
-}
-```
-
-**Note**: Unity recommends implementing them all of these methods in your code, even if you don’t use them all.
-
-#### OnUnityAdsReady
-An `IUnityAdsListener` method that handles logic for ad content being ready to display through a specified Placement. For example:
-
-```
-void OnUnityAdsReady (string placementId) {
-    Advertisement.Show (placementId);
-}
-```
-
-#### OnUnityAdsDidError
-An `IUnityAdsListener` method that handles logic for ad content failing to display because of an error. For example:
-
-```
-void OnUnityAdsDidError (string errorMessage) {
-    Debug.LogWarning (errorMessage);
-}
-```
-
-#### OnUnityAdsDidStart
-An `IUnityAdsListener` method that handles logic for the player triggering an ad to play. For example:
-
-```
-void OnUnityAdsDidStart (string placementId) {
-    Debug.Log (“The ad started playing.”);
-}
-```
-
-#### OnUnityAdsDidFinish
-An `IUnityAdsListener` method that handles logic for an ad finishing. Define conditional behavior for different finish states by accessing the `ShowResult` result from the listener (documented below). For example:
-
-```
-void OnUnityAdsDidFinish (string placementId, ShowResult showResult) {
-    If (showResult == ShowResult.Finished) {
-        // Reward the user for watching the ad to completion.
-    } else if (showResult == ShowResult.Skipped) {
-        // Do not reward the user for skipping the ad.
-    } else if (showResult == ShowResult.Failed) {
-        Debug.LogWarning (“The ad did not finish due to an error.);
-    }
-}
-```
-
-#### ShowResult
-The enumerated states of the end-user’s interaction with the ad. The SDK passes this value to the `OnUnityAdsDidFinish` callback method when the ad completes.
-
-```
-enum UnityEngine.Advertisements.ShowResult
-```
+### ShowResult
+The enumerated states of the user’s interaction with the ad. The SDK passes this value to the [`OnUnityAdsDidFinish`](#onunityadsdidfinish) callback method when the ad completes.
 
 | **Value** | **Description** |
 | --------- | --------------- |
@@ -146,248 +301,196 @@ enum UnityEngine.Advertisements.ShowResult
 | `Skipped` | Indicates that the user skipped the ad. |
 | `Finished` | Indicates that the user successfully finished watching the ad. |
 
-#### AddListener
-SDK versions 3.1+ allow you to register multiple listeners. This is especially helpful for mediation customers.
+### UnityAdsInitializationError
+The enumerated reasons for SDK initialization to fail.
 
-```
-public static void AddListener (IUnityAdsListener listener)
-```
-
-#### RemoveListener
-Allows you to remove an active listener.
-
-```
-public static void RemoveListener (IUnityAdsListener listener) 
-```
-
-### Banner
-A static class for implementing banner ads.
-
-#### SetPosition
-Sets the position of the banner ad, using the `BannerPosition` enum.
-
-```
-public void SetPosition (BannerPosition bannerPosition)
-```
-
-#### BannerPosition
-The enumerated positions you can set as an anchor for banner ads.
-
-```
-public enum BannerPosition {
-    TOP_LEFT,
-    TOP_CENTER,
-    TOP_RIGHT,
-    BOTTOM_LEFT,
-    BOTTOM_CENTER,
-    BOTTOM_RIGHT,
-    CENTER
-}
-```
-
-#### Load
-The basic method for loading a banner with ad content. You can adjust this function with several parameters, depending on your needs.
-
-| **Method** | **Description** |
-| ---------- | --------------- |
-| `public static void Load ()` | Loads the banner ad with the default Placement ID and no callbacks. |
-| `public static void Load (BannerLoadOptions options)` | Loads the banner ad with the default Placement ID, but fires the `loadCallback` callback on successful load, and the `errorCallback` callback on failure to load. |
-| `public static void Load (string placementID)` | Loads the banner ad with a specific Placement ID, with no callbacks. |
-| `public static void Load (string placementID, BannerLoadOptions options)` | Loads the banner ad with a specific Placement ID, but fires the `loadCallback` callback on successful load, and the `errorCallback` callback on failure to load. |
-
-To check if the content successfully loaded and is ready to display, use the following method:
-
-```
-public static bool isLoaded ()	
-```
-
-#### Show
-The basic method for displaying banner ad content. You can adjust this function with several parameters, depending on your needs.
-
-| **Method** | **Description** |
+| **Value** | **Description** |
 | --------- | --------------- |
-| `public static void Show ()` | Shows the banner ad with the default Placement ID and no callbacks. |
-| `public static void Show (BannerOptions options)` | Shows the banner ad with the default Placement ID, but fires the `showCallback` callback when the content is visible, and the `hideCallback` callback when the content is hidden. |
-| `public static void Show (string placementID)` | Shows the banner ad with a specific Placement ID, with no callbacks. |
-| `public static void Show (string placementID, BannerLoadOptions options)` | Shows the banner ad with a specific Placement ID, but fires the `showCallback` callback when the content is visible, and the `hideCallback` callback when the content is hidden. |
+| `UNKNOWN` | An error occurred for unknown reasons. |
+| `INTERNAL_ERROR` | An error occurred due to the environment or internal services. |
+| `INVALID_ARGUMENT` | An error occurred due to invalid arguments in the `Initialize` method. |
+| `AD_BLOCKER_DETECTED` | An error occurred due to a URL being blocked. |
 
-#### BannerOptions
-Pass these options back to the SDK to notify it of events within the banner.
+### UnityAdsLoadError
+The enumerated reasons for an Ad Unit failing to load.
 
-| **Callback** | **Description** |
-| ------------ | --------------- |
-| `public BannerCallback showCallback { get; set; }` | This callback fires when the banner ad is visible to the player. |
-| `public BannerCallback hideCallback { get; set; }` | This callback fires when the banner ad is hidden from the player. |
+| **Value** | **Description** |
+| --------- | --------------- |
+| `INITIALIZE_FAILED` | The ad failed to load due to the SDK not being initialized. |
+| `INTERNAL_ERROR` | The ad failed to load due to an internal Unity Ads service error. |
+| `INVALID_ARGUMENT` | The ad failed to load due to invalid arguments in the `Load` method. |
+| `NO_FILL` | The ad failed to load because no content was available from the network. |
+| `TIMEOUT` | The ad failed to load within the specified timeframe. |
+| `UNKNOWN` } The ad failed to load for an unknown reason. |
 
-#### BannerLoadOptions
-Pass these options back to the SDK to notify it of events when loading the banner.
+### UnityAdsShowCompletionState
+The enumerated causes for the ad to have finished. 
 
-| **Callback** | **Description** |
-| ------------ | --------------- |
-| `public LoadCallback loadCallback [get, set]` | Fires when the banner ad is loaded and available to show. |
-| `public ErrorCallback errorCallback [get, set]` | This callback fires when an error occurs during the banner ad loading process. If this callback is invoked, assume the banner did not load. You may attempt to call Load again at a later time. |
+| **Value** | **Description** |
+| --------- | --------------- |
+| `SKIPPED` | Indicates that the user skipped the ad. |
+| `COMPLETED` | Indicates that the ad played in its entirety. This typically indicates that the user can be rewarded for watching the full ad. |
+| `UNKNOWN` | The cause of the ad finishing is unknown. |
 
-#### Hide
-This function allows you to hide a banner ad, instead of destroying it altogether.
+### UnityAdsShowError
+The enumerated reasons for an Ad Unit failing to show.
 
+| **Value** | **Description** |
+| --------- | --------------- |
+| `NOT_INITIALIZED` | The ad failed to show due to the SDK not being initialized. |
+| `NOT_READY` | The ad failed to show because the Ad Unit was not ready. |
+| `VIDEO_PLAYER_ERROR` | The ad failed to show because of a media player error. |
+| `INVALID_ARGUMENT` | The ad failed to show due to invalid arguments in the `Show` method. |
+| `NO_CONNECTION` | The ad failed to show because of an internet connection error. |
+| `ALREADY_SHOWING` | The ad failed to show because an ad was already showing. |
+| `INTERNAL_ERROR` | The ad failed to show due to an internal Unity Ads service error. |
+| `UNKNOWN` | The ad failed to show for an unknown reason. |
+
+### BannerPosition
+The enumerated positions to anchor a banner on the device display.
+
+| **Value** | **Description** |
+| --------- | --------------- |
+| `TOP_LEFT` | Anchor the banner to the top-left of the screen. |
+| `TOP_CENTER` | Anchor the banner to the top-center of the screen. |
+| `TOP_RIGHT` | Anchor the banner to the top-right of the screen. |
+| `BOTTOM_LEFT` | Anchor the banner to the bottom-left of the screen. |
+| `BOTTOM_CENTER` | Anchor the banner to the bottom-center of the screen. |
+| `BOTTOM_RIGHT` | Anchor the banner to the bottom-right of the screen. |
+| `CENTER` | Anchor the banner to the center of the screen. |
+
+
+
+
+## Interfaces
+### IUnityAdsInitializationListener
 ```
-public static void Hide (bool destroy = false);
-```
-
-### Service properties
-#### isInitialized
-Returns whether the advertisement system is successfully initialized.
-
-```
-static bool isInitialized [get, set] 
-```
-
-#### isSupported
-Returns whether the current platform is supported by the SDK.
-
-```
-static bool isSupported [get] 
-```
-
-#### debugMode
-Controls the amount of logging output from the SDK.
-
-```
-static bool debugMode [get, set]
-```
-
-#### version
-Returns the active Unity Ads SDK version.
-
-```
-static string version [get]
-```
-
-#### isShowing
-Returns whether an ad is currently showing.
-
-```
-static bool isShowing [get, set] 
-```
-
-
-[Back to top](#advertisements)
-
-
-## Monetization
-Use the Monetization namespace to implement [Personalized Placements](https://unityads.unity3d.com/help/unity/personalized-placements-unity).
-
-```
-using UnityEngine.Monetization;
-```
-
-### Initialize
-Initializes the SDK for your Project.
-
-```
-public static void Initialize (string gameID, bool testMode)
-```
-
-The `gameId` parameter is the Project’s Game ID, which you can [find on the Developer Dashboard](#initializing-the-sdk). The `testMode` parameter indicates whether the game is in test mode. When `testMode` is `true`, you will only see test ads. When `testMode` is `false`, you will see live ads. It is important to use test mode prior to launching your game, to avoid being flagged for fraud.
-
-### IsReady
-Checks if `PlacementContent` is ready for the given Placement. 
-
-```
-public static boolean IsReady (string placementId);
-```
-
-The `placementId` parameter is the [Placement ID as configured in the Developer Dashboard](https://unityads.unity3d.com/help/monetization/placements#creating-new-placements). The function returns `true` if the `PlacementContent` is ready, or `false` if it isn’t.
-
-### GetPlacementContent
-Returns the `PlacementContent` object for the given Placement.
-
-```
-public static PlacementContent GetPlacementContent (string placementId);
-```
-
-The `placementId` parameter is the [Placement ID as configured in the Developer Dashboard](https://unityads.unity3d.com/help/monetization/placements#creating-new-placements). The function returns a `PlacementContent` object if one is available, or null if it isn’t.
-
-**Note**: When setting the `PlacementContent` as a variable, you must cast it as the correct type ([`ShowAdPlacementContent`](#showadplacementcontent) or [`PromoAdPlacementContent`](#promoadplacementcontent)). For more information, see documentation on [content types](https://unityads.unity3d.com/help/monetization/content-types).
-
-### IMonetizationListener
-An interface that you implements and pass to the SDK.
-
-```
-public interface IMonetizationListener {   
-    void OnPlacementContentReady (string placementId, PlacementContent placementContent);   
-    void OnPlacementContentStateChange (string placementId, PlacementContent placementContent, Monetization.PlacementContentState previousState, Monetization.PlacementContentState newState);
+public interface IUnityAdsInitializationListener {
+    void OnInitializationComplete();
+    void OnInitializationFailed(UnityAdsInitializationError error, string message);
 }
 ```
 
-#### OnPlacementContentReady
-Takes a Placement ID and `PlacementContent` object, and dictates how the SDK handles content that is ready to show.
+Implement this interface to handle [`Initialize`](#initialize) results.
 
-#### OnPlacementContentStateChange
-Dictates how the SDK handles a state change in the passed `PlacementContent`.  
+#### OnInitializationComplete
+This callback method handles logic for the SDK successfully initializing.
 
-#### SetListener
-Sets the listener for `PlacementContent` events. The listener parameter is the listener for event callbacks.
+#### OnInitializationFailed
+This callback method handles logic for the SDK failing to initialize.
 
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| [`error`](#unityadsinitializationerror) | The `UnityAdsInitializationError` that caused initialization to fail. |
+| `message` | A message associated with the error. |
+
+### IUnityAdsLoadListener
 ```
-public static void SetListener (IMonetizationListener listener);
-```
-
-#### GetListener
-Returns the current Monetization listener. The listener object is the listener for event callbacks.
-   
-```
-public static IMonetizationListener GetListener ();
-```
-
-### PlacementContent
-An object representing monetization content that your Placement can display. 
-
-#### RewardablePlacementContent 
-Extends the `PlacementContent` class, providing extensions for rewardable content.
-
-#### ShowAdPlacementContent
-Extends the `RewardablePlacementContent` class, providing functionality for video ad content.
-
-#### Show
-When `PlacementContent` is cast as `ShowAdPlacementContent`, display it using the `Show` function. You may pass a [callback method](#showadcallbacks) indicating whether the ad was finished, skipped, or failed to display, in order to handle in-game rewards.
-
-```
-public void Show (ShowAdCallbacks showAdCallbacks)
-
-public void Show (ShowAdFinishCallback finishCallback)
-```
-
-For rewarded `PlacementContent`, use listeners to check if the content completes and handle the desired behavior.
-
-#### ShowAdCallbacks
-A `ShowResult` enum is passed to `[[ShowOptions.resultCallback]]` after the ad runs.
-
-| Value | Description |
-| ----- | ----------- |
-| `Finished` | Indicates that the player watched the ad to completion. |
-| `Skipped` | Indicates that the player did not allow the ad to complete. |
-| `Failed` | Indicates that the ad failed to display. |
-
-```
-public delegate void ShowAdFinishCallback (ShowResult finishState);
-
-public delegate void ShowAdStartCallback ();
-
-public struct ShowAdCallbacks {
-    public ShowAdFinishCallback finishCallback;
-    public ShowAdStartCallback startCallback;
+public interface IUnityAdsLoadListener {
+    void OnUnityAdsAdLoaded(string adUnitId);
+    void OnUnityAdsFailedToLoad(string adUnitId, UnityAdsLoadError error, string message);
 }
 ```
 
-#### PromoAdPlacementContent 
-Extends the `ShowAdPlacementContent` class, providing functionality for [IAP Promo](https://docs.unity3d.com/2018.1/Documentation/Manual/IAPPromo.html) content. For more information, see documentation on [**Native Promo**](https://unityads.unity3d.com/help/beta/native-promo).
+Implement this interface to handle `Advertisement.Load` results.
 
-#### gamerSid
-A unique server identifier used in [server-to-server redeem callbacks](https://unityads.unity3d.com/help/resources/s2s-redeem-callbacks).
+#### OnUnityAdsLoaded
+This callback method handles logic for the Ad Unit successfully loading.
 
-```public string gamerSid```
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) that loaded content. |
 
+#### OnUnityAdsFailedToLoad
+This callback method handles logic for the Ad Unit failing to load.
 
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) that failed to load content. |
+| [`error`](#unityadsloaderror) | The `UnityAdsLoadError` that caused the load to fail. |
+| `message` | A message associated with the error. |
 
-[Back to top](#overview)
+### IUnityAdsShowListener
+```
+public interface IUnityAdsShowListener {
+    void OnUnityAdsShowFailure(string adUnitId, UnityAdsShowError error, string message);
+    void OnUnityAdsShowStart(string adUnitId);
+    void OnUnityAdsShowClick(string adUnitId);
+    void OnUnityAdsShowComplete(string adUnitId, UnityAdsShowCompletionState showCompletionState);
+}
+```
+
+Implement this interface to handle `Advertisement.Show` results.
+
+#### OnUnityAdsShowFailure
+This callback method handles logic for the Ad Unit failing to show.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) that failed to show content. |
+| [`error`](#unityadsshowerror) | The `UnityAdsShowError` that caused the show to fail. |
+| `message` | A message associated with the error. |
+
+#### OnUnityAdsShowStart
+This callback method handles logic for the ad starting to play.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) showing the content. |
+
+#### OnUnityAdsShowClick
+This callback method handles logic for the user clicking on the ad.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) showing the content. |
+
+#### OnUnityAdsShowComplete
+This callback method handles logic for the ad finishing. 
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) showing the content. |
+| [`showCompletionState`](#unityadsshowcompletionstate) | Indicates whether the ad was skipped or completed. |
+
+### IUnityAdsListener
+```
+public interface IUnityAdsListener
+{
+    void OnUnityAdsReady(string adUnitId);
+    void OnUnityAdsDidError(string message);
+    void OnUnityAdsDidStart(string adUnitId);
+    void OnUnityAdsDidFinish(string adUnitId, ShowResult showResult);
+}
+```
+
+Implement this interface to handle various states of an ad. Implement this listener in your script to define logic for [rewarded ads](https://unityads.unity3d.com/help/unity/integration-guide-unity#rewarded-video-ads).
+
+#### OnUnityAdsReady
+Specify logic for ad content being ready to display through a specified Ad Unit.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) that is ready. |
+
+#### OnUnityAdsDidError
+Specify logic for ad content failing to display due to an error.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `message` | A message associated with the error. |
+
+#### OnUnityAdsDidStart
+Specify logic for the player triggering an ad to show.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) that is showing the ad. |
+
+#### OnUnityAdsDidFinish
+Specify logic for the player watching the ad in its entirety.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) that finished showing. |
+| [`showResult`](#showresult) | The resulting user event of the ad showing. |

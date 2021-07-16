@@ -12,7 +12,7 @@ From the [Unity Dashboard](https://dashboard.unity3d.com), click the navigation 
 You can either download data directly, or set up automated email reports for your Organization.
 
 #### Raw data download
-Under the **Raw Data CSV Download** section, configure the parameters of your report. Specify the data split (by country, placement, and platform), granularity of statistics reported, and date range. When finished, click the **Download CSV** button to export.
+Under the **Raw Data CSV Download** section, configure the parameters of your report. Specify the data split (by country, Ad Unit, and platform), granularity of statistics reported, and date range. When finished, click the **Download CSV** button to export.
 
 ![](https://github.com/Applifier/unity-ads/wiki/resources/DownloadRawCSV.PNG)
 
@@ -20,7 +20,7 @@ Under the **Raw Data CSV Download** section, configure the parameters of your re
 To create automated reports on a specified cadence: 
 
 1. Under the **Email reporting** section, click the **Add** button. 
-2. In the configuration prompt, name the report, then set how to split the data (by country, placement, or platform) and how often you want to generate the report. Finally, enter the email addresses (separated by commas) to receive the reports.
+2. In the configuration prompt, name the report, then set how to split the data (by country, Ad Unit, or platform) and how often you want to generate the report. Finally, enter the email addresses (separated by commas) to receive the reports.
 
 ![](https://github.com/Applifier/unity-ads/wiki/resources/ConfigureAutomatedReport.PNG)
 
@@ -29,7 +29,7 @@ From the [Unity Dashboard](https://dashboard.unity3d.com), click the navigation 
 
 ![](https://github.com/Applifier/unity-ads/wiki/resources/ProjectAdRevenue.png)
 
-Use the filters to isolate data by date range, platform, country, [Placement](http://unityads.unity3d.com/help/monetization/placements), or [content type](http://unityads.unity3d.com/help/monetization/content-types). 
+Use the filters to isolate data by date range, platform, country, Ad Unit, or content type. 
 
 * **Ads Revenue** shows the total revenue from ads.
 * **Impressions** shows the number of times a video ad played.
@@ -37,9 +37,9 @@ Use the filters to isolate data by date range, platform, country, [Placement](ht
 * **Fill Rate** shows the rate of available ads served divided by the number of ad requests. 
 * **Impressions/DAU** shows the average number of impressions per daily active user. 
 
-The chart (top) provides a visualization of each performance metric. Use the dropdown menu to plot results by date, platform, country, Placement, or project. Click the chart icons to toggle between bar and line graphs.
+The chart (top) provides a visualization of each performance metric. Use the dropdown menu to plot results by date, platform, country, Ad Unit, or project. Click the chart icons to toggle between bar and line graphs.
 
-The table (bottom) provides performance metric data as an exportable CSV file. Click the tabs to parse results by date, project, platform, country, Placement, or [content type](http://unityads.unity3d.com/help/monetization/content-types). Click the download icon to export the data into a CSV file.
+The table (bottom) provides performance metric data as an exportable CSV file. Click the tabs to parse results by date, project, platform, country, Ad Unit, or content type. Click the download icon to export the data into a CSV file.
 
 ## Using the Monetization Stats API
 The Monetization Stats API allows you to retrieve monetization data directly in CSV format. The API fetches the same statistics that are available on the developer dashboard, however you can use it to programmatically pull data for your own uses.
@@ -74,7 +74,7 @@ The API supports various ways to split your data. Some are required for a succes
 | :------------ | :-------------- | :----------- |
 | `apikey` | The API authentication key retrieved from the Acquire dashboard. | No (you may use the Authentication header instead) |
 | `fields` | A comma-separated list that defines the columns of available fields:<br><br><ul><li>`adrequest_count`</li><li>`start_count`</li><li>`view_count`</li><li>`available_sum`</li><li>`revenue_sum`</li></ul> | Yes |
-| `groupBy` | A comma-separated list that expands the rows, splitting data by the following fields:<br><br><ul><li>`placement` (splits data by [Placement ID or Ad Unit ID](https://unityads.unity3d.com/help/monetization/ad-units))</li><li>`country`</li><li>`platform`</li><li>`game` (game ID)</li></ul> | No |
+| `groupBy` | A comma-separated list that expands the rows, splitting data by the following fields:<br><br><ul><li>`placement` (splits data by Ad Unit ID)</li><li>`country`</li><li>`platform`</li><li>`game` (game ID)</li></ul> | No |
 | `scale` | A value that splits data by time resolution. Each day splits at 00:00 UTC. Supported options include:<br><br><ul><li>`hour`</li><li>`day`</li><li>`week`</li><li>`month`</li><li>`year`</li><li>`all`</li></ul> | Yes |
 | `start` | The start time of data set, in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format. | Yes |
 | `end` | The end time of data set, in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format. | Yes |
@@ -255,7 +255,7 @@ To split your data, specify the following parameters:
 | :------------ | :-------------- |
 |`<apikey>`|The API authentication key retrieved from the Developer Dashboard.|
 |`<fields>`|A comma-separated list that defines the columns of available fields:<br><br><ul><li>`adrequests`</li> <li>`available`</li> <li>`started`</li> <li>`views`</li> <li>`revenue`</li> <li>`platform`</li> <li>`all`</li></ul><br>**Note**: If you leave the value empty, the parameter defaults to `all`. For detailed descriptions of each metric, see section on [Understanding Unity Ads metrics](#understanding-unity-ads-metrics) below. |
-|`<splitbyfields>`|A comma-separated list that expands the rows, splitting data by the following fields:<br><br><ul><li>`source`</li> <li>`zone`</li>	<li>`country`</li></ul><br>**Note**: zone refers to Placement. If you leave the value empty, the parameter defaults to `country`. Use `splitBy=none` if you do not want to split your data.|
+|`<splitbyfields>`|A comma-separated list that expands the rows, splitting data by the following fields:<br><br><ul><li>`source`</li> <li>`zone`</li>	<li>`country`</li></ul><br>**Note**: zone refers to Ad Unit. If you leave the value empty, the parameter defaults to `country`. Use `splitBy=none` if you do not want to split your data.|
 |`<scale>`|A value that splits data by time resolution. Each day splits at 00:00 UTC.<br><br><ul><li>`hour`</li> <li>`day`</li> <li>`week`</li> <li>`month`</li> <li>`quarter`</li> <li>`year`</li> <li>`all`</li></ul><br>**Note**: `all` removes time resolution splitting, returning the total values within the specified time period. If you leave the value empty, the parameter defaults to `day`.| 
 |`<start>` & `<end>`|The start and end times of each data set.<br><br>**Note**: Negative numbers indicate days relative to the current date (for example, `“start=-7”` denotes 7 days ago). The date string uses [ISO format](https://en.wikipedia.org/wiki/ISO_8601) (for example, `2017-12-17T14:00:00.000Z`). Start and end dates round to the next full hour (for example, `14:00:05.000Z` rounds to `15:00:00.000Z`).|
 |`<sourceIds>`|A comma-separated list of Game IDs by which to filter results.<br><br>**Note**: By default, this parameter returns all relevant IDs. For example, `sourceIds=1003843` filters results to only show data associated with this Game ID.| 

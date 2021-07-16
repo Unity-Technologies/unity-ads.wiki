@@ -5,7 +5,7 @@ Sort: 7
 
 Use the Geo Collections tool to create custom groups of countries to target in bulk. Geo Collections are particularly useful for setting up tiers of countries to use across multiple projects within your [Organization](https://docs.unity3d.com/Manual/OrgsUnityOrganizations.html), or for a collection of countries you use often for a given project.
 
-Geo Collections function like stamps, so edits made on the Geo Collection page do not propagate to the [Placements](https://unityads.unity3d.com/help/monetization/placement-management) (or [legacy Placements](https://unityads.unity3d.com/help/monetization/placements)) they’re applied to. You can freely update Geo Collections without affecting live line items.
+Geo Collections function like stamps, so edits made on the Geo Collection page do not propagate to the [Placements](https://unityads.unity3d.com/help/monetization/placement-management) they’re applied to. You can freely update Geo Collections without affecting live line items.
 
 To access the Geo Collections tool from the [Monetize Dashboard](https://dashboard.unity3d.com/monetization), select the project you want to configure, then select **Monetization** > **Geo Collections** on the left navigation bar.
 

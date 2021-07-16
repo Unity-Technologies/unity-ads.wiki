@@ -28,27 +28,13 @@ If you don't have a Unity Developer (UDN) account yet, create one [here](https:/
 
 Locate your Project’s Game ID by selecting your Project, then selecting **Project Settings** from the navigation bar. From the Project Settings page, go to the **Game IDs** section. Copy the **Apple App Store Game ID**, because you need it to activate the Unity Ads service in your game.
 
-### Creating surfacing points in your game
-A surfacing point is an event in your game that will trigger ad content. These are represented by [legacy Placements](https://unityads.unity3d.com/help/monetization/placements) or [Ad Units](https://unityads.unity3d.com/help/monetization/ad-units-management). During Unity’s phased rollout of Ad Units, certain customers will use the legacy Placement system, while some customers will use the new Ad Units system. For more information about which applies to you, see documentation on the Ad Units [transitional period](https://unityads.unity3d.com/help/monetization/ad-units#transitional-period). 
-
-#### Creating legacy Placements
-Create and manage Placements from the [Monetize Dashboard](https://operate.dashboard.unity3d.com/) by selecting your Project, then selecting **Monetization** > **Placements** from the navigation bar.
-
-Click the **Add Placement** button to bring up the creation modal. Enter your Placement ID and select its type:
-
-* Select **Rewarded video** to allow players to opt-in to viewing ads in exchange for incentives. Rewarded Placements do not allow the player to skip the ad.
-* Select **Interstitial video** to show basic interstitial ads or promotional content. Interstitial Placements allow players to skip the ad after a specified period of time.
-* Select **Banner** to create a dedicated Banner ad Placement. 
-
-Every Unity Ads-enabled project has a (non-rewarded) ‘`video`’ and (rewarded) ‘`rewardedVideo`’ Placement by default. Feel free to use one of these for your first implementation if they suit your needs, or create your own.
-
-#### Creating Ad Units
-Create and manage Ad Units from the [Monetize Dashboard](https://operate.dashboard.unity3d.com/) by selecting your project, then selecting **Monetization** > **Ad Units** from the navigation bar.
+### Creating Ad Units in your game
+Ad Units are surfacing points that trigger ads in your game. Create Ad Units in the [Monetize Dashboard](https://operate.dashboard.unity3d.com/) by selecting your project, then selecting **Monetization** > **Ad Units** from the navigation bar.   
 
 Click the **Add Ad Unit** button to bring up the creation modal. Enter your Ad Unit ID and select its type:
 
 * Select **Rewarded video** to allow players to opt-in to viewing ads in exchange for incentives. Rewarded Ad Units do not allow the player to skip the ad.
-* Select **Interstitial video** to show basic interstitial ads or promotional content. Interstitial Placements allow players to skip the ad after a specified period of time.
+* Select **Interstitial video** to show basic interstitial ads or promotional content. Interstitial Ad Units allow players to skip the ad after a specified period of time.
 * Select **Banner** to create a dedicated Banner Ad Unit.
 
 Every Unity Ads-enabled project has one Ad Unit for each format (rewarded, interstitial, and banner) per platform by default. Feel free to use one of these for your first implementation if they suit your needs, or create your own.
@@ -56,189 +42,127 @@ Every Unity Ads-enabled project has one Ad Unit for each format (rewarded, inter
 For more information, see documentation on [Ad Units](https://unityads.unity3d.com/help/monetization/ad-units-management).
 
 ### Importing the Unity Ads framework
-Download the Unity Ads framework [here](https://github.com/Unity-Technologies/unity-ads-ios/releases). 
+Download the Unity Ads framework [here](https://github.com/Unity-Technologies/unity-ads-ios/releases). There are currently multiple ways to integrate the Unity Ads framework:
 
-1. Drag-and-drop the framework into your Unity Project folder, and copy it. 
-2. In your **ViewController** header (**.h**), import Unity Ads and set the Unity Ads delegate:
-
-```
-#import <UIKit/UIKit.h>
-#import <UnityAds/UnityAds.h>
-
-@interface ViewController : UIViewController <UnityAdsInitializationDelegate, UnityAdsDelegate>
-@end
-```
+* Using Cocoa Pods for [UnityAds](https://cocoapods.org/pods/UnityAds)
+* Dragging and dropping the framework into your workspace.
+* Downloading the framework, then pointing XCode to the proper directory (this requires setting **Framework Search Paths** and **Header Search Paths** properties in your **Build Settings**)
 
 ### Modifying the properties list
 Games targeting users running iOS 14 or above must implement Unity Ads' network ID in the information property list file (_Info.plist_). For more information on how to do this, please see the [iOS 14 technical integration guide](https://unityads.unity3d.com/help/monetization/ios14#ad-network-ids). 
 
 ### Initializing the Unity Ads SDK
-To initialize the SDK, you must reference your Project’s Game ID for the appropriate platform. You can locate the ID on the **Operate** tab of the [Monetize Dashboard](https://operate.dashboard.unity3d.com/) by selecting the Project, then selecting **Project Settings** from the navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details).
+#### ViewcController.h
+In your **ViewController** header (**.h**), import Unity Ads and set the following delegates:
 
-In your `ViewController` implementation (`.m`), you’ll need to implement the following delegates:
-* `UnityAdsDelegate` [interface](https://unityads.unity3d.com/help/ios/api-ios#unityadsdelegate) that handles ad callbacks, and reference it as a parameter in the `addDelegate` method of UnityAds. 
-* `UnityAdsInitializationDelegate` interface that handles Unity Ads initialization callbacks, and references it as a parameter in the `initialize` method.
-
-Initialize the SDK early in your game’s run-time life cycle, before you need to show ads. For example:
+* [`UnityAdsInitializationDelegate`](https://unityads.unity3d.com/help/ios/api-ios#unityadsinitializationdelegate) handles callbacks for initialization succeeding or failing.
+* [`UnityAdsLoadDelegate`](https://unityads.unity3d.com/help/ios/api-ios#unityadsloaddelegate) handles callbacks for Ad Units succeeding or failing to load content.
+* [`UnityAdsShowDelegate`](https://unityads.unity3d.com/help/ios/api-ios#unityadsshowdelegate) handles callbacks for Ad Units succeeding or failing to show loaded content.
 
 ```
-#import "ViewController.h"
+#import <UnityAds/UnityAds.h>
+ 
+@interface ViewController : UIViewController<UnityAdsInitializationDelegate,
+UnityAdsLoadDelegate,
+UnityAdsShowDelegate>
+ 
+@property (assign, nonatomic) BOOL testMode;
+```
 
-@implementation ViewController
+#### ViewController.m
+To initialize the SDK, you must reference your project’s Game ID for the appropriate platform. You can locate the ID in the [Monetize Dashboard](https://operate.dashboard.unity3d.com/) by selecting **Project Settings** from the navigation bar (see the [Dashboard guide](https://unityads.unity3d.com/help/resources/dashboard-guide#project-settings) section on **Project Settings** for details). 
 
-// Initialize the SDK:
-- (void) viewDidLoad {
+In your `ViewController` implementation (`.m`), create a [`UnityAdsInitializationDelegate`] delegate to handle initialization callbacks, and reference it as a parameter in the [`initialize`](https://unityads.unity3d.com/help/ios/api-ios#initialize) method. If you initialize with `enablePerPlacementLoad` set to `true`, you must load each Ad Unit before showing an ad.
+
+```
+- (void)viewDidLoad {
     [super viewDidLoad];
-    [UnityAds addDelegate:self];
-    [UnityAds initialize:gameId testMode:self.testMode initializationDelegate:self];
+    // Do any additional setup after loading the view.
+    [UnityAds
+         initialize:kDefaultGameId
+         testMode:self.testMode
+         enablePerPlacementLoad:true
+         initializationDelegate:self];
 }
-
-// Implement the initialization listener callback methods:
+ 
+// Implement initialization callbacks to handle success or failure: 
+#pragma mark : UnityAdsInitializationDelegate
 - (void)initializationComplete {
-    // Perform logic for ads initialization succeeded.
+    NSLog(@" - UnityAdsInitializationDelegate initializationComplete" );
+    // Pre-load an ad when initialization succeeds, so it is ready to show:
+    [UnityAds load:@"Interstitial_iOS" loadDelegate:self];
 }
-
+ 
 - (void)initializationFailed:(UnityAdsInitializationError)error withMessage:(NSString *)message {
-    // Perform logic for ads initialization failed.
+    NSLog(@" - UnityAdsInitializationDelegate initializationFailed with message: %@", message );
 }
 
-// Implement the ads listener callback methods:
-- (void)unityAdsReady:(NSString *)placementId {
-    // Perform logic for ads being available to show.
+// Implement load callbacks to handle success or failure after initialization:
+#pragma mark: UnityAdsLoadDelegate
+- (void)unityAdsAdLoaded:(NSString *)adUnitId {
+    NSLog(@" - UnityAdsLoadDelegate unityAdsAdLoaded %@", adUnitId);
 }
-
-- (void)unityAdsDidStart:(NSString *)placementId {
-    // Perform logic for a user starting an ad.
+ 
+- (void)unityAdsAdFailedToLoad:(NSString *)adUnitId
+                     withError:(UnityAdsLoadError)error
+                   withMessage:(NSString *)message {
+    NSLog(@" - UnityAdsLoadDelegate unityAdsAdFailedToLoad %@", adUnitId);
 }
-
-- (void)unityAdsDidFinish:(NSString *)placementId
-withFinishState:(UnityAdsFinishState)state {
-    // Perform logic for a user finishing an ad.    
-}
-
-- (void)unityAdsDidError:(UnityAdsError)error withMessage:(NSString *)message {
-    // Perform logic for a Unity Ads service error.   
-}
-
-@end
 ```
 
-**Note**: You must implement each of the callback methods in the listener interface, even if they are empty functions for now. You will populate them with the appropriate logic where needed in the following sections. For more information on each listener callback method, see documentation on the [`UnityAdsDelegate` interface API](https://unityads.unity3d.com/help/ios/api-ios#unityadsdelegate). 
+**Important**: Initialize the SDK early in your game’s run-time life cycle, before you need to show ads.
 
 ### Interstitial display ads
-To display a full-screen interstitial ad using the [`UnityAds` API](https://unityads.unity3d.com/help/ios/api-ios#unityads), initialize the SDK and use the `show` function.
+Use the [`show`](https://unityads.unity3d.com/help/ios/api-ios#show) method to show a loaded ad, and a [`UnityAdsShowDelegate`](https://unityads.unity3d.com/help/ios/api-ios#unityadsshowdelegate) to handle logic for various show events. In this example, a button triggers the ad:
 
-#### Interstitial ads example
 ```
-#import "ViewController.h"
-
-@implementation ViewController
-
-- (instancetype)init {
-    self = [super init];
-    if (self) {
-        [UnityAds initialize:@"1234567" delegate:self testMode:YES];
-    }
-    return self;
+// Implement a button that calls the show method when clicked:
+#pragma mark : Buttons
+- (IBAction)showInterstitialButton:(UIButton *)sender {
+    [UnityAds show:self adUnitId:@"Interstitial_iOS" showDelegate:self];
 }
 
-// Implement a function to display an ad for the specified Ad Unit or Placement if available:
-- (void)showAd:(NSString *)surfacingId {
-    if ([UnityAds isReady:surfacingId]) {
-        [UnityAds show:self placementId:surfacingId];
-    }
+// Implement callbacks for events related to the show method:
+#pragma mark: UnityAdsShowDelegate
+- (void)unityAdsShowComplete:(NSString *)adUnitId withFinishState:(UnityAdsShowCompletionState)state {
+    NSLog(@" - UnityAdsShowDelegate unityAdsShowComplete %@ %ld", adUnitId, state);
 }
-
-// Implement the UnityAdsDelegate methods:
-- (void)unityAdsReady:(NSString *)surfacingId {
-    // Implement functionality for an ad being ready to show.
+ 
+- (void)unityAdsShowFailed:(NSString *)adUnitId withError:(UnityAdsShowError)error withMessage:(NSString *)message {
+    NSLog(@" - UnityAdsShowDelegate unityAdsShowFailed %@ %ld", message, error);
+    // Optionally execute additional code, such as attempting to load another ad.
 }
-
-- (void)unityAdsDidStart:(NSString *)surfacingId {
-    // Implement functionality for a user starting to watch an ad.
+ 
+- (void)unityAdsShowStart:(NSString *)adUnitId {
+    NSLog(@" - UnityAdsShowDelegate unityAdsShowStart %@", adUnitId);
 }
-
-- (void)unityAdsDidFinish:(NSString *)surfacingId
-withFinishState:(UnityAdsFinishState)state {
-    // Implement functionality for a user finishing an ad.    
+ 
+- (void)unityAdsShowClick:(NSString *)adUnitId {
+    NSLog(@" - UnityAdsShowDelegate unityAdsShowClick %@", adUnitId);
 }
-
-- (void)unityAdsDidError:(UnityAdsError)error withMessage:(NSString *)message {
-    // Implement functionality for a Unity Ads service error occurring.   
-}
-@end
 ```
-
-In this example, you can invoke `showAd` from anywhere in your game you wish to show an interstitial ad.
 
 ### Rewarded video ads
 Rewarding players for watching ads increases user engagement, resulting in higher revenue. For example, games may reward players with in-game currency, consumables, additional lives, or experience-multipliers. For more information on how to effectively design your rewarded ads, see documentation on [Ads best practices](https://unityads.unity3d.com/help/resources/best-practices).
 
-To reward players for completing a video ad, add logic for the `unityAdsDidFinish` callback method to check if the user finished the ad and should be rewarded.
+To reward players for completing a video ad, make sure the Ad Unit ID used in your `show` method matches the desired Rewarded Ad Unit ID:
 
-**Important**: Rewarded ads require you to pass a surfacing point ID into the `Show` method and result callback methods. Customers using [Ad Units](https://unityads.unity3d.com/help/monetization/ad-units-management) and Unity as their exclusive ads provider must use **Ad Unit IDs**. All other customers must use **Placement IDs**.   
-
-| **Ad Units or legacy Placements** | **Ads provider** | **Surfacing point ID** | 
-| :-------------------------------- | :--------------- | :--------------------- |
-| Ad Units | Unity exclusive | Ad Unit ID |
-| Ad Units | 3rd-party mediated | Placement ID |
-| Legacy Placements | Unity exclusive | Placement ID |
-| Legacy Placements | 3rd-party mediated | Placement ID |
-
-#### Rewarded video example
 ```
-#import "ViewController.h"
-
-@implementation ViewController
-
-- (instancetype)init {
-    self = [super init];
-    if (self) {
-        [UnityAds initialize:@"1234567" delegate:self testMode:YES];
-    }
-    return self;
+- (IBAction)showRewardedAd:(UIButton *)sender {
+    [UnityAds show:self adUnitId:@"Rewarded_iOS" showDelegate:self];
 }
+```
 
-// Implement a function to display an ad for the specified Ad Unit or Placement:
-- (void)showRewardedAd:(NSString *)surfacingId {
-    // If the Ad Unit or Placement is rewarded:
-    if ([self.surfacingId isEqualToString:surfacingId]) {
-        // Show an ad if the Ad Unit or Placement has content available:
-        if ([UnityAds isReady:surfacingId]) {
-            [UnityAds show:self placementId:surfacingId];
-        }
+Then implement your reward functionality in the `unityAdsShowAdComplete` callback method:
+
+```
+#pragma mark: UnityAdsShowDelegate
+- (void)unityAdsShowComplete:(NSString *)adUnitId withFinishState:(UnityAdsShowCompletionState)state {
+    NSLog(@" - UnityAdsShowDelegate unityAdsShowComplete %@ %ld", adUnitId, state);
+    if ([adUnitId isEqualToString:@"Rewarded_iOS"] && state == kUnityShowCompletionStateCompleted) {
+        // Reward the user.
     }
 }
-
-// Implement the UnityAdsDelegate methods, filling out unityAdsDidFinish:
-
-- (void)unityAdsReady:(NSString *)surfacingId {
-    // Implement functionality for an ad being ready to show.
-}
-
-- (void)unityAdsDidStart:(NSString *)surfacingId {
-    // Implement functionality for a user starting to watch an ad.
-}
-
-- (void)unityAdsDidFinish:(NSString *)surfacingId
-withFinishState:(UnityAdsFinishState)state {
-    // Conditional logic dependent on whether the player finished the ad:
-    if ([self.surfacingId isEqualToString:surfacingId]) {
-        if (state == kUnityAdsFinishStateCompleted) {
-            // Reward the user for watching the ad to completion:
-            [self.delegate giveReward:surfacingId finishState:state];
-        } else if (state == kUnityAdsFinishStateSkipped) {
-            // Do not reward the user for skipping the ad.
-        } else if (state == kUnityAdsFinishStateError) {
-            Debug.LogWarning (“The ad did not finish due to an error.);
-        }
-    }    
-}
-
-- (void)unityAdsDidError:(UnityAdsError)error withMessage:(NSString *)message {
-    // Implement functionality for a Unity Ads service error occurring.   
-}
-@end
 ```
 
 ## Banner ads
@@ -257,7 +181,7 @@ Add your banner code in the `ViewController` implementation (`.m`). The followin
 @interface ViewController () <UADSBannerViewDelegate>
 ​
 // This is the Ad Unit or Placement that will display banner ads:
-@property (strong) NSString* surfacingId;
+@property (strong) NSString* adUnitId;
 // This banner view object will be placed at the top of the screen:
 @property (strong, nonatomic) UADSBannerView *topBannerView;
 // This banner view object will be placed at the bottom of the screen:
@@ -269,14 +193,14 @@ Add your banner code in the `ViewController` implementation (`.m`). The followin
 ​
 - (void)viewDidLoad {
     [super viewDidLoad];
-    self.surfacingId = @"banner";
+    self.adUnitId = @"banner";
     [UnityAds initialize: @"1234567" delegate: self testMode: YES];
 }
 ​
 // Example method for creating and loading the top banner view object: 
 - (void)loadTopBanner{
-    // Instantiate a banner view object with the Ad Unit or Placement ID and size:
-    self.topBannerView = [[UADSBannerView alloc] initWithSurfacingId: _surfacingId size: CGSizeMake(320, 50)];
+    // Instantiate a banner view object with the Ad Unit ID and size:
+    self.topBannerView = [[UADSBannerView alloc] initWithPlacementId: _adUnitId size: CGSizeMake(320, 50)];
     // Set the banner delegate for event callbacks:
     self.topBannerView.delegate = self;
     // Add the banner view object to the view hierarchy:
@@ -287,7 +211,7 @@ Add your banner code in the `ViewController` implementation (`.m`). The followin
 ​
 // Example method for creating and loading the bottom banner view object: 
 - (void)loadBottomBanner{
-    self.bottomBannerView = [[UADSBannerView alloc] initWithPlacementId: _surfacingId size: CGSizeMake(320, 50)];
+    self.bottomBannerView = [[UADSBannerView alloc] initWithPlacementId: _adUnitId size: CGSizeMake(320, 50)];
     self.bottomBannerView.delegate = self;
     [self addBannerViewToBottomView:self.bottomBannerView];
     [_bottomBannerView load];

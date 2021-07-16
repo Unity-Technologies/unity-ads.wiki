@@ -4,222 +4,297 @@ Description:
 Sort: 5
 */
 
-## Overview
-This article documents API classes for the following namespaces:
+Use the `UnityAds.h` library to implement basic ad content, such as rewarded or non-rewarded video, interstitial, or banner ads.
 
-* [`UnityAds`](#unityads)
-* [`UADSBannerView`](#uadsbannerview)
-* [`UnityMonetization`](#unitymonetization)
-* [`USRVUnityPurchasing`](#usrvunitypurchasing)
+```
+#import "UnityAds.h"
+```
 
-For a comprehensive integration guide, click [here](https://unityads.unity3d.com/help/ios/integration-guide-ios).
+This article contains the following API documentation:
 
-## UnityAds
-Use this namespace to implement basic ad content, such as rewarded or non-rewarded video, interstitial, or banner ads.  
+**Classes**
+* [UnityAds](#unityads)
+* [UADSBannerView](#uadsbannerview)
 
+**Enums**
+* [BannerPosition](#bannerposition)
+* [UnityAdsPlacementState](#unityadsplacementstate)
+* [UnityAdsFinishState](#unityadsfinishstate)
+* [UnityAdsInitializationError](#unityadsinitializationerror)
+* [UnityAdsLoadError](#unityadsloaderror)
+* [UnityAdsShowError](#unityadsshowerror)
+* [UnityAdsShowCompletionState](#unityadsshowcompletionstate)
+* [UnityAdsShowError](#unityadsshowerror)
+
+**Delegates**
+* [UnityAdsInitializationDelegate](#unityadsinitializationdelegate)
+* [UnityAdsLoadDelegate](#unityadsloaddelegate)
+* [UnityAdsShowDelegate](#unityadsshowdelegate)
+* [UnityAdsDelegate](#unityadsdelegate)
+* [UADSBannerDelegate](#uadsbannerdelegate)
+* [UADSBannerAdRefreshView](#uadsbanneradrefreshview)
+
+## Classes
+### UnityAds
 ```
 #import <UnityAds/UnityAds.h>
 ```
 
-### Methods
+Use this namespace to implement basic ad content, such as rewarded or non-rewarded video, interstitial, or banner ads.  
+
 #### initialize
-Initializes the Unity Ads service, with a specified Game ID and test mode status. 
-
 ```
-+ (void)initialize:(NSString *)gameId
-    delegate:(nullable id<UnityAdsDelegate>)delegate
-    testMode:(BOOL)testMode
-    enablePerPlacementLoad:(BOOL)enablePerPlacementLoad;
-}  
++ (void)initialize: (NSString *)gameId initializationDelegate: (id<UnityAdsInitializationDelegate>)initializationDelegate 
+{
+    [self initialize: gameId
+                      testMode: false
+        enablePerPlacementLoad: false
+        initializationDelegate: initializationDelegate];
+} 
 ```
+Initializes the ads service, with a specified Game ID, test mode status, and Ad Unit load setting.
 
-| **Parameter** | **Data type** | **Description** |
-| ------------- | ------------- | --------------- |
-| `gameId` | NSString | The [Unity Game ID](https://unityads.unity3d.com/help/resources/dashboard-guide#game-ids) for your Project, located in the [developer dashboard](https://operate.dashboard.unity3d.com/). |
-| `delegate` | `UnityAdsDelegate` | The delegate for [`UnityAdsDelegate`](#unityadsdelegate) callbacks. |
-| `testMode` | BOOL | Set to `YES` to enable test mode, and `NO` to disable it. When in test mode, your game will not receive live ads. |
-| `enablePerPlacementLoad` | boolean | When set to `true`, this parameter allows you to load content for a specific Placement prior to displaying it. Please review the [load](#load) method documentation before enabling this setting. |
-
-You can check the initialization status with the following function:
-
-```
-+ (BOOL)isInitialized;
-```
-
-You can check whether the current platform is supported by the SDK with the following function:
-
-```
-+ (BOOL)isSupported;
-```
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `gameId` | The platform-specific Unity game identifier for your project, found on the developer dashboard. |
+| `testMode` | Test mode allows you to test your integration without serving live ads. Use true to initialize in test mode. |
+| `enablePerPlacementLoad` | Optionally enables the SDK with the `Load` API lifecycle (versions 3.5.0 and higher). |
+| [`initializationDelegate`](#unityadsinitializationdelegate) | Optionally enables the SDK with `UnityAdsInitializationDelegate` callbacks (versions 3.7.0 and higher). |
 
 #### load
-Loads ad content for a specified Placement, allowing for more accurate fill request reporting that is consistent with the standards of most mediation providers. If you initialized the SDK with `enablePerPlacementLoad` enabled, you must call `load` before calling `show`.
-
 ```
-+ (void)load:(NSString *)placementId;
-loadDelegate:(nullable id<UnityAdsLoadDelegate>)loadDelegate;
-```
-
-| **Parameter** | **Data type** | **Description** |
-| ------------- | ------------- | --------------- |
-| `placementId` | NSString | The [Placement ID](https://unityads.unity3d.com/help/monetization/placements#placement-settings), located on the [Monetization dashboard](https://dashboard.unity3d.com/monetization). |
-| `loadDelegate` | `UnityAdsLoadDelegate` | A listener for [`UnityAdsLoadDelegate`](#unityadsloaddelegate) callbacks. |
-
-#### show
-Shows content in the specified Placement, if it is ready.
-
-```
-+ (void)show:(UIViewController *)viewController placementId:(NSString *)placementId showDelegate:(nullable id<UnityAdsShowDelegate>)showDelegate;
++ (void)load: (NSString *)placementId options: (UADSLoadOptions *)options loadDelegate: (nullable id<UnityAdsLoadDelegate>)loadDelegate {
+    [UADSLoadModule.sharedInstance loadForPlacementID: adUnitId
+                                              options: options
+                                         loadDelegate: loadDelegate];
+}
 ```
 
-| **Parameter** | **Data type** | **Description** |
-| ------------- | ------------- | --------------- |
-| `placementId` | NSString | The [Placement ID](https://unityads.unity3d.com/help/monetization/placements#placement-settings), located on the [Monetization dashboard](https://dashboard.unity3d.com/monetization). |
-| `showDelegate` | `UnityAdsShowDelegate` | A listener for [`UnityAdsShowDelegate`](#unityadsshowdelegate) callbacks. |
+Loads ad content for a specified Ad Unit. If you initialized the SDK with `enablePerPlacementLoad` enabled, you must call `load` before calling [`Show`](#show).
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) you want to load with ad content. |
+| `options` | A collection of options for modifying ad load behavior. |
+| [`loadDelegate`](#iunityadsloaddelegate) | Optionally loads ad content with `IUnityAdsLoadDelegate` callbacks (versions 3.7.0 and higher).
 
 #### isReady
-Returns whether an ad is ready to be shown for the specified [Placement](https://unityads.unity3d.com/help/monetization/placements). 
-
 ```
-+ (BOOL)isReady:(NSString *)placementId;
++ (BOOL)isReady: (NSString *)adUnitId {
+    return [UnityServices isSupported] && [UnityServices isInitialized] && [UADSPlacement isReady: adUnitId];
+}
 ```
 
-| **Parameter** | **Data type** | **Description** |
-| ------------- | ------------- | --------------- |
-| `placementId` | NSString | The [Placement ID](https://unityads.unity3d.com/help/monetization/placements#placement-settings), located on the [developer dashboard](https://operate.dashboard.unity3d.com/). |
+Returns `YES` if an ad is ready to show in the specified Ad Unit. If you initialized the SDK with `enablePerPlacementLoad` enabled, you must call `load` before calling [`show`](#show).
 
-You can check whether an ad is ready to be shown for the specified Placement by calling: 
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) you want to query. |
 
+**Note**: If you call `isReady()` without specifying an Ad Unit ID, the method returns results for the [Unity Standard Placement](https://unityads.unity3d.com/help/monetization/ad-units-management#unity-standard-placements).
+
+#### show
 ```
-+ (BOOL)isReady: (NSString *)placementId;
++ (void)show: (UIViewController *)viewController adUnitId: (NSString *)adUnitId showDelegate: (nullable id<UnityAdsShowDelegate>)showDelegate {
+    [self show: viewController
+         adUnitId: adUnitId
+             options: [UADSShowOptions new]
+        showDelegate: showDelegate];
+}
 ```
+
+Displays loaded ad content in a specified Ad Unit.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) you want to show. |
+| [`options`](#uadsshowoptions) | A collection of options for modifying ad show behavior. |
+| [`showDelegate`](#unityadsshowdelegate) | Optionally shows content with `UnityAdsShowDelegate` callbacks (versions 3.7.0 and higher). |
+
+**Note**: If you call `show()` without specifying an Ad Unit ID, the method shows loaded content in the [Unity Standard Placement](https://unityads.unity3d.com/help/monetization/ad-units-management#unity-standard-placements).
 
 #### addDelegate
-Adds an active listener for [`UnityAdsDelegate`](#unityadsdelegate) callbacks.
+```
++ (void)addDelegate: (__nullable id<UnityAdsDelegate>)delegate {
+    [UADSProperties addDelegate: delegate];
+}
+```
 
-```
-+ (void)addDelegate:(id<UnityAdsDelegate>)delegate;
-```
+Adds a listener delegate that will recieve Unity Ads callbacks. Versions 3.1.0 and higher allow you to register multiple listeners. This is especially helpful for mediation customers.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| [`delegate`](#unityadsdelegate) | A listener for Unity Ads callbacks. |
 
 #### removeDelegate
-Allows you to remove an active listener delegate.
+```
++ (void)removeDelegate: (id<UnityAdsDelegate>)delegate {
+    [UADSProperties removeDelegate: delegate];
+}
+```
 
-```
-+ (void)removeDelegate:(id<UnityAdsDelegate>)delegate;
-```
+Removes an active `UnityAdsDelegate` listener.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| [`delegate`](#unityadsdelegate) | A listener for Unity Ads callbacks. |
 
 #### setDebugMode
-Controls the amount of logging output from the SDK. Set to `true` for more robust logging. 
-
 ```
-+ (void)setDebugMode:(BOOL)enableDebugMode;
-```
-
-You can check the current status for debug logging from the SDK by calling: 
-
-```
-+ (BOOL)getDebugMode;
++ (BOOL)getDebugMode {
+    return [UnityServices getDebugMode];
+}
 ```
 
-### Interfaces
-#### UnityAdsDelegate
-An interface for handling various states of an ad. Implement this listener delegate in your script to define logic for rewarded ads. The interface has the following methods: 
+Controls the amount of logging output from the SDK. Set to `YES` for more robust logging. 
 
+#### getDebugMode
 ```
-@protocol UnityAdsDelegate <NSObject>
-- (void)unityAdsReady:(NSString *)placementId;
-- (void)unityAdsDidStart:(NSString *)placementId;
-- (void)unityAdsDidFinish:(NSString *)placementId
-    withFinishState:(UnityAdsFinishState)state;
-- (void)unityAdsDidError:(UnityAdsError)error withMessage: (NSString *)message;
-@end
++ (void)getDebugMode: (BOOL)enableDebugMode {
+    [UnityServices setDebugMode: enableDebugMode];
+}
 ```
 
-**Note**: Unity recommends implementing all of these methods in your code, even if you don’t use them all.
+Returns `YES` if the SDK is is in debug mode, and `NO` if it isn't. 
 
-| **Interface method** | **Description** | 
-| -------------------- | --------------- |
-| `unityAdsReady` | Handles logic for ad content being ready to display through a specified [Placement](https://unityads.unity3d.com/help/monetization/placements). |
-| `unityAdsDidStart` | Handles logic for the player triggering an ad to play. |
-| `unityAdsDidFinish` | Handles logic for an ad finishing. Define conditional behavior for different finish states by accessing the `FinishState` result from the listener delegate (documented below). For example:<br><br><pre>- (void)unityAdsDidFinish: (NSString *)placementId<br>withFinishState: (UnityAdsFinishState)state {<br>&nbsp;&nbsp;if (state == kUnityAdsFinishStateCompleted) {<br>&nbsp;&nbsp;&nbsp;&nbsp;// Reward the user for watching the ad to completion.<br>&nbsp;&nbsp;} else if (state == kUnityAdsFinishStateSkipped) {<br>&nbsp;&nbsp;&nbsp;&nbsp;// Do not reward the user for skipping the ad.<br>&nbsp;&nbsp;} else if (state == kUnityAdsFinishStateError) {<br>&nbsp;&nbsp;&nbsp;&nbsp;// Log an error message.<br>&nbsp;&nbsp;}<br>}<br></pre> |
-| `unityAdsDidError` | Handles logic for ad content failing to display because of an [error](#unityadserror). |
-
-#### UnityAdsLoadDelegate
-An interface for executing logic when an ad either loads or fails to load.
-
+#### getVersion
 ```
-@protocol UnityAdsLoadDelegate <NSObject>
-- (void)unityAdsAdLoaded:(NSString *)placementId;
-- (void)unityAdsAdFailedToLoad:(NSString *)placementId
-                     withError:(UnityAdsLoadError)error
-                   withMessage:(NSString *)message;
-@end
++ (NSString *)getVersion {
+    return [UnityServices getVersion];
+}
 ```
 
-| **Interface method** | **Description** | 
-| -------------------- | --------------- |
-| `unityAdsAdLoaded` | Executes logic for ad content successfully loading to a specified [Placement](https://unityads.unity3d.com/help/monetization/placements). |
-| `unityAdsAdFailedToLoad` | Executes logic for ad content failing to load. This callback provides the Placement that failed to load, along with a [`UnityAdsLoadError`](#unityadsloaderror) error code and message. |
+Returns the current version of the Unity Ads SDK.
 
-#### IUnityAdsShowDelegate
-An interface for executing logic when an ad either shows or fails to show.
-
+#### isInitialized
 ```
-@protocol UnityAdsShowDelegate <NSObject>
-- (void)unityAdsShowFailed:(NSString *)placementId 
-                 withError:(UnityAdsShowError)error 
-               withMessage:(NSString *)message;
-- (void)unityAdsShowStart:(NSString *)placementId;
-- (void)unityAdsShowClick:(NSString *)placementId;
-- (void)unityAdsShowComplete:(NSString *)placementId 
-             withFinishState:(UnityAdsShowCompletionState)state;
-@end
++ (BOOL)isInitialized {
+    return [USRVSdkProperties isInitialized];
+}
 ```
 
-| **Interface method** | **Description** | 
-| -------------------- | --------------- |
-| `unityAdsShowFailed` | Executes logic for an ad failing to show. This callback provides the Placement that failed to show content, along with a [`UnityAdsShowError`](#unityadsshowerror) error code and message. |
-| `unityAdsShowStart` | Executes logic for an ad successfully showing. |
-| `unityAdsShowClick` | Executes logic for a user clicking an ad while it is showing. |
-| `unityAdsShowComplete` | Executes logic for the ad finishing in its entirety. |
+Returns `YES` if the SDK is initialized successfully, and `NO` if it isn't.
 
-### Enums
-#### UnityAdsFinishState
-The enumerated states of the end-user’s interaction with the ad. The SDK passes this value to the `unityAdsDidFinish` callback after the ad completes.
+### UADSBannerView
+Use this class to [implement banner ads](https://unityads.unity3d.com/help/ios/integration-guide-ios#banner-ads). Unity Ads versions 3.3 and higher support multiple banner instances through a single Ad Unit.
 
+```
+@interface UADSBannerView : UIView
+```
+
+#### initWithPlacementId 
+```
+-(instancetype)initWithPlacementId:(NSString *)placementId size:(CGSize)size;
+```
+
+Implements a banner view using an Ad Unit ID and banner size. Call `initWithPlacementId` to initialize the object, then `load` to load ad content. Note that the banner object accesses lifecycle events through its [`UADSBannerViewDelegate` listener](#uadsbannerviewdelegate). 
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `placementId` | The banner's Ad Unit ID. |
+| `size` | The [size](https://developer.apple.com/documentation/coregraphics/cgsize?language=objc) of the banner object. The minimum supported size is 320 pixels by 50 pixels. |
+
+**Note**: Using `UADSBannerView` to call a banner ad attempts to load content once, with no refreshing. If the banner returns no fill, you may destroy it and create a new one to try again. Unity recommends this method for mediated customers.
+
+#### load
+```
+-(void)load;
+```
+
+The basic method for requesting an ad for the banner.
+
+## Enums
+#### UnityAdsPlacementState
+```
+typedef NS_ENUM(NSInteger, UnityAdsPlacementState)
+```
+The enumerated states of an Ad Unit.
+
+| **Value** | **Description** |
+| --------- | --------------- |
+| `kUnityAdsPlacementStateReady` | The Ad Unit is ready to show ads. |
+| `kUnityAdsPlacementStateNotAvailable` | The Ad Unit is not available. |
+| `kUnityAdsPlacementStateDisabled` | The Ad Unit was disabled. |
+| `kUnityAdsPlacementStateWaiting` | The Ad Unit is waiting to be ready. |
+| `kUnityAdsPlacementStateNoFill` | The Ad Unit has no ad to show. |
+
+### UnityAdsFinishState
 ```
 typedef NS_ENUM(NSInteger, UnityAdsFinishState)
 ```
+
+The enumerated states of the user’s interaction with the ad. The SDK passes this value to the [`unityAdsDidFinish`](#unityadsdidfinish) callback method when the ad completes.
 
 | **Value** | **Description** |
 | --------- | --------------- |
 | `kUnityAdsFinishStateError` | Indicates that the ad failed to complete due to a Unity error. |
 | `kUnityAdsFinishStateSkipped` | Indicates that the user skipped the ad. |
-| `kUnityAdsFinishStateCompleted` | Indicates that the user successfully finished watching the ad. |
+| `kUnityAdsFinishStateCompleted` | Indicates that the ad finished playing. |
 
-#### UnityAdsPlacementState
-The enumerated states of a Unity Ads [Placement](https://unityads.unity3d.com/help/monetization/placements).
+### UnityAdsInitializationError
+```
+typedef NS_ENUM (NSInteger, UnityAdsInitializationError)
+```
 
-```
-typedef NS_ENUM(NSInteger, UnityAdsPlacementState)
-```
+The enumerated reasons for SDK initialization to fail.
 
 | **Value** | **Description** |
 | --------- | --------------- |
-| `kUnityAdsPlacementStateReady` | The Placement is ready to show ads. |
-| `kUnityAdsPlacementStateNotAvailable` | The Placement is not available. |
-| `kUnityAdsPlacementStateDisabled` | The Placement was disabled. |
-| `kUnityAdsPlacementStateWaiting` | The Placement is waiting to be ready. |
-| `kUnityAdsPlacementStateNoFill` | The Placement has no advertisements to show. |
+| `kUnityInitializationErrorInternalError` | An error occurred due to the environment or internal services. |
+| `kUnityInitializationErrorInvalidArgument` | An error occurred due to invalid arguments in the `Initialize` method. |
+| `kUnityInitializationErrorAdBlockerDetected` | An error occurred due to a URL being blocked. |
 
-Retrieve the `UnityAdsPlacementState` value with the following function: 
-
+### UnityAdsLoadError
 ```
-+ (UnityAdsPlacementState)getPlacementState:(NSString *)placementId;
+typedef NS_ENUM (NSInteger, UnityAdsLoadError)
 ```
 
-#### UnityAdsError
-The enumerated causes of a Unity Ads error. 
+The enumerated reasons for an Ad Unit failing to load.
+
+| **Value** | **Description** |
+| --------- | --------------- |
+| `kUnityAdsLoadErrorInitializeFailed` | The ad failed to load due to the SDK not being initialized. |
+| `kUnityAdsLoadErrorInternal` | The ad failed to load due to an internal Unity Ads service error. |
+| `kUnityAdsLoadErrorInvalidArgument` | The ad failed to load due to invalid arguments in the `Load` method. |
+| `kUnityAdsLoadErrorNoFill` | The ad failed to load because no content was available from the network. |
+| `kUnityAdsLoadErrorTimeout` | The ad failed to load within the specified timeframe. |
+
+### UnityAdsShowCompletionState
+```
+typedef NS_ENUM (NSInteger, UnityAdsShowCompletionState)
+```
+
+The enumerated causes for the ad to have finished. 
+
+| **Value** | **Description** |
+| --------- | --------------- |
+| `kUnityShowCompletionStateSkipped` | Indicates that the user skipped the ad. |
+| `COMPLETED` | Indicates that the ad played in its entirety. This typically indicates that the user can be rewarded for watching the full ad. |
+| `kUnityShowCompletionStateCompleted` | The cause of the ad finishing is unknown. |
+
+### UnityAdsShowError
+```
+typedef NS_ENUM (NSInteger, UnityAdsShowError)
+```
+
+The enumerated reasons for an Ad Unit failing to show.
+
+| **Value** | **Description** |
+| --------- | --------------- |
+| `kUnityShowErrorNotInitialized` | The ad failed to show due to the SDK not being initialized. |
+| `kUnityShowErrorNotReady` | The ad failed to show because the Ad Unit was not ready. |
+| `kUnityShowErrorVideoPlayerError` | The ad failed to show because of a media player error. |
+| `kUnityShowErrorInvalidArgument` | The ad failed to show due to invalid arguments in the `Show` method. |
+| `kUnityShowErrorNoConnection` | The ad failed to show because of an internet connection error. |
+| `kUnityShowErrorAlreadyShowing` | The ad failed to show because an ad was already showing. |
+| `kUnityShowErrorInternalError` | The ad failed to show due to an internal Unity Ads service error. |
+
+### UnityAdsError
+```
+typedef NS_ENUM (NSInteger, UnityAdsError)
+```
+
+The enumerated causes of a Unity Ads error emitted through the [`unityAdsDidError`](#unityadsdiderror) callback. 
 
 | **Value** | **Description** |
 | --------- | --------------- |
@@ -232,537 +307,223 @@ The enumerated causes of a Unity Ads error.
 | `kUnityAdsErrorFileIoError` | An error occurred due to inability to read or write a file. |
 | `kUnityAdsErrorDeviceIdError` |  An error occurred due to a bad device identifier. |
 | `kUnityAdsErrorShowError` | An error occurred when attempting to show an ad. |
-| `kUnityAdsErrorInternalError` | An internal Unity Ads service error occurred. |
+| `kUnityAdsErrorInternalError` | An internal Unity Ads service error occurred. | 
 
-#### UnityAdsLoadError
-The enumerated causes of an ad failing to load. 
-
-| **Value** | **Description** |
-| --------- | --------------- |
-| `kUnityAdsLoadErrorInitializeFailed` | The SDK is not properly initialized. |
-| `kUnityAdsLoadErrorInvalidArgument` | Load failed due to invalid parameters. |
-| `kUnityAdsLoadErrorNoFill` | No ad content was available to load. |
-| `kUnityAdsLoadErrorInternal` | An internal Unity Ads service error occurred. |
-| `kUnityAdsLoadErrorTimeout` | The ad did not load within a specified timeframe. |
-
-#### UnityAdsShowError
-The enumerated causes of an ad failing to show. 
+### UnityAdsBannerPosition
+The enumerated positions you can set as an anchor for banner ads.
 
 | **Value** | **Description** |
 | --------- | --------------- |
-| `kUnityShowErrorNotInitialized` | The SDK is not properly initialized. |
-| `kUnityShowErrorNotReady` | The Placement was not ready to show an ad. |
-| `kUnityShowErrorAlreadyShowing` | An ad is already showing in the specified Placement. |
-| `kUnityShowErrorVideoPlayerError` | An error occured related to the media player. |
-| `kUnityShowErrorInvalidArgument` | Show failed due to invalid parameters. |
-| `kUnityShowErrorNoConnection` | An error occured due to the device's internet connection. |
-| `kUnityShowErrorInternalError` | An internal Unity Ads service error occurred. |
+| `kUnityAdsBannerPositionTopLeft` | Anchor the banner to the top-left of the screen. |
+| `kUnityAdsBannerPositionTopCenter` | Anchor the banner to the top-center of the screen. |
+| `kUnityAdsBannerPositionTopRight` | Anchor the banner to the top-right of the screen. |
+| `kUnityAdsBannerPositionBottomLeft` | Anchor the banner to the bottom-left of the screen. |
+| `kUnityAdsBannerPositionBottomCenter` | Anchor the banner to the bottom-center of the screen. |
+| `kUnityAdsBannerPositionBottomRight` | Anchor the banner to the bottom-right of the screen. |
+| `kUnityAdsBannerPositionCenter` | Anchor the banner to the center of the screen. |
+| `kUnityAdsBannerPositionNone` | Do not anchor the banner. |
 
-## UADSBannerView
-Use this namespace to [implement banner ads](https://unityads.unity3d.com/help/ios/integration-guide-ios#banner-ads). Unity Ads version 3.3 and above supports multiple banner instances through a single Placement.
-
+## Delegates
+### UnityAdsInitializationDelegate
 ```
-@interface UADSBannerView : UIView
-```
-
-### Methods
-#### initWithPlacementId 
-Implements a banner view using a Placement ID and banner size. Call `initWithPlacementId` to initialize the object, then `load` to load ad content. Note that the banner object accesses lifecycle events through its [`UADSBannerViewDelegate` listener](#uadsbannerviewdelegate). 
-
-```
--(instancetype)initWithPlacementId:(NSString *)placementId size:(CGSize)size;
+@protocol UnityAdsInitializationDelegate <NSObject>
+- (void)initializationComplete;
+- (void)initializationFailed: (UnityAdsInitializationError)error withMessage: (NSString *)message;
+@end
 ```
 
-| **Parameter** | **Type** | **Description** |
-| ------------ | -------- | --------------- |
-| `placementId` | NSString | The banner's [Placement ID](https://unityads.unity3d.com/help/monetization/placements#placement-settings) (located on the [developer dashboard](https://operate.dashboard.unity3d.com/)). |
-| `size` | [`CGSize`](https://developer.apple.com/documentation/coregraphics/cgsize?language=objc) | The size of the banner object. The minimum supported size is 320 pixels by 50 pixels. |
+Implement this delegate to handle [`initialize`](#initialize) results.
 
-**Note**: Using `UADSBannerView` to call a banner ad attempts to load content once, with no refreshing. If the banner returns no fill, you may destroy it and create a new one to try again. Unity recommends this method for mediated partners.
+#### initializationComplete
+This callback method handles logic for the SDK successfully initializing.
 
-#### load
-The basic method for requesting an ad for the banner.
+#### initializationFailed
+This callback method handles logic for the SDK failing to initialize.
 
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| [`error`](#unityadsinitializationerror) | The `UnityAdsInitializationError` that caused initialization to fail. |
+| `message` | A message associated with the error. |
+
+### UnityAdsLoadDelegate
 ```
--(void)load;
+@protocol UnityAdsLoadDelegate <NSObject>
+- (void)unityAdsAdLoaded: (NSString *)adUnitId;
+- (void)unityAdsAdFailedToLoad: (NSString *)adUnitId
+                     withError: (UnityAdsLoadError)error
+                   withMessage: (NSString *)message;
+@end
 ```
 
-### Delegates
-#### UADSBannerViewDelegate
-A `UADSBannerView` delegate that grants access to banner lifecycle events.
+Implement this delegate to handle load results.
 
+#### unityAdsAdLoaded
+This callback method handles logic for the Ad Unit successfully loading.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) that loaded content. |
+
+#### unityAdsAdFailedToLoad
+This callback method handles logic for the Ad Unit failing to load.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) that failed to load content. |
+| [`error`](#unityadsloaderror) | The `UnityAdsLoadError` that caused the load to fail. |
+| `message` | A message associated with the error. |
+
+### UnityAdsShowDelegate
+```
+@protocol UnityAdsShowDelegate <NSObject>
+- (void)unityAdsShowComplete: (NSString *)adUnitId withFinishState: (UnityAdsShowCompletionState)state;
+- (void)unityAdsShowFailed: (NSString *)adUnitId withError: (UnityAdsShowError)error withMessage: (NSString *)message;
+- (void)unityAdsShowStart: (NSString *)adUnitId;
+- (void)unityAdsShowClick: (NSString *)adUnitId;
+@end
+```
+
+Implement this delegate to handle show results.
+
+#### unityAdsShowComplete
+This callback method handles logic for the ad finishing. 
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) showing the content. |
+| [`state`](#unityadsshowcompletionstate) | Indicates whether the ad was skipped or completed. |
+
+#### unityAdsShowStart
+This callback method handles logic for the ad starting to play.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) showing the content. |
+
+#### unityAdsShowClick
+This callback method handles logic for the user clicking on the ad.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) showing the content. |
+
+#### unityAdsShowFailed
+This callback method handles logic for the Ad Unit failing to show.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) that failed to show content. |
+| [`error`](#unityadsshowerror) | The `UnityAdsShowError` that caused the show to fail. |
+| `message` | A message associated with the error. |
+
+### UnityAdsDelegate
+```
+@protocol UnityAdsDelegate <NSObject>
+- (void)unityAdsReady: (NSString *)adUnitId;
+- (void)unityAdsDidError: (UnityAdsError)error withMessage: (NSString *)message;
+- (void)unityAdsDidStart: (NSString *)adUnitId;
+- (void)unityAdsDidFinish: (NSString *)adUnitId
+          withFinishState: (UnityAdsFinishState)state;
+@end
+```
+
+Implement this delegate to handle various states of an ad. Implement this listener in your script to define logic for [rewarded ads](https://unityads.unity3d.com/help/ios/integration-guide-ios#rewarded-video-ads).
+
+#### unityAdsReady
+Specify logic for ad content being ready to display through a specified Ad Unit.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) that is ready. |
+
+#### unityAdsDidError
+Specify logic for ad content failing to display due to an error.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| [`error`](#unityadserror) | The `UnityAdsError` that caused the error. |
+| `message` | A message associated with the error. |
+
+#### unityAdsDidStart
+Specify logic for the player triggering an ad to show.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) that is showing the ad. |
+
+#### unityAdsDidFinish
+Specify logic for the player watching the ad in its entirety.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) that finished showing. |
+| [`state`](#unityadsfinishstate) | The resulting user event of the ad showing. |
+
+### UADSBannerDelegate
 ```
 @protocol UADSBannerViewDelegate <NSObject>
 
 @optional
--(void)bannerViewDidLoad:(UADSBannerView *)bannerView; 
--(void)bannerViewDidClick:(UADSBannerView *)bannerView;
-- (void)bannerViewDidLeaveApplication:(UADSBannerView *)bannerView;
-- (void)bannerViewDidError:(UADSBannerView *)bannerView error:(UADSBannerError *)error;
+- (void)bannerViewDidLoad: (UADSBannerView *)bannerView;
+- (void)bannerViewDidClick: (UADSBannerView *)bannerView;
+- (void)bannerViewDidLeaveApplication: (UADSBannerView *)bannerView;
+- (void)bannerViewDidError: (UADSBannerView *)bannerView error: (UADSBannerError *)error;
+
 @end
 ```
 
-| **Delegate method** | **Description** | 
-| -------------------- | --------------- |
-| `bannerViewDidLoad` | Called when the Unity banner finishes loading an ad. The view parameter references the banner that should be inserted into the view hierarchy. |
-| `bannerViewDidClick` | Called when the Unity banner is clicked. |
-| `bannerViewDidLeaveApplication` | Called when the banner links outside the application. |
-| `bannerViewDidError` | Called when an error occurs showing the banner. |
+This delegate provides callbacks from Unity Ads Banner events.
 
-### Classes
-#### UADSBannerError
-An object extending NSError containing an error code and message.
+#### bannerViewDidLoad
+This callback fires when the banner successfully loaded ad content.
 
-```
-@interface UADSBannerError : NSError
-- (instancetype)initWithCode:(UADSBannerErrorCode)code userInfo:(nullable NSDictionary<NSErrorUserInfoKey, id> *)dict;
-@end
-```
+#### bannerViewDidClick
+This callback fires when the user clicked the banner ad.
 
-#### UADSBannerErrorCode
-An enum representing an error encountered during the banner lifecycle.
+#### bannerViewDidLeaveApplication
+This callback fires when the banner closed because the user quit the application.
 
-```
-typedef NS_ENUM(NSInteger, UADSBannerErrorCode) {
-    UADSBannerErrorCodeUnknown = 0,
-    UADSBannerErrorCodeNativeError = 1,
-    UADSBannerErrorCodeWebViewError = 2,
-    UADSBannerErrorCodeNoFillError = 3
-};
-```
-
-## UnityAdsBanner (deprecated)
-Use this namespace to [implement banner ads](https://unityads.unity3d.com/help/ios/integration-guide-ios#banner-ads).
-
-**Note**: This API, along with all its methods and classes, has been deprecated in favor of [`UADSBannerView`](#uadsbannerview).
-
-### Methods
-#### loadBanner (deprecated)
-The basic method for loading banner ad content. You can adjust this function with several parameters, depending on your needs.
-
-| **Method** | **Description** |
-| ------ | ----------- |
-| `+ (void)loadBanner;` | Loads the banner ad with the default Placement ID. |
-| `+ (void)loadBanner:(NSString *)placementId;` | Loads the banner ad with a specific [Placement ID](https://unityads.unity3d.com/help/monetization/placements#placement-settings) (located on the [developer dashboard](https://operate.dashboard.unity3d.com/)). |
-
-For example:
-
-```
-- (void)loadBanner {
-    if ([UnityAds isReady:self.bannerPlacementId]) {
-        [UnityAdsBanner loadBanner:self.bannerPlacementId];
-    }
-}
-```
-
-#### setBannerPosition (deprecated)
-Sets the position of the banner ad, using the [`UnityAdsBannerPosition`](#unityadsbannerposition) enum.
-
-```
-+ (void)setBannerPosition:(UnityAdsBannerPosition)bannerPosition;
-```
-
-#### destroy (deprecated)
-Destroys the banner ad, removing it from the view hierarchy and hiding it from the player.
-
-```
-+ (void)destroy;
-```
-
-### Interfaces
-#### UnityAdsBannerDelegate (deprecated)
-Implement this interface to handle various banner states. The listener delegate includes the following methods:
-
-```
-@protocol UnityAdsBannerDelegate <NSObject>
-- (void)unityAdsBannerDidLoad:(NSString *)placementId view: (UIView *)view;
-- (void)unityAdsBannerDidUnload:(NSString *)placementId;
-- (void)unityAdsBannerDidShow:(NSString *)placementId;
-- (void)unityAdsBannerDidClick:(NSString *)placementId;
-- (void)unityAdsBannerDidHide:(NSString *)placementId;
-- (void)unityAdsBannerDidError:(NSString *)message;
-@end
-```
-
-**Note**: Unity recommends implementing all of these methods in your code, even if you don’t use them all.
-
-| **Interface method** | **Description** | 
-| -------------------- | --------------- |
-| `unityAdsBannerDidLoad` | Called when the Unity banner finishes loading an ad. The view parameter references the banner that should be inserted into the view hierarchy. For example:<br><br><pre>- (void)unityAdsBannerDidLoad:(NSString *)placementId view:(UIView *view {<br>&nbsp;&nbsp;// Store the bannerView for later:<br>&nbsp;&nbsp;self.bannerView = view;<br>&nbsp;&nbsp;// Add the banner into your view hierarchy:<br>&nbsp;&nbsp;[self.view addSubview:self.bannerView];<br>}</pre> |
-| `unityAdsBannerDidUnload` | Called when ad content is unloaded from the banner, and references to its view should be removed. |
-| `unityAdsBannerDidShow` | Called when the Unity banner is shown for the first time and visible to the user. |
-| `unityAdsBannerDidClick` | Called when the Unity banner is clicked. |
-| `unityAdsBannerDidHide` | Called when the Unity banner is hidden. |
-| `unityAdsBannerDideError` | Called when an error occurs showing the banner. |
-
-You can set or retrieves the assigned `UnityAdsBannerDelegate` for Unity Ads to send banner callbacks to, using the following methods:
-
-```
-+ (void)setDelegate:(id <UnityAdsBannerDelegate>)delegate;
-```
-
-```
-+ (nullable id <UnityAdsBannerDelegate>)getDelegate;
-```
-
-### Enums
-#### UnityAdsBannerPosition (deprecated)
-The enumerated positions you can set as an anchor for banner ads.
-
-```
-typedef NS_ENUM(NSInteger, UnityAdsBannerPosition) {
-    kUnityAdsBannerPositionTopLeft,
-    kUnityAdsBannerPositionTopCenter,
-    kUnityAdsBannerPositionTopRight,
-    kUnityAdsBannerPositionBottomLeft,
-    kUnityAdsBannerPositionBottomCenter,
-    kUnityAdsBannerPositionBottomRight,
-    kUnityAdsBannerPositionCenter,
-    kUnityAdsBannerPositionNone
-};
-```
-
-## UnityMonetization
-Use this namespace to [implement ads](https://unityads.unity3d.com/help/ios/integration-guide-ios#integration-for-personalized-placements) for use with [Personalized Placements](https://unityads.unity3d.com/help/ios/personalized-placements-ios).
-
-```
-#import <UnityAds/UnityMonetization.h>
-```
-
-### Methods
-#### initialize
-Initializes Unity Ads in your game at run time. To avoid errors, initialization should occur early in the game’s run-time lifecycle, preferably at boot. Initialization must occur prior to showing ads.
-
-```
-+ (void)initialize:(NSString *)gameId delegate:(nullable id <UnityMonetizationDelegate>)delegate testMode:(BOOL)testMode;
-```
+#### bannerViewDidError
+This callback fires when `UnityAdsBanner` encounters an error.
 
 | **Parameter** | **Description** |
 | ------------- | --------------- |
-| `gameID` | The Game ID for your Project [found on the developer dashboard](https://unityads.unity3d.com/help/resources/dashboard-guide#game-ids). |
-| `delegate` | The listener delegate for [`UnityMonetizationDelegate`](#unitymonetizationdelegate) callbacks. |
-| `testMode` | Indicates whether the game is in test mode. When `testMode` is `true`, you will only see test ads. When `testMode` is `false`, you will see live ads. It is important to use test mode prior to launching your game, to avoid being flagged for fraud. |
+| [`error`](#uadsbannererror) | The `UADSBannerError` that caused the error. |
 
-#### isReady
-Checks whether a [`UMONPlacementContent`](#umonplacementcontent) object is ready for the given Placement. Returns `YES` if content is ready, and `NO` if it isn’t.
-
+ ### UADSBannerAdRefreshViewDelegate 
 ```
-+ (BOOL)isReady:(NSString *)placementId;
-```
+@protocol UADSBannerAdRefreshViewDelegate <NSObject>
 
-### Interfaces
-#### UnityMonetizationDelegate
-An interface for handling various states of [`UMONPlacementContent`](#umonplacementcontent) objects. The interface has the following methods:
-
-```
-@protocol UnityMonetizationDelegate <UnityServicesDelegate>
-- (void)placementContentReady:(NSString *)placementId
-    placementContent:(UMONPlacementContent *)decision;
-
-- (void)placementContentStateDidChange:(NSString *)placementId
-    placementContent:(UMONPlacementContent *)placementContent
-        previousState:(UnityMonetizationPlacementContentState)previousState
-            newState:(UnityMonetizationPlacementContentState)newState;
+@optional
+- (void)unityAdsRefreshBannerDidLoad: (UADSBannerAdRefreshView *)bannerAdRefreshView;
+- (void)unityAdsRefreshBannerDidNoFill: (UADSBannerAdRefreshView *)bannerAdRefreshView;
+- (void)unityAdsRefreshBannerDidShow: (UADSBannerAdRefreshView *)bannerAdRefreshView;
+- (void)unityAdsRefreshBannerDidHide: (UADSBannerAdRefreshView *)bannerAdRefreshView;
+- (void)unityAdsRefreshBannerDidClick: (UADSBannerAdRefreshView *)bannerAdRefreshView;
+- (void)unityAdsRefreshBannerDidError: (UADSBannerAdRefreshView *)bannerAdRefreshView message: (NSString *)message;
 @end
-```
+``` 
 
+This delegate provides callbacks from Unity Ads Refresh Banner events.
 
-| **Interface method** | **Description** | 
-| -------------------- | --------------- |
-| `placementContentReady` | Notifies you that a `UMONPlacementContent` object is available for a given Placement and is ready to show. |
-| `placementContentStateDidChange` | Notifies you when the readied `UMONPlacementContent` object’s status has changed due to a refresh. | 
+#### unityAdsRefreshBannerDidLoad
+Called when the banner is loaded and ready to be placed in the view hierarchy.
 
-Example `UnityMonetizationDelegate` implementation:
+#### unityAdsRefreshBannerDidNoFill
+Called when no ad content is available for the banner.
 
-```
-@interface MyMonetizationDelegate <UnityMonetizationDelegate>
-@end
+#### unityAdsRefreshBannerDidShow
+Called when the banner is visible to the user.
 
-@implementation MyMonetizationDelegate
-- (void)placementContentReady:(NSString *)placementId
-    placementContent:(UMONPlacementContent *)placementContent {
-    if ([placementId isEqualToString:@"video"]) {
-        self.interstitial = placementContent;
-    } else if ([placementId isEqualToString:@"rewardedVideo"]) {
-        self.rewardedVideo = placementContent;
-    }
-}
+#### unityAdsRefreshBannerDidHide
+Called when the banner is hidden to the user.
 
-- (void)placementContentStateDidChange:(NSString *)placementId
-    placementContent:(UMONPlacementContent *)decision
-        previousState:(UnityMonetizationPlacementContentState)previousState
-            newState:(UnityMonetizationPlacementContentState)newState {
-    if (newState != kPlacementContentStateReady) {
-        // Disable showing ads because content isn't ready anymore
-    }
-}
-@end
-```
+#### unityAdsRefreshBannerDidClick
+Called when the user clicked the banner ad.
 
-#### UMONShowAdDelegate
-Implement this delegate to provide the `unityAdsDidFinish` callback method for a video ad’s [`UnityAdsFinishState`](#unityadsfinishstate). The interface has the following methods:  
+#### unityAdsRefreshBannerDidError
+Called when `UnityAdsBanner` encounters an error.
 
-```
-@protocol UMONShowAdDelegate <NSObject>
-- (void)unityAdsDidStart:(NSString*)placementId;
-- (void)unityAdsDidFinish:(NSString*)placementId withFinishState:(UnityAdsFinishState)finishState;
-@end
-```
-
-| **Interface method** | **Description** | 
-| -------------------- | --------------- |
-| `unityAdsDidStart` | Handles logic for the player triggering an ad to play. |
-| `unityAdsDidFinish` | Implement this method to provide logic for handling whether the ad was completed, skipped, or errored out, depending on the [finish state](#unityadsfinishstate). |
-
-### Classes
-#### UMONPlacementContent
-A class representing monetization content that your [Placement](https://unityads.unity3d.com/help/monetization/placements) can display. 
-
-Associated methods:
-
-| **Method** | **Description** |
-| ---------- | --------------- |
-| `- (BOOL)isReady` | Returns `YES` if the `UMONPlacementContent` object is ready to display, and `NO` if it isn’t. |
-| `- (NSString)getType;` | Returns the type of `UMONPlacementContent` available to display. The following string values are valid:<br><br><ul><li>Refers to video ad content using the [`UMONShowAdPlacementContent`](#umonshowadplacementcontent) class extension.</li><li>Refers to IAP Promo content using the [`UMONPromoAdPlacementContent`](#umonpromoadplacementcontent) class extension.</li><li>`NO_FILL` refers to a lack of `UMONPlacementContent` available for the specified Placement.</li></ul> |
-
-#### UMONRewardablePlacementContent
-Extends the `UMONPlacementContent` class with functionality to support rewarded content.
-
-Associated methods:
-
-| **Method** | **Description** |
-| ---------- | --------------- |
-| `- (BOOL)isRewarded` | Returns `YES` if the `UMONPlacementContent` is rewarded, and `NO` if it isn’t. |
-
-#### UMONShowAdPlacementContent
-Extends the `UMONRewardablePlacementContent` class with functionality to support video ad content.
-
-| **Method** | **Description** |
-| ---------- | --------------- |
-| `- (void)show:(UIViewController *)viewController withDelegate:(id <UMONShowAdDelegate>)delegate;` | Displays the available `UMONShowAdPlacementContent`. Implement a [`UMONShowAdDelegate`](#umonshowaddelegate) delegate to define how this function responds to each ad [finish state](#unityadsfinishstate).
-
-#### UMONPromoAdPlacementContent
-Extends the `UMONShowAdPlacementContent` class, providing functionality for [IAP Promo](https://docs.unity3d.com/Manual/IAPPromo.html) content. For more information, see documentation on [Native Promos](https://unityads.unity3d.com/help/beta/native-promo).
-
-### Enums
-#### UnityAdsFinishState
-An enum representing the final state of an ad when finished. Use it to handle reward cases.
-
-| **Value** | **Description** |
-| ----- | ----------- |
-| `kUnityAdsFinishStateCompleted` | The player viewed the ad in its entirety. |
-| `kUnityAdsFinishStateSkipped` | The player skipped the ad before it played in its entirety. |
-| `kUnityAdsFinishStateError` | The ad failed to load. |
-
-Example `unityAdsDidFinish` implementation:
-
-```
-- (void)unityAdsDidFinish:(NSString *)placementId withFinishState:(UnityAdsFinishState)finishState {
-
-    NSLog (@"UnityAds FINISH: %@", placementId);
-
-    if (finishState == kUnityAdsFinishStateCompleted && [placementId isEqualToString: @"rewardedVideo"]) {
-        // Reward the player
-        ((UMONShowAdPlacementContent *) self.rewardedContent).rewarded = YES;
-        NSLog (@"Reward the player");
-    }
-}
-```
-
-## USRVUnityPurchasing
-This class manages [purchasing adapters](https://unityads.unity3d.com/help/ios/purchasing-integration-ios), which are interfaces for the SDK to retrieve the information it needs from your custom IAP implementation.
-
-```
-@interface USRVUnityPurchasing: NSObject
-+ (void)setDelegate:(id<USRVUnityPurchasingDelegate>)delegate;
-+ (nullable id<USRVUnityPurchasingDelegate>)getDelegate;
-@end
-```
-
-### Methods
-#### UnityPurchasingTransactionCompletionHandler
-Your custom game logic for handling a successful transaction, used in a `USVRUnityPurchasingDelegate`'s `purchaseProduct` method.
-
-#### UnityPurchasingTransactionErrorHandler
-Your custom game logic for handling a failed transaction. The function takes a [`UPURTransactionDetails`](#upurtransactiondetails) object. In the example below, a failed transaction calls `UnityPurchasingTransactionErrorHandler`, which returns a [`UPURTransactionError`](#upurtransactionerror) enum.
-
-### Interfaces
-#### USVRUnityPurchasingDelegate
-An interface for implementing a custom purchasing solution that's compatible with [IAP Promo](https://docs.unity3d.com/Manual/IAPPromo.html). The interface has the following methods:
-
-```
-typedef void (^UnityPurchasingLoadProductsCompletionHandler) (NSArray<UPURProduct*>*);
-typedef void (^UnityPurchasingTransactionCompletionHandler) (UPURTransactionDetails*);
-typedef void (^UnityPurchasingTransactionErrorHandler) (UPURTransactionError, NSException*);
-
-@protocol USRVUnityPurchasingDelegate
-- (void)loadProducts:(UnityPurchasingLoadProductsCompletionHandler)completionHandler;
-- (void)purchaseProduct:(NSString *)productId 
-
-    completionHandler:(UnityPurchasingTransactionCompletionHandler)completionHandler
-
-        errorHandler:(UnityPurchasingTransactionErrorHandler)errorHandler
-            userInfo:(nullable NSDictionary *)extras;
-@end
-```
-
-| **Interface method** | **Description** | 
-| -------------------- | --------------- |
-| `loadProducts` | The SDK calls this to retrieve the list of available Products. It uses the `UnityPurchasingProductsCompletionHandler` interface, which takes a [`UPURProduct`](#upurproduct) object to register your Products (example below). |
-| `purchaseProduct` | The SDK calls this when a user clicks the buy button for a promotional asset. Unity passes the purchased Product’s ID to your in-app purchasing system. The function uses the [`UnityPurchasingTransactionCompletionHandler`](#unitypurchasingtransactioncompletionhandler) and [`UnityPurchasingTransactionErrorHandler`](#unitypurchasingtransactionerrorhandler) functions to handle the purchase’s success or failure according to your implementation. | 
-
-Example of an implemented `loadProducts` function:  
-
-```
-- (void)loadProducts:(UnityPurchasingLoadProductsCompletionHandler)completionHandler {
-
-    completionHandler (@[[UPURProduct build:^(UPURProductBuilder *builder){
-        builder.productId = @"100BronzeCoins";
-        builder.localizedTitle = @"100 Bronze Coins";
-        builder.localizedPriceString = @"$1.99";
-        builder.localizedPrice = [NSDecimalNumber decimalNumberWithString:@"1.99"];
-        builder.isoCurrencyCode = @"USD";
-        builder.localizedDescription = @"Awesome Bronze Coins available for a low price!";
-        builder.productType = @"Consumable";
-    }]]);
-}
-```
-
-Example `purchaseProduct` implementation:
-```
-- (void)purchaseProduct:(NSString *)productId completionHandler:(UnityPurchasingTransactionCompletionHandler)completionHandler errorHandler:(UnityPurchasingTransactionErrorHandler)errorHandler userInfo:(nullable NSDictionary *)extras {
-    thirdPartyPurchasing.purchase (productId); // Generic developer purchasing function
-   
-    // If purchase succeeds:
-    completionHandler ([UPURTransactionDetails build: ^(UPURTransactionDetailsBuilder *builder) {
-        builder.productId = productId;
-        builder.transactionId = thirdPartyPurchasing.transactionId;
-        builder.currency = @"USD";
-        builder.price = [NSDecimalNumber decimalNumberWithString: @"1.99"];
-        builder.receipt = @"{\n\"data\": \"{\\\"Store\\\":\\\"fake\\\",\\\"TransactionID\\\":\\\"ce7bb1ca-bd34-4ffb-bdee-83d2784336d8\\\",\\\"Payload\\\":\\\"{ \\\\\\\"this\\\\\\\": \\\\\\\"is a fake receipt\\\\\\\" }\\\"}\"\n}";
-    }]);
-    
-    // If purchase fails:
-    errorHandler (kUPURTransactionErrorNetworkError, nil);
-}
-@end
-```
-
-#### UMONNativePromoAdapter
-This interface provides access methods for handling user interaction with [promotional assets](https://unityads.unity3d.com/help/beta/native-promo). Use these methods to pass in your custom assets and define expected behavior. Pass a [`UMONPromoAdPlacementContent`](#umonpromoadplacementcontent) object through the `initWithPromo` function to create a new adapter. For example:
-
-```
-`self.nativePromoAdapter = [[UMONNativePromoAdapter alloc] initWithPromo: placementContent];`
-```
-
-| **Interface method** | **Description** | 
-| -------------------- | --------------- |
-| `- (void)promoDidShow: (UMONNativePromoShowType)showType;` | The SDK calls this function when the Promo displays. It should include your custom method for displaying promotional assets. You can pass a [`UMONNativePromoShowType`](#umonnativepromoshowtype) enum value to reference the preview type of your Promo asset. | 
-| `- (void)promoDidClose;` | The SDK calls this function when the player dismisses the Promo offer. | 
-| `- (void)promoDidClick;` | The SDK calls this function when the player clicks the button to purchase the Product. It should initiate the purchase flow. |
-
-Example `UMONNativePromoAdapter` implementation:
-
-```
-@interface ViewController: UIViewController <USRVUnityPurchasingDelegate>
-
-- (void)showPromo:(UMONPromoAdPlacementContent *)placementContent {
-    self.nativePromoAdapter = [[UMONNativePromoAdapter alloc] initWithPromo:placementContent];
-    UMONPromoMetaData *metaData = placementContent.metadata;
-    UPURProduct *product = metaData.premiumProduct;
-    NSString *price = (product == nil || product.localizedPriceString == nil) ? @"$0.99": product.localizedPriceString;
-    
-    self.nativePromoView.hidden = NO;
-    NSString *title = [NSString stringWithFormat: @"Buy for only %@", price];
-    [self.purchaseButton setTitle: title forState: UIControlStateNormal];
-    [self.nativePromoAdapter promoDidShow];    
-}
-
-// If the player clicked the purchase button:
-(IBAction)purchaseButtonTapped:(id)sender {
-    [self.nativePromoAdapter promoDidClick];
-    [self.nativePromoAdapter promoDidClose];
-    self.nativePromoView.hidden = YES;
-}
-
-// If the player closed the promotional asset:
-- (IBAction)promoCloseButtonTapped:(id)sender {
-    self.nativePromoView.hidden = YES;
-    [self.nativePromoAdapter promoDidClose];
-}
-```
-
-### Classes
-#### UPURProduct
-An IAP product converted into an object that the SDK can use for optimizing monetization.
-
-Set the following fields on the `@interface UPURProductBuilder:NSObject builder`, then call `+ (instancetype)build:(void (^) (UPURProductBuilder *))buildBlock` to construct the final object:
-
-| **Builder method** | **Param type** | **Description** |
-| ------------------ | -------------- | --------------- |
-| `productId` | `NSString` | An internal reference ID for the Product. |
-| `localizedTitle` | `NSString` | A consumer-facing name for the Product, for store UI purposes. |
-| `localizedPriceString` | `NSString` | A consumer-facing price string, including the currency sign, for store UI purposes. |
-| `localizedPrice` | `NSDecimalNumber` | The internal system value for the Product’s price. |
-| `isoCurrencyCode` | `NSString` | The [ISO code](https://en.wikipedia.org/wiki/ISO_4217) for the Product’s localized currency. |
-| `localizedDescription` | `NSString` | A consumer-facing Product description, for store UI purposes. |
-| `productType` | `NSString` | Unity supports _"Consumable"_, _"Non-consumable"_, and _"Subscription"_ Product types. |
-
-For more details on Product properties, see documentation on [defining Products](https://docs.unity3d.com/Manual/UnityIAPDefiningProducts.html).
-
-#### UPURTransactionDetails
-An IAP transaction receipt converted into an object that the SDK can use for optimizing monetization. 
-
-| **Property** | **Type** | **Description** |
-| ------------ | -------- | --------------- |
-| `productId` | NSString | An internal reference ID for the Product. |
-| `transactionId` | NSString | An internal reference ID for the transaction. |
-| `receipt` | NSString | The JSON fields from the [`appStoreReceiptURL`](https://developer.apple.com/library/archive/releasenotes/General/ValidateAppStoreReceipt/Chapters/ValidateRemotely.html) detailing the transaction. Encode the receipt as a JSON object containing [Store](#upurstore), TransactionID, and Payload. |
-| `price` | NSDecimalNumber | The internal system value for the Product’s price. |
-| `currency` | NSString | The [ISO code](https://en.wikipedia.org/wiki/ISO_4217) for the Product’s localized currency. |
-
-For more details, see Apple’s documentation on [In-App Purchase receipt fields](https://developer.apple.com/library/archive/releasenotes/General/ValidateAppStoreReceipt/Chapters/ReceiptFields.html#//apple_ref/doc/uid/TP40010573-CH106-SW1).
-
-### Enums
-#### UPURTransactionError
-An enum indicating the reason a transaction failed.
-
-```
-typedef NS_ENUM (NSInteger, UPURTransactionError) {
-    kUPURTransactionErrorNotSupported,
-    kUPURTransactionErrorItemUnavailable,
-    kUPURTransactionErrorUserCancelled,
-    kUPURTransactionErrorNetworkError,
-    kUPURTransactionErrorServerError,
-    kUPURTransactionErrorUnknownError
-};
-NSString *NSStringFromUPURTransactionError (UPURTransactionError);
-```
-
-#### UPURStore
-An enum indicating which store the transaction came from.
-
-```
-typedef NS_ENUM (NSInteger, UPURStore) {
-    kUPURStoreNotSpecified,
-    kUPURStoreGooglePlay,
-    kUPURStoreAmazonAppStore,
-    kUPURStoreCloudMoolah,
-    kUPURStoreSamsungApps,
-    kUPURStoreXiaomiMiPay,
-    kUPURStoreMacAppStore,
-    kUPURStoreAppleAppStore,
-    kUPURStoreWinRT,
-    kUPURStoreTizenStore,
-    kUPURStoreFacebookStore
-};
-NSString *NSStringFromUPURAppStore(UPURStore);
-```
-
-#### UMONNativePromoShowType
-The enumerated display types of a [Native Promo](https://unityads.unity3d.com/help/beta/native-promo) asset.
-
-| **Value** | **Description** |
-| --------- | --------------- |
-| `"FULL"` | Indicates a full promotional view. | 
-| `"PREVIEW"` | Indicates a minimized view that can expand to display the full Promo. |
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `message` | A message associated with the error. |

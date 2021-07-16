@@ -28,27 +28,13 @@ If you don't have a Unity Developer (UDN) account yet, create one [here](https:/
 
 Locate your Project’s Game ID by selecting your Project, then selecting **Project Settings** from the navigation bar. From the Project Settings page, go to the **Game IDs** section. Copy the **Google Play Store Game ID**, as you will need it to activate the Unity Ads service in your game.
 
-### Creating surfacing points in your game
-A surfacing point is an event in your game that will trigger ad content. These are represented by [legacy Placements](https://unityads.unity3d.com/help/monetization/placements) or [Ad Units](https://unityads.unity3d.com/help/monetization/ad-units-management). During Unity’s phased rollout of Ad Units, certain customers will use the legacy Placement system, while some customers will use the new Ad Units system. For more information about which applies to you, see documentation on the Ad Units [transitional period](https://unityads.unity3d.com/help/monetization/ad-units#transitional-period). 
-
-#### Creating legacy Placements
-Create and manage Placements from the [Monetize Dashboard](https://operate.dashboard.unity3d.com/) by selecting your Project, then selecting **Monetization** > **Placements** from the navigation bar.
-
-Click the **Add Placement** button to bring up the creation modal. Enter your Placement ID and select its type:
-
-* Select **Rewarded video** to allow players to opt-in to viewing ads in exchange for incentives. Rewarded Placements do not allow the player to skip the ad.
-* Select **Interstitial video** to show basic interstitial ads or promotional content. Interstitial Placements allow players to skip the ad after a specified period of time.
-* Select **Banner** to create a dedicated Banner ad Placement. 
-
-Every Unity Ads-enabled project has a (non-rewarded) ‘`video`’ and (rewarded) ‘`rewardedVideo`’ Placement by default. Feel free to use one of these for your first implementation if they suit your needs, or create your own.
-
-#### Creating Ad Units
-Create and manage Ad Units from the [Monetize Dashboard](https://operate.dashboard.unity3d.com/) by selecting your project, then selecting **Monetization** > **Ad Units** from the navigation bar.
+### Creating Ad Units in your game
+Ad Units are surfacing points that trigger ads in your game. Create Ad Units in the [Monetize Dashboard](https://operate.dashboard.unity3d.com/) by selecting your project, then selecting **Monetization** > **Ad Units** from the navigation bar.   
 
 Click the **Add Ad Unit** button to bring up the creation modal. Enter your Ad Unit ID and select its type:
 
 * Select **Rewarded video** to allow players to opt-in to viewing ads in exchange for incentives. Rewarded Ad Units do not allow the player to skip the ad.
-* Select **Interstitial video** to show basic interstitial ads or promotional content. Interstitial Placements allow players to skip the ad after a specified period of time.
+* Select **Interstitial video** to show basic interstitial ads or promotional content. Interstitial Ad Units allow players to skip the ad after a specified period of time.
 * Select **Banner** to create a dedicated Banner Ad Unit.
 
 Every Unity Ads-enabled project has one Ad Unit for each format (rewarded, interstitial, and banner) per platform by default. Feel free to use one of these for your first implementation if they suit your needs, or create your own.
@@ -106,17 +92,17 @@ public class InitializeAdsScript extends AppCompatActivity implements View.OnCli
     private class UnityAdsListener implements IUnityAdsListener {
 
         @Override
-        public void onUnityAdsReady (String surfacingId) {
+        public void onUnityAdsReady (String adUnitId) {
             // Implement functionality for an ad being ready to show.
         }
 
         @Override
-        public void onUnityAdsStart (String surfacingId) {
+        public void onUnityAdsStart (String adUnitId) {
             // Implement functionality for a user starting to watch an ad.
         }
 
         @Override
-        public void onUnityAdsFinish (String surfacingId, UnityAds.FinishState finishState) {
+        public void onUnityAdsFinish (String adUnitId, UnityAds.FinishState finishState) {
             // Implement functionality for a user finishing an ad.
         }
 
@@ -133,7 +119,7 @@ For the `initialize` function, the `myActivity` parameter is the current Android
 **Note**: You must implement each of the callback methods in the listener interface, even if they are empty functions for now. You will populate them with the appropriate logic where needed in the following sections. For more information on each listener callback method, see documentation on [`IUnityAdsListener` API](https://unityads.unity3d.com/help/android/api-android#iunityadslistener). 
 
 ### Interstitial display ads
-To display a full-screen interstitial ad using the Advertisements API, simply initialize the SDK and use the Show function with the desired Ad Unit or Placement ID.
+To display a full-screen interstitial ad using the Advertisements API, simply initialize the SDK and use the Show function with the desired Ad Unit ID.
 
 #### Interstitial ads example
 ```
@@ -144,7 +130,7 @@ public class ShowInterstitialAds extends AppCompatActivity implements View.OnCli
 
     private String unityGameID = "1234567";
     private Boolean testMode = true;
-    private String surfacingId = "video";
+    private String adUnitId = "video";
 
     @Override
     protected void onCreate (Bundle savedInstanceState) {
@@ -158,10 +144,10 @@ public class ShowInterstitialAds extends AppCompatActivity implements View.OnCli
         UnityAds.initialize (this, unityGameID, testMode);
     }
 
-    // Implement a function to display an ad if the surfacing is ready:
+    // Implement a function to display an ad if the Ad Unit is ready:
     public void DisplayInterstitialAd () {
-        if (UnityAds.isReady (surfacingId)) {
-            UnityAds.show (this, surfacingId);
+        if (UnityAds.isReady (adUnitId)) {
+            UnityAds.show (this, adUnitId);
         }
     }
 
@@ -169,17 +155,17 @@ public class ShowInterstitialAds extends AppCompatActivity implements View.OnCli
     private class UnityAdsListener implements IUnityAdsListener {
 
         @Override
-        public void onUnityAdsReady (String surfacingId) {
+        public void onUnityAdsReady (String adUnitId) {
             // Implement functionality for an ad being ready to show.
         }
 
         @Override
-        public void onUnityAdsStart (String surfacingId) {
+        public void onUnityAdsStart (String adUnitId) {
             // Implement functionality for a user starting to watch an ad.
         }
 
         @Override
-        public void onUnityAdsFinish (String surfacingId, UnityAds.FinishState finishState) {
+        public void onUnityAdsFinish (String adUnitId, UnityAds.FinishState finishState) {
             // Implement functionality for a user finishing an ad.
         }
 
@@ -198,15 +184,6 @@ Rewarding players for watching ads increases user engagement, resulting in highe
 
 To reward players for completing a video ad, use the `onUnityAdsFinish` listener callback method’s `FinishState` result to check if the user finished watching the ad and should be rewarded.
 
-**Important**: Rewarded ads require you to pass a surfacing point ID into the `Show` method and result callback methods. Customers using [Ad Units](https://unityads.unity3d.com/help/monetization/ad-units-management) and Unity as their exclusive ads provider must use **Ad Unit IDs**. All other customers must use **Placement IDs**.   
-
-| **Ad Units or legacy Placements** | **Ads provider** | **Surfacing point ID** | 
-| :-------------------------------- | :--------------- | :--------------------- |
-| Ad Units | Unity exclusive | Ad Unit ID |
-| Ad Units | 3rd-party mediated | Placement ID |
-| Legacy Placements | Unity exclusive | Placement ID |
-| Legacy Placements | 3rd-party mediated | Placement ID |
-
 #### Rewarded video example
 ```
 import com.unity3d.ads.IUnityAdsListener;
@@ -216,7 +193,7 @@ public class ShowRewardedAds extends AppCompatActivity implements View.OnClickLi
 
     private String unityGameID = "1234567";
     private Boolean testMode = true;
-    private String surfacingId = "rewardedVideo";
+    private String adUnitId = "rewardedVideo";
 
     @Override
     protected void onCreate (Bundle savedInstanceState) {
@@ -230,27 +207,27 @@ public class ShowRewardedAds extends AppCompatActivity implements View.OnClickLi
         UnityAds.initialize (this, unityGameID, testMode);
     }
 
-    // Implement a function to display an ad if the Ad Unit or Placement is ready:
+    // Implement a function to display an ad if the Ad Unit is ready:
     public void DisplayRewardedVideoAd () {
-        if (UnityAds.isReady (surfacingId)) {
-            UnityAds.show (this, surfacingId);
+        if (UnityAds.isReady (adUnitId)) {
+            UnityAds.show (this, adUnitId);
         }
     }
 
     // Implement the IUnityAdsListener interface methods:
     private class UnityAdsListener implements IUnityAdsListener {
 
-        public void onUnityAdsReady (String surfacingId) {
+        public void onUnityAdsReady (String adUnitId) {
             // Implement functionality for an ad being ready to show.
         }
 
         @Override
-        public void onUnityAdsStart (String surfacingId) {
+        public void onUnityAdsStart (String adUnitId) {
             // Implement functionality for a user starting to watch an ad.
         }
 
         @Override
-        public void onUnityAdsFinish (String surfacingId, UnityAds.FinishState finishState) {
+        public void onUnityAdsFinish (String adUnitId, UnityAds.FinishState finishState) {
             // Implement conditional logic for each ad completion status:
            if (finishState.equals(UnityAds.FinishState.COMPLETED) {
               // Reward the user for watching the ad to completion.
@@ -286,7 +263,7 @@ public class MainActivity extends AppCompatActivity {
 
     private String unityGameID = "1234567";
     private Boolean testMode = true;
-    private String surfacingId = "rewardedVideo";
+    private String adUnitId = "rewardedVideo";
     private Button rewardedButton;
 
     @Override
@@ -311,28 +288,28 @@ public class MainActivity extends AppCompatActivity {
         });
     }
 
-    // Implement a function to display an ad if the Ad Unit or Placement is ready:
+    // Implement a function to display an ad if the Ad Unit is ready:
     public void DisplayRewardedAd () {
-        if (UnityAds.isReady (surfacingId)) {
-            UnityAds.show (this, surfacingId);
+        if (UnityAds.isReady (adUnitId)) {
+            UnityAds.show (this, adUnitId);
         }
     }
 
     // Implement the IUnityAdsListener interface methods:
     private class UnityAdsListener implements IUnityAdsListener {
 
-        public void onUnityAdsReady (String surfacingId) {
+        public void onUnityAdsReady (String adUnitId) {
             // Implement functionality for an ad being ready to show.
             rewardedButton.setEnabled (true);
         }
 
         @Override
-        public void onUnityAdsStart (String surfacingId) {
+        public void onUnityAdsStart (String adUnitId) {
             // Implement functionality for a user starting to watch an ad.
         }
 
         @Override
-        public void onUnityAdsFinish (String surfacingId, UnityAds.FinishState finishState) {
+        public void onUnityAdsFinish (String adUnitId, UnityAds.FinishState finishState) {
             // Implement conditional logic for each ad completion status:
             if (finishState.equals(UnityAds.FinishState.COMPLETED)) {
                 // Reward the user for watching the ad to completion.
@@ -352,8 +329,8 @@ public class MainActivity extends AppCompatActivity {
 ```
 
 ## Banner ads
-### Placement configuration
-Banner ads require a specific type of dedicated banner Ad Unit or legacy Placement. 
+### Ad Unit configuration
+Banner ads require a specific type of dedicated banner Ad Unit. 
 
 ### app-ads.txt
 app-ads.txt is an IAB initiative to combat fraud and create transparency in the advertising ecosystem. Be sure to implement [app-ads.txt](https://unityads.unity3d.com/help/resources/app-ads-txt-support) as described. Otherwise, banner demand may be significantly decreased. 
@@ -380,7 +357,7 @@ public class MainActivity extends AppCompatActivity {
     String unityGameID = "3054608";
     Boolean testMode = true;
     Boolean enableLoad = true;
-    String surfacingId = "banner";
+    String adUnitId = "banner";
     // Listener for banner events:
     UnityBannerListener bannerListener = new UnityBannerListener();
     // This banner view object will be placed at the top of the screen:
@@ -411,7 +388,7 @@ public class MainActivity extends AppCompatActivity {
             public void onClick(View view) {
                 showTopBannerButton.setEnabled(false);
                 // Create the top banner view object:
-                topBanner = new BannerView(view.getContext(), surfacingId, new UnityBannerSize(320, 50));
+                topBanner = new BannerView(view.getContext(), adUnitId, new UnityBannerSize(320, 50));
                 // Set the listener for banner lifcycle events:
                 topBanner.setListener(bannerListener);
                 // Request a banner ad:
@@ -429,7 +406,7 @@ public class MainActivity extends AppCompatActivity {
             @Override
             public void onClick(View view) {
                 showBottomBannerButton.setEnabled(false);
-                bottomBanner = new BannerView(view.getContext(), surfacingId, new UnityBannerSize(320, 50));
+                bottomBanner = new BannerView(view.getContext(), adUnitId, new UnityBannerSize(320, 50));
                 bottomBanner.setListener(bannerListener);
                 bottomBannerView = findViewById(R.id.bottomBanner);
                 bottomBannerView.addView(bottomBanner);
@@ -465,7 +442,7 @@ public class MainActivity extends AppCompatActivity {
     }
 
     BannerView SetUpBanner(){
-        return new BannerView(this, surfacingId, new UnityBannerSize(320, 50));
+        return new BannerView(this, adUnitId, new UnityBannerSize(320, 50));
     }
 
     // Implement listener methods:

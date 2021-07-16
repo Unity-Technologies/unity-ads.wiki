@@ -4,326 +4,434 @@ Description:
 Sort: 5
 */
 
-## Overview
-This article documents API classes for the following namespaces:
+This article contains the following API documentation:
 
-* [`UnityAds`](#unityads)
-* [`BannerView`](#bannerview)
-* [`UnityMonetization`](#unitymonetization)
-* [`UnityPurchasing`](#unitypurchasing)
+**Classes**
+* [UnityAds](#unityads)
+* [BannerView](#bannerview)
+* [UnityBannerSize](#unitybannersize)
 
-For a comprehensive integration guide, click [here](https://unityads.unity3d.com/help/android/integration-guide-android).
+**Enums**
+* [PlacementState](#placementstate)
+* [FinishState](#finishstate)
+* [UnityAdsInitializationError](#unityadsinitializationerror)
+* [UnityAdsLoadError](#unityadsloaderror)
+* [UnityAdsShowError](#unityadsshowerror)
+* [UnityAdsShowCompletionState](#unityadsshowcompletionstate)
+* [UnityAdsShowError](#unityadsshowerror)
+* [UnityAdsError](#unityadserror)
 
-## UnityAds
+**Interfaces**
+* [IUnityAdsInitializationListener](#iunityadsinitializationlistener)
+* [IUnityAdsLoadListener](#iunityadsloadlistener)
+* [IUnityAdsShowListener](#iunityadsshowlistener)
+* [IUnityAdsListener](#iunityadslistener)
+
+## Classes
+### UnityAds
 Use this namespace to [implement basic ad content](https://unityads.unity3d.com/help/android/integration-guide-android), such as rewarded or non-rewarded video, interstitial, or banner ads.  
 
-```
-import com.unity3d.ads.UnityAds;
-```
-
-### Methods
 #### initialize
-Initializes the Unity Ads service with a specified Game ID and test mode status.
-
 ```
-public static void initialize (final Activity activity,
-                               final String gameId, 
-                               final IUnityAdsListener listener, 
-                               final boolean testMode, 
-                               final boolean enablePerPlacementLoad)
+public static void initialize(final Context context, final String gameId, final boolean testMode, final boolean enablePerPlacementLoad, final IUnityAdsInitializationListener initializationListener) 
 ```
 
-| **Parameter** | **Data type** | **Description** |
-| ------------- | ------------- | --------------- |
-| `activity` | Activity | The current activity of the Android device calling the app. |
-| `gameId` | String | The [Unity Game ID](https://unityads.unity3d.com/help/resources/dashboard-guide#game-ids) for your Project, located in the [developer dashboard](https://operate.dashboard.unity3d.com/). |
-| `listener` | `IUnityAdsListener` | A listener for [`IUnityAdsListener`](#iunityadslistener) callbacks. |
-| `testMode` | boolean | When set to `true`, only test ads display. |
-| `enablePerPlacementLoad` | boolean | When set to `true`, this parameter allows you to load content for a specific Placement prior to displaying it. Please review the [load](#load) method documentation before enabling this setting. |
+Initializes the ads service, with a specified Game ID, test mode status, and Ad Unit load setting.
 
-You can check the initialization status with the following function:
-
-```
-public static boolean isInitialized ()
-```
-
-You can check whether the current platform is supported by the SDK with the following function:
-
-```
-public static boolean isSupported ()
-```
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `context` | The current Android [Context](https://developer.android.com/reference/android/content/Context). |
+| `gameId` | The platform-specific Unity game identifier for your project, found on the developer dashboard. |
+| [`initializationListener`](#iunityadsInitializationlistener) | Optionally enables the SDK with `IUnityAdsInitializationListener` callbacks (versions 3.7.0 and higher). |
+| `testMode` | Test mode allows you to test your integration without serving live ads. Use true to initialize in test mode. |
+| `enablePerPlacementLoad` | Optionally enables the SDK with the `load` API lifecycle (versions 3.5.0 and higher). |
 
 #### load
-Loads ad content for a specified Placement, allowing for more accurate fill request reporting that is consistent with the standards of most mediation providers. If you initialized the SDK with `enablePerPlacementLoad` enabled, you must call `load` before calling `show`.
-
 ```
-public static void load(final String placementId, final IUnityAdsLoadListener loadListener) 
+public static void load(final String adUnitId, final UnityAdsLoadOptions loadOptions, final IUnityAdsLoadListener listener)
 ```
 
-| **Parameter** | **Data type** | **Description** |
-| ------------- | ------------- | --------------- |
-| `placementId` | String | The [Placement ID](https://unityads.unity3d.com/help/monetization/placements#placement-settings), located on the [Monetization dashboard](https://dashboard.unity3d.com/monetization). |
-| `loadListener` | `IUnityAdsLoadListener` | A listener for [`IUnityAdsLoadListener`](#iunityadsloadlistener) callbacks. |
+Loads ad content for a specified Ad Unit. If you initialized the SDK with `enablePerPlacementLoad` enabled, you must call `load` before calling [`show`](#show).
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) you want to load with ad content. |
+| [`loadOptions`](#unityadsloadoptions) | A collecton of options that modify ad behavior. |
+| [`listener`](#iunityadsloadlistener) | Optionally loads ad content with `IUnityAdsLoadListener` callbacks (versions 3.7.0 and higher). |
 
 #### show
-Shows content in the specified Placement, if it is ready.
-
 ```
-public static void show(final Activity activity, final String placementId, final IUnityAdsShowListener showListener)
+public static void show(final Activity activity, final String adUnitId, final UnityAdsShowOptions options, final IUnityAdsShowListener showListener) 
 ```
 
-| **Parameter** | **Data type** | **Description** |
-| ------------- | ------------- | --------------- |
-| `activity` | Activity | The current activity of the Android device calling the app. |
-| `placementId` | String | The [Placement ID](https://unityads.unity3d.com/help/monetization/placements#placement-settings), located on the [developer dashboard](https://operate.dashboard.unity3d.com/). |
-| `showListener` | `IUnityAdsShowListener` | A listener for [`IUnityAdsShowListener`](#iunityadsshowlistener) callbacks.  |
+Displays loaded ad content in a specified Ad Unit.
 
-You can check whether an ad is ready to be shown for the specified Placement by calling: 
-
-```
-public static boolean isReady (String placementId)
-```
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `activity` | The current Android [Activity](https://developer.android.com/reference/android/app/Activity). |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) you want to show. |
+| [`options`](#unityadsshowoptions) | A collection of options modifying ad behavior. |
+| [`showListener`](#iunityadsshowlistener) | Optionally shows content with `IUnityAdsShowListener` callbacks (versions 3.7.0 and higher). |
 
 #### addListener
-Adds an active listener for [`IUnityAdsListener`](#iunityadslistener) callbacks. SDK versions 3.1+ allow you to register multiple listeners. This is especially helpful for [mediation](https://unityads.unity3d.com/help/resources/mediation) customers.
+```
+public static void addListener(IUnityAdsListener listener) 
+```
 
-```
-public static void addListener (IUnityAdsListener listener) 
-```
+Adds a listener that will recieve Unity Ads callbacks. Versions 3.1.0 and higher allow you to register multiple listeners. This is especially helpful for mediation customers.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| [`listener`](#iunityadslistener) | A listener for Unity Ads callbacks. |
 
 #### removeListener
-Allows you to remove an active listener.
-
 ```
-public static void removeListener (IUnityAdsListener listener) 
+public static void removeListener(IUnityAdsListener listener) 
 ```
 
-#### setListener
-Sets the current listener for `IUnityAdsListener` callbacks. Use this if you only ever use one listener.
+Removes an active `IUnityAdsListener`.
 
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| [`listener`](#iunityadslistener) | A listener for Unity Ads callbacks. |
+
+#### getVersion
 ```
-public static void getListener ()
-```
-
-**Note**: `setListener` is a deprecated method. Unity recommends using [`addListener`](#addlistener) instead.
-
-#### getListener
-Retrieves the current listener for `IUnityAdsListener` callbacks. Returns the first listener added.
-
-```
-public static void getListener () 
+public static String getVersion() 
 ```
 
-**Note**: `getListener` is a deprecated method. 
+Returns the current Ads SDK version.
+
+#### getPlacementState
+```
+public static PlacementState getPlacementState(String adUnitId) 
+```
+
+Returns the [state](#placementstate) of a specified Ad Unit.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) you want to query. |
 
 #### setDebugMode
+```
+public static void setDebugMode(boolean debugMode) 
+```
+
 Controls the amount of logging output from the SDK. Set to `true` for more robust logging. 
 
+#### getDebugMode
 ```
-public static void setDebugMode (boolean debugMode)
-```
-
-You can check the current status for debug logging from the SDK by calling: 
-
-```
-public static boolean getDebugMode ()
+public static boolean getDebugMode()
 ```
 
-### Interfaces
-#### IUnityAdsListener
-An interface for handling various states of an ad. Implement this listener in your script to define logic for rewarded ads. The interface has the following methods: 
+Returns `true` if the SDK is in debug mode.
 
+#### isInitialized
 ```
-public interface IUnityAdsListener {
-    void onUnityAdsReady (String placementId);
-    void onUnityAdsError (UnityAds.UnityAdsError error, String message);
-    void onUnityAdsStart (String placementId);
-    void onUnityAdsFinish (String placementId, UnityAds.FinishState result);
-}
+public static boolean isInitialized()
 ```
 
-**Note**: Unity recommends implementing all of these methods in your code, even if you don’t use them all.
+Returns `true` if the SDK is initialized successfully, and `false` if it isn't.
 
-| **Interface method** | **Description** | 
-| -------------------- | --------------- |
-| `onUnityAdsReady` | Handles logic for ad content being ready to display through a specified [Placement](https://unityads.unity3d.com/help/monetization/placements). |
-| `onUnityAdsStart` | Handles logic for the player triggering an ad to play. |
-| `OnUnityAdsFinish` | Handles logic for an ad finishing. Define conditional behavior for different finish states by accessing the `FinishState` result from the listener (documented below). For example:<br><br><pre>void OnUnityAdsDidFinish (string placementId, ShowResult showResult) {<br>&nbsp;&nbsp;if (showResult == ShowResult.Finished) {<br>&nbsp;&nbsp;&nbsp;&nbsp;// Reward the user for watching the ad to completion.<br>&nbsp;&nbsp;} else if (showResult == ShowResult.Skipped) {<br>&nbsp;&nbsp;&nbsp;&nbsp;// Do not reward the user for skipping the ad.<br>&nbsp;&nbsp;} else if (showResult == ShowResult.Failed) {<br>&nbsp;&nbsp;&nbsp;&nbsp;Debug.LogWarning (“The ad did not finish due to an error.);<br>&nbsp;&nbsp;}<br>}<br></pre> |
-| `onUnityAdsError` | Handles logic for ad content failing to display because of an [error](#unityadserror). |
-
-#### IUnityAdsLoadListener
-An interface for executing logic when an ad either loads or fails to load.
-
+#### isSupported
 ```
-public interface IUnityAdsLoadListener {
-	void onUnityAdsAdLoaded(String placementId);
-    void onUnityAdsFailedToLoad(String placementId, UnityAds.UnityAdsLoadError error, String message);
-}
+public static bool isSupported()
 ```
 
-| **Interface method** | **Description** | 
-| -------------------- | --------------- |
-| `onUnityAdsLoaded` | Executes logic for ad content successfully loading to a specified [Placement](https://unityads.unity3d.com/help/monetization/placements). |
-| `onUnityAdsFailedToLoad` | Executes logic for ad content failing to load. This callback provides the Placement that failed to load, along with a [`UnityAdsLoadError`](#unityadsloaderror) error code and message. |
+Returns `true` if the SDK is supported on the current platform, and `false` if it isn't.
 
-#### IUnityAdsShowListener
-An interface for executing logic when an ad either shows or fails to show.
-
+### BannerView
 ```
-public interface IUnityAdsShowListener {
-	void onUnityAdsShowFailure(String placementId, UnityAds.UnityAdsShowError error, String message);
-    void onUnityAdsShowStart(String placementId);
-    void onUnityAdsShowClick(String placementId);
-    void onUnityAdsShowComplete(String placementId, UnityAds.UnityAdsShowCompletionState state);
-}
+public BannerView(Activity activity, String adUnitId, UnityBannerSize size)
 ```
 
-| **Interface method** | **Description** | 
-| -------------------- | --------------- |
-| `onUnityAdsShowFailure` | Executes logic for an ad failing to show. This callback provides the Placement that failed to show content, along with a [`UnityAdsShowError`](#unityadsshowerror) error code and message. |
-| `onUnityAdsShowStart` | Executes logic for an ad successfully showing. |
-| `onUnityAdsShowClick` | Executes logic for a user clicking an ad while it is showing. |
-| `onUnityAdsShowComplete` | Executes logic for the ad finishing in its entirety. |
+Use this constructor to implement a banner view using an Ad Unit ID and banner size.
 
-### Enums
-#### FinishState
-The enumerated states of the end-user’s interaction with the ad. The SDK passes this value to the `onUnityAdsFinish` callback after the ad completes.
-
-```
-enum UnityAds.FinishState
-```
-
-| **Value** | **Description** |
-| --------- | --------------- |
-| `ERROR` | Indicates that the ad failed to complete due to a Unity error. |
-| `SKIPPED` | Indicates that the user skipped the ad. |
-| `COMPLETED` | Indicates that the user successfully finished watching the ad. |
-
-#### PlacementState
-The enumerated states of a Unity Ads [Placement](https://unityads.unity3d.com/help/monetization/placements).
-
-```
-enum UnityEngine.Advertisements.PlacementState
-```
-
-| **Value** | **Description** |
-| --------- | --------------- |
-| `READY` | The Placement is ready to show ads. |
-| `NOT_AVAILABLE` | The Placement is not available. |
-| `DISABLED` | The Placement was disabled. |
-| `WAITING` | The Placement is waiting to be ready. |
-| `NO_FILL` | The Placement has no advertisements to show. |
-
-Retrieve the `PlacementState` value with the following function: 
-
-```
-public static PlacementState getPlacementState (String placementId)
-```
-
-#### UnityAdsError
-The enumerated causes of a Unity Ads error. 
-
-| **Value** | **Description** |
-| --------- | --------------- |
-| `NOT_INITIALIZED` | The Unity Ads service is currently uninitialized. | 
-| `kINITIALIZE_FAILED` | An error occurred in the initialization process. |
-| `INVALID_ARGUMENT` | Unity Ads initialization failed due to invalid parameters. |
-| `VIDEO_PLAYER_ERROR` | An error occurred due to the video player failing. |
-| `INIT_SANITY_CHECK_FAIL` | Initialization of the Unity Ads service failed due to an invalid environment. |
-| `AD_BLOCKER_DETECTED` | An error occurred due to an ad blocker. |
-| `FILE_IO_ERROR` | An error occurred due to inability to read or write a file. |
-| `DEVICE_ID_ERROR` |  An error occurred due to a bad device identifier. |
-| `SHOW_ERROR` | An error occurred when attempting to show an ad. |
-| `INTERNAL_ERROR` | An internal Unity Ads service error occurred. |
-
-#### UnityAdsLoadError
-The enumerated causes of an ad failing to load. 
-
-| **Value** | **Description** |
-| --------- | --------------- |
-| `INITIALIZE_FAILED` | The SDK is not properly initialized. |
-| `INVALID_ARGUMENT` | Load failed due to invalid parameters. |
-| `NO_FILL` | No ad content was available to load. |
-| `INTERNAL_ERROR` | An internal Unity Ads service error occurred. |
-| `TIMEOUT` | The ad did not load within a specified timeframe. |
-
-#### UnityAdsShowError
-The enumerated causes of an ad failing to show. 
-
-| **Value** | **Description** |
-| --------- | --------------- |
-| `NOT_INITIALIZED` | The SDK is not properly initialized. |
-| `NOT_READY` | The Placement was not ready to show an ad. |
-| `ALREADY_SHOWING` | An ad is already showing in the specified Placement. |
-| `VIDEO_PLAYER_ERROR` | An error occured related to the media player. |
-| `INVALID_ARGUMENT` | Show failed due to invalid parameters. |
-| `NO_CONNECTION` | An error occured due to the device's internet connection. |
-| `INTERNAL_ERROR` | An internal Unity Ads service error occurred. |
-
-## BannerView
-Use this namespace to [implement banner ads](https://unityads.unity3d.com/help/android/integration-guide-android#banner-ads). Unity Ads version 3.3 and above supports multiple banner instances through a single Placement. 
-
-### Methods
-#### BannerView
-Constructor used to instantiate a banner object using a Placement ID and banner size. Note that the banner object accesses lifecycle events through its [`IListener` interface](#ilistener).
-
-```
-public BannerView(Context context, String placementId, BannerSize size)
-```
-
-| **Parameter** | **Type** | **Description** |
-| ------------ | -------- | --------------- |
-| `placementId` | String | The banner's [Placement ID](http://unityads.unity3d.com/help/monetization/placements#placement-settings) (located on the [developer dashboard](https://operate.dashboard.unity3d.com/)). |
-| `size` | [`BannerSize`](#bannersize) | The size of the banner object. The minimum support size is 320 pixels by 50 pixels. |
-
-**Note**: Using `BannerView` to call a banner ad attempts to load content once, with no refreshing. If the banner returns no fill, you may [destroy](#destroy) it and create a new one to try again. Unity recommends this method for mediated partners.
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `activity` | The current Android [Activity](https://developer.android.com/reference/android/app/Activity). |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) you want to show. |
+| `size` | The [size](#unitybannersize) of the banner object. |
 
 #### getPlacementId
-Returns the Placement ID called in the banner instance.
+```
+public String getPlacementId()
+```
 
-```
-public String getPlacementId();
-```
+Returns the Ad Unit ID for the Banner Ad Unit.
 
 #### getSize
-Returns a banner's [size](#bannersize).
+```
+public UnityBannerSize getSize()
+```
 
-```
-public BannerSize getSize();
-```
+Returns the [size](#unitybannersize) of the banner.
 
 #### setListener
-Sets the active listener for the banner.
-
 ```
 public void setListener(IListener listener);
 ```
 
-#### getListener
-Retrieves the active listener for the banner.
+Sets the active listener for the banner.
 
+#### getListener
 ```
 public IListener getListener();
 ```
 
-#### load
-The basic method for requesting an ad for the banner.
+Retrieves the active listener for the banner.
 
+#### load
 ```
 public void load();
 ```
 
-#### destroy
-Call this method to remove the banner from the view hierarchy when you’re no longer using it.
+The basic method for requesting an ad for the banner.
 
+#### destroy
 ```
 public void destroy();
 ```
 
-### Interfaces
-#### IListener
-A `BannerView` interface that grants access to banner lifecycle events.
+Call this method to remove the banner from the view hierarchy when you’re no longer using it.
 
+### UnityBannerSize
+```
+public UnityBannerSize(int width, int height)
+```
+
+Use this class to define the height and width of a [banner object](#bannerview).
+
+#### getWidth
+```
+public int getWidth()
+```
+
+Returns the width in pixels of the banner object.
+
+#### getHeight
+```
+public int getHeight()
+```
+
+Returns the height in pixels of the banner object.
+
+## Enums
+### PlacementState
+The enumerated states of an Ad Unit.
+
+| **Value** | **Description** |
+| --------- | --------------- |
+| `READY` | The Ad Unit is ready to show ads. |
+| `NOT_AVAILABLE` | The Ad Unit is not available. |
+| `DISABLED` | The Ad Unit has been disabled. |
+| `WAITING` | The Ad Unit is waiting to be ready. |
+| `NO_FILL` | The Ad Unit has no advertisements to show. |
+
+### FinishState
+The enumerated states of the user’s interaction with the ad. The SDK passes this value to the [`onUnityAdsDidFinish`](#onunityadsdidfinish) callback method when the ad completes.
+
+| **Value** | **Description** |
+| --------- | --------------- |
+| `ERROR` | Indicates that the ad failed to complete due to a Unity service error. |
+| `SKIPPED` | Indicates that the user skipped the ad. |
+| `COMPLETED` | Indicates that the user successfully finished watching the ad. |
+
+### UnityAdsInitializationError
+The enumerated reasons for SDK initialization to fail.
+
+| **Value** | **Description** |
+| --------- | --------------- |
+| `INTERNAL_ERROR` | An error occurred due to the environment or internal services. |
+| `INVALID_ARGUMENT` | An error occurred due to invalid arguments in the `initialize` method. |
+| `AD_BLOCKER_DETECTED` | An error occurred due to a URL being blocked. |
+
+### UnityAdsShowCompletionState
+The enumerated causes for the ad to have finished. 
+
+| **Value** | **Description** |
+| --------- | --------------- |
+| `SKIPPED` | Indicates that the user skipped the ad. |
+| `COMPLETED` | Indicates that the ad played in its entirety. This typically indicates that the user can be rewarded for watching the full ad. |
+
+### UnityAdsLoadError
+The enumerated reasons for an Ad Unit failing to load.
+
+| **Value** | **Description** |
+| --------- | --------------- |
+| `INITIALIZE_FAILED` | The ad failed to load due to the SDK not being initialized. |
+| `INTERNAL_ERROR` | The ad failed to load due to an internal Unity Ads service error. |
+| `INVALID_ARGUMENT` | The ad failed to load due to invalid arguments in the `load` method. |
+| `NO_FILL` | The ad failed to load because no content was available from the network. |
+| `TIMEOUT` | The ad failed to load within the specified timeframe. |
+
+### UnityAdsShowError
+The enumerated reasons for an Ad Unit failing to show.
+
+| **Value** | **Description** |
+| --------- | --------------- |
+| `NOT_INITIALIZED` | The ad failed to show due to the SDK not being initialized. |
+| `NOT_READY` | The ad failed to show because the Ad Unit was not ready. |
+| `VIDEO_PLAYER_ERROR` | The ad failed to show because of a media player error. |
+| `INVALID_ARGUMENT` | The ad failed to show due to invalid arguments in the `show` method. |
+| `NO_CONNECTION` | The ad failed to show because of an internet connection error. |
+| `ALREADY_SHOWING` | The ad failed to show because an ad was already showing. |
+| `INTERNAL_ERROR` | The ad failed to show due to an internal Unity Ads service error. |
+
+### UnityAdsError
+```
+public enum UnityAdsError {
+    NOT_INITIALIZED,
+    INITIALIZE_FAILED,
+    INVALID_ARGUMENT,
+    VIDEO_PLAYER_ERROR,
+    INIT_SANITY_CHECK_FAIL,
+    AD_BLOCKER_DETECTED,
+    FILE_IO_ERROR,
+    DEVICE_ID_ERROR,
+    SHOW_ERROR,
+    INTERNAL_ERROR
+}
+```
+
+The enumerated reasons for an add to fail.
+
+## Interfaces
+### IUnityAdsInitializationListener
+```
+public interface IUnityAdsInitializationListener {
+	void onInitializationComplete();
+	void onInitializationFailed(UnityAds.UnityAdsInitializationError error, String message);
+}
+```
+
+Implement this interface to handle [`initialize`](#initialize) results.
+
+#### onInitializationComplete
+This callback method handles logic for the SDK successfully initializing.
+
+#### onInitializationFailed
+This callback method handles logic for the SDK failing to initialize.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| [`error`](#unityadsinitializationerror) | The `UnityAdsInitializationError` that caused initialization to fail. |
+| `message` | A message associated with the error. |
+
+### IUnityAdsLoadListener
+```
+public interface IUnityAdsLoadListener {
+    void onUnityAdsAdLoaded(String adUnitId);
+	void onUnityAdsFailedToLoad(String adUnitId, UnityAds.UnityAdsLoadError error, String message);
+}
+```
+
+Implement this interface to handle `UnityAds.load` results.
+
+#### onUnityAdsAdLoaded
+This callback method handles logic for the Ad Unit successfully loading.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) that loaded content. |
+
+#### onUnityAdsFailedToLoad
+This callback method handles logic for the Ad Unit failing to load.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) that failed to load content. |
+| [`error`](#unityadsloaderror) | The `UnityAdsLoadError` that caused the load to fail. |
+| `message` | A message associated with the error. |
+
+### IUnityAdsShowListener
+```
+public interface IUnityAdsShowListener {
+    void onUnityAdsShowFailure(String adUnitId, UnityAds.UnityAdsShowError error, String message);
+	void onUnityAdsShowStart(String adUnitId);
+	void onUnityAdsShowClick(String adUnitId);
+	void onUnityAdsShowComplete(String adUnitId, UnityAds.UnityAdsShowCompletionState state);
+}
+```
+
+Implement this interface to handle `UnityAds.show` results.
+
+#### onUnityAdsShowFailure
+This callback method handles logic for the Ad Unit failing to show.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) that failed to show content. |
+| [`error`](#unityadsshowerror) | The `UnityAdsShowError` that caused the show to fail. |
+| `message` | A message associated with the error. |
+
+#### onUnityAdsShowStart
+This callback method handles logic for the ad starting to play.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) showing the content. |
+
+#### onUnityAdsShowClick
+This callback method handles logic for the user clicking on the ad.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) showing the content. |
+
+#### onUnityAdsShowComplete
+This callback method handles logic for the ad finishing. 
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) showing the content. |
+| [`showCompletionState`](#unityadsshowcompletionstate) | Indicates whether the ad was skipped or completed. |
+
+## IUnityAdsListener
+```
+public interface IUnityAdsListener
+{
+    void onUnityAdsReady(String adUnitId);
+    void onUnityAdsDidError(UnityAds.UnityAdsError error, String message);
+    void onUnityAdsDidStart(String adUnitId);
+    void onUnityAdsDidFinish(String adUnitId, FinishState result);
+}
+```
+
+Implement this interface to handle various states of an ad. Implement this listener in your script to define logic for [rewarded ads](https://unityads.unity3d.com/help/unity/integration-guide-unity#rewarded-video-ads).
+
+#### onUnityAdsReady
+Specify logic for ad content being ready to display through a specified Ad Unit.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) that is ready. |
+
+#### onUnityAdsDidError
+Specify logic for ad content failing to display due to an error.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| [`error`](#unityadserror) | The error that caused the ad to fail. |
+| `message` | A message associated with the error. |
+
+#### onUnityAdsDidStart
+Specify logic for the player triggering an ad to show.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) that is showing the ad. |
+
+#### OnUnityAdsDidFinish
+Specify logic for the player watching the ad in its entirety.
+
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| `adUnitId` | The identifier for the [Ad Unit](https://unityads.unity3d.com/help/monetization/ad-units-management) that finished showing. |
+| [`result`](#finishstate) | The resulting user event of the ad showing. |
+
+### IListener
 ```
 public interface IListener {
     void onBannerLoaded(BannerView bannerAdView);
@@ -333,502 +441,50 @@ public interface IListener {
 }
 ```
 
-| **Interface method** | **Description** | 
-| -------------------- | --------------- |
-| `onBannerLoaded` | Called when the  banner finishes loading an ad. The view parameter references the banner that should be inserted into the view hierarchy. |
-| `onBannerClick` | Called when the  banner is clicked. |
-| `onBannerError` | Called when an error occurs showing the banner. |
-| `onBannerLeftApplication` | Called when the banner links outside the application. |
-
-In addition, you can implement the following override methods:
+This interface grants access to banner lifecycle events. In addition, you can implement the following override methods:
 
 ```
 public static abstract class Listener implements IListener {
     @Override
     public void onBannerLoaded(BannerView bannerAdView) {
     }
-
     @Override
     public void onBannerFailedToLoad(BannerView bannerAdView, BannerErrorInfo errorInfo) {
     }
-
     @Override
     public void onBannerClick(BannerView bannerAdView) {
     }
-
     @Override
     public void onBannerLeftApplication(BannerView bannerAdView) {
     }
 }
 ```
 
-### Classes
-#### BannerSize
-Specifies the height and width of a banner object. Unity delivers content that best fits the supplied dimensions. The minimum supported size is 320 pixels by 50 pixels.
+#### onBannerLoaded	
+This callback fires when the banner finishes loading an ad. The view parameter references the banner that should be inserted into the view hierarchy.
 
-```
-public class UnityBannerSize {
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| [`bannerAdView`](#bannerview) | The banner object that loaded. |
 
-    private int width;
-    private int height;
+#### onBannerClick	
+This callback fires when the banner is clicked.
 
-    public BannerSize(int width, int height) {
-        this.width = width;
-        this.height = height;
-    }
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| [`bannerAdView`](#bannerview) | The banner object that loaded. |
 
-    public int getWidth() {
-        return width;
-    }
+#### onBannerError	
+This callback fires when an error occurs showing the banner.
 
-    public int getHeight() {
-        return height;
-    }
-}
-```
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| [`bannerAdView`](#bannerview) | The banner object that loaded. |
+| `errorInfo` | A class containing information about the banner load error. |
 
-#### BannerErrorInfo
-An object for returning an error code and message.
+#### onBannerLeftApplication	
+This callback fires when the banner links outside the application.
 
-```
-public class BannerErrorInfo {
-    public BannerErrorCode errorCode;
-    public String errorMessage;
-    public BannerErrorInfo (String errorMessage, BannerErrorCode errorCode) {
-        this.errorCode = errorCode;
-        this.errorMessage = errorMessage;
-    }
-}
-```
-
-#### BannerErrorCode
-An enum for the type of error encountered during the banner lifecycle.
-
-```
-public enum  BannerErrorCode {
-    UNKNOWN,
-    NATIVE_ERROR,
-    WEBVIEW_ERROR,
-    NO_FILL
-}
-```
-
-## UnityBanners (deprecated)
-Use this namespace to [implement banner ads](https://unityads.unity3d.com/help/android/integration-guide-android#banner-ads).
-
-```
-import com.unity3d.services.banners.UnityBanners;
-```
-
-### Methods
-#### loadBanner (deprecated)
-The basic method for requesting an ad for the banner. 
-
-```
-public static void loadBanner (final Activity activity, final String placementId)
-```
-
-#### destroy (deprecated)
-Call this method to remove the banner from the view hierarchy when you’re no longer using it.
-
-```
-public static void destroy ()
-```
-
-#### setBannerPosition (deprecated)
-Sets the position of the banner ad, using the [`BannerPosition`](#bannerposition) enum.
-
-```
-public static void setBannerPosition (BannerPosition position)
-```
-
-### Interfaces
-#### IUnityBannerListener (deprecated)
-Implement this interface to handle various banner states. The listener includes the following methods:
-
-```
-public interface IUnityBannerListener {
-    void onUnityBannerLoaded (String placementId, View view);
-    void onUnityBannerUnloaded (String placementId);
-    void onUnityBannerShow (String placementId);
-    void onUnityBannerClick (String placementId);
-    void onUnityBannerHide (String placementId);
-    void onUnityBannerError (String message);
-}
-```
-
-**Note**: Unity recommends implementing all of these methods in your code, even if you don’t use them all.
-
-| **Interface method** | **Description** | 
-| -------------------- | --------------- |
-| `onUnityBannerLoaded` | Called when the Unity banner finishes loading an ad. The view parameter references the banner that should be inserted into the view hierarchy. |
-| `onUnityBannerUnloaded` | Called when ad content is unloaded from the banner, and references to its view should be removed. |
-| `onUnityBannerShow` | Called when the Unity banner is shown for the first time and visible to the user. |
-| `onUnityBannerClick` | Called when the Unity banner is clicked. |
-| `onUnityBannerHide` | Called when the Unity banner is hidden. |
-| `onUnityBannerError` | Called when an error occurs showing the banner. |
-
-
-### Enums
-#### BannerPosition (deprecated)
-The enumerated positions you can set as an anchor for banner ads.
-
-```
-public enum BannerPosition {
-    TOP_LEFT,
-    TOP_CENTER,
-    TOP_RIGHT,
-    BOTTOM_LEFT,
-    BOTTOM_CENTER,
-    BOTTOM_RIGHT,
-    CENTER
-}
-```
-
-## UnityMonetization
-Use this namespace to [implement ads](https://unityads.unity3d.com/help/android/integration-guide-android#integration-for-personalized-placements) for use with [Personalized Placements](https://unityads.unity3d.com/help/android/personalized-placements-android).
-
-```
-import com.unity3d.services.monetization.UnityMonetization;
-```
-
-### Methods
-#### initialize
-Initializes Unity Ads in your game at run time. To avoid errors, initialization should occur early in the game’s run-time lifecycle, preferably at boot. Initialization must occur prior to showing ads.
-
-```
-public static void initialize (Activity activity, 
-                               String gameId, 
-                               IUnityMonetizationListener listener, 
-                               boolean testMode);
-```
-
-The `activity` parameter is the current Android Activity. The `gameID` parameter is the Game ID for your Project [found on the developer dashboard](https://unityads.unity3d.com/help/resources/dashboard-guide#game-ids). The `listener` parameter is the listener for `IUnityMonetizationListener` callbacks (documented below). The `testMode` parameter indicates whether the game is in test mode. When `testMode` is `true`, you will only see test ads. When `testMode` is `false`, you will see live ads. It is important to use test mode prior to launching your game, to avoid being flagged for fraud.
-
-You can check whether the service is initialized by calling:
-
-Checks whether a `PlacementContent` object is ready for the given Placement. Returns `true` if content is ready, and `false` if it isn’t.
-
-```
-public static boolean isInitialized ();
-```
-
-#### isReady
-Checks whether a [`PlacementContent`](#placementcontent) object is ready for the given Placement. Returns `true` if content is ready, and `false` if it isn’t.
-
-```
-public static boolean isReady (String placementId);
-```
-
-#### `setListener`
-Sets the `IUnityMonetizationListener` listener for `PlacementContent` callback events.
-
-```
-public static void setListener (IUnityMonetizationListener listener);
-```
-
-#### getListener
-Returns the current `IUnityMonetizationListener` listener for `PlacementContent` callback events.
-
-```
-public static IUnityMonetizationListener getListener ();
-```
-
-### Interfaces
-#### IUnityMonetizationListener
-An interface for handling various states of a [`PlacementContent`](#placementcontent) object. The interface has the following methods: 
-
-```
-public interface IUnityMonetizationListener extends IUnityServicesListener {
-    void onPlacementContentReady (String placementId, 
-                                  PlacementContent placementcontent);
-    void onPlacementContentStateChange (String placementId, 
-                                        PlacementContent placementcontent, 
-                                        UnityMonetization.PlacementContentState previousState, 
-                                        UnityMonetization.PlacementContentState newState);
-}
-```
-
-**Note**: Unity recommends implementing all of these methods in your code, even if you don’t use them all.
-
-| **Interface method** | **Description** | 
-| -------------------- | --------------- |
-| `onPlacementContentReady` | This function notifies you that a `PlacementContent` object is ready for a given Placement and ready to show. |
-| `onPlacementContentChanged` | This function notifies you when the readied `PlacementContent` object’s status has changed due to a refresh. |
-
-Example `IUnityMonetizationListener` implementation:
-
-```
-private class UnityMonetizationListener implements IUnityMonetizationListener {
-    
-    @Override
-    public void onPlacementContentReady (String placementId, PlacementContent placementContent) {
-        // Check the Placement ID to determine behavior
-        switch (placementId) {
-            case "mixedPlacement":
-                if (placementContent instanceof PromoAdPlacementContent) {
-                    PromoAdPlacementContent promoPlacementContent = ((PromoAdPlacementContent) placementContent)
-                    // Promo content is ready, prepare Promo display
-                } else if (placementContent instanceof ShowAdPlacementContent) {
-                    ShowAdPlacementContent adPlacementContent = ((ShowAdPlacementContent) placementContent);
-                    // Ad content is ready, prepare video ad display
-                }
-                break;
-            case "rewardedVideo":
-                if (placementContent instanceof ShowAdPlacementContent) {
-                    ShowAdPlacementContent adPlacementContent = ((ShowAdPlacementContent) placementContent);
-                    if (adPlacementContent.isRewarded ()) {
-                        // Rewarded content is ready, prepare content for display and implement reward handlers 
-                    }
-                }
-                break;
-        }
-    }
-
-    @Override
-    public void onPlacementContentStateChange (String placementId, PlacementContent placementContent, UnityMonetization.PlacementContentState previousState, UnityMonetization.PlacementContentState newState) {
-    }
-}
-```
-
-#### IShowAdListener
-Implement this interface for [`ShowAdPlacementContent`](#showadplacementcontent) objects. The interface has the following methods:
-
-| **Interface method** | **Description** | 
-| -------------------- | --------------- |
-| `void onAdStarted (String placementId);` | Called when the video ad starts. |
-| `void onAdFinished(String placementId, UnityAds.FinishState withState);` | Called when the video ad finishes. Use this callback method to evaluate the ad's [`FinishState`](#finishstate) and act accordingly. |
-
-### Classes
-#### PlacementContent
-A class representing monetization content that your [Placement](https://unityads.unity3d.com/help/monetization/placements) can display. 
-
-Associated methods:
-
-| **Method** | **Description** |
-| ---------- | --------------- |
-| `public static PlacementContent getPlacementContent (String placementId);` | Returns the `PlacementContent` object that is ready for the given Placement. Returns `null` if no content is ready. 
-| `public static <T extends PlacementContent> T getPlacementContent (String placementId, Class<T> asClass);` | Extends the `getPlacementContent` function to cast the returned `PlacementContent` as a specific type. The `asClass` parameter represents the type you wish to cast to. If the returned content is of a different type, it returns `null`. |
-| `public boolean isReady ();` | This function returns `true` if the `PlacementContent` object is ready to display, and `false` if it isn’t. |
-| `public String getType ();` | This function returns the type of `PlacementContent` available to display. The following string values are valid:<br><br><ul><li>`SHOW_AD` refers to video ad content using the [`ShowAdPlacementContent`](#showadplacementcontent) class extension.</li><li>`PROMO_AD` refers to IAP Promo content using the [`PromoAdPlacementContent`](#promoadplacementcontent) class extension.</li><li>`NO_FILL` refers to a lack of `PlacementContent` available for the specified Placement.</li></ul> |
-
-#### RewardablePlacementContent
-Extends the `PlacementContent` class with functionality to support rewarded content.
-
-Associated methods:
-
-| **Method** | **Description** |
-| ---------- | --------------- |
-| `public boolean isRewarded ();` | This function returns `true` if the `PlacementContent` is rewarded, and `false` if it isn’t. |
-
-#### ShowAdPlacementContent
-Extends the `RewardablePlacementContent` class with functionality to support video ad content.
-
-Associated methods:
-
-| **Method** | **Description** |
-| ---------- | --------------- |
-| `public void show (Activity activity, IShowAdListener listener);` | This function displays the available `ShowAdPlacementContent`. Implement an `IShowAdListener` interface to define how this function responds to each ad [`FinishState`](#finishstate). |
-
-#### PromoAdPlacementContent
-Extends the `ShowAdPlacementContent` class, providing functionality for [IAP Promo](https://docs.unity3d.com/Manual/IAPPromo.html) content. For more information, see documentation on [Native Promos](https://unityads.unity3d.com/help/beta/native-promo).
-
-### Enums
-#### PlacementContentState 
-The enumerated states of a [Placement](https://unityads.unity3d.com/help/monetization/placements).
-
-| **Value** | **Description** |
-| --------- | --------------- |
-| `READY` | `PlacementContent` is available to `show`. |
-| `NOT_AVAILABLE` | `PlacementContentState` is unavailable. Either the SDK is not properly initialized, or the respective Placement is not configured to display monetization content. |
-| `DISABLED` | The specified Placement is disabled. You can enable the Placement via the [developer dashboard](https://operate.dashboard.unity3d.com/). |
-| `WAITING` | The Placement is not yet ready, but it will be in the future. This is likely due to caching. |
-| `NO_FILL` | The Placement is properly configured, but there are currently no ads available to show. |
-
-#### FinishState
-An enum representing the final state of an ad when finished. Use it to handle reward cases.
-
-| Value | Description |
-| ----- | ----------- |
-| `COMPLETED` | The player viewed the ad in its entirety. |
-| `SKIPPED` | The player skipped the ad before it played in its entirety. |
-| `ERROR` | The ad failed to load. |
-
-## UnityPurchasing
-This class manages [purchasing adapters](https://unityads.unity3d.com/help/android/purchasing-integration-android), which are interfaces for the SDK to retrieve the information it needs from your custom IAP implementation. 
-
-```
-public class UnityPurchasing {    
-    public static void setAdapter (IPurchasingAdapter adapter);
-    public static IPurchasingAdapter getAdapter ();
-}
-```
-
-### Interfaces
-#### IPurchasingAdapter
-An interface for implementing a custom purchasing solution that's compatible with [IAP Promo](https://docs.unity3d.com/Manual/IAPPromo.html).  
-
-```
-public interface IPurchasingAdapter {
-    void retrieveProducts (IRetrieveProductsListener listener);
-    void onPurchase (String productID, ITransactionListener listener, Map<String, Object> extras);
-}
-```
-
-| **Interface method** | **Description** | 
-| -------------------- | --------------- |
-| `void retrieveProducts (IRetrieveProductsListener listener);` | The SDK calls this to retrieve the list of available Products. Use the [`IRetrieveProductsListener`](#iretrieveproductslistener) interface to register your Product list. |
-| `void onPurchase (String productID, ITransactionListener listener, Map<String, Object> extras);` | The SDK calls this when a user clicks the buy button for a promotional asset. Use the [`ITransactionListener`](#itransactionlistener) interface to listen for the transaction result. Unity passes the purchased Product’s ID to your in-app purchasing system. The purchase’s success or failure handling depends on your in-app purchasing implementation. | 
-
-Example of an implemented `retrieveProducts` function:  
-
-```
-@Override
-public void retrieveProducts (IRetrieveProductsListener listener) {
-    listener.onProductsRetrieved (Arrays.asList (Product.newBuilder ()
-        .withProductId ("100BronzeCoins")     
-        .withLocalizedTitle ("100 Bronze Coins")
-        .withLocalizedPriceString ("$1.99")
-        .withLocalizedPrice (1.99)
-        .withIsoCurrencyCode ("USD")
-        .withLocalizedDescription ("100 Bronze Coins at a new low price!")
-        .withProductType ("Consumable")
-        .build ()));
-}
-```
-
-Example of an implemented `onPurchase` function:
-```
-@Override
-public void onPurchase (String productID, ITransactionListener listener, Map<String, Object> extras) {
-    thirdPartyPurchasing.purchase (productId); // Generic developer purchasing function
-    
-    // If purchase succeeds:
-    listener.onTransactionComplete (TransactionDetails.newBuilder ()
-        .withProductId ("100BronzeCoins")
-
-        .withTransactionId ("ABCDEFG")
-        .withReceipt ("receipt":"{\"data\": \"{\"Store\": \"fake\", \"TransactionID\": \"ce7bb1ca-bd34-4ffb-bdee-83d2784336d8\", \"Payload\": \"{ \\\"this\\\": \\\"is a fake receipt\\\"}\"}\"}")
-        .withPrice (1.99)
-
-        .withIsoCurrency ("USD")
-
-        .build());
-
-    // If purchase fails:
-    listener.onTransactionError (TransactionError.NETWORK_ERROR, "No Network Connection");
-}
-```
-
-#### IRetrieveProductsListener
-Registers your IAP products with the SDK. Your implementation must convert your IAP products into [`UnityMonetization.Product`](#product) objects. This requires a minimum of the following properties for each Product:<br><br><ul><li>`productID`</li><li>`localizedPriceString`</li><li>`productType`</li><li>`isoCurrencyCode`</li><li>`localizedTitle`. </li></ul>
-
-```
-public interface IRetrieveProductsListener {
-    void onProductsRetrieved (List<Product> availableProducts);
-}
-```
-
-#### ITransactionListener
-An interface that passes a transaction's result back to your purchasing system, in the form of a [`TransactionDetails`](#transactiondetails) or `TransactionErrorDetails` object.
-
-| **Interface method** | **Description** | 
-| -------------------- | --------------- |
-| `void onTransactionComplete (TransactionDetails details);` | Your custom game logic for handling a successful transaction. The function takes a [```TransactionDetails```](#transactiondetails) object, which details the specifics of a transaction. |
-| `void onTransactionError (TransactionErrorDetails details);` | Your custom game logic for handling a failed transaction. The function takes a [```TransactionError```](#transactionerror) object, which identifies the source of transaction failure. |
-
-#### NativePromoAdapter
-This interface provides access methods for handling user interaction with [promotional assets](https://unityads.unity3d.com/help/beta/native-promo). Use these methods to pass in your custom assets and define expected behavior. Pass a [`PromoAdPlacementContent`](#promoadplacementcontent) object through the `NativePromoAdapter` function to create a new adapter. For example:
-
-```
-final NativePromoAdapter nativePromoAdapter = new NativePromoAdapter (placementContent);
-```
-
-Implement this delegate with the following methods:
-
-| **Delegate method** | **Description** | 
-| -------------------- | --------------- |
-| `public void onShown (NativePromoShowType type);` | Call this function when the Promo is shown. It should include your custom method for displaying promotional assets. You can pass a [`NativePromoShowType`](#nativepromoshowtype) enum value to reference the preview type of your Promo asset. |
-| `public void onClosed ();` | Call this function when the player dismisses the Promo offer. |
-| `public void onClicked ()` | Call this function when the player clicks the button to purchase the Product. It should initiate the purchase flow. |
-
-### Classes
-#### PromoAdPlacementContent
-Extends the [`ShowAdPlacementContent`](#showadplacementcontent) class, providing functionality for IAP Promo content. This class has the following properties:
-
-| **Property** | **Description** |
-| ------------ | --------------- |
-| `PromoMetaData` | Contains information for a `PromoAdPlacementContent` object passed through the adapter. |
-
-#### Product
-An IAP product converted into an object that the SDK can use for optimizing monetization.
-
-Set the following fields on the builder using the `public static Builder newBuilder()` method, then the `public Product build()` method to construct the final Product object.
-
-| **Builder method** | **Param type** | **Description** |
-| ------------------ | -------------- | --------------- |
-| `withProductId` | `String` | An internal reference ID for the Product. |
-| `withLocalizedTitle` | `String` | A consumer-facing name for the Product, for store UI purposes. |
-| `withLocalizedPriceString` | `String` | A consumer-facing price string, including the currency sign, for store UI purposes. |
-| `withLocalizedPrice` | `Double` | The internal system value for the Product’s price. |
-| `withIsoCurrencyCode` | `String` | The [ISO code](https://en.wikipedia.org/wiki/ISO_4217) for the Product’s localized currency. |
-| `withLocalizedDescription` | `String` | A consumer-facing Product description, for store UI purposes. |
-| `withProductType` | `String` | Unity supports _"Consumable"_, _"Non-consumable"_, and _"Subscription"_ Product Types. |
-
-Use the following functions to retrieve Product properties:
-
-| **Method** | **Description** |
-| ---------- | --------------- |
-| `public String getProductId ();` | Retrive the Product ID. |
-| `public String getLocalizedTitle ();` | Retrive the localized Product title. |
-| `public String getLocalizedPriceString ();` | Retrive the localized Product price string. |
-| `public double getLocalizedPrice ();` | Retrive the localized Product price value. |
-| `public String getIsoCurrencyCode ();` | Retrive the Product price's currency code. |
-| `public String getLocalizedDescription ();` | Retrive the localized Product description. |
-| `public String getProductType ();` | Retrive the Product type. |
-
-For more details on Product properties, see documentation on [Defining Products](https://docs.unity3d.com/Manual/UnityIAPDefiningProducts.html).
-
-#### TransactionDetails
-An IAP transaction receipt converted into an object that the SDK can use for optimizing monetization. 
-
-Set the following fields on the builder using the `public static Builder newBuilder ()` method, then the `public TransactionDetails build ()` method to construct the final Product object.
-
-| **Builder method** | **Param type** | **Description** |
-| ------------------ | -------------- | --------------- |
-| `withProductId` | `String` | An internal reference ID for the Product. |
-| `withTransactionId` | `String` | An internal reference ID for the transaction. |
-| `withReceipt` | `String` | The JSON fields from the [`INAPP_PURCHASE_DATA`](https://developer.android.com/google/play/billing/billing_reference) detailing the transaction. Encode the receipt as a JSON object containing Store, TransactionID, and Payload. |
-| `withPrice` | `BigDecimal` | The internal system value for the Product’s price. |
-| `withIsoCurrency` | `String` | The [ISO code](https://en.wikipedia.org/wiki/ISO_4217) for the Product’s localized currency. |
-
-Use the following functions to retrieve Product properties:
-
-`public String getProductId ();`
-`public String getTransactionId ();`
-`public String getReceipt ();`
-`public BigDecimal getPrice ();`
-`public String getCurrency ();`
-
-### Enums
-#### TransactionError
-The enumerated reasons for a transaction failure.
-
-```
-public enum TransactionError {
-    ITEM_UNAVAILABLE
-    NETWORK_ERROR
-    NOT_SUPPORTED
-    SERVER_ERROR
-    UNKNOWN_ERROR
-    USER_CANCELLED
-}
-```
-
-#### NativePromoShowType
-The enumerated display types of a [Native Promo](https://unityads.unity3d.com/help/beta/native-promo) asset.
-
-| **Value** | **Description** |
-| --------- | --------------- |
-| `FULL` | Indicates a full promotional view. | 
-| `PREVIEW` | Indicates a minimized view that can expand to display the full Promo. |
+| **Parameter** | **Description** |
+| ------------- | --------------- |
+| [`bannerAdView`](#bannerview) | The banner object that loaded. |

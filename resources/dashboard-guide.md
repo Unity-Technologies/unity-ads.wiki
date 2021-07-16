@@ -214,9 +214,9 @@ Use the **Archive** button to archive old projects that are cluttering your dash
 ### Ad Revenue
 The ad revenue report gives you detailed ad performance metrics for your Organization. Use the filters to isolate data by date range, platform, countries, projects, or [ad format](http://unityads.unity3d.com/help/monetization/content-types). 
 
-The chart provides a visualization of each performance metric. Use the dropdown menu to plot results by date, platform, country, Placement, or project. Click the chart icons to toggle between bar and line graphs.
+The chart provides a visualization of each performance metric. Use the dropdown menu to plot results by date, platform, country, Ad Unit, or project. Click the chart icons to toggle between bar and line graphs.
 
-The table below provides performance metric data as well. Click the tabs to parse results by date, project, platform, country, Placement, or [ad format](http://unityads.unity3d.com/help/monetization/content-types).
+The table below provides performance metric data as well. Click the tabs to parse results by date, project, platform, country, Ad Unit, or [ad format](http://unityads.unity3d.com/help/monetization/content-types).
 
 ### Ads Data Export
 #### Email & CSV
@@ -272,7 +272,7 @@ Select **Reporting** > **Ad Revenue** from the left navigation bar to view a bre
 
 ![](https://github.com/Applifier/unity-ads/wiki/resources/ProjectAdRevenue.png)
 
-Use the filters to isolate data by date range, platform, country, [Placement](http://unityads.unity3d.com/help/monetization/placements), or [content type](http://unityads.unity3d.com/help/monetization/content-types). 
+Use the filters to isolate data by date range, platform, country, Ad Unit, or content type. 
 
 * **Ads Revenue** shows the total revenue from ads.
 * **Impressions** shows the number of times a video ad played.
@@ -280,9 +280,9 @@ Use the filters to isolate data by date range, platform, country, [Placement](ht
 * **Fill Rate** shows the rate of available ads served divided by the number of ad requests. 
 * **Impressions/DAU** shows the average number of impressions per daily active user. 
 
-The chart (top) provides a visualization of each performance metric. Use the dropdown menu to plot results by date, platform, country, Placement, or project. Click the chart icons to toggle between bar and line graphs.
+The chart (top) provides a visualization of each performance metric. Use the dropdown menu to plot results by date, platform, country, Ad Unit, or project. Click the chart icons to toggle between bar and line graphs.
 
-The table (bottom) provides performance metric data as an exportable CSV file. Click the tabs to parse results by date, project, platform, country, Placement, or [content type](http://unityads.unity3d.com/help/monetization/content-types). Click the download icon to export the data into a CSV file.
+The table (bottom) provides performance metric data as an exportable CSV file. Click the tabs to parse results by date, project, platform, country, Ad Unit, or content type. Click the download icon to export the data into a CSV file.
 
 #### IAP purchases report
 Select **Reporting** > **IAP Purchases** from the left navigation bar to view a breakdown of In-App Purchasing ([IAP](https://docs.unity3d.com/Manual/UnityIAP.html)) revenue for your project. 
@@ -292,10 +292,24 @@ Select **Reporting** > **IAP Purchases** from the left navigation bar to view a 
 You can filter data by date range, and display it as a spline chart, bar chart, or stacked chart.
 
 ### Monetization
-#### Placements
-Select **Monetization** > **Placements** from the left navigation bar to create and manage Placements for your project. For more information, see documentation on [Placements](https://unityads.unity3d.com/help/monetization/placements).
+#### Ad Units
+Select **Monetization** > **Ad Units** from the left navigation bar to create and manage Ad Units for your project. 
+
+For more information, see documentation on [Ad Units](https://unityads.unity3d.com/help/monetization/ad-units-management).
 
 You can also find your project’s [Game IDs](#game-ids) for iOS and Android here. 
+
+#### Placement Management
+**Note**: This page only apply to projects using mediation.
+
+Select **Monetization** > **Placement Management** from the left navigation bar to create and manage Placements for your project. Placements define eCPM thresholds for advertisers to bid on [Ad Units](https://unityads.unity3d.com/help/monetization/ad-units-management). eCPM ([effective cost per mille](https://en.wikipedia.org/wiki/Cost_per_mille)) is the average price your game earns from advertisers per thousand impressions. When setting eCPM targets, Unity will target that price and optimize to deliver the maximum demand at the desired eCPM. 
+
+For more information, see documentation on [Placement management and eCPM targets](https://unityads.unity3d.com/help/monetization/placement-management).
+
+#### Geo Collections
+Select **Monetization** > **Geo Collections** from the left navigation bar to create and manage Geo Collections for your project. Geo Collections are custom groups of countries to target in bulk. Geo Collections are particularly useful for setting up tiers of countries to use across multiple projects within your Organization, or for a collection of countries you use often for a given project.
+
+For more information, see documentation on [Geo Collections](https://unityads.unity3d.com/help/resources/geo-collections).
 
 #### Ad filters
 Select **Monetization** > **Ad Filters** to refine your ad strategy by choosing your specific content and other blocking preferences. 
