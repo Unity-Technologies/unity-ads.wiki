@@ -20,7 +20,7 @@ To access the Geo Collections tool from the [Monetize Dashboard](https://dashboa
 Your new collection will appear in the Geo Collections list.
 
 ## Modifying Geo Collections
-You can edit, duplicate, or delete existing Geo Collections. Note that modifying an existing Geo Collection does not impact any [targets](https://unityads.unity3d.com/help/resources/ecpm-targets) you’ve already created using that collection. After updating a Geo Collection, you can re-apply it to any targets you wish to update in bulk. Alternatively, you can separately add individual countries to a target.
+You can edit, duplicate, or delete existing Geo Collections. Note that modifying an existing Geo Collection does not impact any [targets](https://unityads.unity3d.com/help/monetization/placement-management#ecpm-targets) you’ve already created using that collection. After updating a Geo Collection, you can re-apply it to any targets you wish to update in bulk. Alternatively, you can separately add individual countries to a target.
 
 ### Edit
 Click on an existing Geo Collection’s overflow icon to open the editing modal and click **Edit**. You can edit the Collection name or included countries.
