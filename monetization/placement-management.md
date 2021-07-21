@@ -51,5 +51,3 @@ Edit the form by filling out the following columns:
 * _targetPrice_ is the eCPM value you're targeting for the corresponding geos. Note that prices must use [General format](https://support.office.com/en-us/article/available-number-formats-in-excel-0afe8f52-97db-41f1-b972-4b46e9f1e8d2) (as opposed to Number, Currency, or Accounting).
 
 Once you’ve made your edits, save the document as a _.csv_ file and use the **Upload** button in the dashboard to import your changes. You must verify any changes before saving them to the dashboard. If any errors exist in your file, the verification modal will advise you.
-
-For more information, see documentation on [eCPM targets](https://unityads.unity3d.com/help/resources/ecpm-targets).
