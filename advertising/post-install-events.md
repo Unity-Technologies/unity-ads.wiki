@@ -68,7 +68,6 @@ Upon receiving the postback from a device, this is the postback integration proc
 | ip | String | The IP address of the device sending the postback. iPv4 and IPv6 addresses possible.<br />Example: "ip":"198.51.100.1" | 
 | version | String | SKAdNetwork version.<br />Example: "version":"2.0" | 
 | app-id | Integer | Target app ID | 
-| ad-network-id | String | Ad network ID.<br />Example: "ad-network-id":"1232" | 
 | campaign-id | Integer | SKAdNetwork campaign ID.<br />Example: "campaign-id":23 | 
 | ad-network-campaign-id | String | Unity’s internal campaign ID | 
 | ad-network-campaign-name | String | Unity’s internal campaign name | 
