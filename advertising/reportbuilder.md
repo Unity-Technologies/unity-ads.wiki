@@ -177,15 +177,19 @@ For more about refining filter results, see [Using filters](#using-filters).
   </tr>
   <tr>
     <td>Time</td>
-    <td>The time period for which to display data (default is Latest 7 days)</td>
+    <td>The time period for which to display data (default is Latest 7 days).</td>
   </tr>
   <tr>
     <td>Country</td>
-    <td>The user’s country</td>
+    <td>The user’s country.</td>
   </tr>
   <tr>
     <td>Platform</td>
-    <td>The user’s platform (Android or iOS)</td>
+    <td>The user’s platform (Android or iOS).</td>
+  </tr>
+<tr>
+    <td>Reach Extension</td>
+    <td>The source of the user. Either `Unity` or `Exchanges`.</td>
   </tr>
   <tr>
     <td>Campaign Set ID</td>
@@ -197,111 +201,127 @@ For more about refining filter results, see [Using filters](#using-filters).
   </tr>
   <tr>
     <td>Campaign ID</td>
-    <td>The unique identifier of individual campaigns</td>
+    <td>The unique identifier of individual campaigns.</td>
   </tr>
   <tr>
     <td>Campaign Name</td>
-    <td>The names of included campaigns</td>
+    <td>The names of included campaigns.</td>
   </tr>
   <tr>
-    <td>Campaign Type</td>
-    <td>The bid type of the campaign (e.g. standard CPI, ROAS, or Retention)</td>
+    <td>Campaign Billing Type</td>
+    <td>Can be either `CPI` (cost per install) with Android campaigns or `CPM` (cost per impression) with iOS campaigns.</td>
+  </tr>
+ <tr>
+    <td>Campaign Goal</td>
+    <td>The bid type of the campaign (e.g. standard CPI, ROAS, or Retention). This is the same as the Campaign Type.</td>
   </tr>
   <tr>
     <td>Creative Pack ID</td>
-    <td>The unique identifier of the creative pack (including ad format and end card)</td>
+    <td>The unique identifier of the creative pack (including ad format and end card).</td>
   </tr>
   <tr>
     <td>Creative Pack Name</td>
-    <td>The name of the creative pack, which is the content of your ad campaign. </td>
+    <td>The name of the creative pack, which is the content of your ad campaign.</td>
   </tr>
   <tr>
     <td>Creative Type </td>
-    <td>The type of creative (video, playable, or video & playable end card) </td>
+    <td>The type of creative (video, playable, or video & playable end card).</td>
   </tr>
   <tr>
     <td>Video Orientation </td>
-    <td>The screen orientation of the creative (portrait or landscape)</td>
+    <td>The screen orientation of the creative (portrait or landscape).</td>
   </tr>
   <tr>
     <td>Device Language</td>
-    <td>The language settings of the device</td>
+    <td>The language settings of the device.</td>
   </tr>
   <tr>
     <td>Device Orientation </td>
-    <td>The screen orientation of the device (portrait or landscape)</td>
+    <td>The screen orientation of the device (portrait or landscape).</td>
   </tr>
   <tr>
-    <td>Device Type (Apple)</td>
-    <td>The specific device type where the ad serves (iPhone 7, iPhone 9; limited to Apple only)</td>
+    <td>Device Type (iOS)</td>
+    <td>The specific device type where the ad serves (iPhone 7, iPhone 9; limited to Apple only).</td>
   </tr>
   <tr>
     <td>Limited Ad Tracking (iOS)</td>
-    <td>The LAT setting of the device (enabled or disabled) </td>
+    <td>The LAT setting of the device (enabled or disabled).</td>
   </tr>
   <tr>
-    <td>Screen density </td>
-    <td>How many pixels appear within a constant area of the display. See [Android pixel size  documentation](https://developer.android.com/training/multiscreen/screendensities). </td>
+    <td>Screen density (Android) </td>
+    <td>How many pixels appear within a constant area of the display. See [Android pixel size  documentation](https://developer.android.com/training/multiscreen/screendensities).</td>
   </tr>
   <tr>
     <td>Screen Size (Android)</td>
-    <td>Amount of physical space available for displaying an interface. See [Android screen size documentation](https://developer.android.com/training/multiscreen/screensizes). </td>
+    <td>Amount of physical space available for displaying an interface. See [Android screen size documentation](https://developer.android.com/training/multiscreen/screensizes).</td>
+  </tr>
+<tr>
+    <td>SKad Conversion Value</td>
+    <td>A single number between 0 and 63. This is sent by an app after it is installed, included in the SKAdNetwork postback sent to the advertising network responsible for the app install or app reinstall. </td>
   </tr>
   <tr>
     <td>OS Version</td>
-    <td>The device’s operating system version</td>
+    <td>The device’s operating system version.</td>
   </tr>
   <tr>
     <td>Connection Type</td>
     <td>The way you are connected to the internet (WIFI or Cellular).</td>
   </tr>
   <tr>
+    <td>Reach Extension</td>
+    <td>The source of the user. Either `Unity` or `Exchanges`.  </td>
+  </tr>
+<tr>
+    <td>SKAd Enabled</td>
+    <td>True for devices that support Apple's SKAdNetwork. This field will give you better visibility into traffic that is coming from SKAd. </td>
+  </tr>
+<tr>
     <td>Source App ID</td>
-    <td>The alpha-numeric identifier of the app that displayed your ad</td>
+    <td>The alpha-numeric identifier of the app that displayed your ad.</td>
   </tr>
   <tr>
     <td>Source Category</td>
-    <td>The app store category of the app that displayed your ad</td>
+    <td>The app store category of the app that displayed your ad.</td>
   </tr>
   <tr>
     <td>COPPA</td>
-    <td>Indicates whether the source app’s target audience is under 13 years old in the United States in accordance with COPPA compliance</td>
+    <td>Indicates whether the source app’s target audience is under 13 years old in the United States in accordance with COPPA compliance.</td>
   </tr>
   <tr>
     <td>Target Store ID</td>
-    <td>The identifier of the app listing on the Google Play or Apple App store</td>
+    <td>The identifier of the app listing on the Google Play or Apple App store.</td>
   </tr>
   <tr>
     <td>Target Game ID</td>
-    <td>The unique identifier of the target (advertised app)</td>
+    <td>The unique identifier of the target (advertised app).</td>
   </tr>
   <tr>
     <td>Target Game Name</td>
-    <td>The target (advertised app) name</td>
+    <td>The target (advertised app) name.</td>
   </tr>
   <tr>
     <td>Target Game Category </td>
-    <td>The app store category of the game or app being advertised</td>
+    <td>The app store category of the game or app being advertised.</td>
   </tr>
   <tr>
     <td>Source Bids Enabled </td>
-    <td>Indicates whether the source bidding feature is enabled</td>
+    <td>Indicates whether the source bidding feature is enabled.</td>
   </tr>
   <tr>
     <td>Start Attribution Enabled </td>
-    <td>Start (Impression) is fired when the ad starts</td>
+    <td>Start (Impression) is fired when the ad starts.</td>
   </tr>
   <tr>
     <td>View Attribution Enabled </td>
-    <td>Completed view is fired when the ad ends</td>
+    <td>Completed view is fired when the ad ends.</td>
   </tr>
   <tr>
     <td>Click Attribution Enabled </td>
-    <td>Click event is fired when the user clicks the download button</td>
+    <td>Click event is fired when the user clicks the download button.</td>
   </tr>
   <tr>
     <td>Organization ID</td>
-    <td>Unique identifier of the account Organization</td>
+    <td>Unique identifier of the account Organization.</td>
   </tr>
 </table>
 
