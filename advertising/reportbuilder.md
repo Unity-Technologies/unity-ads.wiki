@@ -177,7 +177,7 @@ For more about refining filter results, see [Using filters](#using-filters).
   </tr>
   <tr>
     <td>Time</td>
-    <td>The time period for which to display data (default is `Latest 7 days`).</td>
+    <td>The time period for which to display data.</td>
   </tr>
   <tr>
     <td>Country</td>
