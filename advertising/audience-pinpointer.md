@@ -115,7 +115,7 @@ You will also be able to view suggested D7 ROAS goals based on the last 30 days 
 
 ## Eligibility for ROAS and Retention
 
-You will not be able to select ROAS or RETENTION without the following eligibility.
+You will not be able to select ROAS or RETENTION unless you meet the following requirements. In addition, Unity will request permission to activate the Unity analytics optimization collection. 
 
 ### Retention requirements 
 
