@@ -177,7 +177,7 @@ For more about refining filter results, see [Using filters](#using-filters).
   </tr>
   <tr>
     <td>Time</td>
-    <td>The time period for which to display data (default is Latest 7 days).</td>
+    <td>The time period for which to display data (default is `Latest 7 days`).</td>
   </tr>
   <tr>
     <td>Country</td>
@@ -209,7 +209,7 @@ For more about refining filter results, see [Using filters](#using-filters).
   </tr>
   <tr>
     <td>Campaign Billing Type</td>
-    <td>Can be either `CPI` (cost per install) with Android campaigns or `CPM` (cost per impression) with iOS campaigns.</td>
+    <td>Can be either CPI (cost per install) with Android campaigns or CPM (cost per impression) with iOS campaigns.</td>
   </tr>
  <tr>
     <td>Campaign Goal</td>
@@ -249,11 +249,11 @@ For more about refining filter results, see [Using filters](#using-filters).
   </tr>
   <tr>
     <td>Screen density (Android) </td>
-    <td>How many pixels appear within a constant area of the display. See [Android pixel size  documentation](https://developer.android.com/training/multiscreen/screendensities).</td>
+    <td>How many pixels appear within a constant area of the display. See [Android pixel size documentation](https://developer.android.com/training/multiscreen/screendensities) .</td>
   </tr>
   <tr>
     <td>Screen Size (Android)</td>
-    <td>Amount of physical space available for displaying an interface. See [Android screen size documentation](https://developer.android.com/training/multiscreen/screensizes).</td>
+    <td>Amount of physical space available for displaying an interface. See [Android screen size documentation](https://developer.android.com/training/multiscreen/screensizes) .</td>
   </tr>
 <tr>
     <td>SKad Conversion Value</td>
@@ -265,11 +265,11 @@ For more about refining filter results, see [Using filters](#using-filters).
   </tr>
   <tr>
     <td>Connection Type</td>
-    <td>The way you are connected to the internet (WIFI or Cellular).</td>
+    <td>The connection to the internet (WIFI or Cellular).</td>
   </tr>
   <tr>
     <td>Reach Extension</td>
-    <td>The source of the user. Either `Unity` or `Exchanges`.  </td>
+    <td>The source of the user. (Unity or Exchanges). </td>
   </tr>
 <tr>
     <td>SKAd Enabled</td>
