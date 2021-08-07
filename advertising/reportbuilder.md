@@ -189,7 +189,7 @@ For more about refining filter results, see [Using filters](#using-filters).
   </tr>
 <tr>
     <td>Reach Extension</td>
-    <td>The source of the user. Either `Unity` or `Exchanges`.</td>
+    <td>The source of the user. Either Unity or Exchanges.</td>
   </tr>
   <tr>
     <td>Campaign Set ID</td>
@@ -266,10 +266,6 @@ For more about refining filter results, see [Using filters](#using-filters).
   <tr>
     <td>Connection Type</td>
     <td>The connection to the internet (WIFI or Cellular).</td>
-  </tr>
-  <tr>
-    <td>Reach Extension</td>
-    <td>The source of the user. (Unity or Exchanges). </td>
   </tr>
 <tr>
     <td>SKAd Enabled</td>
