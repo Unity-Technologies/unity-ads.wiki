@@ -120,20 +120,26 @@ In the same scenario, if you earn $50 in March, then $50 in April, the accumulat
 When you’ve finished specifying your payment method and minimum amount, click the **Create** button to save your selections.
 
 ### Revenue transfers
-Unity allows you to allocate a portion of your ad revenue into an advertising budget on the [Acquire dashboard](https://acquire.dashboard.unity3d.com/). 
+Unity allows you to allocate a portion of your ad revenue into an advertising budget on the [Acquire dashboard](https://acquire.dashboard.unity3d.com/), or to pay off outstanding invoices. 
 
 **Note**: The minimum transfer amount is currently 10,000 USD. The option to transfer revenue only appears if you have at least that much in your available payout balance. The maximum transfer amount is limited to the funds available in your payout balance.   
 
-To set up a revenue transfer:
+To transfer revenue:
 
-1. On the [Monetize dashboard](https://operate.dashboard.unity3d.com/), select **Finance** from the left navigation bar. 
-2. Under **Transaction history**, click **Request transfer**.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/OrgRevenueTransfer.png)<br>
-3. In the revenue transfer dialogue, enter the amount you want to transfer, then choose the advertiser org you want to transfer to from the dropdown menu.<br><br>![](https://github.com/Applifier/unity-ads/wiki/resources/OrgRequestTransfer.png)<br>**Important**: You must be the Owner of the publisher Organization to request a revenue transfer. However, you may transfer funds to any Organization you belong to, regardless of role. For more information, see documentation on [managing your Organization](https://docs.unity3d.com/Manual/OrgsManagingyourOrganization.html).<br><br>
-4. Click **Request**.
+1. On the [Monetize dashboard](https://dashboard.unity3d.com/monetization), select **Finance** from the left navigation bar. 
+2.	In the **Transaction history** section, click the **Transfer Funds** dropdown, then select **Transfer to advertiser budget** or **Transfer to pay invoices**.
+3.	In the revenue transfer dialogue, enter the amount you want to transfer, then select the Organization you want to transfer funds to. 
+4.	Check the dialogue box to acknowledge that the transfer is final and cannot be reversed.
+5.	Click **Request transfer** to submit the request. 
 
-Transfers will be available in your advertising account instantly. For questions, please [contact](mailto:unityads-support@unity3d.com) Unity Ads support.
+![](https://github.com/Applifier/unity-ads/wiki/resources/RevenueAndPaymentTransfer.png)
 
-[Learn more](https://blogs.unity3d.com/2020/01/08/7-steps-to-grow-your-game-with-paid-user-acquisition/) about driving user acquisition with Unity advertising.
+
+**Important**: You may direct a transfer of funds to any Organization you belong to. However, you must be the Owner of the publisher Organization which initiates the revenue transfer. For more information, see documentation on [managing your Organization](https://docs.unity3d.com/Manual/OrgsManagingyourOrganization.html).<br><br>
+
+Transfers to an advertising budget will be available in your advertiser account instantly. Transfers to pay invoices will be used to offset any outstanding advertising invoice balance up to amount transferred. 
+
+For more information about driving user acquisition with Unity advertising, see the [Acquire documentation](https://unityads.unity3d.com/help/advertising/getting-started). For questions, please [contact](mailto:unityads-support@unity3d.com) Unity Ads Support.
 
 ### Tax information
 #### Validation
