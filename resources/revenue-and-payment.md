@@ -127,15 +127,14 @@ Unity allows you to allocate a portion of your ad revenue into an advertising bu
 To transfer revenue:
 
 1. On the [Monetize dashboard](https://dashboard.unity3d.com/monetization), select **Finance** from the left navigation bar. 
-2.	In the **Transaction history** section, click the **Transfer Funds** dropdown, then select **Transfer to advertiser budget** or **Transfer to pay invoices**.
-3.	In the revenue transfer dialogue, enter the amount you want to transfer, then select the Organization you want to transfer funds to. 
-4.	Check the dialogue box to acknowledge that the transfer is final and cannot be reversed.
-5.	Click **Request transfer** to submit the request. 
+2. In the **Transaction history** section, click the **Transfer Funds** dropdown, then select **Transfer to advertiser budget** or **Transfer to pay invoices**.
+3. In the revenue transfer dialogue, enter the amount you want to transfer, then select the Organization you want to transfer funds to. 
+4. Check the dialogue box to acknowledge that the transfer is final and cannot be reversed.
+5. Click **Request transfer** to submit the request. 
 
 ![](https://github.com/Applifier/unity-ads/wiki/resources/RevenueAndPaymentTransfer.png)
 
-
-**Important**: You may direct a transfer of funds to any Organization you belong to. However, you must be the Owner of the publisher Organization which initiates the revenue transfer. For more information, see documentation on [managing your Organization](https://docs.unity3d.com/Manual/OrgsManagingyourOrganization.html).<br><br>
+**Important**: You may direct a transfer of funds to any Organization you belong to. However, you must be the Owner of the publisher Organization which initiates the revenue transfer. For more information, see documentation on [managing your Organization](https://docs.unity3d.com/Manual/OrgsManagingyourOrganization.html).
 
 Transfers to an advertising budget will be available in your advertiser account instantly. Transfers to pay invoices will be used to offset any outstanding advertising invoice balance up to amount transferred. 
 
