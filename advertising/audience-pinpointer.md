@@ -72,7 +72,7 @@ To create a new Audience Pinpointer campaign:
 ![CreateCampaign](https://github.com/Applifier/unity-ads/wiki/advertising/AdPinpointerCreateCampaignUpdate.png)
 
 ### Configuring campaign parameters
-Scroll to the **Countries and Bids** section of the campaign configuration menu to view eligible countries to target for retention. Click **Adjust** to edit the parameters of each geo. 
+Scroll to the **Countries and Bids** section of the campaign configuration menu to view eligible countries to target for retention. Click **Adjust** to edit the parameters of each geo (geographical area).
 
 ![Adjust](https://github.com/Applifier/unity-ads/wiki/advertising/AudiencePinpointerAddAdjust.png)
 
