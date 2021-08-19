@@ -3,7 +3,7 @@ Title: Apple privacy survey
 Sort: 3
 */
 
-Starting December 8, 2020, iOS publishers must define what data their apps collect, including the data collected by integrated third-party SDKs such as Unity Ads. For your convenience, Unity Ads provides information on its data collection practices below. 
+Starting December 8, 2020, iOS publishers must define what data their apps collect, including the data collected by integrated third-party SDKs such as Unity Ads. For your convenience, Unity Ads provides information on its data collection practices as of August, 2021, below. 
 
 **Important**: The data disclosures below are only for the Unity Ads SDK. You are also responsible for providing any additional disclosures for your app, including other third-party SDKs used in your app. 
 
@@ -203,9 +203,7 @@ Such as salary, income, assets, debts, or any other financial information.
   <tr>
    <td><strong>Precise Location</strong>
 <p>
-Information that describes the location of a user or device with
-<p>
-the same or greater resolution as a latitude and longitude with three or more decimal places.
+Information that describes the location of a user or device with the same or greater resolution as a latitude and longitude with three or more decimal places.
    </td>
    <td>No
    </td>
@@ -221,9 +219,9 @@ Information that describes the location of a user or device with lower resolutio
    </td>
    <td>Yes
    </td>
-   <td>Linked to user
+   <td>Not applicable
    </td>
-   <td>Third-party advertising, tracking, and analytics<br><br><strong>Note</strong>: For example, Unity collects country-level information for regulatory compliance and campaign targeting.
+   <td>Third-party advertising, and analytics<br><br><strong>Note</strong>: For example, Unity collects country-level information for regulatory compliance and campaign targeting.
    </td>
   </tr>
   </tbody>
@@ -468,7 +466,7 @@ Such as the device's advertising identifier, or other device-level ID.
    </td>
    <td>Linked to user
    </td>
-   <td>Third-party advertising, tracking, and analytics
+   <td>Third-party advertising, tracking, and analytics<br><br><strong>Note</strong>: For tracking, enable ATT.
    </td>
   </tr>
   </tbody>
@@ -499,7 +497,7 @@ An account’s or individual’s purchases or purchase tendencies.
    </td>
    <td>Linked to user
    </td>
-   <td>Third-party advertising, tracking, and analytics<br><br><strong>Note</strong>: For example, Unity may collect in-app purchase information when publishers enable certain features within the Ads SDK.
+   <td>Third-party advertising, tracking, and analytics<br><br><strong>Note</strong>: For example, Unity may collect in-app purchase information when publishers enable certain features within the Ads SDK.<br><br><strong>Note</strong>: For tracking, enable ATT.
    </td>
   </tr>
   </tbody>
@@ -528,9 +526,9 @@ Such as app launches, taps, clicks, scrolling information, music listening data,
    </td>
    <td>Yes
    </td>
-   <td>Linked to user
+   <td>Not applicable
    </td>
-   <td>Third-party advertising, tracking, and analytics<br><br><strong>Note</strong>: For example, Unity collects SDK launch timestamps and data regarding user interactions with ad creatives (such as clicks).
+   <td>Third-party advertising, and analytics
    </td>
   </tr>
   <tr>
@@ -542,7 +540,7 @@ Such as information about the advertisements the user has seen.
    </td>
    <td>Linked to user
    </td>
-   <td>Third-party advertising, tracking, and analytics
+   <td>Third-party advertising, tracking, and analytics<br><br><strong>Note</strong>: For tracking, enable ATT.
    </td>
   </tr>
   <tr>
@@ -550,11 +548,11 @@ Such as information about the advertisements the user has seen.
 <p>
 Any other data about user activity in the app.
    </td>
-   <td>No
+   <td>Yes
    </td>
-   <td>Not applicable
+   <td>Linked to user
    </td>
-   <td>Not applicable
+   <td>Third-party advertising, tracking, and analytics<br><br><strong>Note</strong>: For tracking, enable ATT.
    </td>
   </tr>
   </tbody>
@@ -640,7 +638,7 @@ Any other data types not mentioned.
    </td>
    <td>Linked to user
    </td>
-   <td>App functionality, third-party advertising, tracking, and analytics<br><br><strong>Note</strong>: For example, Unity collects data like device language, make, model, screen size, and connection type, to deliver compatible advertisements.
+   <td>App functionality, third-party advertising, tracking, and analytics<br><br><strong>Note</strong>: For example, Unity collects data like device language, make, model, screen size, and connection type, to deliver compatible advertisements.<br><br><strong>Note</strong>: For tracking, enable ATT.
    </td>
   </tr>
   </tbody>
