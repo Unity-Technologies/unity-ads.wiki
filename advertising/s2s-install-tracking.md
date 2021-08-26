@@ -24,6 +24,9 @@ A third party or in-house attribution service provider is needed to correctly ru
 * [Create an install campaign](https://support.kochava.com/campaign-management/create-an-install-campaign)
 * [Kochava support](https://support.kochava.com)
 
+[**Singular**](https://support.singular.net/hc/en-us)
+* [Getting started with Singular attribution](https://support.singular.net/hc/en-us/articles/115000475943-How-to-Get-Started-with-Singular-Attribution)
+
 If you already use a third party install tracking service provider such as the above, it's easy to configure attribution tracking links in Unity Ads to notify your install tracking service of views (or clicks), then configure a Unity Ads postback URL in your install tracking service to notify Unity Ads about the install conversions.
 
 ## Tracking URLs
