@@ -200,6 +200,5 @@ To allow personalized ads in your game:
 
 **Note: ** If the **Game Level Designation** indicates that the game is directed towards children under 13 years of age, the Contextual Ads setting will be inactive.
 
-For more information:
-See [COPPA compliance](https://docs.unity3d.com/Manual/UnityAnalyticsCOPPA.html).
+For more information see [COPPA compliance](https://docs.unity3d.com/Manual/UnityAnalyticsCOPPA.html).
 
