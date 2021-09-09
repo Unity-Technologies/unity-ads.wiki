@@ -188,7 +188,7 @@ To allow only contextual ads in your game:
 
 1. Navigate to the **Project Info** settings. 
 1. Find the **Contextual Ads** control setting. 
-1. Choose **Don't allow personalized ads** to allow only contextual ads. 
+1. Choose **Don't allow personalized ads**. 
 
 ### Allowing personalized ads 
 
@@ -196,7 +196,7 @@ To allow personalized ads in your game:
 
 1.  Navigate to the **Project Info** settings. 
 1. Find the **Contextual Ads** control setting. 
-1. Choose **Allow personalized ads**
+1. Choose **Allow personalized ads**.
 
 **Note: ** If the **Game Level Designation** indicates that the game is directed towards children under 13 years of age, the Contextual Ads setting will be inactive.
 
