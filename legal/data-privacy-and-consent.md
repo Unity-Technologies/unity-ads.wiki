@@ -7,7 +7,7 @@ Unity Ads provides built-in solutions for acquiring user consent to data collect
 
 Some regions may require consent to collect personal data by law, most notably for [GDPR](#gdpr-compliance) or [CCPA](#ccpa-compliance) regulations. However, consent extends beyond these use cases and should be applied in any region that requires it.
 
-## GDPR Compliance
+## GDPR compliance
 On May 25, 2018, the General Data Protection Regulation ([GDPR](https://en.wikipedia.org/wiki/General_Data_Protection_Regulation)) took effect in the European Economic Area (EEA), and all versions of the Unity Ads SDK are compliant.
 
 ### Unity's built-in solution
@@ -172,7 +172,7 @@ UADSMetaData *ageGateMetaData = [[UADSMetaData alloc] init];
 ## iOS ad tracking transparency
 Apple requires developers to provide custom text, which is displayed as a system-permission alert request, informing the user that the app is requesting permission to use user or device tracking data. For more information on how to implement this, see the [iOS integration documentation](https://unityads.unity3d.com/help/ios/integration-guide-ios#user-tracking-description).
 
-## Contextual Ads Control 
+## Contextual Ads control 
 
 There are two types of ads that can appear in your game:
 
