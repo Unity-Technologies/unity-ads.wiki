@@ -184,17 +184,21 @@ Personalized ads are sometimes considered to be a privacy concern by certain jur
 
 ### Selecting contextual ads only
 
-To allow only contextual ads in your game navigate to the **Project Info** settings. Find the **Contextual Ads** control setting. 
+To allow only contextual ads in your game:
 
-Choose **Don't allow personalized ads** to allow only contextual ads. 
+1. Navigate to the **Project Info** settings. 
+1. Find the **Contextual Ads** control setting. 
+1. Choose **Don't allow personalized ads** to allow only contextual ads. 
 
 ### Selecting personalized ads 
 
-To allow personalized ads in your game, navigate to the **Project Info** settings. Find the **Contextual Ads** control setting. 
+To allow personalized ads in your game:
 
-Choose **Allow personalized ads**
+1.  Navigate to the **Project Info** settings. 
+1. Find the **Contextual Ads** control setting. 
+1. Choose **Allow personalized ads**
 
-**Note: ** If your **Game Level Designation** indicates that the game is directed towards children under 13 years of age, the Contextual Ads setting will be inactive.
+**Note: ** If the **Game Level Designation** indicates that the game is directed towards children under 13 years of age, the Contextual Ads setting will be inactive.
 
 For more information:
 [COPPA compliance](https://docs.unity3d.com/Manual/UnityAnalyticsCOPPA.html)
