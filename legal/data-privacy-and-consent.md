@@ -171,3 +171,27 @@ UADSMetaData *ageGateMetaData = [[UADSMetaData alloc] init];
 
 ## iOS ad tracking transparency
 Apple requires developers to provide custom text, which is displayed as a system-permission alert request, informing the user that the app is requesting permission to use user or device tracking data. For more information on how to implement this, see the [iOS integration documentation](https://unityads.unity3d.com/help/ios/integration-guide-ios#user-tracking-description).
+
+## Contextual Ads Control 
+
+There are two types of ads that can appear in your game:
+
+* **Personalized Ads** are ads that users are more likely to click on. For example, if a user has played a series of sport-themed games, ads for other games with similar sports themes might appear. Personalized ads are not allowed to be presented in games intended for children under 13. Personalized ads tend to accrue more revenue than games that allow contextual ads. 
+
+* **Contextual Ads** are ads that appear based only on the game that the user is currently playing. For example, if the user is playing a game that features basketball, only other games that feature basketball are likely to appear, regardless of other games the user has played. Games that have allowed only contextual ads tend to accrue less revenue than games that allow personalized ads. Only contextual ads are allowed in games intended to be played by children under the age of 13. 
+
+Personalized ads are sometimes considered to be a privacy concern by certain jurisdictions, regardless of the age group targeted by the game.  
+
+To allow only contextual ads in your game navigate to the Project Info settings. Use the Contextual Ads control setting. 
+
+If your Game Level Age Designation indicates that the game is not directed at children under 13 years of age, you will be able to choose between two settings. (If your Game Level Designation indicates that the game is directed towards children under 13 years of age, it is automatically set to only allow contextual ads).
+
+Choose between one of these two settings: 
+
+* **Don't allow personalized ads**
+
+* **Allow personalized ads **
+
+For more information:
+ [COPPA compliance](https://docs.unity3d.com/Manual/UnityAnalyticsCOPPA.html)
+
