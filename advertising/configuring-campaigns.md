@@ -378,8 +378,7 @@ To learn more about attribution links, see [Server to server install tracking](h
 
 To learn about MMP troubleshooting, see this [guide](https://unityads.unity3d.com/help/advertising/s2s-install-tracking#mmp-troubleshooting-and-faq).
 
-## SKAdNetwork reporting 
-
+## SKAdNetwork reporting
 When looking at a campaign, you might notice a menu choice that allows you to switch between metrics for Mobile Measurement Partners (MMP) and the [SKAdnetwork](https://developer.apple.com/documentation/storekit/skadnetwork). 
 
 Note: This toggle is only available on iOS campaigns, and will only appear if Unity is receiving SKAdNetwork postbacks. If we are not receiving SKAdNetwork postbacks, then you will not see this feature on the dashboard. 
