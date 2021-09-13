@@ -321,16 +321,56 @@ Before you begin, review video ad and playable end card specifications, along wi
 
 ![Creatives upload playable end card](https://github.com/Applifier/unity-ads/wiki/advertising/CreativesCreativeuploadspageVideoandplayableendcard.png)
 
+### Adding a **playable** creative pack
+
+Before you begin, please review playable ad specifications, along with the additional [playable ad requirements](https://unityads.unity3d.com/help/advertising/campaign-design-guide#playable-ad-requirements) under MRAID.
+
+1. Navigate to the [Acquire dashboard](https://dashboard.unity3d.com/).
+2. From the left hand navigation menu, select **Creative Uploads**.
+3. On the Creative Uploads page, click **Create creative pack**.
+4. On the Creative Uploads page, click **Playable**
+5. Select the apps you wish to create and assign the playable to, then click **Next**.
+6. On the Create new Creative pack window, enter a creative pack name.
+7. **Upload** new creatives or **add by URL**. Note that you will need to upload either a responsive playable ad or landscape & portrait format in line with our [playable specifications](https://unityads.unity3d.com/help/advertising/campaign-design-guide#playable-ads). 
+8. Assign a language for the new playable creative.
+9. Confirm your changes and select **Create**.
+
 Moderating creatives
 --------------------
 
 All new creative packs undergo a human moderation process when their associated campaigns go live for the first time. Moderators ensure that creatives adhere to Unity's advertising [content policies](https://unity3d.com/legal/advertising-content-policy). They also age rate creatives according to app store publisher guidelines based upon sexual, violent, or otherwise inappropriate content for an age category. Publishers can [filter the ads](https://unityads.unity3d.com/help/resources/dashboard-guide#ad-filters) that show in their apps based on these ratings.
 
-To stay up to date on your creatives moderation status, you can enable automatic email notifications. Navigate to the Acquire dashboard > Settings page. For the setting **Creative moderation alert**, select **Enable**. When this setting is enabled, you receive an email notification whenever a creative moderation status changes. 
+### Creative moderation checks 
+
+Along with respecting the [technical specifications](https://unityads.unity3d.com/help/advertising/campaign-design-guide#creative-asset-specifications) of creative assets, moderation checks verify device and social compatibility of your ad content. It’s important that your creative assets respect both their technical specifications and the following moderation checks: 
+
+* Content is viewable and not pixelated.
+* Content plays at a high performance throughout the entire ad (not slow or stuttering).
+* Content automatically scales to device screen size.
+* Content does not break with orientation change.
+* Install button leads to iOS or Android Store.
+* Playable content is not too difficult for the audience to play.
+* Content plays at a reasonable length before the final end screen and call to action. 
+* Code is correctly minified, not expanded.
+* Sound is responsive. If a user locks the screen, the sound stops; if the screen is unlocked, the sound restarts. 
+* Content respects physical mute buttons on device: on iOS, if the mute switch is enabled, the sound turns off. Flipping this switch activates or deactivates sound.
+* Content functions on iOS version 8 or greater and Android version 4.4 or greater.
+* Content compatible with both iOS and Android devices and orientation changes.
+* Content does not require improper external requests, such as extensive data usage.
+* Initial file size under 6MB. 
+* Content does not contain polyfill issues for older Android versions.
+* Content does not include console log errors.
+* Content uses mobile OS video player rather than playing inside the ad unit. 
+* The download button is accessible and not obstructed.
+* Content does not include any nudity, pornography, hate speech, weapons, real life violence, illegal drugs, pirated content or other prohibited content as stated in Unity’s [Operate Services Content Policy](https://unity3d.com/legal/content-policy?_ga=2.239553795.146420765.1628516370-113361678.1621460481). 
 
 ### Understanding your creative pack moderation status
 
-After a creative pack has been accepted in moderation, you will see the status cue next to it. The status reflects the current performance of the creative pack, and will change if the performance of the creative pack changes. The creative performance status is only valid on the level of the particular campaign the status is shown in, as a creative pack can perform very differently in different campaigns. Each status is explained below.
+After a creative pack has been accepted in moderation, you will see the status cue next to it. The status reflects the current performance of the creative pack, and will change if the performance of the creative pack changes. The creative performance status is only valid on the level of the particular campaign the status is shown in, as a creative pack can perform very differently in different campaigns. 
+
+To stay up to date on your creatives moderation status, you can enable automatic email notifications. Navigate to the Acquire dashboard > Settings page. For the setting **Creative moderation alert**, select **Enable**. When this setting is enabled, you receive an email notification whenever a creative moderation status changes. 
+
+Each creative moderation status is further explained below:
 
 #### Exploration
 
