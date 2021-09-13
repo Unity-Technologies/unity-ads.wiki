@@ -3,7 +3,7 @@ Title: Managing creatives and creative packs
 Sort: 3  
 */
 
-Creative packs are a bundle of creative assets included in an ad campaign. In this article, we discuss creative asset specifications, managing creative packs and creatives, moderating creatives, and testing creative packs with the Ad Testing for Unity Ads App.  Select a quick link below to navigate to a particular section of the article: 
+Creative packs are a bundle of creative assets included in an ad campaign. In this article, we discuss creative asset specifications, managing creative packs and creatives, moderating creatives, and testing creative packs with the Ad Testing for Unity Ads app.  Select a quick link below to navigate to a particular section of the article: 
 
 -   [Understanding creatives](https://unityads.unity3d.com/help/advertising/campaign-design-guide#understanding-creatives)  
 -   [Creative asset specifications ](https://unityads.unity3d.com/help/advertising/campaign-design-guide#creative-asset-specifications)
@@ -348,7 +348,7 @@ Along with respecting the [technical specifications](https://unityads.unity3d.co
 * Content plays at a high performance throughout the entire ad (not slow or stuttering).
 * Content automatically scales to device screen size.
 * Content does not break with orientation change.
-* Install button leads to iOS or Android Store.
+* Install button leads to iOS or Android Stores.
 * Playable content is not too difficult for the audience to play.
 * Content plays at a reasonable length before the final end screen and call to action. 
 * Code is correctly minified, not expanded.
