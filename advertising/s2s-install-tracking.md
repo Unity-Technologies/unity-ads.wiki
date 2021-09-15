@@ -74,6 +74,7 @@ The following dynamically replaced tokens are available in the Tracking URL.
 | `{cpi}` | The cost per install that will be charged if this impression/view/click results in an install in CPI-billed campaigns. For CPM billed campaigns, the value represents the target cost per install, the [tCPI](https://unityads.unity3d.com/help/advertising/advertising#what-is-target-cpi-). | `2.85` |
 | `{cost_type}` | The billing type of the Unity Ads campaign. | `cpi` or `cpm`. Currently, for iOS, this is always `cpm`|
 | `{cost_amount}` | The CPI in Unity Ads campaigns with CPI billing type. Or, the CPM for Unity Ads campaigns with CPM billing type. For impression tracking URLs this is greater than 0.  | `4.9537`. Divide by 1000 for actual spend accrual in CPM Unity Ads campaign. |
+| `{cost_currency}` | The cost currency is always in US Dollars (USD).  | `USD` |
 | `{is_skadnetwork_supported}` | The status of the SKAdNetwork support. Note: Only available for iOS devices. | `true` or empty.|
 | `{video_orientation}` | The orientation of the creative shown in the ad. | <ul><li>`portrait`</li><li>`landscape`</li></ul> |
 | `{screen_size}` | The screen size based on the targeting available in the [Acquire dashboard](https://acquire.dashboard.unity3d.com/).<br><br>**Note**: Screen size is only available for Android devices. | <ul><li>`small`</li><li>`normal`</li><li>`large`</li><li>`xlarge`</li></ul> |
