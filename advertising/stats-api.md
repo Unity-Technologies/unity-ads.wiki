@@ -87,8 +87,7 @@ splitBy=[(campaignSet|creativePack|adType|campaign|target|sourceAppId|store|coun
 The following allows you to specify comma-separated fields to display in your report:
 
 ```
-fields=[(timestamp|campaignSet|creativePack|adType|campaign|target|sourceAppId|store
-|country|platform|osVersion|starts|views|clicks|installs|spend)] (default:all)
+fields=[(timestamp|campaignSet|creativePack|adType|campaign|target|sourceAppId|store|country|platform|osVersion|starts|views|clicks|installs|spend)] (default:all)
 ```
 
 **Note**: If you omit the fields parameter, all fields will be output. The **default fields** are: 
