@@ -423,9 +423,9 @@ Note that the number of installs differs in the examples. This discrepancy will 
 
 ### Available Slots Indicator 
 
-The *available slots indicator* is available for all iOS campaigns. This provides you with the visibility to track how many combinations of campaigns and creative packs are available for iOS campaigns.
+The *available slots indicator* provides you with the visibility to track how many combinations of campaigns and creative packs are available for iOS campaigns.
 
-### Exceeding limits
+#### Exceeding limits
 
 If you try to exceed the iOS campaign limitations, it will not succeed. You will see a dialogue that helps explain why.
 
