@@ -421,6 +421,21 @@ Here is a comparison of two snapshots from the last 24 hours of a test account. 
 
 Note that the number of installs differs in the examples. This discrepancy will gradually change as SKAdNetworks are adopted. See [this FAQ](https://unityads.unity3d.com/help/advertising/advertising#why-are-the-number-of-skadnetwork-and-mmp-installs-different-) for details. 
 
+### Available Slots Indicator 
+
+The *available slots indicator* is available for all iOS campaigns. This provides you with the visibility to track how many combinations of campaigns and creative packs are available for their iOS campaigns
+
+### Exceeding limits
+
+If you try to exceed the iOS campaign limitations, it will not succeed. You will see a dialogue that helps explain why.
+
+#### 72-Hour Cooldown
+
+Unity has observed that install postbacks received from Apple’s SKAdNetwork are most often received within a 72-hour window. In order to support the correct association of the delayed SKAdNetwork installs to iOS campaigns and creative packs, all paused iOS campaigns and/or unassigned creative packs enter a 72-hour cooldown before they get released as available slots. 
+
+Frpm the Available Slots Indicator, advertisers can see how many slots are in cooldown, and when a next batch of their campaign slots will become available
+ 
+
 ### Displaying Creative Pack details
 
 As you will note, certain details, such as conversion statistics, don't appear for SKAdNetwork selections as we do not receive creative pack granularity on SKAdNetwork postbacks. 
