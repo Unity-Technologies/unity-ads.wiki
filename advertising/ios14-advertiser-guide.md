@@ -125,14 +125,16 @@ If an advertiser has more than 50 iOS campaigns live at any time:
 
 * the reporting based on SKAdNetwork postbacks will become less accurate. 
 * the conversion rate predictions on Unity Ads for all campaigns will become less accurate. 
- 
-This limitation is per target app and country. 
+
+Due to new limitations in the SKAdNetwork framework around the removal of country information, advertisers are required to limit their combinations of live campaigns and creative packs to 50 per app. This will help you obtain more accurate SKAdNetwork reporting by supporting the correct association of installs to campaigns and creative packs. 
+
+Please see [Campaign management best practices](https://resources.unity.com/ios-14-resources/campaign-management-best-practices) for more guidance. 
 
 ### Consolidate the number of Organizations that target a app
 
 Due to the limited number of Campaign IDs in SKAdNetwork, Unity also recommends that you consolidate the Organizations that target any specific app (App Store ID). Ideally, all campaigns for a given target app should be within one Organization, so that you can apply the recommended limit of 50 campaigns per target app and country (see above).
 
-If there are agencies and other third parties who manage campaigns using separate Organization accounts, be sure to inform them that there are only 50 total Campaign IDs available per app.
+If there are agencies and other third parties who manage campaigns using separate Organization accounts, be sure to inform them that there are only 50 total Campaign IDs available per app. 
 
 ## Reporting and Stats API
 We will be expanding our reporting capabilities to support SKAd postback information such as Installs, CPI and Conversion values coming from the SKAdNetwork. These will be available in [dashboard reporting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#skadnetwork-reporting) and the [report builder](https://unityads.unity3d.com/help/advertising/reportbuilder) within the Acquire dashboard. 
