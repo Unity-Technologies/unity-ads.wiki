@@ -3,8 +3,6 @@ Title: Configuring campaigns
 Sort: 2  
 */
 
-NOTE: This document is in the process of being updated to reflect the new centralized Unified Dashboard design. Refer to the [Unified Dashboard Guide](https://unityads.unity3d.com/help/resources/dashboard-guide) to learn about the highlights and how to navigate the unified dashboard. 
-
 ## Overview
 This article provides a comprehensive look at each setting for your campaigns. Access campaigns through the [Acquire dashboard](https://acquire.dashboard.unity3d.com).
 
@@ -433,7 +431,7 @@ If you try to exceed the iOS campaign limitations, it will not succeed. You will
 
 Unity has observed that install postbacks received from Apple’s SKAdNetwork are most often received within a 72-hour window. In order to support the correct association of the delayed SKAdNetwork installs to iOS campaigns and creative packs, all paused iOS campaigns and/or unassigned creative packs enter a 72-hour cooldown before they get released as available slots. 
 
-Frpm the Available Slots Indicator, advertisers can see how many slots are in cooldown, and when a next batch of their campaign slots will become available
+From the Available Slots Indicator, advertisers can see how many slots are in cooldown, and when a next batch of their campaign slots will become available
  
 
 ### Displaying Creative Pack details
