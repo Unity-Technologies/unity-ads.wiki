@@ -281,6 +281,32 @@ Both LAT-enabled and LAT-disabled segments are included in campaigns by default,
 4. Uncheck the segment you want this campaign to ignore. For example: 
 <br><ul><li> To target devices with LAT enabled (cannot receive interest-based ads), only check Devices with LAT switched on. <br>![Limited ad tracking set to on.](https://github.com/Applifier/unity-ads/wiki/advertising/LATon.png)</li><li>To target devices with LAT disabled (can receive interest-based ads), only check Devices with LAT switched off.</li></ul>
 
+### iOS Appsflyer or Adjust privacy modes
+
+#### New settings on iOS for Advertisers using Adjust EPM or AppsFlyer APM modes
+
+If you use either of these modes:
+
+* Adjust’s Extended Privacy Measurement (EPM)
+* AppsFlyer’s Aggregated Advanced Privacy Mode (APM) (or their iOS campaigns)
+ 
+use the optimized settings described below to improve campaign performance.  
+
+To ensure optimized settings:
+
+1. Open an app.
+2. Click on the campaign you want to work with.
+3. On the  Campaign Details page navigate to Attribution links. 
+
+The dialog will change if it detects that you are using Adjust or Appsflyer. 
+
+4. Check **Yes / No** to indicate if you are using  Adjust EPM or AppsFlyer APM.
+5. Repeat this step for all apps that have used Adjust EPM or Appsflyer APM.
+ 
+Remember to keep these settings up to date if you change modes within Adjust or AppsFlyer.
+
+Note: If you have never used either of these modes, then disregard this setting. 
+
 #### Troubleshooting 
 If you see a message when you scroll to the Limited ad tracking setting, refer to this chart: 
 
