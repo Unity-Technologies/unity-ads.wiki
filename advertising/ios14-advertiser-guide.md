@@ -121,7 +121,7 @@ Unity Ads strongly recommends that you limit the number of iOS campaigns that yo
 
 ### Details of the SKAdNetwork campaign ID limits
 
-If an advertiser has more than 50 iOS campaigns live at any time:
+If an advertiser has more than 50 combinations of iOS campaigns and creative packs live at any time:
 
 * the reporting based on SKAdNetwork postbacks will become less accurate. 
 * the conversion rate predictions on Unity Ads for all campaigns will become less accurate. 
