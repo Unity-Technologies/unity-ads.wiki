@@ -287,8 +287,8 @@ Both LAT-enabled and LAT-disabled segments are included in campaigns by default,
 
 If you use either of these modes:
 
-* Adjust’s Extended Privacy Measurement (EPM)
-* AppsFlyer’s Aggregated Advanced Privacy Mode (APM) (or their iOS campaigns)
+* Adjust’s **Extended Privacy Measurement** (EPM)
+* AppsFlyer’s **Aggregated Advanced Privacy Mode** (APM) (or their iOS campaigns)
  
 use the optimized settings described below to improve campaign performance.  
 
