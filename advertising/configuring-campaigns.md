@@ -281,9 +281,9 @@ Both LAT-enabled and LAT-disabled segments are included in campaigns by default,
 4. Uncheck the segment you want this campaign to ignore. For example: 
 <br><ul><li> To target devices with LAT enabled (cannot receive interest-based ads), only check Devices with LAT switched on. <br>![Limited ad tracking set to on.](https://github.com/Applifier/unity-ads/wiki/advertising/LATon.png)</li><li>To target devices with LAT disabled (can receive interest-based ads), only check Devices with LAT switched off.</li></ul>
 
-### iOS Appsflyer or Adjust privacy modes
+#### iOS Appsflyer or Adjust privacy modes
 
-#### New settings on iOS for Advertisers using Adjust EPM or AppsFlyer APM modes
+##### New settings on iOS for Advertisers using Adjust EPM or AppsFlyer APM modes
 
 If you use either of these modes:
 
