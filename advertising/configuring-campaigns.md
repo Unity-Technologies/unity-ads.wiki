@@ -335,8 +335,8 @@ Once you have obtained your links:
 1. Navigate to the [Acquire dashboard](https://acquire.dashboard.unity3d.com)
 2. Click the app you want, then select campaign name that you want to track.
 3. Scroll to **Attribution links**.
+Note: If you are using Adjust or Appsflyer, you will see a question about APM or EPM privacy mode settings. See the [section below](#iOS Appsflyer or Adjust privacy modes) for guidance.
 4. Click the edit icon, then copy the appropriate URLs to the appropriate matching fields.
-
 
 | **Setting** | **Description** | **Requirement** |
 | ----------- | --------------- | ------------ |
@@ -361,13 +361,13 @@ use the optimized settings described below to improve campaign performance.
 
 To ensure optimized settings:
 
-1. Open an app.
-2. Click on the campaign you want to work with.
-3. On the  Campaign Details page navigate to Attribution links. 
+1. Navigate to the [Acquire dashboard](https://acquire.dashboard.unity3d.com)
+2. Click the app you want, then select campaign name that you want to track.
+3. Scroll to **Attribution links**.
 
 The dialog will change if it detects that you are using Adjust or Appsflyer. 
 
-4. Check **Yes / No** to indicate if you are using  Adjust EPM or AppsFlyer APM.
+4. Check **Yes / No** to indicate if you are using Adjust EPM or AppsFlyer APM.
 5. Repeat this step for all apps that have used Adjust EPM or Appsflyer APM.
  
 Remember to keep these settings up to date if you change modes within Adjust or AppsFlyer.
