@@ -335,7 +335,7 @@ Once you have obtained your links:
 1. Navigate to the [Acquire dashboard](https://acquire.dashboard.unity3d.com)
 2. Click the app you want, then select campaign name that you want to track.
 3. Scroll to **Attribution links**.
-**Note**: If you are using Adjust or Appsflyer, you will see a question about privacy mode settings. See the [section below](#ios-appsflyer-or-adjust-privacy-modes) for guidance.
+**Note**: If you are using Adjust or Appsflyer, you will see a question about privacy mode settings. See the [section below about these settings](#ios-appsflyer-or-adjust-privacy-modes) for guidance.
 4. Click the edit icon, then copy the appropriate URLs to the appropriate matching fields.
 
 | **Setting** | **Description** | **Requirement** |
