@@ -153,6 +153,8 @@ Optimal:
 
 * At least 400 installs and generated non-zero D7 ad revenue for the last 30 days
 
+See the  [Advertising Management API](https://unityads.unity3d.com/help/advertising/ads-mgmt-api#managing-bids-and-source-bids-for-ROAS-and-Retention) to learn about managing bids and source bids for ROAS and retention. 
+
 ## UA SDK Audience Pinpointer Integration Guide
 
 ### Why should I install the UA SDK?
