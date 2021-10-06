@@ -151,6 +151,6 @@ Manage your [creative packs](https://services.docs.unity.com/advertise/v1/index.
 * Upload creative assets with the Create Creative endpoint, only available for video and end card assets - square, landscape and portrait images and videos.
 * Build creative packs and assign or unassign creative packs from campaigns among others.
 
-### For more information about Unity Ads APIS
+### For more information aboutthe Unity Ads API
 
 See the [Unity Services API doc](https://services.docs.unity.com/advertise/v1/index.html#section/Introduction).
