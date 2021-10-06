@@ -113,6 +113,10 @@ Adjust your ROAS target according to which revenue you are optimizing for (IAP, 
 
 You will also be able to view suggested D7 ROAS goals based on the last 30 days from all campaigns of this storeId. Lastly, you will be able to view the D7 ROAS Last 30 Days which is the GEO-specific D7 ROAS of the past 30 days for that campaign under the campaign-view.
 
+## Managing Source Bids for ROAS and Retention
+
+See the  [Advertising Management API](https://unityads.unity3d.com/help/advertising/ads-mgmt-api#managing-bids-and-source-bids-for-roas-and-retention) to learn about managing bids and source bids for ROAS and retention. 
+
 ## Eligibility for ROAS and Retention
 
 You will not be able to select ROAS or RETENTION unless you meet the following requirements. In addition, Unity will request permission to activate the Unity analytics optimization collection. 
@@ -152,8 +156,6 @@ Base (minimum):
 Optimal:
 
 * At least 400 installs and generated non-zero D7 ad revenue for the last 30 days
-
-See the  [Advertising Management API](https://unityads.unity3d.com/help/advertising/ads-mgmt-api#managing-bids-and-source-bids-for-roas-and-retention) to learn about managing bids and source bids for ROAS and retention. 
 
 ## UA SDK Audience Pinpointer Integration Guide
 
