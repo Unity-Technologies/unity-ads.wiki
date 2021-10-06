@@ -80,7 +80,7 @@ Bids are now **Target CPI** (**tCPI**) bids, the average amount you wish to pay 
 
 This strategy automatically optimizes bidding for your ad each time it is eligible to appear. Use APIs to set target CPI (tCPI) bids.  The goal is to optimize your campaign to [maximize installs](https://unityads.unity3d.com/help/advertising/getting-started#creating-campaigns).
 
-### Managing bids and source bids for installs campaign type
+### Managing bids and source bids for ROAS and Retention
 
 Manage bids on the campaign types with the following new APIs:
 
