@@ -10,7 +10,7 @@ The Unity *Advertising Management API* allows advertisers to programmatically ma
 * Manage [bids and source Bids](https://services.docs.unity.com/advertise/v1/index.html#tag/Bids) for Installs campaign type.
 * Manage [budgets](https://services.docs.unity.com/advertise/v1/index.html#tag/Budgets)
 * Manage [creatives](https://services.docs.unity.com/advertise/v1/index.html#tag/Creatives) and [Creative Packs](https://services.docs.unity.com/advertise/v1/index.html#tag/Creative-Packs).
-* Manage [bids and source bids for ROAS and Retention](#managing-bids-and-source-bids-for-ROAS-and-Retention) to learn about managing bids and source bids for ROAS and retention.  
+* Manage [bids and source bids for ROAS and Retention](#managing-bids-and-source-bids-for-roas-and-retention) to learn about managing bids and source bids for ROAS and retention.  
 
 ## API Documentation
 
