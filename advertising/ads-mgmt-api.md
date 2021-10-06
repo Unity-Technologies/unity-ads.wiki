@@ -84,12 +84,32 @@ This strategy automatically optimizes bidding for your ad each time it is eligib
 
 Manage bids on the campaign types with the following new APIs:
 
-**List ROAS eligibility:** Return eligible countries that can be used in the ROAS campaigns; along with country specific suggestions like suggestedIapGoal and suggestedAdRevenueGoal.
-**List ROAS bids** View applied D7 ROAS Goal & Max Bid per country for a ROAS campaign.
-**Update ROAS bids: ** Update campaign's bids with a new set of values. Note: Bids can be set only for eligible countries. 
-**List retention eligibility:** Return eligible countries that can be used in the Retention campaigns.
-**List retention bids: ** View applied Base Bid & Max Bid per country for a Retention campaign.
-**Update Retention Bids:** Update campaign's bids with a new set of values. 
+<table>
+  <tr>
+    <td>**List ROAS eligibility**</td>
+    <td>Return eligible countries that can be used in the ROAS campaigns; along with country specific suggestions like suggestedIapGoal and suggestedAdRevenueGoal</td>
+  </tr>
+  <tr>
+    <td>**List ROAS bids**</td>
+    <td>View applied D7 ROAS Goal & Max Bid per country for a ROAS campaign.</td>
+  </tr>
+  <tr>
+    <td>**Update ROAS bids**</td>
+    <td>Update campaign's bids with a new set of values. Note: Bids can be set only for eligible countries. </td>
+  </tr>
+  <tr>
+    <td>**List retention eligibility**</td>
+    <td>Return eligible countries that can be used in the Retention campaigns.</td>
+ <tr>
+    <td>**List retention bids ***</td>
+    <td>View applied Base Bid & Max Bid per country for a Retention campaign.</td>
+  </tr>
+ <tr>
+    <td>**Update retention bids:**</td>
+    <td>Update campaign's bids with a new set of values. Note: Bids can be set only for eligible countries</td>
+  </tr>
+</table>
+
 
 Note: Bids can be set only for eligible countries
 
