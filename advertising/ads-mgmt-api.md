@@ -6,10 +6,11 @@ Sort: 18
 ## Introduction
 
 The Unity *Advertising Management API* allows advertisers to programmatically manage advertising campaigns through a RESTful API. The API currently offers endpoints to:
-* List [Apps](https://services.docs.unity.com/advertise/v1/index.html#tag/Apps) and [Campaigns](https://services.docs.unity.com/advertise/v1/index.html#tag/Campaigns)
-* Manage [Bids and Source Bids](https://services.docs.unity.com/advertise/v1/index.html#tag/Bids) for Installs campaign type.
-* Manage [Budgets](https://services.docs.unity.com/advertise/v1/index.html#tag/Budgets)
-* Manage [Creatives](https://services.docs.unity.com/advertise/v1/index.html#tag/Creatives) and [Creative Packs](https://services.docs.unity.com/advertise/v1/index.html#tag/Creative-Packs).
+* List [apps](https://services.docs.unity.com/advertise/v1/index.html#tag/Apps) and [campaigns](https://services.docs.unity.com/advertise/v1/index.html#tag/Campaigns)
+* Manage [bids and source Bids](https://services.docs.unity.com/advertise/v1/index.html#tag/Bids) for Installs campaign type.
+* Manage [budgets](https://services.docs.unity.com/advertise/v1/index.html#tag/Budgets)
+* Manage [creatives](https://services.docs.unity.com/advertise/v1/index.html#tag/Creatives) and [Creative Packs](https://services.docs.unity.com/advertise/v1/index.html#tag/Creative-Packs).
+* Manage bids and source bids for ROAS and Retention campaign type
 
 ## API Documentation
 
@@ -68,6 +69,8 @@ The new service account will appear in the list of service accounts.
 
 ## Managing bids and source bids
 
+### Managing bids and source bids for installs campaign type
+
 To programmatically manage bids and source bids for `installs` [campaign types](https://services.docs.unity.com/advertise/v1/index.html#tag/Bids), use [these APIs](https://services.docs.unity.com/advertise/v1/index.html#tag/Bids).
 
 All iOS campaigns are now billed by **Cost per Impression** (**CPM**).
@@ -76,6 +79,21 @@ In this billing method, you are charged based on the total number of impressions
 Bids are now **Target CPI** (**tCPI**) bids, the average amount you wish to pay per install. Target CPI is a bidding strategy that sets bids to help you get as many installs  (conversions) as possible within a tight range of the target cost-per-install you set.
 
 This strategy automatically optimizes bidding for your ad each time it is eligible to appear. Use APIs to set target CPI (tCPI) bids.  The goal is to optimize your campaign to [maximize installs](https://unityads.unity3d.com/help/advertising/getting-started#creating-campaigns).
+
+### Managing bids and source bids for installs campaign type
+
+Manage bids on the campaign types with the following new APIs:
+
+**List ROAS eligibility:** Return eligible countries that can be used in the ROAS campaigns; along with country specific suggestions like suggestedIapGoal and suggestedAdRevenueGoal.
+**List ROAS bids** View applied D7 ROAS Goal & Max Bid per country for a ROAS campaign.
+**Update ROAS bids: ** Update campaign's bids with a new set of values. Note: Bids can be set only for eligible countries. 
+**List retention eligibility:** Return eligible countries that can be used in the Retention campaigns.
+**List retention bids: ** View applied Base Bid & Max Bid per country for a Retention campaign.
+**Update Retention Bids:** Update campaign's bids with a new set of values. 
+
+Note: Bids can be set only for eligible countries
+
+For more information, see the [API doc](https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-listRoasInfo)
 
 ## Managing budgets with APIs
 
