@@ -10,7 +10,7 @@ The Unity *Advertising Management API* allows advertisers to programmatically ma
 * Manage [bids and source Bids](https://services.docs.unity.com/advertise/v1/index.html#tag/Bids) for Installs campaign type.
 * Manage [budgets](https://services.docs.unity.com/advertise/v1/index.html#tag/Budgets)
 * Manage [creatives](https://services.docs.unity.com/advertise/v1/index.html#tag/Creatives) and [Creative Packs](https://services.docs.unity.com/advertise/v1/index.html#tag/Creative-Packs).
-* Manage bids and source bids for ROAS and Retention campaign type
+* Manage [bids and source bids for ROAS and Retention](#managing-bids-and-source-bids-for-ROAS-and-Retention) to learn about managing bids and source bids for ROAS and retention.  
 
 ## API Documentation
 
@@ -150,3 +150,7 @@ Manage your [creative packs](https://services.docs.unity.com/advertise/v1/index.
 
 * Upload creative assets with the Create Creative endpoint, only available for video and end card assets - square, landscape and portrait images and videos.
 * Build creative packs and assign or unassign creative packs from campaigns among others.
+
+### For more information about Unity Ads APIS
+
+See the [Unity Services API doc](https://services.docs.unity.com/advertise/v1/index.html#section/Introduction).
