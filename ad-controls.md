@@ -1,6 +1,6 @@
 /*
 Title: Ad Controls
-Sort: 11 
+Sort: 110 
 */
 
 ### Overview
@@ -79,4 +79,4 @@ To unblock an individual ad, on the Blocked screen or the **Creative Details** p
 
 ![Unblock creatives](https://github.com/Applifier/unity-ads/wiki/monetization/unblockCreatives.PNG)
 
-# Note: this is a duplicate and will be deleted. 
+## Note: this is a duplicate and will be deleted. 
