@@ -3,8 +3,6 @@ Title: Ad Controls
 Sort: 11 
 */
 
-## Ad Controls
-
 ### Overview
 
 Ad Controls is a tool in the Monetize dashboard that you can use to manage and optimize the ad content and creatives that run in your apps. It centralizes how you review and block creatives, and provides you with granular control over the ad content in your apps to ensure brand safety requirements and standards.
