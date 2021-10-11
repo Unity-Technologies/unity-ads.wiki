@@ -78,3 +78,5 @@ If there are many blocked ads and you’re trying to find a specific ad to unblo
 To unblock an individual ad, on the Blocked screen or the **Creative Details** page, click the **Unblock** button. To unblock multiple ads at a time, choose the ads to unblock, and then on the **Blocked** screen, click the **Unblock Selected** button.
 
 ![Unblock creatives](https://github.com/Applifier/unity-ads/wiki/monetization/unblockCreatives.PNG)
+
+Note: this is a duplicate and will be deleted. 
