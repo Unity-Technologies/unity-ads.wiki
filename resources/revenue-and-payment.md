@@ -122,7 +122,7 @@ When you’ve finished specifying your payment method and minimum amount, click 
 ### Revenue transfers
 Unity allows you to allocate a portion of your ad revenue into an advertising budget on the [Acquire dashboard](https://acquire.dashboard.unity3d.com/), or to pay off outstanding invoices. 
 
-**Note**: The minimum transfer amount is currently 10,000 USD. The option to transfer revenue only appears if you have at least that much in your available payout balance. The maximum transfer amount is limited to the funds available in your payout balance.   
+**Note**: The minimum transfer amount is currently 100 USD. The option to transfer revenue only appears if you have at least that much in your available payout balance. The maximum transfer amount is limited to the funds available in your payout balance.   
 
 To transfer revenue:
 
@@ -134,7 +134,7 @@ To transfer revenue:
 
 ![](https://github.com/Applifier/unity-ads/wiki/resources/RevenueAndPaymentTransfer.png)
 
-**Important**: You may direct a transfer of funds to any Organization you belong to. However, you must be the Owner of the publisher Organization which initiates the revenue transfer. For more information, see documentation on [managing your Organization](https://docs.unity3d.com/Manual/OrgsManagingyourOrganization.html).
+**Important**: You may direct a transfer of funds to any Organization you belong to. However, both parties must have a valid tax profile and the recipient of the transfer must have a billing address within your Organization. To transfer funds, you must be the Owner of the publisher Organization which initiates the revenue transfer. For more information, see documentation on [managing your Organization](https://docs.unity3d.com/Manual/OrgsManagingyourOrganization.html).
 
 Transfers to an advertising budget will be available in your advertiser account instantly. Transfers to pay invoices will be used to offset any outstanding advertising invoice balance up to amount transferred. 
 
