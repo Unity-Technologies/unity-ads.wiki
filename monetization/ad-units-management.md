@@ -66,7 +66,7 @@ For comprehensive code integration instructions, read the documentation for your
 
 ### Unity Standard Ad Units 
 
-If you try to load or [show](https://unityads.unity3d.com/help/unity/api-unity#advertisement) an ad without specifying an ad unit or placement ID, then the default `Unity_Standard_Ad-Unit` appears. This replaces `Unity_Standard_Placements`.  
+If you try to [load](https://unityads.unity3d.com/help/unity/api-unity#advertisement) or [show](https://unityads.unity3d.com/help/unity/api-unity#advertisement) an ad without specifying an ad unit or placement ID, then the default `Unity_Standard_Ad-Unit` appears. This replaces `Unity_Standard_Placements`.  
 
 #### What has changed about default placements?
 
