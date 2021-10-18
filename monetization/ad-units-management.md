@@ -64,7 +64,21 @@ For comprehensive code integration instructions, read the documentation for your
 * [iOS developers (Objective-C)](https://unityads.unity3d.com/help/ios/integration-guide-ios)
 * [Android developers (Java)](https://unityads.unity3d.com/help/android/integration-guide-android)
 
-### Unity Standard Placements
-If you call the `Show` API without specifying an Ad Unit (games using Unity Ads exclusively) or Placement (games using Unity Ads in a third-party mediation stack) in the function, the API defaults to showing the Unity Standard Placement. Unity Standard Placements do not appear in the dashboard, but will appear in reporting as *Unity_Standard_Placement* if there is applicable data to show.
+### Unity Standard Ad Units 
 
-**Note**: As of July 12, 2021, you will no longer be able to choose or edit a default Ad Unit or Placement for this functionality. If you have already done so, Unity will create a *Unity_Standard_Placement* with identical settings on this date.
+If you try to load or [show](https://unityads.unity3d.com/help/unity/api-unity#advertisement) an ad without specifying an ad unit or placement ID, then the default `Unity_Standard_Ad-Unit` appears. This replaces `Unity_Standard_Placements`.  
+
+#### What has changed about default placements?
+
+* Unity standard ad-units are interstitial format.
+* The name *Unity_Standard_Ad-Unit* appears in reporting. 
+* You cannot edit, rename, or adjust this new standard ad-unit.
+
+#### How do I stop using Unity Standard Ad-Units? 
+
+1. Change your game code to call a specific placement, using the [Load API](https://unityads.unity3d.com/help/unity/api-unity#advertisement).
+2. Release a new version of your game. 
+
+#### Is revenue affected? 
+
+Because most default placements see very small impression volumes, Unity expects there to be minimal to no revenue impact.   
