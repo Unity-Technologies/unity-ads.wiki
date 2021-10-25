@@ -114,7 +114,7 @@ privacyMetaData.commit();
 #### Handling inaction
 If the user takes no action to agree or disagree to targeted advertising (for example, closing the prompt), Unity recommends re-prompting them at a later time.
 
-Please visit our legal site for more information on [Unity's approach to ](https://unity3d.com/legal/gdpr)PIPL.
+Please visit our legal site for more information on [Unity's approach to ](https://unity.cn/legal/privacy-policy)PIPL.
 
 ## GDPR compliance
 On May 25, 2018, the General Data Protection Regulation ([GDPR](https://en.wikipedia.org/wiki/General_Data_Protection_Regulation)) took effect in the European Economic Area (EEA), and all versions of the Unity Ads SDK are compliant.
