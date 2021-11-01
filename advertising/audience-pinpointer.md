@@ -332,32 +332,33 @@ For advertisers using the deltaDNA or Ads SDK with your Audience Pinpointer camp
 
 ### Advertisers using the deltaDNA SDK with Audience Pinpointer campaigns 
 
-**Can I still use the deltaDNA SDK to enable Audience Pinpointer campaigns?**
-If you have configured your game to pass in-game events to enable Audience Pinpointer user acquisition campaigns in China, you will need to update your game to the latest version of the deltaDNA SDK and implement a PIPL consent workflow to maintain compliance.
+If you have configured your game to pass in-game events to enable Audience Pinpointer user acquisition campaigns in China, you will need to **update your game to the latest version of the deltaDNA SDK and implement a PIPL consent workflow to maintain compliance.**
 
 When the PIPL consent workflow is enabled, Audience Pinpointer campaigns in China will only collect data from players who have provided consent to both ads personalization and data transfers.
 
 Please note that because traffic in China is subject to opt-in rates, low opt-in rates may impact the post-install quality of your Audience Pinpointer user acquisition campaigns. 
 
 **What do I need to do?**
+
 To remain compliant with PIPL:
 1. Download and integrate the deltaDNA SDK containing PIPL functionality.
 2. Implement a PIPL consent workflow to request player Opt-In consent for collecting and storing player data.
 3. Deploy the deltaDNA SDK with the implemented data consent flags.
 
 **Where can I get the new SDK?**
+
 The new deltaDNA SDKs with PIPL functionality is available on the [deltaDNA GitHub repository](https://github.com/deltadna).
 
 ### Publishers and advertisers using the Ads SDK with Audience Pinpointer campaigns
 
-**Can I still use the Ads SDK to enable Audience Pinpointer campaigns?**
-If you have activated the Acquire Optimization setting from the Monetization dashboard to enable Audience Pinpointer user acquisition campaigns on iOS, you will need to ensure your game is updated to at least version 3.7.1 of the Unity Ads SDK and using either the Unity consent solution or passing a custom consent form to comply with PIPL.
+If you have activated the Acquire Optimization setting from the Monetization dashboard to enable Audience Pinpointer user acquisition campaigns on iOS, you will need to **ensure your game is updated to at least version 3.7.1 of the Unity Ads SDK and using either the Unity consent solution or passing a custom consent form to comply with PIPL.**
 
 Only data from players who have consented to both ads personalization and to have their personal information transferred outside of China will be included in Audience Pinpointer campaigns.
 
 Please note that because traffic in China is subject to opt-in rates, low opt-in rates may impact the post-install quality of your Audience Pinpointer user acquisition campaigns. 
 
 **What do I need to do?**
+
 To maintain compliance with PIPL, you’ll need to be using Unity Ads SDK 3.7.1 or higher and activate the Acquire Optimization setting from the Monetization dashboard.
 
 If you need to update your SDK to 3.7.1 or above, you can find the latest SDK version in the Unity Editor > Package Manager, or find Android/iOS versions in our [Ads SDK Getting Started guide](https://unityads.unity3d.com/help/monetization/getting-started).
