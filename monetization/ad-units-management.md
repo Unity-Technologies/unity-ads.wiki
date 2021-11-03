@@ -25,7 +25,7 @@ To create a new Ad Unit:
 
 | **Ad format template** | **Description** |
 | :--------------------- | :-------------- |
-| Rewarded | Allow players to opt in to viewing ads or promotions in exchange for incentives. Rewarded Ad Units do not allow the player to skip the ad. |
+| Rewarded | Allow players to opt in to viewing ads or promotions in exchange for incentives.|
 | Interstitial | Show basic interstitial ads or promotional content. Interstitial Ad Units allow players to skip the ad after a specified period of time. |
 | Banner | Create a dedicated banner Ad Unit. |
 
