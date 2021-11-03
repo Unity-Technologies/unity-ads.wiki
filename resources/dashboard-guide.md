@@ -357,13 +357,15 @@ Both Google and Apple introduced requirements to ensure that apps that are direc
 
 ##### Skippable rewarded ads
 
-By default, rewarded ads are not skippable. However, to be compliant with **Apple Kids Category** or **Google Designed for Families**, you must make rewarded ads skippable. 
+By default, rewarded ads are not skippable. However, to be compliant with [Apple Kids Category](https://developer.apple.com/app-store/review/guidelines/#kids-category) or [Google Designed for Families](https://developer.android.com/google-play/guides/families),  you must make rewarded ads skippable. 
 
 1. With your project active in the **Monetization** menu, choose **Overview >Ad Units**. 
 1. Navigate to **Ad Unit**. Choose the type of ad you want to change. 
 1. Select **More** (the three vertical blocks).
 
 **Note:** You do not have to change each placement. Formats are set for an ad-unit and then configured within them, placements are assigned to those ad-units and inherit the settings of that ad-unit. This means you can adjust the ad settings of 100 placements with one click vs having to set them individually within each placement.
+
+For more information about Google Designed for Families, navigate to [Ads and Monetization](https://support.google.com/googleplay/android-developer/answer/11190649).
 
 #### Store IDs
 Optionally link your project to live Store IDs for the game’s Apple or Google Play app page. 
