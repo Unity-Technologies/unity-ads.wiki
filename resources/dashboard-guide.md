@@ -363,8 +363,6 @@ By default, rewarded ads are not skippable. However, to be compliant with **Appl
 1. Navigate to **Ad Unit**. Choose the type of ad you want to change. 
 1. Select **More** (the three vertical blocks).
 
-![editing ad units](https://github/applifier/unity-ads/wiki/monetization/ad-units-placement-edits.png)
-
 **Note:** You do not have to change each placement. Formats are set for an ad-unit and then configured within them, placements are assigned to those ad-units and inherit the settings of that ad-unit. This means you can adjust the ad settings of 100 placements with one click vs having to set them individually within each placement.
 
 #### Store IDs
