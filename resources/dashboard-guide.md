@@ -355,15 +355,13 @@ Both Google and Apple introduced requirements to ensure that apps that are direc
 
 **Important**: Unity does not provide legal advice. Therefore, the information on this page is not a substitute for reading the Apple App Store or Google Play guidelines, applicable publisher terms, or seeking your own legal counsel to determine the legal requirements of your business and processes, and how to address them.
 
-##### Skippable rewarded ads
+#### Skippable rewarded ads
 
-By default, rewarded ads are not skippable. However, to be compliant with [Apple Kids Category](https://developer.apple.com/app-store/review/guidelines/#kids-category) or [Google Designed for Families](https://developer.android.com/google-play/guides/families),  you must make rewarded ads skippable. 
+By default, rewarded ads are not skippable. However, here is how you can make them skippable if you wish to. 
 
 1. With your project active in the **Monetization** menu, choose **Overview >Ad Units**. 
 1. Navigate to **Ad Unit**. Choose the type of ad you want to change. 
 1. Select **More** (the three vertical blocks).
-
-![editing ad units]((https://github.com/Applifier/unity-ads/wiki/monetization/ad-units-placement-edits.png)
 
 **Note:** You do not have to change each placement. Formats are set for an ad-unit and then configured within them, placements are assigned to those ad-units and inherit the settings of that ad-unit. This means you can adjust the ad settings of 100 placements with one click vs having to set them individually within each placement.
 
