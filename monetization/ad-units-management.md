@@ -63,8 +63,7 @@ You will see a page for the type of ad unit you chose.
 
 To change the settings to be skippable, select **Allow skip after ___** and enter the number of seconds. Five seconds is the minimum value for app store compliance. 
 
-#### Revenue impact
-Allowing ads to be skippable can impact the CPMs of your placements. Skippable rewarded ads don't typically see a revenue effect, but non-skippable interstitial ads historically see a significant revenue drop. 
+
 
 #### Changing an ad from video to interstitial
 
@@ -73,7 +72,10 @@ To change the format of an ad:
 1. Navigate to Overview >Ad Unit.
 1. Edit the ad format using the dropdown menu.
 
-Enable app store compliance
+##### Revenue impact
+Allowing ads to be skippable can impact the CPMs of your placements. Skippable rewarded ads don't typically see a revenue effect, but non-skippable interstitial ads historically see a significant revenue drop. 
+
+#### Enabling app store compliance
 1. Navigate to **Monetization>Overview>Settings**. Scroll down to **App Store Compliance**. 
 
 ![mz compliance](https://github.com/Applifier/unity-ads/wiki/monetization/ad-unit-set-app-store-compliance.png)
@@ -84,8 +86,7 @@ Enable **Apple Kids Category** or **Google Designed for Families**, or both, by 
 
 ![compliance warning analytics](https://github.com/Applifier/unity-ads/wiki/monetization/ad-unit-app-store-compliance-warning.png)
 
-
-**Note:** You do not have to change each placement. Formats are set for an ad-unit and then configured within them, placements are assigned to those ad-units and inherit the settings of that ad-unit. This means you can adjust the ad settings of 100 placements with one click vs having to set them individually within each placement.
+**Note:** You do not have to change each placement. Formats are set for an ad-unit and then configured within them. Placements are assigned to those ad-units and inherit the settings of that ad-unit. This means you can adjust the ad settings of 100 placements with one click vs having to set them individually within each placement.
 
 ## Implementing Ad Units in-game
 Implementing Ad Units in your game is a three-step process:
