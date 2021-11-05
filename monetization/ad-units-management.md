@@ -48,14 +48,10 @@ From the **Ad Units** dashboard page, click on the Ad Unit you want to edit to v
 
 ## Changing ad settings to skippable when needed for compliance
 
-To comply with policies for games targeted to children 13 and other, Google and Apple app stores require you to change your rewarded ads to skippable and to enable Read this section for details. 
-
-### How to make rewarded ads skippable
-
 By default, rewarded ads are not skippable. However, to comply with [Apple Kids Category](https://developer.apple.com/app-store/review/guidelines/#kids-category)
  or [Google Designed for Families]( https://developer.android.com/google-play/guides/families), you must make rewarded ads skippable, then enable **App store compliance**. 
 
-1. With your project active in the Monetization menu, choose **Overview >Ad Units**. 
+1. With your project active in the Monetization menu, choose **Overview>Ad Units**. 
 1. Navigate to **Ad Unit**. Choose the type of ad you want to change. 
 1. Select **More** (the three vertical dots).
 
@@ -70,10 +66,6 @@ To change the settings to be skippable, select **Allow skip after ___** and ente
 #### Revenue impact
 Allowing ads to be skippable can impact the CPMs of your placements. Skippable rewarded ads don't typically see a revenue effect, but non-skippable interstitial ads historically see a significant revenue drop. 
 
-
-
-**Note:** You do not have to change each placement. Formats are set for an ad-unit and then configured within them, placements are assigned to those ad-units and inherit the settings of that ad-unit. This means you can adjust the ad settings of 100 placements with one click vs having to set them individually within each placement.
-
 #### Changing an ad from video to interstitial
 
 To change the format of an ad:
@@ -82,27 +74,18 @@ To change the format of an ad:
 1. Edit the ad format using the dropdown menu.
 
 Enable app store compliance
-1. Navigate to Monetization>Overview>Settings. Scroll down to **App Store Compliance**. 
+1. Navigate to **Monetization>Overview>Settings**. Scroll down to **App Store Compliance**. 
 
 ![mz compliance](https://github.com/Applifier/unity-ads/wiki/monetization/ad-unit-set-app-store-compliance.png)
 
-Enable Apple Kids Category or Google Designed for Families, or both, by selecting the edit (pencil) icon.  
+Enable **Apple Kids Category** or **Google Designed for Families**, or both, by selecting the edit (pencil) icon.  
 
-Note: A message will appear in the Acquire Optimization section stating that analytics will now be disabled as well. This is part of the compliance guidelines. 
+**Note:** A message will appear in the Acquire Optimization section stating that analytics will now be disabled as well. This is part of the compliance guidelines. 
 
 ![compliance warning analytics](https://github.com/Applifier/unity-ads/wiki/monetization/ad-unit-app-store-compliance-warning.png)
 
 
-
-
-
-Next, navigate to Monetization>Overview>Settings. Scroll down to App Store Compliance. 
-
-![mz compliance](https://github.com/Applifier/unity-ads/wiki/monetization/ad-unit-set-app-store-compliance.png)
-
-
-
-
+**Note:** You do not have to change each placement. Formats are set for an ad-unit and then configured within them, placements are assigned to those ad-units and inherit the settings of that ad-unit. This means you can adjust the ad settings of 100 placements with one click vs having to set them individually within each placement.
 
 ## Implementing Ad Units in-game
 Implementing Ad Units in your game is a three-step process:
