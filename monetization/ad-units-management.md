@@ -46,7 +46,7 @@ From the **Ad Units** dashboard page, click on the Ad Unit you want to edit to v
 | **Ad types** | The various [creative formats](https://unityads.unity3d.com/help/monetization/content-types) the Ad Unit can display. You may check all that apply.<br><br><ul><li>**Video** ads are full-screen video advertisements.</li><li>**Display** ads are full-screen static images.</li><li>**Playable** ads are full-screen interactive advertisements.</li><li>**Cross-Promo** ads allow publishers to backfill their Ad Units with promotions for their own games.</li><li>**AR** ads offer players a fully immersive and interactive experience, by incorporating digital content directly into their physical world.</li><li>**Banner** ads are only available for Banner Ad Units.</li></ul> |
 | **Muting** | Check the **Mute audio** box to mute audio by default when video creatives play. By default, Ad Units are not muted. |
 
-## Changing ad settings to skippable when needed for compliance
+### Changing skippable settings if needed for compliance
 
 By default, rewarded ads are not skippable. However, to comply with [Apple Kids Category](https://developer.apple.com/app-store/review/guidelines/#kids-category)
  or [Google Designed for Families]( https://developer.android.com/google-play/guides/families), you must make rewarded ads skippable, then enable **App store compliance**. 
@@ -63,9 +63,7 @@ You will see a page for the type of ad unit you chose.
 
 To change the settings to be skippable, select **Allow skip after ___** and enter the number of seconds. Five seconds is the minimum value for app store compliance. 
 
-
-
-#### Changing an ad from video to interstitial
+#### Changing ads from video to interstitial
 
 To change the format of an ad:
 
