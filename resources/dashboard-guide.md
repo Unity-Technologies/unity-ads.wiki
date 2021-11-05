@@ -407,3 +407,6 @@ For more information, reach out to your Unity representative.
 
 #### Ad delivery status
 The **Enable ad delivery** toggle allows you to temporarily stop serving ads to your application.
+
+ ![editing ad units](https://github.com/Applifier/unity-ads/wiki/monetization/ad-units-placement-edits.png)
+
