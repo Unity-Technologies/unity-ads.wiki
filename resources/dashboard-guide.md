@@ -359,6 +359,8 @@ Both Google and Apple introduced requirements to ensure that apps that are direc
 
 For more information about Google Designed for Families, navigate to [Ads and Monetization](https://support.google.com/googleplay/android-developer/answer/11190649).
 
+For more information about compliance settings, see this article about [changing ad settings to meet compliance requirements](https://unityads.unity3d.com/help/monetization/ad-units-management#changing-skippable-settings-if-needed-for-compliance).
+
 #### Skippable rewarded ads
 
 By default, rewarded ads are not skippable. However, here is how you can make them skippable if you wish to. 
