@@ -369,6 +369,8 @@ By default, rewarded ads are not skippable. However, here is how you can make th
 1. Select **More** (the three vertical blocks).
  ![editing ad units](https://github.com/Applifier/unity-ads/wiki/monetization/ad-unit-rewarded-video.png)
 
+For more information, see this article about [changing ad settings.](https://github.com/Unity-Technologies/unity-ads/wiki/ad-units-management#changing-ad-settings-to-skippable-when-needed-for-compliance)
+
 #### Store IDs
 Optionally link your project to live Store IDs for the game’s Apple or Google Play app page. 
 
