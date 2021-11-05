@@ -59,7 +59,7 @@ By default, rewarded ads are not skippable. However, to comply with [Apple Kids 
 
 You will see a page for the type of ad unit you chose.
  
-![rewarded video](https://github.com/Applifier/unity-ads/wiki/monetization/ad-unit-rewarded-video.png]. 
+![rewarded video](https://github.com/Applifier/unity-ads/wiki/monetization/ad-unit-rewarded-video.png). 
 
 To change the settings to be skippable, select **Allow skip after ___** and enter the number of seconds. Five seconds is the minimum value for app store compliance. 
 
