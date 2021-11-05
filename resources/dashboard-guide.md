@@ -365,11 +365,9 @@ By default, rewarded ads are not skippable. However, here is how you can make th
 
 1. With your project active in the **Monetization** menu, choose **Overview >Ad Units**. 
 1. Navigate to **Ad Unit**. Choose the type of ad you want to change. 
-1. Select **More** (the three vertical blocks).
-
  ![editing ad units](https://github.com/Applifier/unity-ads/wiki/monetization/ad-units-placement-edits.png)
-
-
+1. Select **More** (the three vertical blocks).
+ ![editing ad units](https://github.com/Applifier/unity-ads/wiki/monetization/ad-unit-rewarded-video.png)
 
 #### Store IDs
 Optionally link your project to live Store IDs for the game’s Apple or Google Play app page. 
