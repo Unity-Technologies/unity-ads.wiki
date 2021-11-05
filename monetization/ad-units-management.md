@@ -16,6 +16,8 @@ In the future, Unity will automatically convert existing customers' [legacy Plac
 ## Managing Ad Units
 Create, edit, and archive your Ad Units in the [Monetize Dashboard](https://dashboard.unity3d.com/monetization).
 
+![menu](https://github.com/Applifier/unity-ads/wiki/monetization/ad-units-mz-top-only.png)
+
 ### Creating an Ad Unit
 To create a new Ad Unit:
 
