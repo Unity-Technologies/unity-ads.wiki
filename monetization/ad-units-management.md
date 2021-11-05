@@ -46,12 +46,63 @@ From the **Ad Units** dashboard page, click on the Ad Unit you want to edit to v
 | **Ad types** | The various [creative formats](https://unityads.unity3d.com/help/monetization/content-types) the Ad Unit can display. You may check all that apply.<br><br><ul><li>**Video** ads are full-screen video advertisements.</li><li>**Display** ads are full-screen static images.</li><li>**Playable** ads are full-screen interactive advertisements.</li><li>**Cross-Promo** ads allow publishers to backfill their Ad Units with promotions for their own games.</li><li>**AR** ads offer players a fully immersive and interactive experience, by incorporating digital content directly into their physical world.</li><li>**Banner** ads are only available for Banner Ad Units.</li></ul> |
 | **Muting** | Check the **Mute audio** box to mute audio by default when video creatives play. By default, Ad Units are not muted. |
 
-### Archiving an Ad Unit
-You can archive Ad Units you aren’t using into a collapsable workspace. To do so, click the overflow options icon and select **Archive**. Archived Ad Units are automatically deactivated, meaning they cannot request or show ads. 
+## Changing ad settings to skippable when needed for compliance
 
-You can expand the **Archived Ad Units** section at the bottom of the Ad Units page to reactivate archived Ad Units at any time.
+To comply with policies for games targeted to children 13 and other, Google and Apple app stores require you to change your rewarded ads to skippable and to enable Read this section for details. 
 
-![Archiving Ad Units.](https://github.com/Applifier/unity-ads/wiki/monetization/AdUnitsArchive.png)
+### How to make rewarded ads skippable
+
+By default, rewarded ads are not skippable. However, to comply with [Apple Kids Category](https://developer.apple.com/app-store/review/guidelines/#kids-category)
+ or [Google Designed for Families]( https://developer.android.com/google-play/guides/families), you must make rewarded ads skippable, then enable **App store compliance**. 
+
+1. With your project active in the Monetization menu, choose **Overview >Ad Units**. 
+1. Navigate to **Ad Unit**. Choose the type of ad you want to change. 
+1. Select **More** (the three vertical dots).
+
+![editing rewarded](https://github.com/Applifier/unity-ads/wiki/monetization/ad-units-placement-edits.png)
+
+You will see a page for the type of ad unit you chose.
+ 
+![rewarded video](https://github.com/Applifier/unity-ads/wiki/monetization/ad-unit-rewarded-video.png]. 
+
+To change the settings to be skippable, select **Allow skip after ___** and enter the number of seconds. Five seconds is the minimum value for app store compliance. 
+
+#### Revenue impact
+Allowing ads to be skippable can impact the CPMs of your placements. Skippable rewarded ads don't typically see a revenue effect, but non-skippable interstitial ads historically see a significant revenue drop. 
+
+
+
+**Note:** You do not have to change each placement. Formats are set for an ad-unit and then configured within them, placements are assigned to those ad-units and inherit the settings of that ad-unit. This means you can adjust the ad settings of 100 placements with one click vs having to set them individually within each placement.
+
+#### Changing an ad from video to interstitial
+
+To change the format of an ad:
+
+1. Navigate to Overview >Ad Unit.
+1. Edit the ad format using the dropdown menu.
+
+Enable app store compliance
+1. Navigate to Monetization>Overview>Settings. Scroll down to **App Store Compliance**. 
+
+![mz compliance](https://github.com/Applifier/unity-ads/wiki/monetization/ad-unit-set-app-store-compliance.png)
+
+Enable Apple Kids Category or Google Designed for Families, or both, by selecting the edit (pencil) icon.  
+
+Note: A message will appear in the Acquire Optimization section stating that analytics will now be disabled as well. This is part of the compliance guidelines. 
+
+![compliance warning analytics](https://github.com/Applifier/unity-ads/wiki/monetization/ad-unit-app-store-compliance-warning.png)
+
+
+
+
+
+Next, navigate to Monetization>Overview>Settings. Scroll down to App Store Compliance. 
+
+![mz compliance](https://github.com/Applifier/unity-ads/wiki/monetization/ad-unit-set-app-store-compliance.png)
+
+
+
+
 
 ## Implementing Ad Units in-game
 Implementing Ad Units in your game is a three-step process:
@@ -84,3 +135,10 @@ If you try to [load](https://unityads.unity3d.com/help/unity/api-unity#advertise
 #### Is revenue affected? 
 
 Because most default placements see very small impression volumes, Unity expects there to be minimal to no revenue impact.   
+
+### Archiving an Ad Unit
+You can archive Ad Units you aren’t using into a collapsable workspace. To do so, click the overflow options icon and select **Archive**. Archived Ad Units are automatically deactivated, meaning they cannot request or show ads. 
+
+You can expand the **Archived Ad Units** section at the bottom of the Ad Units page to reactivate archived Ad Units at any time.
+
+![Archiving Ad Units.](https://github.com/Applifier/unity-ads/wiki/monetization/AdUnitsArchive.png)
