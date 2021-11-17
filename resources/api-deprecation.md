@@ -511,7 +511,7 @@ The following API classes are deprecated or obsolete for the iOS SDK:
     </tr>
     <tr>
         <td>
-            <p><code>initialize: (NSString *)gameId<br />	delegate: (nullable id&lt;UnityAdsDelegate&gt;)</code>
+            <p><code>initialize: (NSString &ast;)gameId<br />	delegate: (nullable id&lt;UnityAdsDelegate&gt;)</code>
             </p>
         </td>
         <td>3.4.0
@@ -525,7 +525,7 @@ The following API classes are deprecated or obsolete for the iOS SDK:
         </td>
     </tr>
     <tr>
-        <td><code>initialize: (NSString *)gameId<br />	delegate: (nullable id&lt;UnityAdsDelegate&gt;)delegate<br />	testMode: (BOOL)testMode</code>
+        <td><code>initialize: (NSString &ast;)gameId<br />	delegate: (nullable id&lt;UnityAdsDelegate&gt;)delegate<br />	testMode: (BOOL)testMode</code>
         </td>
         <td>3.4.0
         </td>
@@ -538,7 +538,7 @@ The following API classes are deprecated or obsolete for the iOS SDK:
         </td>
     </tr>
     <tr>
-        <td><code>initialize: (NSString *)gameId<br />	delegate: (nullable id&lt;UnityAdsDelegate&gt;)delegate<br />	testMode: (BOOL)testMode<br />	enablePerPlacementLoad: (BOOL)enablePerPlacementLoad</code>
+        <td><code>initialize: (NSString &ast;)gameId<br />	delegate: (nullable id&lt;UnityAdsDelegate&gt;)delegate<br />	testMode: (BOOL)testMode<br />	enablePerPlacementLoad: (BOOL)enablePerPlacementLoad</code>
         </td>
         <td>3.4.0
         </td>
@@ -551,7 +551,7 @@ The following API classes are deprecated or obsolete for the iOS SDK:
         </td>
     </tr>
     <tr>
-        <td><code>initialize: (NSString *)gameId<br />	testMode: (BOOL)testMode<br />	enablePerPlacementLoad: (BOOL)enablePerPlacementLoad</code>
+        <td><code>initialize: (NSString &ast;)gameId<br />	testMode: (BOOL)testMode<br />	enablePerPlacementLoad: (BOOL)enablePerPlacementLoad</code>
         </td>
         <td>3.4.0
         </td>
@@ -564,7 +564,7 @@ The following API classes are deprecated or obsolete for the iOS SDK:
         </td>
     </tr>
     <tr>
-        <td><code>initialize: (NSString *)gameId<br />	testMode: (BOOL)testMode<br />	enablePerPlacementLoad: (BOOL)enablePerPlacementLoad<br />	initializationDelegate: (nullable id&lt;UnityAdsInitializationDelegate&gt;)initializationDelegate;</code>
+        <td><code>initialize: (NSString &ast;)gameId<br />	testMode: (BOOL)testMode<br />	enablePerPlacementLoad: (BOOL)enablePerPlacementLoad<br />	initializationDelegate: (nullable id&lt;UnityAdsInitializationDelegate&gt;)initializationDelegate;</code>
         </td>
         <td>3.4.0
         </td>
@@ -577,7 +577,7 @@ The following API classes are deprecated or obsolete for the iOS SDK:
         </td>
     </tr>
     <tr>
-        <td><code>show: (UIViewController *)viewController</code>
+        <td><code>show: (UIViewController &ast;)viewController</code>
         </td>
         <td>3.7.0
         </td>
@@ -590,7 +590,7 @@ The following API classes are deprecated or obsolete for the iOS SDK:
         </td>
     </tr>
     <tr>
-        <td><code>show: (UIViewController *)viewController<br />	placementId: (NSString *)placementId</code>
+        <td><code>show: (UIViewController &ast;)viewController<br />	placementId: (NSString &ast;)placementId</code>
         </td>
         <td>3.7.0
         </td>
@@ -603,7 +603,7 @@ The following API classes are deprecated or obsolete for the iOS SDK:
         </td>
     </tr>
     <tr>
-        <td><code>show: (UIViewController *)viewController<br />	placementId: (NSString *)placementId<br />	options: (UADSShowOptions *)options</code>
+        <td><code>show: (UIViewController &ast;)viewController<br />	placementId: (NSString &ast;)placementId<br />	options: (UADSShowOptions &ast;)options</code>
         </td>
         <td>3.7.0
         </td>
@@ -673,7 +673,7 @@ The following API classes are deprecated or obsolete for the iOS SDK:
         </td>
     </tr>
     <tr>
-        <td><code>isReady: (NSString *)placementId</code>
+        <td><code>isReady: (NSString &ast;)placementId</code>
         </td>
         <td>3.7.1
         </td>
@@ -697,7 +697,7 @@ The following API classes are deprecated or obsolete for the iOS SDK:
         </td>
     </tr>
     <tr>
-        <td><code>getPlacementState: (NSString *)placementId</code>
+        <td><code>getPlacementState: (NSString &ast;)placementId</code>
         </td>
         <td>NA</td>
         <td>No direct replacement.</td>
