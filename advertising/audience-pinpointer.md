@@ -119,43 +119,43 @@ See the  [Advertising Management API](https://unityads.unity3d.com/help/advertis
 
 ## Eligibility for ROAS and Retention
 
-You will not be able to select ROAS or RETENTION unless you meet the following requirements. In addition, Unity will request permission to activate the Unity analytics optimization collection. 
+You will not be able to select ROAS or Retention unless you meet the following requirements. In addition, Unity will request permission to activate the Unity analytics optimization collection. 
 
 ### Retention requirements 
 
 Base (minimum): 
 
-* At least 100 installs within 7 days per country
-* At least 1% retention rate per country
+* At least 100 installs in the past 30 days, cohorted per country and per app.
+* At least 1% retention rate per country.
 
 Optimal:
 
-* At least 200 installs within 7 days per country
-* At least 1% retention rate per country
+* At least 200 installs in the past 30 days, cohorted per country and per app.
+* At least 1% retention rate per country.
 
 ### ROAS requirements
 
-**Note: ** Depositors must come from Unity-attributed installs. 
+**Note:** Depositors must come from Unity-attributed installs. 
 
 #### IAP ROAS:
 
 Base (minimum): 
 
-* At least 10 depositors in the past 30 days cohorted per country
+* At least 10 depositors in the past 30 days, cohorted per country and per app.
 
 Optimal:
 
-* At least 50 depositors in the past 30 days cohorted per country
+* At least 50 depositors in the past 30 days, cohorted per country and per app.
 
 #### Ad revenue ROAS:
 
 Base (minimum):
 
-* At least 200 installs and generated non-zero D7 ad revenue for the last 30 days 
+* At least 200 installs and generated non-zero D7 ad revenue for the last 30 days, per country and per app. 
 
 Optimal:
 
-* At least 400 installs and generated non-zero D7 ad revenue for the last 30 days
+* At least 400 installs and generated non-zero D7 ad revenue for the last 30 days, per country and per app.
 
 ## UA SDK Audience Pinpointer Integration Guide
 
