@@ -119,19 +119,18 @@ See the  [Advertising Management API](https://unityads.unity3d.com/help/advertis
 
 ## Eligibility for ROAS and Retention
 
-You will not be able to select ROAS or Retention unless you meet the following requirements. In addition, Unity will request permission to activate the Unity analytics optimization collection. 
+To be eligibility for ROAS or retention, we advise the following install, retention, or depositor rates. Please note the following requirements refer to Day 7 mature user cohorts and only installs from within the past 30 days will be considered for an app and geographic location. Installs older than 35 days (five weeks from the current date) will not be considered. 
 
 ### Retention requirements 
 
 Base (minimum): 
 
-* At least 100 installs in the past 30 days, cohorted per country and per app.
-* At least 1% retention rate per country.
+* At least 1% retention rate and 100 installs in the past 30 days, cohorted per country and per app.
 
 Optimal:
 
-* At least 200 installs in the past 30 days, cohorted per country and per app.
-* At least 1% retention rate per country.
+* At least 1% retention rate and 200 installs in the past 30 days, cohorted per country and per app.
+
 
 ### ROAS requirements
 
