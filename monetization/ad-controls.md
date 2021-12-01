@@ -84,9 +84,7 @@ To unblock an individual ad, on the Blocked screen or the **Creative Details** p
 
 **Advertiser Blocking** allows you to block content, ensuring a quality and safe experience for your players. Any advertiser content that matches the fields you set for blocking an ad will be blocked from appearing in your game. 
 
-You can block by app store ID, creative pack ID, organization, or advertiser domain. To bulk-update settings, click **Download** to download a CSV template to fill out, then **Upload** the revised template to update the dashboard. 
-
-**Note**: Advertiser Blocking is a project-level block setting applied only to a selected project.
+You can block by app store ID or advertiser domain. To bulk-update settings, click **Download** to download a CSV template to fill out, then **Upload** the revised template to update the dashboard. 
 
 ![Advertiser Blocking](https://github.com/Applifier/unity-ads/wiki/monetization/AdBlockingUserView.png)
 
@@ -96,7 +94,7 @@ You can block by app store ID, creative pack ID, organization, or advertiser dom
 
 Any content that matches the fields you set for filtering out a category will be blocked from appearing in your game, and can be defined specifically per app store. This lets you prevent certain categories of games from being advertised in your app if you feel like they don’t align with your branding and affiliation objectives. 
 
-**Note**: Category Filters can be applied only for ads for other games and apps.
+**Note**: Category Filters can be applied only for ads for other games and apps at the project level.
 
 ![Category Filters](https://github.com/Applifier/unity-ads/wiki/monetization/CategoryFilters.PNG)
 
