@@ -7,7 +7,7 @@ Sort: 11
 
 Ad Controls is a tool in the Monetize dashboard that you can use to manage and optimize the ad content and creatives that run in your apps. It centralizes how you review and block creatives, and provides you with granular control over the ad content in your apps to ensure brand safety requirements and standards.
 
-![Overview of Ad Controls](https://github.com/Applifier/unity-ads/wiki/monetization/overviewAdControls.PNG)
+![Overview of Ad Controls](https://github.com/Applifier/unity-ads/wiki/monetization/AdControlsOverview.PNG)
 
 On the **Ad Controls** dashboard, you can perform the following actions: 
 
@@ -19,9 +19,10 @@ On the **Ad Controls** dashboard, you can perform the following actions:
 
 You can access Ad Controls at either the organization level or the project level of the Monetize dashboard. Each level serves different purposes for your ad review and blocking needs.
 
-Organization level blocking | Project level blocking | 
---- | --- | 
-* Preserve brand safety across all apps (for example, block explicit ad content) <br/> *Use filters to find a specific creative across all of your apps | * Limit revenue impact <br/> * See and filter ads that ran on a specific game | 
+ **Organization level blocking**                                                | **Project level blocking**                     
+--------------------------------------------------------------------------------|------------------------------------------------
+ Preserve brand safety across all apps (for example, block explicit ad content) | Limit revenue impact                           
+ Use filters to find a specific creative across all of your apps                | See and filter ads that ran on a specific game 
 
 ### Ad Review
 
@@ -77,4 +78,38 @@ If there are many blocked ads and you’re trying to find a specific ad to unblo
 
 To unblock an individual ad, on the Blocked screen or the **Creative Details** page, click the **Unblock** button. To unblock multiple ads at a time, choose the ads to unblock, and then on the **Blocked** screen, click the **Unblock Selected** button.
 
-![Unblock creatives](https://github.com/Applifier/unity-ads/wiki/monetization/unblockCreatives.PNG)
+![Unblock creatives](https://github.com/Applifier/unity-ads/wiki/monetization/AdControlsBlocked.PNG)
+
+### Advertiser Blocking
+
+**Advertiser Blocking** allows you to block content, ensuring a quality and safe experience for your players. Any advertiser content that matches the fields you set for blocking an ad will be blocked from appearing in your game. 
+
+You can block by app store ID, creative pack ID, organization, or advertiser domain. To bulk-update settings, click **Download** to download a CSV template to fill out, then **Upload** the revised template to update the dashboard. 
+
+**Note**: Advertiser Blocking is a project-level block setting applied only to a selected project.
+
+![Advertiser Blocking](https://github.com/Applifier/unity-ads/wiki/monetization/AdBlockingUserView.png)
+
+### Category Filters
+
+**Category Filters** allows you to exclude certain ad categories and content that might not be suitable for your target audience. A category is defined as a genre of games used as a means to identify and group similar apps with each other for easy searchability, for example, Puzzle, Arcade, or Trivia. 
+
+Any content that matches the fields you set for filtering out a category will be blocked from appearing in your game, and can be defined specifically per app store. This lets you prevent certain categories of games from being advertised in your app if you feel like they don’t align with your branding and affiliation objectives. 
+
+**Note**: Category Filters can be applied only for ads for other games and apps.
+
+![Category Filters](https://github.com/Applifier/unity-ads/wiki/monetization/CategoryFilters.PNG)
+
+### Age Settings
+
+**Age Settings** allow you to exclude specific ad categories that can be deemed inappropriate for some target audiences, such as children. To protect your players from unwanted ad content, set the appropriate age limit for your game on platform, as applicable. This will prevent ads targeting older audiences from showing up in your game.
+
+![Age Settings](https://github.com/Applifier/unity-ads/wiki/monetization/AgeFilters.PNG)
+
+If you serve ads in your app and wish to participate in Google’s [Designed for Families](https://developer.android.com/google-play/guides/families) program or the [Apple Kids](https://developer.apple.com/app-store/review/guidelines/#kids-category) Category, you must configure the [Age designation setting](https://unityads.unity3d.com/help/resources/dashboard-guide#project-info) to **This app is directed to children under the age of 13**, and set your **Age limits** filter to **Do not show ads rated 13+** or stricter.
+
+**Note**: Configuring the **Age designation** setting to **This app is directed to children under the age of 13** does not automatically set your age filters accordingly. If you wish to participate in these categories, you must also set the age filter manually here in the Age limits field.
+
+**Important**: Unity does not provide legal advice. Therefore the information on this page is not a substitute for reading the Apple App Store or Google Play guidelines, applicable publisher terms, or seeking your own legal counsel to determine the legal requirements of your business and processes, and how to address them.
+
+If you have additional questions or unique requests regarding ad filtering, [contact Unity Ads support](unityads-support@unity3d.com).
