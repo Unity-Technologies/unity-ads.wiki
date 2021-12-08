@@ -1,6 +1,6 @@
 /*
-Title: Advertising Statistics API
-Sort: 20
+Title: Understanding Advertising Statistics API
+Sort: 10
 */
 
 ## Overview
