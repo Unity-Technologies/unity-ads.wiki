@@ -1,6 +1,6 @@
 /*  
 Title: Configuring and managing campaigns  
-Sort: 2  
+Sort: 3  
 */
 
 ## Overview
