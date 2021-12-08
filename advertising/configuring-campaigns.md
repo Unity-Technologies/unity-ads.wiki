@@ -1,5 +1,5 @@
 /*  
-Title: Configuring campaigns  
+Title: Configuring and managing campaigns  
 Sort: 2  
 */
 
