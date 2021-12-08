@@ -1,5 +1,5 @@
 /*  
-Title: Video advertisement best practices  
+Title: Best practises for video ads
 Sort: 4  
 */
 
