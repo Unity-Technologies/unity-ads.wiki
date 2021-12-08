@@ -1,5 +1,5 @@
 /*  
-Title: Audience Pinpointer  
+Title: Configuring and managing Audience Pinpointer campaigns
 Sort: 6 
 */
 
