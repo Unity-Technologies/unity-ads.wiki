@@ -1,5 +1,5 @@
 /*  
-Title: Server-to-Server (S2S) Install Tracking  
+Title: Configuring server-to-server install tracking  
 Sort: 7 
 */
 
