@@ -1,6 +1,6 @@
 /*  
 Title: Configuring and managing Audience Pinpointer campaigns
-Sort: 6 
+Sort: 4 
 */
 
 ## Overview
