@@ -1,6 +1,6 @@
 /*  
 Title: Managing creatives and creative packs  
-Sort: 3  
+Sort: 2  
 */
 
 Creative packs are a bundle of creative assets included in an ad campaign. In this article, we discuss creative asset specifications, managing creative packs and creatives, moderating creatives, and testing creative packs with the Ad Testing for Unity Ads app.  Select a quick link below to navigate to a particular section of the article: 
