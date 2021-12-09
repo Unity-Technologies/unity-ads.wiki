@@ -88,11 +88,15 @@ low quality publishers, and we can block these for you.
 
 The Campaign History & Performance tool shows the overall campaign performance in starts over the past 30 days and how these may be associated with any changes you’ve made to a campaign. This feature allows you to verify campaign changes and understand how these changes may impact overall performance, allowing you to better optimize your campaigns.
 
+![HistoryandPerformanceOverview](https://github.com/Applifier/unity-ads/wiki/advertising/HistoryandPerformanceoverview.png)
+
 Access this feature by going to the Unity Dashboard > User Acquisition > Apps > selecting an app > Campaigns > selecting a campaign. After you have selected a particular campaign from the Campaigns page, you will be brought to the Campaign Details page. From the Campaign Details page, select the button on the top right of the page called History & Performance. Note that you will need to have an active campaign in order to view and select this button. After selecting this button, you will be brought to the History and Performance page for the selected campaign. 
 
 ### Understanding Campaign History and Performance 
 
 The History and Performance tool automatically updates with data for the selected campaign. Any changes made to the campaign are marked with colors below a performance graph. Selecting a color dot reveals the details of those changes, displaying the correlation between the changes made to the campaign and the campaign performance. Beside the graph is a log form of campaign history. View change details by selecting any day in the log. 
+
+![HistoryandPerformancedetails](https://github.com/Applifier/unity-ads/wiki/advertising/HistoryandPerformanceoverview.png)
 
 Typically, if changes made to the selected ad campaign result in visible impacts, those details will only appear on the History and Performance tool within 1-3 days after the change has been made. If several changes were made to an ad campaign in one day, it may be difficult to discern the granular impacts of each impact. For this reason, we recommend limiting significant campaign edits to one change per day so that it is easier to discern the impact on performance these changes may have with the History and Performance tool. 
 
