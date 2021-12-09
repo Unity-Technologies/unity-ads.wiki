@@ -3,16 +3,22 @@ Title: Optimizing campaigns
 Sort: 5  
 */
 
-When launching a user acquisition campaign, you want to be sure that you
+When launching a user acquisition campaign, you want to be sure you
 are utilizing all possible levers at your disposal in order to get the
 most performance out of your campaigns. Of course, raising your bids to
 competitive levels is the most obvious and one of the most effective
 ways of increasing volume. However, there are several other ways to
-optimize without touching your campaign spend. Here we will go over some
+optimize without touching your campaign spend. In this article, we go over some
 of the best practices you can implement in order to achieve such
-results.
+results. We also discuss the Campaign History and Performance tool, a feature on the Acquire Dashboard which gives an overview on campaign performance so you can better understand key metrics for optimization.
 
-## Create a Strong Trailer
+What's in this article?
+1. [Best practises for campaign optimization](https://unityads.unity3d.com/help/advertising/campaign-optimization#best-practises-for-campaign-optimization)
+2. [Using the Campaign History and Performance tool](https://unityads.unity3d.com/help/advertising/campaign-optimization#using-the-campaign-history-and-performance-tool)
+
+## Best practises for campaign optimization
+
+### Create a strong trailer
 
 Having a trailer that resonates with your target audience is the key
 factor in boosting your conversion rate. This is especially important
@@ -29,7 +35,7 @@ General characteristics of a strong video trailer include:
 -   Voiceovers/speaking characters/sound effects
 
 
-### Rotate Your Trailers
+### Rotate trailers
 
 Users eventually experience ad fatigue when exposed to the same video
 trailer over and over again. This contributes to a decline in conversion
@@ -38,7 +44,7 @@ rotating in a new trailer with fresh content approximately once a
 quarter, if resources permit.
 
 
-### Fine-Tune Your Campaign Targeting
+### Fine-tune campaign targeting
 
 Segmenting your campaigns is a great way to add precision to your user
 acquisition efforts. Some factors to consider include:
@@ -60,7 +66,7 @@ acquisition efforts. Some factors to consider include:
     run localized versions of your trailer and static
     thumbnails/endcards.
 
-### Remove Underperforming Publishers
+### Remove underperforming publishers
 
 You have the ability to track which publishers are delivering you the
 best and worst quality installs, and target accordingly. By adding a
@@ -76,3 +82,24 @@ statistically significant amount of internal data regarding publisher
 performance. Then, analyze the user quality data per publisher according
 to your key metrics (LTV, ARPU, etc). Send Client Services a list of the
 low quality publishers, and we can block these for you.
+
+
+## Using the Campaign History and Performance tool
+
+The Campaign History & Performance tool shows the overall campaign performance in starts over the past 30 days and how these may be associated with any changes you’ve made to a campaign. This feature allows you to verify campaign changes and understand how these changes may impact overall performance, allowing you to better optimize your campaigns.
+
+Access this feature by going to the Unity Dashboard > User Acquisition > Apps > selecting an app > Campaigns > selecting a campaign. After you have selected a particular campaign from the Campaigns page, you will be brought to the Campaign Details page. From the Campaign Details page, select the button on the top right of the page called History & Performance. Note that you will need to have an active campaign in order to view and select this button. After selecting this button, you will be brought to the History and Performance page for the selected campaign. 
+
+### Understanding Campaign History and Performance 
+
+The History and Performance tool automatically updates with data for the selected campaign. Any changes made to the campaign are marked with colors below a performance graph. Selecting a color dot reveals the details of those changes, displaying the correlation between the changes made to the campaign and the campaign performance. Beside the graph is a log form of campaign history. View change details by selecting any day in the log. 
+
+Typically, if changes made to the selected ad campaign result in visible impacts, those details will only appear on the History and Performance tool within 1-3 days after the change has been made. If several changes were made to an ad campaign in one day, it may be difficult to discern the granular impacts of each impact. For this reason, we recommend limiting significant campaign edits to one change per day so that it is easier to discern the impact on performance these changes may have with the History and Performance tool. 
+
+Note: Due to technical limitations, campaign changes related to running out of a budget or maxing out of a daily cap will not appear on the History & Performance tool. 
+
+Note: Some edits to your campaign, such as changing the name of the campaign, may not have significant (or any) impact on performance. Campaign edits that result in a negligible impact are marked with a grey color but still appear in the change details. 
+
+Note: Some campaign performance changes may not be due to direct edits made to your ad campaign. For example, if there’s an external change to competition for the audiences you are targeting, this may have a significant impact on the performance of your campaign, even if you have not made any direct changes to your campaign. If you see a noticeable change in your campaign performance even if you have not made any changes in the last 3 days, this is likely due to external factors rather than direct ad campaign changes.
+
+
