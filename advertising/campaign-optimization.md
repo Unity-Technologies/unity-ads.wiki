@@ -96,7 +96,7 @@ Access this feature by going to the Unity Dashboard > User Acquisition > Apps > 
 
 The History and Performance tool automatically updates with data for the selected campaign. Any changes made to the campaign are marked with colors below a performance graph. Selecting a color dot reveals the details of those changes, displaying the correlation between the changes made to the campaign and the campaign performance. Beside the graph is a log form of campaign history. View change details by selecting any day in the log. 
 
-![HistoryandPerformancedetails](https://github.com/Applifier/unity-ads/wiki/advertising/HistoryandPerformanceoverview.png)
+![HistoryandPerformancedetails](https://github.com/Applifier/unity-ads/wiki/advertising/HistoryandPerformancedetails.png)
 
 Typically, if changes made to the selected ad campaign result in visible impacts, those details will only appear on the History and Performance tool within 1-3 days after the change has been made. If several changes were made to an ad campaign in one day, it may be difficult to discern the granular impacts of each impact. For this reason, we recommend limiting significant campaign edits to one change per day so that it is easier to discern the impact on performance these changes may have with the History and Performance tool. 
 
