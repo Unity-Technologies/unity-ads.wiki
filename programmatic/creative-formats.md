@@ -32,7 +32,7 @@ Example of HTML with JS script:
 ```
 
 ## Video ads 
-Video Ad Serving Template ([VAST](https://www.iab.com/guidelines/digital-video-ad-serving-template-vast-3-0/)) is a universal XML schema for serving ads to digital video players. Unity supports VAST 3.0 (standards developed and maintained by the Internet Advertising Bureau ([IAB](https://www.iab.com/))), and is backwards compatible with 2.0, with the exception of some features. 
+Video Ad Serving Template ([VAST](https://www.iab.com/guidelines/digital-video-ad-serving-template-vast-3-0/)) is a universal XML schema for serving ads to digital video players. Unity supports VAST 3.0 (standards developed and maintained by the Internet Advertising Bureau ([IAB](https://www.iab.com/))), and is backwards compatible with 2.0, with the exception of certain features. 
 
 ### How VAST works in Unity 
 A typical VAST XML template contains:
@@ -43,7 +43,7 @@ A typical VAST XML template contains:
 * Click-tracking URLs and destination URLs for video click events. 
 * Optional companion ad information for the video asset, tracking, and click-through URLs. 
 
-**Important**: The Unity SDK parses VAST XML to retrieve video media files and fire relevant tracking URLs. Properly formatted XML with the correct media assets is critical, otherwise the SDK will fail to render the ad despite receiving the VAST bid response. 
+**Important**: The Unity SDK parses VAST XML to retrieve video media files and fire relevant tracking URLs. If the XML is not formatted with the correct media assets, the SDK will fail to render the ad despite receiving the VAST bid response. **This will negatively impact revenue.** 
 
 ### Video ad specs
 The following are requirements for video ads:
