@@ -1,6 +1,6 @@
 /*  
 Title: Optimizing campaigns  
-Sort: 5  
+Sort: 6  
 */
 
 When launching a user acquisition campaign, you want to be sure you
