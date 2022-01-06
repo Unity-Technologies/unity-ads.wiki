@@ -1,5 +1,5 @@
 /*  
-Title: Server-to-Server (S2S) Install Tracking  
+Title: Configuring attribution links install tracking  
 Sort: 7 
 */
 

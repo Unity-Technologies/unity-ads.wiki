@@ -32,7 +32,12 @@ Example of HTML with JS script:
 ```
 
 ## Video ads 
-Video Ad Serving Template ([VAST](https://www.iab.com/guidelines/digital-video-ad-serving-template-vast-3-0/)) is a universal XML schema for serving ads to digital video players. Unity supports VAST 3.0 (standards developed and maintained by the Internet Advertising Bureau ([IAB](https://www.iab.com/))), and is backwards compatible with 2.0, with the exception of some features. 
+Video Ad Serving Template ([VAST](https://www.iab.com/guidelines/digital-video-ad-serving-template-vast-3-0/)) is a universal XML schema for serving ads to digital video players. Unity supports VAST 3.0 (standards developed and maintained by the Internet Advertising Bureau ([IAB](https://www.iab.com/))), and is backwards compatible with 2.0, with the exception of certain features. 
+* Unity reporting includes events such as impression, playback quartiles, and VPAID interaction-based events. 
+* Unity supports rewarded-video and non-rewarded video. 
+* Unity does not support custom close and will provide a overlay with a close button in the top right corner.
+
+Unity SDK parses VAST XML to retrieve video media files to play and send relevant event-based tracking URLs.
 
 ### How VAST works in Unity 
 A typical VAST XML template contains:
@@ -43,38 +48,44 @@ A typical VAST XML template contains:
 * Click-tracking URLs and destination URLs for video click events. 
 * Optional companion ad information for the video asset, tracking, and click-through URLs. 
 
-**Important**: The Unity SDK parses VAST XML to retrieve video media files and fire relevant tracking URLs. Properly formatted XML with the correct media assets is critical, otherwise the SDK will fail to render the ad despite receiving the VAST bid response. 
+**Important**: The Unity SDK parses VAST XML to retrieve video media files and fire relevant tracking URLs. If the XML is not formatted with the correct media assets, the SDK will fail to render the ad despite receiving the VAST bid response. **This will negatively impact revenue.** 
 
 ### Video ad specs
 The following are requirements for video ads:
 
-* Unity supports VAST 2.0 and 3.0 for linear video with an optional companion ad. 
-* VAST InLine contains all the required elements to render a video ad. 
-* VAST Wrapper points to another VAST XML, with a max wrapper depth of 5. 
+* Unity supports VAST 2.0 and 3.0 for linear video ads.
+* VAST InLine contains all the required elements to render the video ad. 
+* VAST tags can be wrapped up to 5 times.
+    * A VAST <Wrapper> should point to another VAST XML in the <VASTAdTagURl> node.
 * Supported video media files include: 
     * MIME type only `'video/mp4'` for both iOS and Android. 
-    * Video duration under 40 seconds. The video duration tag is required, in `HH:MM:SS` format. 
-    * Video file sizes less than 20 MB. 
+    * Video duration between 6 and 30 seconds. 
+* Unity recommends that you send multiple sizes of video:
+     * Max video file size is 20MB. Max bitrate is 500 kbps.
+     * On WIFI connections, the video player will choose a file between 5 to 10MB
+     * On Cellular connections, the video player will chose a file between  0.5 to 3MB
+* Include `bitrate`, `delivery`, `type`, `width`, `height` as tag attributes
+* There is no support for non-linear ads
+* If an ad is from China, the style of the HTML element is set to `block`.
+* Unity's privacy icon will appear in the bottom of the screen. 
 * Unity supports companion ads that appear after the initial video ad completes:  
     * `<StaticResource>` as an image/jpeg, image/jpg, image/gif, or image/png. 
     * `<HTMLResource>` as a "snippet" of HTML code. 
 * For click events, the click-through URL should be a single item, while the click-tracking URL may be multiple items.  
     * Landscape dimensions are 480 x 320 pixels. 
     * Portrait dimensions are 320 x 480 pixels.
-*  For error reporting, Unity fires an `<Error>` tracking URL with an associated error code: 
-    * `100`: XML parsing error 
-    * `20x`: Duration or size unsupported  
-    * `30x`: Wrapper-related errors 
-    * `40x`: Media file-related errors 
-    * `60x`: Companion ad-related errors 
-    * `90x`: Any other undefined error 
-*  Unity does **not** support ad pods, non-linear ads, or industry icons from 3.0. 
+
+
 
 ### Best practices 
-* For an example VAST XML schema, please see the [example XML format](#example-xml-formats) below. 
+* For a VAST XML schema, please see the [example XML format](#example-xml-formats) below. 
 * Limit VAST wrapper redirection to 2-3. Check the final URL points for the appropriate VAST XML file.  
-* Include `'bitrate'`, `'delivery'`, `'type'`, `'width'`, and `'height'` as tag attributes. 
-* Recommended video file size is under 5 MB for users with WiFi connections, and 2 MB for users with cellular connections, with bitrates of 512 kbps or lower. The Unity SDK calculates video file size from bitrate and duration. 
+* Video bitrate cannot exceed 512kpbs. 
+* Video duration: Duration tag is required, and should be between 6 and 30 seconds in HH:MM:SS format and this should match the length in your bid response. 
+* Ads with companions have a greater chance of click through. 
+* All tracking and resource URLS should be secure and use ** HTTPs.** 
+* MediaFile urls should end in a filetype extension because some mobile browsers may need this to display the video.
+* Leave a space in each corner for the overlay. Add two pictures. 
 
 ### Open Measurement specs
 Unity Ads [supports Open Measurement-capable creatives](https://unityads.unity3d.com/help/programmatic/optimization#open-measurement-extensions). To format your creatives for OM in VAST:
@@ -107,13 +118,7 @@ For more information, see the [IAB documentation](https://iabtechlab.com/blog/va
 * When registering the session observer, always include a vendor key that matches the `vendor='key'` attribute in your `<Verifications>` node.
 * See this [example](https://github.com/InteractiveAdvertisingBureau/Open-Measurement-JSClients/blob/master/src/validation-verification-script/validation-verification-client.js) of a simple verification script.
 
-### Common issues 
-If your bid response wins an auction but your creatives don’t show an impression or send tracking events, here are some possible reasons to investigate:
 
-* Blank XML: The returned XML from Wrapper `VASTTagURI` is blank or malformed. 
-* XML parsing error: Missing required tag elements like `<VAST>`, `<Duration>`, or `<MediaFile>`. 
-* Video file size too large: The available `<MediaFile>` in video/mp4 is over 20 MB. 
-* Video duration too long: Duration exceeds 40 seconds.  
 
 ### Example XML formats
 Example VAST Linear ad with Companion in `<InLine>`: 
@@ -176,6 +181,32 @@ Example VAST in `<Wrapper>`:
     </Ad>
 </VAST>
 ```
+## Troubleshooting
+
+What if your bid response wins auctions, but some creatives do not show impression or racking events? Here are some possible causes. 
+* Blank XML: Returned xml from Wrapper VASTTagURI is blank or malformed
+* XML parsing error: Missing required tag elements like <VAST>, <Duration>, <MediaFile>
+* Video file size too large: Available <MediaFile> in video/mp4 is over 20 MB size
+* No Impressions: Please include a file extension in the url of the mediafile. Although not required, this can reduce MIME type errors for some browsers.
+* Video duration too long: Duration exceeds 40 seconds.  
+
+## Error Reporting
+
+### Overview of error codes
+
+Unity fires an `<Error>` tracking URL with an associated error code: 
+    * `100`: XML parsing error 
+    * `20x`: Duration or size unsupported  
+    * `30x`: Wrapper-related errors 
+    * `40x`: Media file-related errors 
+    * `60x`: Companion ad-related errors 
+    * `90x`: Any other undefined error 
+*  Unity does **not** support ad pods, non-linear ads, or industry icons from 3.0. 
+* Support [OMIDPARTNER](Unity3d/1.2.10), [TIMESTAMP](time stamp) macros in all tracking  pixels
+* Support [REASON] macro for ad verification tracking urls. Reason codes are listed below:
+   * 1: VERIFICATION_RESOURCE_REJECTED
+    * 2: VERIFICATION_NOT_SUPPORTED
+    * 3: ERROR_RESOURCE_LOADING
 
 ### Unity VAST error codes
 | **Error code** | **Description** |
@@ -188,21 +219,20 @@ Example VAST in `<Wrapper>`:
 | `203 `| The size is unsupported. |
 | `300` | General wrapper error.|
 | `301` | Wrapper URI timeout |         
-| `302` | The wrapper depth limit was reached. Unity tries a maximum of 5 routes to fetch VAST content through `VASTAdTagURI`. |
+| `302` | Max wrapper limit (of 5) reached. Unity tries a maximum of 5 routes to fetch VAST content through `VASTAdTagURI`. |
 | `303` | No ads were found in Wrapper| 
 | `400` | Unable to play linear.| 
 | `401` | The supported video media file was not found in the media URL 
 | `402` | The media file timed out.|
 | `403` | The received media files are unsupported. Make sure they are `'video/mp4'` type with a maximum file size of 20 MB. |
 | `404` | The media file url is not supported in iOS. Make sure it uses HTTPS protocol. |
-| `499` | The media file is missing a valid ClickThrough URL under `<VideoClicks>`. |
-| `600` | The Companion Ad (end card) has a general error.|
-| `601` | The Companion Ad (end card) size is unsupported. The minimum image size is 320 x 480 pixels (portrait) or 480 x 320 pixels (landscape). |
+| `499` | Expected a VAST Ad but provided VPAID|
+| `600` | Companion Ad (end card) has a general error.|
+| `601` | Companion Ad (end card) size is unsupported. The minimum image size is 320 x 480 pixels (portrait) or 480 x 320 pixels (landscape) or 200 x 200 pixels (square). |
 | `602` | The Companion Ad (end card) is unable to display.|
 | `603` | Unable to fetch the Companion Ad (end card).|
 | `604` | A valid Companion Ad (end card) resource URL was not found. |
 | `699` | The Companion Ad (end card) does not contain a valid ClickThrough URL. |
 | `900` | Undefined error.|
-| `901` | General VPAID error.|
-| `998` | Invalid URL. |
+| `998` | Vast xml content contains invalid URL.|
 | `999` | Unknown error. |

@@ -1,6 +1,6 @@
 /*  
-Title: Configuring campaigns  
-Sort: 2  
+Title: Configuring and managing campaigns  
+Sort: 3  
 */
 
 ## Overview

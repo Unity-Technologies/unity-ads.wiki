@@ -590,7 +590,11 @@ The following API classes are deprecated or obsolete for the iOS SDK:
         </td>
     </tr>
     <tr>
+<<<<<<< HEAD
         <td><code>show: (UIViewController &ast;)viewController<br />	placementId: (NSString &ast;)placementId</code>
+=======
+        <td><code>show: (UIViewController \*)viewController<br />  placementId: (NSString \*)placementId</code>
+>>>>>>> 7de6e9a57ea35748a692aba55aede2e7f7f81fa9
         </td>
         <td>3.7.0
         </td>

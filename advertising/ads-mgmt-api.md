@@ -1,6 +1,6 @@
 /*
-Title: Advertising Management API
-Sort: 18
+Title: Understanding Advertising Management API
+Sort: 9
 */
 
 ## Introduction

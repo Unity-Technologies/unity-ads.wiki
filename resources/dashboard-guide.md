@@ -311,28 +311,6 @@ Select **Monetization** > **Geo Collections** from the left navigation bar to cr
 
 For more information, see documentation on [Geo Collections](https://unityads.unity3d.com/help/resources/geo-collections).
 
-#### Ad filters
-Select **Monetization** > **Ad Filters** to refine your ad strategy by choosing your specific content and other blocking preferences. 
-
-You can block store ids, bundles, and domains at the account level. If enabled, the account level blocks will take precedence and block content across all games for a publisher. 
-
-**Note**: While ad filters are often advantageous, blocking content categories, blocking domains or specific games, or applying age limits can negatively impact your revenue by creating a smaller pool of bidders. For more information on this trade off, please read our [best practices guide](https://unityads.unity3d.com/help/resources/best-practices).
-
-* **Blocking**: Blocking allows you to block ad content, ensuring a safe experience for your players. Any content that matches the fields will be blocked from appearing in your game. You can block by app store ID, creative pack ID, Unity Organization, or advertiser domain. To bulk-update settings, click **Download** to download a CSV template, then **Upload** to the revised template to update the dashboard. Changes to these settings only apply to the selected project.  Use the tabs at the top to block by Apple App Store ID , Google Play Store ID, or Advertiser Domain. 
-
-![](https://github.com/Applifier/unity-ads/wiki/resources/ContentFilters2.png)
-
-* **Category filtering**: Click the edit icon to edit category exclusions for each platform. Check the categories you wish to include, then click **Save** to confirm your settings.
-* **Age limits**: Click the edit icon to specify the appropriate age limit for your game on each platform. Unity rates ad creatives as part of its [moderation](https://unityads.unity3d.com/help/advertising/campaign-design-guide#moderation) process. Advertisements targeting older audiences will not be allowed to bid on your impressions. Click **Save** to confirm your settings.
-
-Both Google and Apple introduced requirements to ensure that apps that are directed at children and serve ads are safe to use. If you serve ads in your app and wish to participate in Google’s [Designed for Families](https://developer.android.com/google-play/guides/families) program or the [Apple Kids Category](https://developer.apple.com/app-store/review/guidelines/#kids-category), you must configure the [**Age designation** setting](https://unityads.unity3d.com/help/resources/dashboard-guide#project-info) to **This app is directed to children under the age of 13**, and set your **Age limits** filter to **Do not show ads rated 13+** or stricter.
-
-**Note**: Configuring the **Age designation** setting to **This app is directed to children under the age of 13** does not automatically set your age filters accordingly. If you wish to participate in these categories, you must also set the age filter manually here in the Age limits field. 
-
-**Important**: Unity does not provide legal advice. Therefore the information on this page is not a substitute for reading the Apple App Store or Google Play guidelines, applicable publisher terms, or seeking your own legal counsel to determine the legal requirements of your business and processes, and how to address them.
-
-If you have additional questions or unique requests regarding ad filtering, [contact Unity Ads support](mailto:unityads-support@unity3d.com).
-
 ### Project Settings
 From the left navigation bar, select **Project Settings** to view and configure monetization settings for your project.
 
