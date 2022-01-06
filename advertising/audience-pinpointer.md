@@ -12,12 +12,12 @@ In this article, we’ll discuss:
 * [Audience Pinpointer campaigns overview](https://unityads.unity3d.com/help/advertising/audience-pinpointer#overview)
   * [Optimizing for retention](https://unityads.unity3d.com/help/advertising/audience-pinpointer#optimizing-for-retention)
   * [Optimizing for return on ad spend](https://unityads.unity3d.com/help/advertising/audience-pinpointer#optimizing-for-return-on-ad-spend)
-* [Getting started](https://unityads.unity3d.com/help/advertising/audience-pinpointer#getting-started-with-Audience-Pinpointer-campaigns) 
+* [Getting started](https://unityads.unity3d.com/help/advertising/audience-pinpointer#getting-started-with-audience-pinpointer-campaigns) 
   * [Passing post-install events](https://unityads.unity3d.com/help/advertising/audience-pinpointer#passing-post-install-events) 
-  * [Eligibility for retention and ROAS campaigns](https://unityads.unity3d.com/help/advertising/audience-pinpointer#eligibility-for-retention-and-ROAS-campaigns) 
-* [Creating Audience Pinpointer campaigns](https://unityads.unity3d.com/help/advertising/audience-pinpointer#creating-Audience-Pinpointer-campaigns) 
-* [Configuring Audience Pinpointer campaigns](https://unityads.unity3d.com/help/advertising/audience-pinpointer#configuring-Audience-Pinpointer-campaigns)
-* [Privacy compliance in China](https://unityads.unity3d.com/help/advertising/audience-pinpointer#privacy-compliance-in-China) 
+  * [Eligibility for retention and ROAS campaigns](https://unityads.unity3d.com/help/advertising/audience-pinpointer#eligibility-for-retention-and-roas-campaigns) 
+* [Creating Audience Pinpointer campaigns](https://unityads.unity3d.com/help/advertising/audience-pinpointer#creating-audience-pinpointer-campaigns) 
+* [Configuring Audience Pinpointer campaigns](https://unityads.unity3d.com/help/advertising/audience-pinpointer#configuring-audience-pinpointer-campaigns)
+* [Privacy compliance in China](https://unityads.unity3d.com/help/advertising/audience-pinpointer#privacy-compliance-in-china) 
  
 # Overview 
 Unity’s machine-learning Audience Pinpointer model utilizes real-time valuation of the user at the point of an ad request. Our algorithm decides on a bid for each user based on individual valuation. The system updates itself constantly based on actual user behavior and the preferences of millions of users across Unity’s platform.
@@ -52,15 +52,15 @@ Whether specifying an ad revenue or in-app purchase optimization type, revenue-b
   * Potential User 1 is predicted to generate $1 of revenue during their first 7 days in the app. Therefore, the CPI bid for Potential User 1 is $10 ($1 / 0.1 = $10, which is within your maximum bid range).
   * Potential User 2 is predicted to generate $5 of revenue during their first 7 days in the app. Therefore, the CPI bid for Potential User 2 is $20 ($5 / 0.1 = $50. Since this value exceeds your $20 maximum bid cap,  the campaign bids at your maximum bid instead of the calculated bid).
 
-> **Note:** Running install-optimizing campaigns (campaigns with a static CPI bid) simultaneously with Audience Pinpointer campaigns may improve Audience Pinpointer campaign performance, especially on Android and in smaller geos where the total number of installs from Audience Pinpointer campaigns is low.
+**Note:** Running install-optimizing campaigns (campaigns with a static CPI bid) simultaneously with Audience Pinpointer campaigns may improve Audience Pinpointer campaign performance, especially on Android and in smaller geos where the total number of installs from Audience Pinpointer campaigns is low.
 
 # Getting started with Audience Pinpointer campaigns
 Audience Pinpointer campaigns work very well alongside standard install-optimization campaigns, because they each optimize towards a different goal: installs, retention, or return on ad spend. You can decide your campaign structure based on your user acquisition goals. 
 
 Implement Audience Pinpointer campaigns in three basic steps:
-1. **[Enable passing post-install session events](https://unityads.unity3d.com/help/advertising/audience-pinpointer#passing-post-install-events ), purchase events or ad revenue events** to Unity based on your desired campaign goals. 
-2. **[Meet geo-specific eligibility](https://unityads.unity3d.com/help/advertising/audience-pinpointer#eligibility-for-retention-and-ROAS-campaigns)**. Because Audience Pinpointer campaigns work across determined geo locations, your game must meet certain minimum requirements in order to run revenue or retention campaigns in specific geographical areas.
-3. **[Create an Audience Pinpointer campaign](https://unityads.unity3d.com/help/advertising/audience-pinpointer#creating-Audience-Pinpointer-campaigns)** with retention or return on ad spend campaign goals.
+1. **[Enable passing post-install session events](https://unityads.unity3d.com/help/advertising/audience-pinpointer#passing-post-install-events), purchase events or ad revenue events** to Unity based on your desired campaign goals. 
+2. **[Meet geo-specific eligibility](https://unityads.unity3d.com/help/advertising/audience-pinpointer#eligibility-for-retention-and-roas-campaigns)**. Because Audience Pinpointer campaigns work across determined geo locations, your game must meet certain minimum requirements in order to run revenue or retention campaigns in specific geographical areas.
+3. **[Create an Audience Pinpointer campaign](https://unityads.unity3d.com/help/advertising/audience-pinpointer#creating-audience-pinpointer-campaigns)** with retention or return on ad spend campaign goals.
  
 ## Passing post-install events
 Audience Pinpointer campaigns requires you to [pass post-install events to Unity](https://unityads.unity3d.com/help/advertising/post-install-events) in order to power retention or ROAS campaign goals. Collecting these event types allows Unity to dynamically find the right users for your app.
@@ -72,7 +72,7 @@ Post-install events include:
 
 Send post-install events through your **attribution partner** (otherwise known as an MMP, or mobile-measurement partner) for Unity-attributed users, or by **integrating a Unity SDK**. 
 
-> **Note:** Sending post-install events with a Unity SDK is currently only valid for iOS and retention or in-app purchase revenue campaign goals. Ad revenue events are only supported with some limited attribution partners or a custom server-to-server integration. 
+**Note:** Sending post-install events with a Unity SDK is currently only valid for iOS and retention or in-app purchase revenue campaign goals. Ad revenue events are only supported with some limited attribution partners or a custom server-to-server integration. 
 
 
 ### Passing post-install events via your attribution partner
@@ -80,7 +80,7 @@ Most attribution partners (MMPs) support post-install event forwarding for attri
 
 Post-install events sent through an MMP integration for Unity-attributed users are also used for reporting on post-install campaign performance. Currently, Unity reporting on campaign post-install outcomes includes only user-level and post-install events.
 
-> **Note:** If an MMP does not support forwarding a particular event type (such as ad revenue), it is possible to pass the events with a [custom server-to-server post-install events integration](https://unityads.unity3d.com/help/advertising/post-install-events). However, since this involves a custom integration, Unity may not be able to advise or troubleshoot potential issues encountered with this approach.
+**Note:** If an MMP does not support forwarding a particular event type (such as ad revenue), it is possible to pass the events with a [custom server-to-server post-install events integration](https://unityads.unity3d.com/help/advertising/post-install-events). However, since this involves a custom integration, Unity may not be able to advise or troubleshoot potential issues encountered with this approach.
 
 Below is a table indicating what event types are generally supported by MMPs for Android and iOS:
 
@@ -98,7 +98,7 @@ We recommend using a Unity SDK instead of an attribution partner for iOS and ret
 
 The type of SDK you use depends on if you are advertising and/or monetizing with Unity. As a reminder, **advertising** means you are directly promoting your app through ads on other apps. **Monetizing** means you offer in-app advertising so other developers can promote their app in yours. 
 
-> **Note:** Even if using a Unity SDK, we still encourage passing post-install events for Unity-attributed users through your MMP to enable campaign-outcomes reporting and to enable Audience Pinpointer campaigns for Android.
+**Note:** Even if using a Unity SDK, we still encourage passing post-install events for Unity-attributed users through your MMP to enable campaign-outcomes reporting and to enable Audience Pinpointer campaigns for Android.
 
 Supported Unity SDKs for passing post-install events:
 * **Ads SDK:** When advertising and monetizing with Unity, install the latest version of Ads SDK in your app.
@@ -106,18 +106,18 @@ Supported Unity SDKs for passing post-install events:
 
 For more information about the latest Unity Ads SDK, read our documentation [here](https://unityads.unity3d.com/help/monetization/getting-started). For information about updating the Ads SDK, read our [iOS integration guide](https://unityads.unity3d.com/help/ios/integration-guide-ios). 
 
-> **Note:** If you are also using Unity Mediation, the Ads SDK needs to be initialized independently from the mediation process. This helps ensure effective performance for both user acquisition and monetization purposes. 
+**Note:** If you are also using Unity Mediation, the Ads SDK needs to be initialized independently from the mediation process. This helps ensure effective performance for both user acquisition and monetization purposes. 
 
 To enable an Audience Pinpointer campaign integration with a Unity SDK:
 * For the Ads SDK, ensure your iOS game is integrated with Ads SDK 3.7.1 or above and that you have enabled **Acquire optimization** from the **Unity Dashboard > Monetization > Project Overview > Settings** page.
 * For the deltaDNA SDK, ensure that `unitySignalSession` event is integrated for retention campaigns and `unitySignalPurchase` event is integrated for in-app purchase revenue campaigns. 
 
-For more information on enabling an Audience Pinpointer campaign integration with the Ads SDK, scroll below to [Setting up the Ads SDK for Audience Pinpointer campaigns](https://unityads.unity3d.com/help/advertising/audience-pinpointer#setting-up-the-Ads-SDK-for-Audience-Pinpointer-campaigns).
+For more information on enabling an Audience Pinpointer campaign integration with the Ads SDK, scroll below to [Setting up the Ads SDK for Audience Pinpointer campaigns](https://unityads.unity3d.com/help/advertising/audience-pinpointer#setting-up-the-ads-sdk-for-audience-pinpointer-campaigns).
 
-For more information on enabling an integration with the deltaDNA SDK, scroll below to [Setting up the deltaDNA SDK for Audience Pinpointer campaigns](https://unityads.unity3d.com/help/advertising/audience-pinpointer#setting-up-the-deltaDNA-SDK-for-Audience-Pinpointer-campaigns). 
+For more information on enabling an integration with the deltaDNA SDK, scroll below to [Setting up the deltaDNA SDK for Audience Pinpointer campaigns](https://unityads.unity3d.com/help/advertising/audience-pinpointer#setting-up-the-deltadna-sdk-for-audience-pinpointer-campaigns). 
 
 
-**A note on data collection**
+**A note on data collection:**
 The data events passed by a Unity SDK will also include the user’s device type and may include device-specific identifiers (such as an Identifier for Advertisers, known as an IDFA) if the appropriate consent is obtained from the user. Otherwise, an anonymous identifier stored on the device may be used to link events from the same user. 
 
 For more information on data collection, see Unity’s Advertiser Terms of Service. In addition, our SDKs pass metadata about in-app purchase events, such as the App Store receipt for the purpose of transaction validation.
@@ -139,13 +139,13 @@ Unity recommends including an app-specific shared secret key for apps on the App
 5. Select **App-Specific Shared Secret** to display the key.
 6. Copy the key and paste this key into your Acquire Optimization setting in the Monetization dashboard, in the App-Specific Shared Secret field for the Apple App Store.
 
-> **Note:** Acquire optimization is automatically disabled if your app-level age designation is set to **This app targets users under 13 years of age**, or if you enable one or more selections from the [App Store Compliance](https://docs.unity.com/monetization-dashboard/ProjectSettings.htm#AppStoreCompliance) section of the **Monetization > Project Settings** page. 
+**Note:** Acquire optimization is automatically disabled if your app-level age designation is set to **This app targets users under 13 years of age**, or if you enable one or more selections from the [App Store Compliance](https://docs.unity.com/monetization-dashboard/ProjectSettings.htm#AppStoreCompliance) section of the **Monetization > Project Settings** page. 
 
 
 ### Setting up the deltaDNA SDK for Audience Pinpointer campaigns
 This guide assumes you have already installed and set up the deltaDNA SDK for either Unity or iOS in your app. For more information on how to set up the deltaDNA SDK, see our [iOS advanced integration](https://docs.deltadna.com/advanced-integration/ios-sdk/) documentation.
 
-> **Note:** Since deltaDNA Audience Pinpointer methods are designed for iOS 14, the deltaDNA SDK will only send post-install events for iOS version 12 or later. If this SDK is used for other iOS versions or device platforms, these methods will do nothing.
+**Note:** Since deltaDNA Audience Pinpointer methods are designed for iOS 14, the deltaDNA SDK will only send post-install events for iOS version 12 or later. If this SDK is used for other iOS versions or device platforms, these methods will do nothing.
 
 Once you have set up and configured the deltaDNA SDK following the above documentation, register the Apple Store ID and Apple Developer ID for your app right after you start the deltaDNA SDK using the appropriate code snippet below: 
 
@@ -193,7 +193,7 @@ Then, import the required events into your deltaDNA project on the [deltaDNA web
 ### Using the deltaDNA SDK to send post-install events
 There are 3 helper methods provided by the deltaDNA SDK to send session events (for retention campaigns) and in-app purchase events (for IAP ROAS or revenue campaigns): `unitySignallInstall`, `unitySignalSession`, and `unitySignalPurchase`.
 
-> **Note:** The ad revenue feature for enabling the sending of ad revenue events via deltaDNA SDK is not yet available with the deltaDNA SDK. 
+**Note:** The ad revenue feature for enabling the sending of ad revenue events via deltaDNA SDK is not yet available with the deltaDNA SDK. 
  
 
 ### _unitySignalInstall_
@@ -356,7 +356,7 @@ To create a new Audience Pinpointer campaign:
 1. From the [Acquire dashboard](https://acquire.dashboard.unity3d.com/), navigate to the app you want to advertise and select **Create campaign**.
 2. In the campaign creation window, give the campaign a name, then select **Retention** or **Return on ad spend** as your campaign goal. For each Audience Pinpointer campaign type, the number of eligible countries is indicated in the campaign creation window.
  
-> **Note:** If Unity has not validated post-install event data for your app, these options will be unavailable.
+**Note:** If Unity has not validated post-install event data for your app, these options will be unavailable.
 
 ![CreateCampaign](https://github.com/Applifier/unity-ads/wiki/advertising/AdPinpointerCreateCampaignUpdate.png)
 
@@ -397,7 +397,7 @@ The **D7 ROAS goal** is a realistic return on ad spend (%) you would like to see
 
 You can edit these values individually, or check multiple geos to execute bulk changes (increase or decrease by value, increase or decrease by percent, or set to a value).
 
-> **Note:** We recommend basing your D7 ROAS goal on a gross revenue figure to achieve realistic ROAS performance with Audience Pinpointer campaigns. Our algorithm calculates bids based on estimated user value and your day-7 ROAS goal.
+**Note:** We recommend basing your D7 ROAS goal on a gross revenue figure to achieve realistic ROAS performance with Audience Pinpointer campaigns. Our algorithm calculates bids based on estimated user value and your day-7 ROAS goal.
 
 For CPI-billed (cost per install) campaigns, you will only pay the CPI bid when an install occurs.
 
@@ -416,7 +416,7 @@ Our algorithm predicts 7-day retention and return on ad spend, so allow at least
 
 Adjust your ROAS campaign target according to which revenue you are optimizing for (IAP, ad revenue, or both).
 
-> **Note:** Unity has lowered the data requirements threshold to create an Audience Pinpointer campaign. While lowering these data limits enables you to start and expand these campaigns faster, new campaigns and new geos still require time to mature and collect more data to improve their prediction accuracy. For new campaigns or eligible geos, Unity recommends starting with a lower max bid and observing performance before increasing it.
+**Note:** Unity has lowered the data requirements threshold to create an Audience Pinpointer campaign. While lowering these data limits enables you to start and expand these campaigns faster, new campaigns and new geos still require time to mature and collect more data to improve their prediction accuracy. For new campaigns or eligible geos, Unity recommends starting with a lower max bid and observing performance before increasing it.
 
 
 ## Privacy compliance in China 
