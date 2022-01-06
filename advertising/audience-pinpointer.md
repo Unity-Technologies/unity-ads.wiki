@@ -350,7 +350,7 @@ Note that Unity recommends you clear any allowlisted or blocklisted apps for Aud
 ![AllowList](https://github.com/Applifier/unity-ads/wiki/advertising/AdPinpointerAllowlist.png) 
  
 # Creating Audience Pinpointer campaigns
-After following our [Getting Started guide](https://unityads.unity3d.com/help/advertising/audience-pinpointer#getting-started-with-Audience-Pinpointer-campaigns) above so that you have passed post-install events and fulfilled minimum eligibility requirements, you can create an Audience Pinpointer campaign!
+After following our [Getting Started guide](https://unityads.unity3d.com/help/advertising/audience-pinpointer#getting-started-with-audience-pinpointer-campaigns) above so that you have passed post-install events and fulfilled minimum eligibility requirements, you can create an Audience Pinpointer campaign!
 
 To create a new Audience Pinpointer campaign:
 1. From the [Acquire dashboard](https://acquire.dashboard.unity3d.com/), navigate to the app you want to advertise and select **Create campaign**.
