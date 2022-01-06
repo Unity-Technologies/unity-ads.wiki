@@ -1,7 +1,7 @@
 /*
 Title: Optimization features
 Description: Optimize your bidding strategies
-Sort: 7
+Sort: 6
 */
 
 ## Overview
