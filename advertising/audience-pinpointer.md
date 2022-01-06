@@ -173,7 +173,7 @@ DDNASDK.sharedInstance()?.appStoreId = @"1234567890"
 DDNASDK.sharedInstance()?.appleDeveloperId = @"test@example.com"
 ```
 
-Then, import the required events into your deltaDNA project on the [deltaDNA web portal](https://deltadna.com/):
+Then, import the required events into your deltaDNA project on the [deltaDNA web portal](https://www.deltadna.net/login):
 * Navigate to the **Setup > Manage Events** screen.
 
 ![deltaDNA Manage Events screen](https://github.com/Applifier/unity-ads/wiki/advertising/ddnamanageevents.PNG)
