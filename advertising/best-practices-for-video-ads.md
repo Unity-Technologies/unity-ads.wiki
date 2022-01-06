@@ -1,6 +1,6 @@
 /*  
 Title: Best practises for video ads
-Sort: 4  
+Sort: 3  
 */
 
 These best practices are compiled from the Unity Ads network, based on proven success for rewarded video. We encourage you to review them and run multiple content types simultaneously to drive the best engagement and reach the widest possible audience. Additionally, once your videos are live, Unity Ads’ machine-learning algorithm evaluates which videos are most appropriate and engaging for each user and optimizes for them to drive the best results.
