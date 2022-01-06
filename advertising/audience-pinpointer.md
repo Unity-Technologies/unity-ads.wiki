@@ -308,49 +308,27 @@ An example of Day 7 (D7) mature install cohorts within 10-30 days:
 * If you enable sending data on January 01, the first install cohort will consist of installs made on January 01, and it will be D7 mature on January 10 (192 hours after January 01). Therefore, the earliest date when you can be eligible to run Audience Pinpointer campaigns will be January 10. 
 * On January 10, there is D7 mature data for the install cohort of January 01. On January 11, there is D7 data for two install cohorts (January 01 and 02). On February 08, there is D7 data for 30 install cohorts (January 01-30). Starting from February 09, we only look at the 30 newest install cohorts (January 02-31) for determining eligibility since in most cases you are eligible to run Audience Pinpointer campaigns within 10-30 days from when you first start sending this data. 
 
-Note there are minimum requirements to the cohort size which depend on whether you are passing the data via a Unity SDK, or through MMP postbacks for Unity-attributed installs. See below for more details. In both cases, data is analyzed over a maximum of 30 days of mature install cohorts. 
-
-**Thresholds for eligibility: Passing data via a Unity SDK**
-
-To run retention campaigns in a specific geo, you need to have a minimum of 10 retained users in that geo over the 30-day cohorts. This is counted over all installs, not just Unity-attributed installs.
-
-To run IAP ROAS (in-app purchase and return-on-ad-spend) revenue campaigns in a specific geo, you are required to have a minimum of 10 paying users in that geo over the 30-day cohorts. This is counted over all installs, not just Unity-attributed installs. Only users making IAP through the platform provider’s store are considered paying users.
-
-**Thresholds for eligibility: Passing data via MMP postbacks for Unity-attributed installs**
-
-To run retention campaigns in a specific geo, you need to have a minimum of 100 Unity-attributed installs in that geo over the 30-day cohort. The D7 retention rate over the 30-day cohort needs to be at least 1%.
-
-To run IAP ROAS campaigns in a specific geo, you need to have a minimum of 100 Unity-attributed installs in that geo over the 30-day cohort. The cohort must include at least 10 paying users.
-
-To run ad revenue ROAS campaigns in a specific geo, you need to have a minimum of 200 Unity-attributed installs in that geo over the 30-day cohort. The cohort must also have generated some ad revenue passed to Unity via the MMP, but the cohort can include users who have not generated ad revenue.
-
 ### Minimum eligibility requirements 
 
-To be eligible for running ROAS or retention campaign goals, you must comply with the following install, retention, or depositor rates. In addition, Unity will request permission to activate the Unity analytics optimization collection.The requirements are slightly different depending on whether you are passing data via a Unity SDK or through the MMP integration for attributed users.
+To be eligible for running ROAS or retention campaign goals, you must comply with the following install, retention, or depositor rates listed below. In addition, Unity will request permission to activate the Unity analytics optimization collection.The requirements are slightly different depending on whether you are passing data via a Unity SDK or through the MMP integration for attributed users.
 
 In both cases, the requirements refer to the 30 most recent Day 7 mature install cohorts.  Installs older than 35 days (five weeks from the current date) are not considered. If these requirements are not met for a specific geo, you will not be able to set up retention or ROAS campaign goals in that geo.
 
-#### Minimum eligibility requirements for Unity SDKs
-To run retention campaigns in a specific geo, you are required to have a minimum of 10 retained users in that geo.
+#### Eligibility requirements: Passing data via a Unity SDK
 
-To run IAP ROAS (in-app purchase and return-on-ad-spend) campaigns in a specific geo, you are required to have a minimum of 10 paying users in that geo.
+To run **retention campaigns** in a specific geo, you need to have a minimum of 10 retained users in that geo over the 30-day cohorts. This is counted over all installs, not just Unity-attributed installs.
 
-#### Minimum eligibility requirements for MMPs 
+To run **IAP ROAS (in-app purchase and return-on-ad-spend) revenue campaigns** in a specific geo, you are required to have a minimum of 10 paying users in that geo over the 30-day cohorts. This is counted over all installs, not just Unity-attributed installs. Only users making IAP through the platform provider’s store are considered paying users.
 
-_Retention campaign goal requirements_
-* At least 1% retention rate and 100 installs in the past 10-30 days, cohorted per country and per app.
+#### Thresholds for eligibility: Passing data via MMP postbacks for Unity-attributed installs
 
-_ROAS campaign goal requirements_
+To run **retention campaigns** in a specific geo, you need to have a minimum of 100 Unity-attributed installs in that geo over the 30-day cohort. The D7 retention rate over the 30-day cohort needs to be at least 1%.
 
-* _IAP ROAS_ (In-app purchase optimization type for return-on-ad-spend campaigns)
-  * At least 10 depositors in the past 30 days, cohorted per country and per app.
+To run **IAP ROAS** campaigns in a specific geo, you need to have a minimum of 100 Unity-attributed installs in that geo over the 30-day cohort. The cohort must include at least 10 paying users.
 
-* _Ad revenue ROAS_ (Ad revenue optimization types for return-on-ad-spend campaigns)
-  * At least 200 installs and generated non-zero D7 ad revenue for the last 30 days, per country and per app.
+To run **ad revenue ROAS campaigns** in a specific geo, you need to have a minimum of 200 Unity-attributed installs in that geo over the 30-day cohort. The cohort must also have generated some ad revenue passed to Unity via the MMP, but the cohort can include users who have not generated ad revenue.
 
-Note that depositors must come from Unity-attributed installs.
 
- 
 ### Allowlists and Blocklists
 Note that Unity recommends you clear any allowlisted or blocklisted apps for Audience Pinpointer campaigns, as Audience Pinpointer campaigns are purely optimized towards users. Please speak to your Unity account representative if you wish to retain these lists for your Audience Pinpointer campaign(s). For more information, see [App Targeting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#app-targeting).
 
