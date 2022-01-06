@@ -31,9 +31,9 @@ Audience Pinpointer offers two models (campaign goals) to choose from:
 * **Return on ad spend (ROAS)**: A return on ad spend campaign goal acquires users based on their predicted revenue in your app and return on ad spend during their first seven days in your app.
 
 ## Optimizing for retention 
-A **retention** campaign goal targets users likely to remain in your app at least seven days after installation. With this type of campaign strategy, the Audience Pinpointer feature uses dynamic pricing based on your base bid price and a user’s expected retention rate, allowing you to pay the best price across an entire user base. 
+A **retention campaign goal** targets users likely to remain in your app at least seven days after installation. With this type of campaign strategy, the Audience Pinpointer feature uses dynamic pricing based on your base bid price and a user’s expected retention rate, allowing you to pay the best price across an entire user base. 
 
-To optimize for retention, set a **base bid** (otherwise known as a CPI, or cost-per-install bid) that the Audience Pinpointer can adjust based on the individual user's expected Day 7 retention in your app. **Day 7 (D7) retention** can be understood as the share of users (percentage) playing your app on day seven after app installation. This percentage is determined based on receiving at least one session event from the user within a 24-hour window starting 168 hours (seven days) after the install event was recorded. 
+To optimize for retention, set a **base bid** (otherwise known as a CPI, or cost-per-install bid) that the Audience Pinpointer can adjust based on the individual user's expected Day 7 retention in your app. **Day 7 (D7) retention** can be understood as the share of users playing your app on day seven after app installation. This percentage is determined based on receiving at least one session event from the user within a 24-hour window starting 168 hours (or seven days) after the install event was recorded. 
 
 **How retention optimization campaigns work:**
 * A baseline Day 7 retention in your app for the target audience you have selected may be 10% - so 10% of users are playing your app on day seven after installing the app. 
