@@ -94,7 +94,7 @@ Below is a table indicating what event types are generally supported by MMPs for
 | --------- | --------------- | ----------- |
 | Retention (session) | All integrated MMPs | All integrated MMPs |
 | IAP (purchase) | All integrated MMPs | All integrated MMPs |
-| Ad Revenue (ad_revenue) | Adjust, Appsflyer (limited support - contact your Unity account manager and MMP to enable) | Adjust (limited support - contact your Unity account manager and MMP to enable |
+| Ad Revenue (ad_revenue) | Adjust, Appsflyer (limited support - contact your Unity account manager and MMP to enable) | Adjust (limited support - contact your Unity account manager and MMP to enable) |
 
 
 ### Passing post-install events via a Unity SDK
