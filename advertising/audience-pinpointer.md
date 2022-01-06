@@ -18,6 +18,8 @@ In this article, we’ll discuss:
 * [Creating Audience Pinpointer campaigns](https://unityads.unity3d.com/help/advertising/audience-pinpointer#creating-audience-pinpointer-campaigns) 
 * [Configuring Audience Pinpointer campaigns](https://unityads.unity3d.com/help/advertising/audience-pinpointer#configuring-audience-pinpointer-campaigns)
 * [Privacy compliance in China](https://unityads.unity3d.com/help/advertising/audience-pinpointer#privacy-compliance-in-china) 
+
+***
  
 # Overview 
 Unity’s machine-learning Audience Pinpointer model utilizes real-time valuation of the user at the point of an ad request. Our algorithm decides on a bid for each user based on individual valuation. The system updates itself constantly based on actual user behavior and the preferences of millions of users across Unity’s platform.
@@ -54,6 +56,8 @@ Whether specifying an ad revenue or in-app purchase optimization type, revenue-b
 
 **Note:** Running install-optimizing campaigns (campaigns with a static CPI bid) simultaneously with Audience Pinpointer campaigns may improve Audience Pinpointer campaign performance, especially on Android and in smaller geos where the total number of installs from Audience Pinpointer campaigns is low.
 
+***
+
 # Getting started with Audience Pinpointer campaigns
 Audience Pinpointer campaigns work very well alongside standard install-optimization campaigns, because they each optimize towards a different goal: installs, retention, or return on ad spend. You can decide your campaign structure based on your user acquisition goals. 
 
@@ -61,6 +65,8 @@ Implement Audience Pinpointer campaigns in three basic steps:
 1. **[Enable passing post-install session events](https://unityads.unity3d.com/help/advertising/audience-pinpointer#passing-post-install-events), purchase events or ad revenue events** to Unity based on your desired campaign goals. 
 2. **[Meet geo-specific eligibility](https://unityads.unity3d.com/help/advertising/audience-pinpointer#eligibility-for-retention-and-roas-campaigns)**. Because Audience Pinpointer campaigns work across determined geo locations, your game must meet certain minimum requirements in order to run revenue or retention campaigns in specific geographical areas.
 3. **[Create an Audience Pinpointer campaign](https://unityads.unity3d.com/help/advertising/audience-pinpointer#creating-audience-pinpointer-campaigns)** with retention or return on ad spend campaign goals.
+
+***
  
 ## Passing post-install events
 Audience Pinpointer campaigns requires you to [pass post-install events to Unity](https://unityads.unity3d.com/help/advertising/post-install-events) in order to power retention or ROAS campaign goals. Collecting these event types allows Unity to dynamically find the right users for your app.
@@ -115,7 +121,6 @@ To enable an Audience Pinpointer campaign integration with a Unity SDK:
 For more information on enabling an Audience Pinpointer campaign integration with the Ads SDK, scroll below to [Setting up the Ads SDK for Audience Pinpointer campaigns](https://unityads.unity3d.com/help/advertising/audience-pinpointer#setting-up-the-ads-sdk-for-audience-pinpointer-campaigns).
 
 For more information on enabling an integration with the deltaDNA SDK, scroll below to [Setting up the deltaDNA SDK for Audience Pinpointer campaigns](https://unityads.unity3d.com/help/advertising/audience-pinpointer#setting-up-the-deltadna-sdk-for-audience-pinpointer-campaigns). 
-
 
 **A note on data collection:**
 The data events passed by a Unity SDK will also include the user’s device type and may include device-specific identifiers (such as an Identifier for Advertisers, known as an IDFA) if the appropriate consent is obtained from the user. Otherwise, an anonymous identifier stored on the device may be used to link events from the same user. 
@@ -196,7 +201,7 @@ There are 3 helper methods provided by the deltaDNA SDK to send session events (
 **Note:** The ad revenue feature for enabling the sending of ad revenue events via deltaDNA SDK is not yet available with the deltaDNA SDK. 
  
 
-### _unitySignalInstall_
+#### _unitySignalInstall_
 This event should only be sent on the first startup of the app. To send the `unitySignalInstall` event, add the following code snippets to the startup code of the app: 
 
 **Unity SDK**
@@ -225,7 +230,7 @@ The `unitySignalInstall` event contains the following data:
 * idfa: The IDFA for the user, if the user has granted permission to use it
  
 
-### _unitySignalSession_
+#### _unitySignalSession_
 This event should be sent every time the user starts a new app session. The following code samples show how to use this event:
 
 **Unity SDK**
@@ -254,7 +259,7 @@ The `unitySignalSession` event contains the following data:
 * idfa: The IDFA for the user, if the user has granted permission to use it
  
 
-### _unitySignalPurchase_
+#### _unitySignalPurchase_
 This event should be sent every time a user makes a transaction or purchase within the application. It requires a currency amount (as an integer), a currency type (as a string, for example, GBP for British pounds, or USD for US dollars), as well as the developer ID and store ID required for the other two events.
 
 The currency amount should be in the smallest denomination of the relevant currency. For example, if the currency is USD the amount should be in cents. There are helper methods available in the SDKs to make this conversion easier.
@@ -291,7 +296,9 @@ The `unitySignalPurchase` event contains the following data:
 * idfa: The IDFA for the user, if the user has granted permission to use it
 * realCurrencyAmount: The amount the user spent in the purchase
 * realCurrencyType: The currency code which the user spent in the purchase (for example, GBP for British Pounds)
- 
+
+***
+
 ## Eligibility for retention and ROAS campaigns
 Before enabling Audience Pinpointer retention or ROAS (return-on-ad-spend or revenue) campaign goals in a specific geographical area, Unity needs to collect some data from end users in that geographic location. In most cases, you will be eligible to set up and run retention and revenue campaigns within 10-30 days from when you first start sending this data. 
 
@@ -348,6 +355,8 @@ Note that depositors must come from Unity-attributed installs.
 Note that Unity recommends you clear any allowlisted or blocklisted apps for Audience Pinpointer campaigns, as Audience Pinpointer campaigns are purely optimized towards users. Please speak to your Unity account representative if you wish to retain these lists for your Audience Pinpointer campaign(s). For more information, see [App Targeting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#app-targeting).
 
 ![AllowList](https://github.com/Applifier/unity-ads/wiki/advertising/AdPinpointerAllowlist.png) 
+
+***
  
 # Creating Audience Pinpointer campaigns
 After following our [Getting Started guide](https://unityads.unity3d.com/help/advertising/audience-pinpointer#getting-started-with-audience-pinpointer-campaigns) above so that you have passed post-install events and fulfilled minimum eligibility requirements, you can create an Audience Pinpointer campaign!
@@ -360,6 +369,7 @@ To create a new Audience Pinpointer campaign:
 
 ![CreateCampaign](https://github.com/Applifier/unity-ads/wiki/advertising/AdPinpointerCreateCampaignUpdate.png)
 
+***
  
 # Configuring Audience Pinpointer campaigns
 Once you have created a retention or return on ad spend campaign goal, configure its details. Because Audience Pinpointer campaigns target users based on geo locations, you can configure these campaigns from the Countries and Bids section of the Campaign Details page. 
@@ -418,6 +428,7 @@ Adjust your ROAS campaign target according to which revenue you are optimizing f
 
 **Note:** Unity has lowered the data requirements threshold to create an Audience Pinpointer campaign. While lowering these data limits enables you to start and expand these campaigns faster, new campaigns and new geos still require time to mature and collect more data to improve their prediction accuracy. For new campaigns or eligible geos, Unity recommends starting with a lower max bid and observing performance before increasing it.
 
+***
 
 ## Privacy compliance in China 
 
