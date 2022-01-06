@@ -371,7 +371,7 @@ You can edit these values individually, or check multiple geos to execute bulk c
 While the max CPI (cost per install) bid is always respected for individual users, in rare cases it is possible that the average price you pay per install is higher than the max CPI bid. This can happen when you pay for each ad impression (CPM billed campaigns on iOS) but receive less installs than expected by the bidding algorithm. The most likely scenario where this could happen is for campaigns with very little traffic, so it is typically not a practical concern. 
  
 ## Configuring return on ad spend campaigns
-For Android return on ad spend campaigns you are able to choose whether you are optimizing for in-app purchase ROAS, ad revenue ROAS (via Adjust and Appsflyer MMPs only), or both.
+For return on ad spend campaigns you are able to choose whether you are optimizing for in-app purchase ROAS, ad revenue ROAS (for Android via Adjust and Appsflyer MMPs only), or both.
 
 Your campaign target and maximum bid should reflect the optimization type you have chosen. You can view or adjust the optimization type by selecting the campaign from the Acquire Dashboard apps page to open the Campaign Details page. Then, scroll down to the **Campaign Details** section to view the campaign optimization type as either in-app purchase or ad revenue. 
 
