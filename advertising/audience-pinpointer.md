@@ -314,13 +314,13 @@ To be eligible for running ROAS or retention campaign goals, you must comply wit
 
 In both cases, the requirements refer to the 30 most recent Day 7 mature install cohorts.  Installs older than 35 days (five weeks from the current date) are not considered. If these requirements are not met for a specific geo, you will not be able to set up retention or ROAS campaign goals in that geo.
 
-#### Eligibility requirements: Passing data via a Unity SDK
+#### Passing data via a Unity SDK
 
 To run **retention campaigns** in a specific geo, you need to have a minimum of 10 retained users in that geo over the 30-day cohorts. This is counted over all installs, not just Unity-attributed installs.
 
 To run **IAP ROAS (in-app purchase and return-on-ad-spend) revenue campaigns** in a specific geo, you are required to have a minimum of 10 paying users in that geo over the 30-day cohorts. This is counted over all installs, not just Unity-attributed installs. Only users making IAP through the platform provider’s store are considered paying users.
 
-#### Thresholds for eligibility: Passing data via MMP postbacks for Unity-attributed installs
+#### Passing data via MMP postbacks for Unity-attributed installs
 
 To run **retention campaigns** in a specific geo, you need to have a minimum of 100 Unity-attributed installs in that geo over the 30-day cohort. The D7 retention rate over the 30-day cohort needs to be at least 1%.
 
