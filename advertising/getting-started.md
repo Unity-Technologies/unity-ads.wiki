@@ -4,13 +4,9 @@ Sort: 1
 */
 
 ## Overview
-This documentation suite helps advertisers acquire users through Unity’s self-serve ad [Acquire dashboard](https://acquire.dashboard.unity3d.com). 
-
-![Apps page.](https://github.com/Applifier/unity-ads/wiki/advertising/managingcreativepacks1.png)
+Welcome! The following documentation helps advertisers acquire users through Unity’s self-serve [User Acquisition dashboard](https://acquire.dashboard.unity3d.com). 
 
 Use the dashboard to quickly and easily create high-performing advertising campaigns for your apps. 
-
-![Campaign page.](https://github.com/Applifier/unity-ads/wiki/advertising/managingcreativepacks2.png)
 
 ### Quick links
 
@@ -22,36 +18,42 @@ Use the dashboard to quickly and easily create high-performing advertising campa
 * [Reach extension](#reach-extension)
 
 ## Creating a Unity Developer ID
-To get started, create a Unity Developer ID. If you already have one, skip this step.
+To get started with Acquire, create a Unity Developer ID. If you already have one, skip this step.
 
 1. Click [here](http://id.unity.com) to access the Unity ID login page and choose to create an account.
 2. Follow the instructions to create a user ID and password.
 3. Verify your account via email.
-4. Navigate to the [Acquire](https://acquire.dashboard.unity3d.com) section of the Unity Dashboard to start adding apps and campaigns.
+4. Navigate to the [User Acquisition](https://acquire.dashboard.unity3d.com) section of the Unity Dashboard (under the Growth tab) to start adding apps and campaigns.
 
 ## Adding apps to the Campaigns dashboard
-Once you’ve created and verified your account, you can start adding apps to the [Acquire Dashboard](https://acquire.dashboard.unity3d.com): 
+Once you’ve created and verified your account, you can start adding apps to the [User Acquisition dashboard](https://acquire.dashboard.unity3d.com): 
 
 1. From the Apps page, click the blue **Add App** button. 
-2. Add the app's store url in the App Details pop up.  
-3. Click **Advertise this app** to continue. 
+2. Add the app's store URL in the **App Details** pop up.  
+3. Select **Advertise this app** to continue. 
+
+The Apps page is where you can add new apps or view an overview of your existing apps. You can create advertising campaigns for these apps. Selecting an app on this page opens subsequent tabs for configuring campaigns and creatives (ad content) for the selected app. 
+
+From the Apps page, you can:
+
+* Add apps via app store URL (iOS and Android)
+* View basic statistics per app and adjust a statistics timeframe or sort order per column
+* Use the search bar to search by app name, platform (Apple and Google) or game ID
+* Tag favorite apps (per user): select the star-icon on the left of the apps list. 
+* Enable budget alerts or delete an app by selecting the three dots beside a specified app. 
 
 ## Creating campaigns
 To create a new campaign for your app: 
 
-1. From the [Acquire dashboard](https://acquire.dashboard.unity3d.com), select **Apps** from the left menu. Then, click an app. 
+1. From the [User Acquisition dashboard](https://acquire.dashboard.unity3d.com), select **Apps** from the left menu. Then, click an app. 
 
-2. The app's campaign page will appear. Select the campaign type. The default type is **Installs**, which focuses on getting more users into your app. (For information on **ROAS** or **Retention** campaigns, see documentation on [Audience Pinpointer](https://unityads.unity3d.com/help/advertising/audience-pinpointer)). 
+2. The app's campaign page will appear. Select the campaign type. The default campaign type includes **Installs**. For information on **Return on ad spend** or **Retention** campaign types, see documentation on [Audience Pinpointer campaigns](https://unityads.unity3d.com/help/advertising/audience-pinpointer)). 
 
-<img src="https://github.com/Applifier/unity-ads/wiki/resources/ConfigCampCreateCampInstalls.png" width="400" height="400">
-
-4. Click **NEXT** to begin creating the campaign.
+4. Click **Next** to begin creating the campaign.
 
 5. Name your campaign. Unity recommends using a format that includes the app name, platform, and targeted region for clarity (for example, "_TrashDash_iOS_Tier1_"). 
 
-<img src="https://github.com/Applifier/unity-ads/wiki/resources/ConfigCampName.png" width="400" height="400">
-
-6. Click **CREATE** to save. 
+6. Click **Create** to save. 
 
 ## Campaign status
 Once you create a new campaign, its status appears in the **Campaigns** page for the associated app. Each campaign requires three minimum components to activate: 
@@ -60,13 +62,11 @@ Once you create a new campaign, its status appears in the **Campaigns** page for
 * [Bids](https://unityads.unity3d.com/help/advertising/configuring-campaigns#bids)
 * [Attribution links](https://unityads.unity3d.com/help/advertising/configuring-campaigns#tracking-links)
 
-![Campaign status.](https://github.com/Applifier/unity-ads/wiki/advertising/CampaignStatus.png)
-
 For more information on these settings, see documentation on [Configuring campaigns](https://unityads.unity3d.com/help/advertising/configuring-campaigns).
 
-The option to activate your campaign remains disabled until it meets these criteria. Once it does, return to the campaign status section and select **GO LIVE WITH YOUR CAMPAIGN** to activate it.  
+The option to activate your campaign remains disabled until eligibility criteria is met. Once your campaign is adequately configured, return to the campaign status section and select **Go live with your campaign** to activate it.  
 
-**Note:** Your campaign will go live once it has been approved (see documentation on [campaign moderation](https://unityads.unity3d.com/help/advertising/advertising#has-the-campaign-approval-process-changed-)). If your campaign is live, you will see a **PAUSE CAMPAIGN** button instead. If your campaign is paused, you will see **RESUME CAMPAIGN**.
+**Note:** Your campaign will go live once it has been approved (see documentation on [campaign moderation](https://unityads.unity3d.com/help/advertising/advertising#has-the-campaign-approval-process-changed-)). If your campaign is live, you will see a **Pause campaign** button instead. If your campaign is paused, you will see **Resume campaign**.
 
 You can view a list of the app's associated campaigns and their name, remaining budget, and status (**live** or **paused**). Change any of your campaign’s settings at any time from the [dashboard](https://acquire.dashboard.unity3d.com) campaigns page associated with your app. Select the campaign’s **Campaign Name** to edit its settings.
 
