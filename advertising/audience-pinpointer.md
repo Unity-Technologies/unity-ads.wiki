@@ -24,7 +24,7 @@ In this article, we’ll discuss:
 # Overview 
 Unity’s machine-learning Audience Pinpointer model utilizes real-time valuation of the user at the point of an ad request. Our algorithm decides on a bid for each user based on individual valuation. The system updates itself constantly based on actual user behavior and the preferences of millions of users across Unity’s platform.
 
-![Audience Pinpointer's machine learning model.](https://github.com/Applifier/unity-ads/wiki/advertising/APPmodel.png)
+![App model](https://github.com/Applifier/unity-ads/wiki/advertising/app-model.png)
 
 Audience Pinpointer offers two models (campaign goals) to choose from:
 * **Retention**: A retention campaign goal acquires users who are more likely to use your app for seven or more days.
@@ -132,6 +132,8 @@ For more information on data collection, see Unity’s Advertiser Terms of Servi
 If advertising and monetizing with Unity, set up the Ads SDK to power iOS Audience Pinpointer campaigns. Please note that only session and in-app purchase events data are supported with the Ads SDK. Ad revenue events data are not currently supported. 
 
 To allow Unity to collect iOS session data via the Unity Ads SDK, enable the **Acquire Optimization** setting from the Monetization dashboard. This setting allows Unity to better define the value of new users in your app, as well as to determine the value of similar users in other apps in your ad network.
+
+![Acquire optimization](https://github.com/Applifier/unity-ads/wiki/advertising/acquire-optimization.png)
  
 To enable this setting, ensure that your project has the Ads SDK installed, and an active Acquire campaign. Navigate to the Unity [Monetization dashboard](https://dashboard.unity3d.com/monetization?_ga=2.51947561.1667914145.1641329436-113361678.1621460481), select **Project > Settings** from the Project Overview menu, and then scroll to **Acquire Optimization** and enable the setting for each platform.
 
@@ -332,7 +334,7 @@ To run **ad revenue ROAS campaigns** in a specific geo, you need to have a minim
 ### Allowlists and Blocklists
 Note that Unity recommends you clear any allowlisted or blocklisted apps for Audience Pinpointer campaigns, as Audience Pinpointer campaigns are purely optimized towards users. Please speak to your Unity account representative if you wish to retain these lists for your Audience Pinpointer campaign(s). For more information, see [App Targeting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#app-targeting).
 
-![AllowList](https://github.com/Applifier/unity-ads/wiki/advertising/AdPinpointerAllowlist.png) 
+![Allow blocking](https://github.com/Applifier/unity-ads/wiki/advertising/allow-block.png)
 
 ***
  
@@ -345,7 +347,7 @@ To create a new Audience Pinpointer campaign:
  
 **Note:** If Unity has not validated post-install event data for your app, these options will be unavailable.
 
-![CreateCampaign](https://github.com/Applifier/unity-ads/wiki/advertising/AdPinpointerCreateCampaignUpdate.png)
+![Create Audience Pinpointer campaign](https://github.com/Applifier/unity-ads/wiki/advertising/create-campaign.png)
 
 ***
  
@@ -354,10 +356,12 @@ Once you have created a retention or return on ad spend campaign goal, configure
 
 To configure your retention or ROAS campaign goals, scroll to the **Countries and Bids** section for the selected campaign on the Campaign Details page. From here, you can view eligible countries to target campaign optimization. Select **Adjust** to edit the parameters of each geographical area.
 
-![Adjust](https://github.com/Applifier/unity-ads/wiki/advertising/AudiencePinpointerAddAdjust.png)
+![Countries and bids section](https://github.com/Applifier/unity-ads/wiki/advertising/countries-bids.png)
 
 ## Configuring retention campaigns
 From the **Countries and Bids** section, specify **Base** and **Max CPI** (cost-per-install) bids for each geo you want to target. The **base bid** is the CPI you are willing to pay for the average user eligible for this campaign, and the **maximum bid** is the highest CPI you are willing to pay for a user who is likely to stay in your app.
+
+![Countries and bid for retention campaigns](https://github.com/Applifier/unity-ads/wiki/advertising/countries-bids-retention.png)
 
 Our bidding algorithm uses this information to dynamically set your bid for each user based on their predicted retention. While the CPI bid for an individual user may be higher or lower than the base CPI bid, it will never exceed the maximum bid.
 
@@ -367,6 +371,12 @@ Allow at least a full week or two using the provided guidelines to let the data 
 
 You can edit these values individually, or check multiple geos to execute bulk changes (increase or decrease by value, increase or decrease by percent, or set to a value).
 
+![Countries and bids for retentions campaigns](https://github.com/Applifier/unity-ads/wiki/advertising/countries-bids-retention-add.png)
+
+![Countries and bids for retention campaigns edit values](https://github.com/Applifier/unity-ads/wiki/advertising/countries-bids-retention-edit-values.png)
+
+![Countries and bids bulk changes to retention campaigns](https://github.com/Applifier/unity-ads/wiki/advertising/countries-bids-retention-bulk-changes.png)
+
 ### About CPM (cost per thousand impression) billed campaigns
 While the max CPI (cost per install) bid is always respected for individual users, in rare cases it is possible that the average price you pay per install is higher than the max CPI bid. This can happen when you pay for each ad impression (CPM billed campaigns on iOS) but receive less installs than expected by the bidding algorithm. The most likely scenario where this could happen is for campaigns with very little traffic, so it is typically not a practical concern. 
  
@@ -375,15 +385,19 @@ For return on ad spend campaigns you are able to choose whether you are optimizi
 
 Your campaign target and maximum bid should reflect the optimization type you have chosen. You can view or adjust the optimization type by selecting the campaign from the Acquire Dashboard apps page to open the Campaign Details page. Then, scroll down to the **Campaign Details** section to view the campaign optimization type as either in-app purchase or ad revenue. 
 
-![Detailst](https://github.com/Applifier/unity-ads/wiki/advertising/AdPinpointerCampaignDetails.png)
+![Campaign details](https://github.com/Applifier/unity-ads/wiki/advertising/campaign-details.png)
 
 To configure your return on ad spend campaigns, scroll to the **Countries and Bids** section for the selected campaign on the Campaign Details page to view eligible countries to target for return on ad spend. Select **Adjust** to edit the parameters of each geographical area.
 
-Specify the **D7 ROAS goal** and your **Max bid** for each geo you want to target.
+Specify the **D7 ROAS goal** and your **Max bid** for each geo you want to target. The **D7 ROAS goal** is a realistic return on ad spend (%) you would like to see for a new user after 7 days in your game, while the **Max bid** is the absolute most you are willing to spend to acquire a high-quality user. 
 
-The **D7 ROAS goal** is a realistic return on ad spend (%) you would like to see for a new user after 7 days in your game, while the **Max bid** is the absolute most you are willing to spend to acquire a high-quality user. 
+![Add countries and bids for ROAS campaigns](https://github.com/Applifier/unity-ads/wiki/advertising/countries-bids-roas-add.png)
 
 You can edit these values individually, or check multiple geos to execute bulk changes (increase or decrease by value, increase or decrease by percent, or set to a value).
+
+![ROAS campaigns edit values](https://github.com/Applifier/unity-ads/wiki/advertising/countries-bids-roas-edit-values.png)
+
+![ROAS bulk changes](https://github.com/Applifier/unity-ads/wiki/advertising/countries-bids-roas-bulk-changes.png)
 
 **Note:** We recommend basing your D7 ROAS goal on a gross revenue figure to achieve realistic ROAS performance with Audience Pinpointer campaigns. Our algorithm calculates bids based on estimated user value and your day-7 ROAS goal.
 
