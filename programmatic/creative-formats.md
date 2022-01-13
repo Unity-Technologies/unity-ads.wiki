@@ -53,7 +53,7 @@ A typical VAST XML template contains:
 ### Video ad specs
 The following are requirements for video ads:
 
-* Unity supports VAST 2.0 and 3.0 for linear video ads.
+* We support select features of VAST up to VAST 4.0, for linear video ads only. 
 * VAST InLine contains all the required elements to render the video ad. 
 * VAST tags can be wrapped up to 5 times.
     * A VAST <Wrapper> should point to another VAST XML in the <VASTAdTagURl> node.
@@ -62,11 +62,9 @@ The following are requirements for video ads:
     * Video duration between 6 and 30 seconds. 
 * Unity recommends that you send multiple sizes of video:
      * Max video file size is 20MB. Max bitrate is 500 kbps.
-     * On WIFI connections, the video player will choose a file between 5 to 10MB
-     * On Cellular connections, the video player will chose a file between  0.5 to 3MB
-* Include `bitrate`, `delivery`, `type`, `width`, `height` as tag attributes
-* There is no support for non-linear ads
-* If an ad is from China, the style of the HTML element is set to `block`.
+     * On WIFI connections, the video player will choose a file between 5 to 10MB.
+     * On Cellular connections, the video player will chose a file between  0.5 to 3MB.
+* Include `bitrate`, `delivery`, `type`, `width`, `height` as tag attributes.
 * Unity's privacy icon will appear in the bottom of the screen. 
 * Unity supports companion ads that appear after the initial video ad completes:  
     * `<StaticResource>` as an image/jpeg, image/jpg, image/gif, or image/png. 
@@ -153,7 +151,7 @@ Example VAST Linear ad with Companion in `<InLine>`:
                 </Creative>
             <Creative>
                 <CompanionAds>  // For end card
-                    <Companion>   // Static resource asset only usually image file
+                    <Companion>   // Can be HTMLResource or StaticResource.
                         <StaticResource creativeType="image/jpeg">
                             <![CDATA[end card url]]>
                         </StaticResource>
@@ -183,10 +181,10 @@ Example VAST in `<Wrapper>`:
 ```
 ## Troubleshooting
 
-What if your bid response wins auctions, but some creatives do not show impression or racking events? Here are some possible causes. 
-* Blank XML: Returned xml from Wrapper VASTTagURI is blank or malformed
-* XML parsing error: Missing required tag elements like <VAST>, <Duration>, <MediaFile>
-* Video file size too large: Available <MediaFile> in video/mp4 is over 20 MB size
+Here are some possible reasons that a bid may win an auction, yet not have impressions: 
+* Blank XML: Returned xml from Wrapper VASTAdTagURI is blank or malformed.
+* XML parsing error: Missing required tag elements like <VAST>, <Duration>, <MediaFile>.
+* Video file size too large: Available <MediaFile> in video/mp4 is over 20 MB size.
 * No Impressions: Please include a file extension in the url of the mediafile. Although not required, this can reduce MIME type errors for some browsers.
 * Video duration too long: Duration exceeds 40 seconds.  
 
@@ -196,15 +194,14 @@ What if your bid response wins auctions, but some creatives do not show impressi
 
 Unity fires an `<Error>` tracking URL with an associated error code: 
     * `100`: XML parsing error 
-    * `20x`: Duration or size unsupported  
-    * `30x`: Wrapper-related errors 
-    * `40x`: Media file-related errors 
-    * `60x`: Companion ad-related errors 
-    * `90x`: Any other undefined error 
-*  Unity does **not** support ad pods, non-linear ads, or industry icons from 3.0. 
+    * `20X`: Duration or size unsupported  
+    * `30X`: Wrapper-related errors 
+    * `40X`: Media file-related errors 
+    * `60X`: Companion ad-related errors 
+    * `90X`: Any other undefined error 
 * Support [OMIDPARTNER](Unity3d/1.2.10), [TIMESTAMP](time stamp) macros in all tracking  pixels
 * Support [REASON] macro for ad verification tracking urls. Reason codes are listed below:
-   * 1: VERIFICATION_RESOURCE_REJECTED
+    * 1: VERIFICATION_RESOURCE_REJECTED
     * 2: VERIFICATION_NOT_SUPPORTED
     * 3: ERROR_RESOURCE_LOADING
 
