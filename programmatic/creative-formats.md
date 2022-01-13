@@ -193,12 +193,14 @@ Here are some possible reasons that a bid may win an auction, yet not have impre
 ### Overview of error codes
 
 Unity fires an `<Error>` tracking URL with an associated error code: 
+
     * `100`: XML parsing error 
     * `20X`: Duration or size unsupported  
     * `30X`: Wrapper-related errors 
     * `40X`: Media file-related errors 
     * `60X`: Companion ad-related errors 
     * `90X`: Any other undefined error 
+
 * Support [OMIDPARTNER](Unity3d/1.2.10), [TIMESTAMP](time stamp) macros in all tracking  pixels
 * Support [REASON] macro for ad verification tracking urls. Reason codes are listed below:
     * 1: VERIFICATION_RESOURCE_REJECTED
