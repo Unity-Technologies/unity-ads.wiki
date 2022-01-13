@@ -183,8 +183,8 @@ Example VAST in `<Wrapper>`:
 
 Here are some possible reasons that a bid may win an auction, yet not have impressions: 
 * Blank XML: Returned xml from Wrapper VASTAdTagURI is blank or malformed.
-* XML parsing error: Missing required tag elements like <VAST>, <Duration>, <MediaFile>.
-* Video file size too large: Available <MediaFile> in video/mp4 is over 20 MB size.
+* XML parsing error: Missing required tag elements like \<VAST>, \<Duration>, \<MediaFile>.
+* Video file size too large: Available \<MediaFile> in video/mp4 is over 20 MB size.
 * No Impressions: Please include a file extension in the url of the mediafile. Although not required, this can reduce MIME type errors for some browsers.
 * Video duration too long: Duration exceeds 40 seconds.  
 
