@@ -83,6 +83,15 @@ performance. Then, analyze the user quality data per publisher according
 to your key metrics (LTV, ARPU, etc). Send Client Services a list of the
 low quality publishers, and we can block these for you.
 
+### Give changes time before expecting results 
+
+When making changes to iOS campaigns or creatives, give them time after launching adjustments before expecting results. For instance, install postbacks from a SKAdNetwork integration typically have a delay of 1-3 days. Algorithms that predict conversion rates generally need 3 days (or more), and Audience Pinpointer D7 Return on Ad Spend or Retention algorithms need 9 days (or more) to digest and optimize campaigns and creatives effectively. This allows accurate comparisons between the effective cost per install (eCPI) and target cost per install (tCPI) of campaigns.
+
+The same cold start challenges that existed for former cost per install (CPI) campaigns will also apply to target cost per install (tCPI) campaigns, and being patient for a few days will help give campaigns their best chance at success. To learn more about CPI and tCPI changes, check out our iOS 14 app readiness guide in the Unity Resource Center.
+
+**Note**: Over time, eCPIs get closer to tCPIs. Unity recommends waiting at least 3 days on install campaigns, and at least 9 days on Audience Pinpointer campaigns for accurate comparisons between eCPIs and tCPIs.
+
+
 
 ## Using the Campaign History and Performance tool
 
