@@ -115,13 +115,7 @@ To start using source bids, follow these steps:
 
 1. Log in to the [Acquire dashboard](https://acquire.dashboard.unity3d.com/).
 2. Find the app that has the campaign that you want to modify, then select it.
-
-![Apps menu.](https://github.com/Applifier/unity-ads/wiki/advertising/managingcreativepacks1.png)
-
 3. The campaigns page for this app will appear.
-
-![Apps menu.](https://github.com/Applifier/unity-ads/wiki/advertising/managingcreativepacks2.png)
-
 4. Click the **Campaign Name** that you wish to modify, or [create a new campaign](https://unityads.unity3d.com/help/advertising/getting-started#creating-campaigns).
 5. On the campaign page, navigate to the **Source bids** section, then click **Export template**.
 6. After exporting the template, populate the spreadsheet, as described in the [next section](#source-bid-templates).
