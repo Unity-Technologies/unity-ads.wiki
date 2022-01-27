@@ -60,7 +60,7 @@ The following dynamically replaced tokens are available in the Tracking URL.
 | `{campaign_id}` | The Unity Ads campaign ID. | `12345678abcdefgh9012ijkl` |
 | `{campaign_name}` | The Unity Ads campaign name. | `my_ad_campaign` |
 | `{game_id}` | The Unity Ads Game ID of the advertised game (the game being advertised). | `1234567` |
-| `{gamer_id}` | The unique Unity Ads identifier used for attributing users that have Limited Ad Tracking (LAT) on, where the value of the advertising identifier is `00000000-0000-0000-0000-000000000000`. This is mandatory when attributing iOS fingerprinted users. | `58c116080dbe250047a2a398` |
+| `{gamer_id}` | The unique Unity Ads identifier mandatory for attributing users that have Limited Ad Tracking (LAT) on, where the value of the advertising identifier is `00000000-0000-0000-0000-000000000000`. If gamerID is not found in this case, you will see a `malformed` error, response code 400. | `Malformed or missing input data` |
 | `{source_app_id}` | The universal source identifier of the app showing the ad. This is a case-sensitive alphanumeric string. Prior to migration in May 2020, this was represented by `source_game_id`. | `9g74cAw7WM1L`|
 | `{source_game_id}` | Deprecated as of May 11,2020. This is the Unity Ads Game ID of the game showing the ad. This has been replaced by `source_app_id`. |`7654321`|
 | `{os}` | The operating system of the device. | <ul><li>`9.2.1` (iOS)</li><li>`4.4.0` (Android)</li></ul> |
