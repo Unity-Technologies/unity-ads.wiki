@@ -58,7 +58,7 @@ Sort: 13
 * [Why did my install volume change?](#why-did-my-install-volume-change-)
 
 ### Privacy FAQs
-* [What are the privacy changes introduced by Google with Android 12?](https://unityads.unity3d.com/help/advertising/advertising-faq#what-are-the-privacy-changes-introduced-by-google-with-android-12-]
+* [What are the privacy changes introduced by Google with Android 12?](https://unityads.unity3d.com/help/advertising/advertising-faq#what-are-the-privacy-changes-introduced-by-google-with-android-12-)
 * [What are the main differences between Google and Apple’s privacy changes?](https://unityads.unity3d.com/help/advertising/advertising-faq#what-are-the-main-differences-between-google-and-apple-s-privacy-changes-)
 * [What are the changes to Unity’s Android campaigns with Android 12?](https://unityads.unity3d.com/help/advertising/advertising-faq#what-are-the-changes-to-unity-s-android-campaigns-with-android-12-) 
 
