@@ -10,7 +10,7 @@ Apple’s iOS 14 release brings key changes to the advertising ecosystem. The iO
 
 With the ATT (App Tracking Transparency consent) enforcement in early 2021, SKAdNetwork is a new framework introduced by Apple that will become a dominant tool for install attribution.
 
-Unity advises all advertisers to [configure their app](https://unityads.unity3d.com/help/advertising/stats-api) for SKAd install attribution by calling one of the following methods: 
+Unity advises all advertisers to [configure their app](https://developer.apple.com/documentation/storekit/skadnetwork) for SKAd install attribution by calling one of the following methods: 
 * `registerAppForAdNetworkAttribution()` or 
 * `updateConversionValue(_:)`
 
