@@ -413,7 +413,7 @@ Here is a comparison of two snapshots from the last 24 hours of a test account. 
 
 ![SKAD Campaign.](https://github.com/Applifier/unity-ads/wiki/advertising/AcquireSkad.png)
 
-Note that the number of installs differs in the examples. This discrepancy will gradually change as SKAdNetworks are adopted. See [this FAQ](https://unityads.unity3d.com/help/advertising/advertising#why-are-the-number-of-skadnetwork-and-mmp-installs-different-) for details. 
+Note that the number of installs differs in the examples. This discrepancy will gradually change as SKAdNetworks are adopted. See [this FAQ](https://unityads.unity3d.com/help/advertising/advertising-faq#why-are-the-number-of-skadnetwork-and-mmp-installs-different-) for details. 
 
 ### Available Slots Indicator 
 
