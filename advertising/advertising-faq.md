@@ -57,6 +57,12 @@ Sort: 13
 * [Can I block specific apps from showing my campaign?](#can-i-block-specific-apps-from-showing-my-campaign-)
 * [Why did my install volume change?](#why-did-my-install-volume-change-)
 
+### Privacy FAQs
+* [What are the privacy changes introduced by Google with Android 12?] (#what-are-the-privacy-changes-introduced-by-google-with-android-12-]
+* [What are the main differences between Google and Apple’s privacy changes?] (#what-are-the-main-differences-between-google-and-apple-s-privacy-changes-)
+* [What are the changes to Unity’s Android campaigns with Android 12?] (#what-are-the-changes-to-unity-s-android-campaigns-with-android-12-) 
+
+
 # Billing FAQs
 
 **Note:** Cost per impression (CPM) billing is only available for iOS. 
@@ -250,3 +256,18 @@ On the other side of the coin, the inverse reasons can cause increases in volume
 
 * **The addition of a well-matched publisher**: We constantly add new publishers. If we happen to add a publisher whose users are particularly engaged with your ads, you may see volume suddenly skyrocket.
 * **High-performing new creatives**: Advertisers often see noticeable volume increases after conducting a trailer refresh. Rotating in new trailers approximately once per quarter is a best practice if resources permit.
+
+# Privacy FAQs
+
+### What are the privacy changes introduced by Google with Android 12?
+
+With the release of Android 12, users are now able to opt-out of receiving personalized ads. In order to support these changes, Unity is automatically updating tracking link URLs for all Android campaigns as of February 04 2022. Advertisers do not need to take any action as this change will be made automatically. 
+
+### What are the main differences between Google and Apple’s privacy changes?
+
+The difference between Google’s privacy changes and Apple’s is that Android users will be opted-in by default, as opposed to opted-out. Therefore, the opt-in rate on Android is expected to remain significantly higher than on iOS.
+
+### What are the changes to Unity’s Android campaigns with Android 12? 
+
+In order to support these changes, Unity is automatically updating tracking link URLs for all Android campaigns, starting with Appsflyer. Advertisers do not need to take any action as this change will be made automatically. 
+
