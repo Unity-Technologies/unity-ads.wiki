@@ -4,7 +4,7 @@ Sort: 5
 */
 
 
-An Audience Pinpointer campaign is a powerful user acquisition service that uses machine learning to help you find players most likely to have value beyond an initial app install. Using dynamic pricing (the price paid for impressions or installs depending on the predicted value of the user in your app), Audience Pinpointer allows you to bid more for predicted high-value users, and bid less for easy-to-find users.
+An Audience Pinpointer campaign is a powerful user acquisition service that uses machine learning to help you find players most likely to have value beyond an initial app install - users who are most likely to continue playing your game. Using dynamic pricing (the price paid for impressions or installs depending on the predicted value of the user in your app), Audience Pinpointer allows you to bid more for predicted high-value users, and bid less for users who are likely to not continue playing your game after installation.
 
 ![Target high-value users with Audience Pinpointer.](https://github.com/Applifier/unity-ads/wiki/advertising/APP.png)
 
@@ -22,7 +22,7 @@ In this article, we’ll discuss:
 ***
  
 # Overview 
-Unity’s machine-learning Audience Pinpointer model utilizes real-time valuation of the user at the point of an ad request. Our algorithm decides on a bid for each user based on individual valuation. The system updates itself constantly based on actual user behavior and the preferences of millions of users across Unity’s platform.
+Unity’s machine-learning Audience Pinpointer model uses real-time user valuation at the time of an ad request. Our algorithm determines on a bid for each user based on individual valuation. The system updates constantly based on user behavior and the preferences of millions of users across Unity’s platform.
 
 ![App model](https://github.com/Applifier/unity-ads/wiki/advertising/app-model.png)
 
@@ -33,28 +33,28 @@ Audience Pinpointer offers two models (campaign goals) to choose from:
 ## Optimizing for retention 
 A **retention campaign goal** targets users likely to remain in your app at least seven days after installation. With this type of campaign strategy, the Audience Pinpointer feature uses dynamic pricing based on your base bid price and a user’s expected retention rate, allowing you to pay the best price across an entire user base. 
 
-To optimize for retention, set a **base bid** (otherwise known as a CPI, or cost-per-install bid) that the Audience Pinpointer can adjust based on the individual user's expected Day 7 retention in your app. **Day 7 (D7) retention** can be understood as the share of users playing your app on day seven after app installation. This percentage is determined based on receiving at least one session event from the user within a 24-hour window starting 168 hours (or seven days) after the install event was recorded. 
+To optimize for retention, set a **base bid** (otherwise known as a CPI, or cost-per-install bid) that the Audience Pinpointer can adjust based on the individual user's expected Day 7 retention in your app. You can think of **Day 7 (D7) retention** as the share of users playing your app on day seven after app installation. Unity determines this percentage after receiving at least one session event from the user within a 24-hour window starting 168 hours (or seven days) after the install event was recorded. 
 
 **How retention optimization campaigns work:**
-* A baseline Day 7 retention in your app for the target audience you have selected may be 10% - so 10% of users are playing your app on day seven after installing the app. 
-  * Potential User 1 predicted Day 7 retention for your app may be 20%, or twice the average. Therefore, the bid for User 1 is your base bid x2.
-  * Potential User 2 predicted Day 7 retention for your app is 5%, or half the average. Therefore, the bid for User 2 is base bid x0.5.
+* A baseline Day 7 retention in your app for the target audience you have selected might be 10%, which means 10% of users are playing your app on day seven after installing the app. 
+  * Potential User 1 predicted Day 7 retention for your app might be 20%, or twice the average. Therefore, the bid for User 1 is your base bid x2.
+  * Potential User 2 predicted Day 7 retention for your app might be 5%, or half the average. Therefore, the bid for User 2 is base bid x0.5.
 
-As defined in the example above, a retention campaign goal enables you to pay the best price for users based on the predicted retention behavior. Our Audience Pinpointer algorithm ensures you are not overbidding for users who are likely to not play your app after installation, and that you bid the best price for users who are likely to continue using your app at least seven days after installation.  
+A retention campaign goal enables you to pay the best price for users based on the predicted retention behavior. Our Audience Pinpointer algorithm ensures you are not overbidding for users who are likely to not play your app after installation, and that you bid the best price for users who are likely to continue using your app at least seven days after installation.  
 
 ## Optimizing for return on ad spend
 A **return on ad spend (ROAS) campaign goal** targets users predicted to generate revenue through in-app purchases or watching ads. This type of campaign strategy uses dynamic bids to acquire users at the best price. A ROAS campaign goal includes two optimization types: either in-app purchases (IAP) or ad revenue.
 
-Whether specifying an ad revenue or in-app purchase optimization type, revenue-based campaigns help you achieve your return on ad spend (ROAS) campaign goals. This can be also understood as:
+Whether specifying an ad revenue or in-app purchase optimization type, revenue-based campaigns help you achieve your return on ad spend (ROAS) campaign goals. You can also understand this as:
 
 > **The revenue a player generates in their first seven days playing your app ÷ The cost to acquire these users**
 
 **How ROAS campaigns work:**
-* Your maximum bid may be $20 and your target Day 7 ROAS goal set as 10%, meaning that, during their first 7 days in the app, users should spend 10% of the amount you bid to acquire them.
-  * Potential User 1 is predicted to generate $1 of revenue during their first 7 days in the app. Therefore, the CPI bid for Potential User 1 is $10 ($1 / 0.1 = $10, which is within your maximum bid range).
-  * Potential User 2 is predicted to generate $5 of revenue during their first 7 days in the app. Therefore, the CPI bid for Potential User 2 is $20 ($5 / 0.1 = $50. Since this value exceeds your $20 maximum bid cap,  the campaign bids at your maximum bid instead of the calculated bid).
+* Your maximum bid may be $20 and your target Day 7 ROAS goal set as 10%, meaning that, during their first seven days in the app, users should spend 10% of the amount you bid to acquire them.
+  * Potential User 1 is predicted to generate $1 of revenue during their first seven days in the app. Therefore, the CPI bid for Potential User 1 is $10 ($1 / 0.1 = $10, which is within your maximum bid range).
+  * Potential User 2 is predicted to generate $5 of revenue during their first seven days in the app. Therefore, the CPI bid for Potential User 2 is $20 ($5 / 0.1 = $50. Since this value exceeds your $20 maximum bid cap,  the campaign bids at your maximum bid instead of the calculated bid).
 
-**Note:** Running install-optimizing campaigns (campaigns with a static CPI bid) simultaneously with Audience Pinpointer campaigns may improve Audience Pinpointer campaign performance, especially on Android and in smaller geos where the total number of installs from Audience Pinpointer campaigns is low.
+**Note:** Running install-optimizing campaigns (campaigns with a static CPI bid) simultaneously with Audience Pinpointer campaigns may improve Audience Pinpointer campaign performance, especially on Android and in smaller geographic areas where the total number of installs from Audience Pinpointer campaigns may be low.
 
 ***
 
@@ -84,7 +84,7 @@ Send post-install events through your **attribution partner** (otherwise known a
 ### Passing post-install events via your attribution partner
 Most attribution partners (MMPs) support post-install event forwarding for attributed users and provide detailed instructions on how to set up the forwarding to ad networks within their dashboards. Please contact your MMP to set up sending post-install events from their dashboard to Unity. For more information, view our detailed [instructions for attribution partners](https://unityads.unity3d.com/help/advertising/post-install-events) on how to configure postbacks sent to Unity. 
 
-Post-install events sent through an MMP integration for Unity-attributed users are also used for reporting on post-install campaign performance. Currently, Unity reporting on campaign post-install outcomes includes only user-level and post-install events.
+Post-install events sent through an MMP integration for Unity-attributed users are also used by Unity for reporting on post-install campaign performance. Currently, Unity reporting on campaign post-install outcomes includes only user-level and post-install events.
 
 **Note:** If an MMP does not support forwarding a particular event type (such as ad revenue), it is possible to pass the events with a [custom server-to-server post-install events integration](https://unityads.unity3d.com/help/advertising/post-install-events). However, since this involves a custom integration, Unity may not be able to advise or troubleshoot potential issues encountered with this approach.
 
@@ -339,7 +339,7 @@ Note that Unity recommends you clear any allowlisted or blocklisted apps for Aud
 ***
  
 # Creating Audience Pinpointer campaigns
-After following our [Getting Started guide](https://unityads.unity3d.com/help/advertising/audience-pinpointer#getting-started-with-audience-pinpointer-campaigns) above so that you have passed post-install events and fulfilled minimum eligibility requirements, you can create an Audience Pinpointer campaign!
+After following our [Getting Started guide](https://unityads.unity3d.com/help/advertising/audience-pinpointer#getting-started-with-audience-pinpointer-campaigns), you can create an Audience Pinpointer campaign!
 
 To create a new Audience Pinpointer campaign:
 1. From the [Acquire dashboard](https://acquire.dashboard.unity3d.com/), navigate to the app you want to advertise and select **Create campaign**.
@@ -363,13 +363,11 @@ From the **Countries and Bids** section, specify **Base** and **Max CPI** (cost-
 
 ![Countries and bid for retention campaigns](https://github.com/Applifier/unity-ads/wiki/advertising/countries-bids-retention.png)
 
-Our bidding algorithm uses this information to dynamically set your bid for each user based on their predicted retention. While the CPI bid for an individual user may be higher or lower than the base CPI bid, it will never exceed the maximum bid.
-
-Note that the maximum (max) CPI bid is the intended upper limit for what you wish to pay for users depending on their expected retention in your app. It is a good practice to set the max bid at 2-3 times beyond the base bid.
-
-Allow at least a full week or two using the provided guidelines to let the data mature before adjusting the target up or down based on campaign performance.
-
-You can edit these values individually, or check multiple geos to execute bulk changes (increase or decrease by value, increase or decrease by percent, or set to a value).
+### Best practises for configuring retention campaigns: 
+* Our bidding algorithm uses a base and maximum bid amount to dynamically set your bid for each user based on their predicted retention. While the CPI bid for an individual user may be higher or lower than the base CPI bid, it will never exceed the maximum bid.
+* Note that the maximum (max) CPI bid is the intended upper limit for what you wish to pay for users depending on their expected retention in your app. It is a good practice to set the max bid at 2-3 times beyond the base bid.
+* Allow at least a full week or two using the provided guidelines to let the data mature before adjusting the target up or down based on campaign performance.
+* You can edit these values individually, or check multiple geos to execute bulk changes (increase or decrease by value, increase or decrease by percent, or set to a value).
 
 ![Countries and bids for retentions campaigns](https://github.com/Applifier/unity-ads/wiki/advertising/countries-bids-retention-add.png)
 
@@ -378,7 +376,7 @@ You can edit these values individually, or check multiple geos to execute bulk c
 ![Countries and bids bulk changes to retention campaigns](https://github.com/Applifier/unity-ads/wiki/advertising/countries-bids-retention-bulk-changes.png)
 
 ### About CPM (cost per thousand impression) billed campaigns
-While the max CPI (cost per install) bid is always respected for individual users, in rare cases it is possible that the average price you pay per install is higher than the max CPI bid. This can happen when you pay for each ad impression (CPM billed campaigns on iOS) but receive less installs than expected by the bidding algorithm. The most likely scenario where this could happen is for campaigns with very little traffic, so it is typically not a practical concern. 
+While the max CPI (cost per install) bid is always respected for individual users, in rare cases it is possible that the average price you pay per install is higher than the max CPI bid. This can happen when you pay for each ad impression ([CPM billed campaigns](https://unityads.unity3d.com/help/advertising/advertising-faq#what-is-cost-per-impression-billing-) on iOS) but receive less installs than expected by the bidding algorithm. The most likely scenario where this could happen is for campaigns with very little traffic, so it is typically not a practical concern. 
  
 ## Configuring return on ad spend campaigns
 For return on ad spend campaigns you are able to choose whether you are optimizing for in-app purchase ROAS, ad revenue ROAS (for Android via Adjust and Appsflyer MMPs only), or both.
