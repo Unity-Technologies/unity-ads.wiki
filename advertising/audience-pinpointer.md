@@ -326,7 +326,7 @@ To run **IAP ROAS (in-app purchase and return-on-ad-spend) revenue campaigns** i
 
 To run **retention campaigns** in a specific geo, you need to have a minimum of 100 Unity-attributed installs in that geo over the 30-day cohort. The D7 retention rate over the 30-day cohort needs to be at least 1%.
 
-To run **IAP ROAS** campaigns in a specific geo, you need to have a minimum of 100 Unity-attributed installs in that geo over the 30-day cohort. The cohort must include at least 10 paying users.
+To run **IAP ROAS** campaigns in a specific geo, you are required to have a minimum of 10 paying users in that geo over the 30-day cohort. This is counted over Unity-attributed installs.
 
 To run **ad revenue ROAS campaigns** in a specific geo, you need to have a minimum of 200 Unity-attributed installs in that geo over the 30-day cohort. The cohort must also have generated some ad revenue passed to Unity via the MMP, but the cohort can include users who have not generated ad revenue.
 
