@@ -3,42 +3,48 @@ Title: Understanding Advertising Management API
 Sort: 10
 */
 
-## Introduction
+The **Unity Advertising Management API** allows advertisers to programmatically manage advertising campaigns through a RESTful API. In this article, we discuss how to: 
 
-The Unity *Advertising Management API* allows advertisers to programmatically manage advertising campaigns through a RESTful API. The API currently offers endpoints to:
-* List [apps](https://services.docs.unity.com/advertise/v1/index.html#tag/Apps) and [campaigns](https://services.docs.unity.com/advertise/v1/index.html#tag/Campaigns)
-* Manage [bids and source Bids](https://services.docs.unity.com/advertise/v1/index.html#tag/Bids) for Installs campaign type.
-* Manage [budgets](https://services.docs.unity.com/advertise/v1/index.html#tag/Budgets)
-* Manage [creatives](https://services.docs.unity.com/advertise/v1/index.html#tag/Creatives) and [Creative Packs](https://services.docs.unity.com/advertise/v1/index.html#tag/Creative-Packs).
-* Manage [bids and source bids for ROAS and Retention](#managing-bids-and-source-bids-for-roas-and-retention) to learn about managing bids and source bids for ROAS and retention.  
+* [Access our Advertising Management API documentation](https://unityads.unity3d.com/help/advertising/ads-mgmt-api#api-documentation)
+* [Configure API management](https://unityads.unity3d.com/help/advertising/ads-mgmt-api#configuring-api-management)
+* [Create a service account](https://unityads.unity3d.com/help/advertising/ads-mgmt-api#creating-a-service-account)
+* [Manage apps and campaigns](https://unityads.unity3d.com/help/advertising/ads-mgmt-api#managing-apps-and-campaigns)
+* [Manage bids and source bids](https://unityads.unity3d.com/help/advertising/ads-mgmt-api#managing-bids-and-source-bids) 
+* [Manage budgets](https://unityads.unity3d.com/help/advertising/ads-mgmt-api#managing-budgets)
+* [Manage creatives and creative packs](https://unityads.unity3d.com/help/advertising/ads-mgmt-api#managing-creatives-and-creative-packs)
 
 ## API Documentation
 
-The Advertising Management [API documentation](https://services.docs.unity.com/advertise/v1/index.html) includes all available API endpoints, and previews upcoming new API endpoints.  
+Our Advertising Management [API documentation](https://services.docs.unity.com/advertise/v1/index.html) includes all available API endpoints. In addition, this API documentation also includes:
 
-In addition, it includes:
-* An overview of the different resources in the API and how they relate to each other.
-* How to locate resource IDs used in API calls (for example, `organizationId`, `campaignSetId`, `campaignId`).
-* Authentication methods used in the API calls, and how to select roles and permissions.
-* Applicable rate limiting.
-* Response compression.
-* Guidance about how to use the APIs.
-* A glossary.
+* How to [get started](https://services.docs.unity.com/advertise/v1/index.html#section/Introduction/Getting-Started) with Advertising Management API.
+* An [overview of the different resources in the API ](https://services.docs.unity.com/advertise/v1/index.html#section/General-Information/Entity-Relationships)and how they relate to each other.
+* How to [locate resource IDs](https://services.docs.unity.com/advertise/v1/index.html#section/General-Information/Resource-IDs-Used-in-the-API-Calls) used in API calls.
+* [Authentication methods](https://services.docs.unity.com/advertise/v1/index.html#section/Authentication) used in the API calls, and how to select [roles and permissions](https://services.docs.unity.com/advertise/v1/index.html#section/Authentication/Roles-and-Permissions).
+* Applicable [rate limiting](https://services.docs.unity.com/advertise/v1/index.html#section/General-Information/Rate-Limits).
+* [Response compression](https://services.docs.unity.com/advertise/v1/index.html#section/General-Information/Response-Compression).
+* Guidance about [how to use the APIs](https://services.docs.unity.com/advertise/v1/index.html#section/Guides).
+* A [glossary](https://services.docs.unity.com/advertise/v1/index.html#section/General-Information/Glossary).
+* A [change log](https://services.docs.unity.com/advertise/v1/index.html#section/Versions-and-API-Lifecycle). 
 
-## Configuring the API Management page
+## Configuring API Management
 
-To authenticate your API requests, you need to:
+To be able to access the API and to create service accounts, your organization needs to have access granted to the Advertising Management API. Please contact your Unity Client Partner or email us at [unityads-support@unity3d.com](mailto:unityads-support@unity3d.com). 
 
-1. Create a Service Account
-2. Add Service Account Credentials to your API requests
+Once you have access to Advertising Management API,  authenticate your API requests by: 
 
-**Note:** You must be an Organization Owner to manage service accounts and access your API keys.
+1. Creating a Service Account.	
+2. Adding Service Account credentials to your API requests.
+
+**Note**: You must be an Organization owner to manage service accounts and access your API keys.
 
 ![GrowthScreen](https://github.com/Applifier/unity-ads/wiki/advertising/MngAdAPI-Growth.png)
 
 ## Creating a service account
 
 ### How to create a new service account
+
+To obtain the required API access keys, first create a service account:
 
 1. To obtain the required API access keys, first create a service account:
 2. Go to **Growth > User Acquisition > API Management**.
@@ -52,7 +58,7 @@ The new service account will appear in the list of service accounts.
 
 ### How to create an API key
 
-**Note:** You must be an Organization Owner to manage service accounts and access your API keys.
+**Note:** You must be an Organization owner to manage service accounts and access your API keys.
 
 1. From the Service Accounts page, select an existing account.
 2. Click the three dot menu, then choose **Edit**.
@@ -65,92 +71,306 @@ The new service account will appear in the list of service accounts.
 
 ![GrowthScreen](https://github.com/Applifier/unity-ads/wiki/advertising/MngAdAPI-ServiceAcct-Details.png)
 
-# API Overview
+# API endpoints overview
+
+## Managing apps and campaigns 
+
+Advertisers may programmatically add an app or  create and configure campaigns via a RESTful API. For more information, view our API documentation to manage [apps](https://services.docs.unity.com/advertise/v1/index.html#tag/Apps) or [campaigns](https://services.docs.unity.com/advertise/v1/index.html#tag/Campaigns). 
+
+### Managing apps 
+
+[Manage apps](https://services.docs.unity.com/advertise/v1/index.html#tag/Apps) with the following API endpoints: 
+
+<table>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-createApp">Add a new iOS/Android app</a> 
+   </td>
+   <td>API endpoint to add a new iOS/Android app with a store URL. 
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-getApp">Get app</a>
+   </td>
+   <td>API endpoint used to return app information for a given app ID. 
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-listApps">List apps</a>
+   </td>
+   <td>API endpoint to return all available apps. 
+   </td>
+  </tr>
+</table>
+
+### Managing campaigns 
+
+[Manage campaigns](https://services.docs.unity.com/advertise/v1/index.html#tag/Campaigns) with the following API endpoints: 
+
+<table>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-listCampaigns">List campaigns</a>
+   </td>
+   <td>API endpoint returns campaigns for the given app. 
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-createCampaign">Create campaign</a>
+   </td>
+   <td>API endpoint used to create a campaign. 
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-createCampaign">Get campaign</a>
+   </td>
+   <td>API endpoint returns the campaign information for a given campaign ID. 
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-getTargeting">Get targeting options</a>
+   </td>
+   <td>API endpoints returns the targeting options for a certain campaign. 
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-updateCampaign">Update campaign</a>
+   </td>
+   <td>API endpoint used to update a campaign. 
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-deleteCampaign">Delete campaign</a>
+   </td>
+   <td>API endpoint used to delete a campaign.
+   </td>
+  </tr>
+</table>
+
+#### App Targeting 
+
+Advertisers may target (allowlist) or block (blocklist) a specific list of apps or devices on a campaign. Manage app targeting with the [following API endpoints](https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-updateTargeting): 
+
+<table>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-updateTargeting">Allow or block apps on a campaign</a>
+   </td>
+   <td>API endpoint to target (allowlist) or block (blocklist) a specific list of source app IDs. Use the Update targeting options endpoint and specify the appTargeting body schema. 
+   </td>
+  </tr>
+</table>
+
+#### Device Targeting 
+
+Advertisers may refine targeted devices on a campaign. Manage device targeting with the following API endpoints: 
+
+<table>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-updateTargeting">Target devices by operating system</a>
+   </td>
+   <td>API endpoint to select targeted devices per operating system. Use the Update targeting options endpoint and specify the deviceTargeting body schema. 
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-updateTargeting">Target devices by LAT setting</a> 
+   </td>
+   <td>API endpoint to select targeted devices per LAT setting. API endpoint to select targeted devices per operating system. Use the Update targeting options endpoint and specify the deviceTargeting body schema. 
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-updateTargeting">Target device by iOS device model.</a>
+   </td>
+   <td>API endpoints to select targeted devices by iOS device model. API endpoint to select targeted devices per operating system. Use the Update targeting options endpoint and specify the deviceTargeting body schema. 
+   </td>
+  </tr>
+</table>
+
 
 ## Managing bids and source bids
 
 ### Managing bids and source bids for installs campaign types
 
-To programmatically manage bids and source bids for `installs` [campaign types](https://services.docs.unity.com/advertise/v1/index.html#tag/Bids), use [these APIs](https://services.docs.unity.com/advertise/v1/index.html#tag/Bids).
-
-All iOS campaigns are now billed by **Cost per Impression** (**CPM**).
-In this billing method, you are charged based on the total number of impressions your campaign receives. You can learn more about this billing type [here](https://unityads.unity3d.com/help/advertising/advertising#what-is-cost-per-impression-billing-).
-
-Bids are now **Target CPI** (**tCPI**) bids, the average amount you wish to pay per install. Target CPI is a bidding strategy that sets bids to help you get as many installs  (conversions) as possible within a tight range of the target cost-per-install you set.
-
-This strategy automatically optimizes bidding for your ad each time it is eligible to appear. Use APIs to set target CPI (tCPI) bids.  The goal is to optimize your campaign to [maximize installs](https://unityads.unity3d.com/help/advertising/getting-started#creating-campaigns).
-
-### Managing bids and source bids for ROAS and Retention
-
-Manage bids on the campaign types with the following new APIs:
+Manage CPI and source bids for install campaigns with [the following API endpoints](https://services.docs.unity.com/advertise/v1/index.html#tag/Bids): 
 
 <table>
   <tr>
-    <td>List ROAS eligibility</td>
-    <td>Return eligible countries that can be used in the ROAS campaigns; along with country specific suggestions like suggestedIapGoal and suggestedAdRevenueGoal</td>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-listCpiBids">List CPI bids</a>
+   </td>
+   <td>API endpoint returns campaign’s CPI bids. 
+   </td>
   </tr>
   <tr>
-    <td>List ROAS bids</td>
-    <td>View applied D7 ROAS Goal & Max Bid per country for a ROAS campaign.</td>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-replaceCpiBids">Update CPI bids</a>
+   </td>
+   <td>API endpoint replaces a campaign’s CPI bids with a new set of bids. 
+   </td>
   </tr>
   <tr>
-    <td>Update ROAS bids</td>
-    <td>Update campaign's bids with a new set of values. Note: Bids can be set only for eligible countries. </td>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-listSourceBids">List source bids</a>
+   </td>
+   <td>API endpoint returns a campaign’s source bids. 
+   </td>
   </tr>
   <tr>
-    <td>List retention eligibility</td>
-    <td>Return eligible countries that can be used in the Retention campaigns.</td>
- <tr>
-    <td>List retention bids</td>
-    <td>View applied Base Bid & Max Bid per country for a Retention campaign.</td>
-  </tr>
- <tr>
-    <td>Update retention bids</td>
-    <td>Update campaign's bids with a new set of values. Note: Bids can be set only for eligible countries</td>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-replaceSourceBids">Update source bids</a>
+   </td>
+   <td>API endpoint used to replace a campaign’s source bids with a new set of source bids. 
+   </td>
   </tr>
 </table>
 
 
-Note: Bids can be set only for eligible countries
+### Managing bids and source bids for ROAS and Retention campaigns
 
-For more information, see the [API doc](https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-listRoasInfo)
-
-## Managing budgets with APIs
-
-Programmatically manage campaign budgets with [these APIs](https://services.docs.unity.com/advertise/v1/index.html#tag/Budgets).
+Manage bids on Return on Ad Spend (ROAS) and Retention campaign types with [the following API endpoints](https://services.docs.unity.com/advertise/v1/index.html#tag/Bids):
 
 <table>
   <tr>
-    <td>Update Budget</td>
-    <td>API endpoint to update campaign budget.</td>
+   <td>List ROAS campaign eligibility
+   </td>
+   <td>API endpoint returns information about which countries are currently eligible to be used in the Return on Ad Spend (ROAS) campaigns and additional ROAS-related information. 
+   </td>
   </tr>
   <tr>
-    <td>Assign Budget</td>
-    <td>API endpoint used to assign a budget to a campaign. This endpoint can also be used for changing a previously assigned budget to another budget.</td>
+   <td>List ROAS campaign bids
+   </td>
+   <td>API endpoint returns ROAS campaign bids. 
+   </td>
   </tr>
   <tr>
-    <td>Unassign Budget</td>
-    <td>API endpoint to unassign the current budget of a campaign.</td>
+   <td>Update ROAS campaign bids
+   </td>
+   <td>API endpoint used to replace ROAS campaign bids with a new set of ROAS bids. Note that ROAS bids can be set only for eligible countries. 
+   </td>
   </tr>
   <tr>
-    <td>Get Assigned Budget</td>
-    <td>API endpoint to return budget assigned to a given campaign.</td>
+   <td>List Retention campaign eligibility
+   </td>
+   <td>API endpoint returns information about which countries are currently available to be used in Retention campaigns. 
+   </td>
+  </tr>
+  <tr>
+   <td>List Retention campaign bids
+   </td>
+   <td>API endpoint returns Retention campaign bids. 
+   </td>
+  </tr>
+  <tr>
+   <td>Update Retention campaign bids
+   </td>
+   <td>API endpoint used to replace Retention campaign bids with a new set of bids. 
+   </td>
+  </tr>
+</table>
+
+## Managing budgets 
+
+Programmatically manage campaign budgets with [the following API endpoints](https://services.docs.unity.com/advertise/v1/index.html#tag/Budgets).
+
+<table>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-listBudgets">List budgets</a>
+   </td>
+   <td>API endpoint lists campaign budgets for a single app. 
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-createBudget">Create budget</a>
+   </td>
+   <td>API endpoint used to create a campaign budget. 
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-getBudget">Get budget</a>
+   </td>
+   <td>API endpoint returns the campaign budget information for a given budget ID.
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-updateBudget">Update budget</a>
+   </td>
+   <td>API endpoint used to update campaign budget.
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-replaceAssignedBudget">Assign budget</a>
+   </td>
+   <td>API endpoint used to assign a budget to a campaign. This endpoint can also be used for changing a previously assigned budget to another budget.
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-unassignBudget">Unassign budget</a>
+   </td>
+   <td>API endpoint used to unassign the current budget of a campaign.
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-getAssignedBudget">Get assigned budget</a>
+   </td>
+   <td>API endpoint used to return the budget assigned to a given campaign.
+   </td>
+  </tr>
 </table>
 
 ### Notes about budgets
 
-* The **Campaign budget** dictates how much marketing spend your campaigns could consume.
+* The Campaign budget dictates how much marketing spend your campaigns could consume.
 * A budget has an overall limit for the marketing spend of a campaign. This can also have a daily cap.
 * A budget is first created and then assigned to the desired campaigns. If a budget is assigned to multiple campaigns then all of those campaigns consume that same budget.
 * By default a campaign does not have a budget assigned to it, meaning that by default a campaign has an unlimited budget.
 
-## Managing Creatives and Creative Packs with APIs
+## Managing creatives and creative packs 
 
-Manage your [creative packs](https://services.docs.unity.com/advertise/v1/index.html#tag/Creative-Packs) and [creatives](https://services.docs.unity.com/advertise/v1/index.html#tag/Creatives), such as videos and end cards, with these [APIs](https://services.docs.unity.com/advertise/v1/index.html#tag/Creatives).
+### Managing creatives
 
-* Upload creative assets with the Create Creative endpoint, only available for video and end card assets - square, landscape and portrait images and videos.
-* Build creative packs and assign or unassign creative packs from campaigns among others.
+Manage creatives with [the following API endpoints](https://services.docs.unity.com/advertise/v1/index.html#tag/Creatives). 
 
-### For more information aboutthe Unity Ads API
+<table>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-listCreatives">List creatives</a>
+   </td>
+   <td>API endpoint returns all available creatives that are under the given app. 
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-createCreative">Create creatives</a>
+   </td>
+   <td>API endpoint for uploading an end card or video creative. 
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-getCreative">Get creatives</a>
+   </td>
+   <td>API endpoint returns a creative by the creative ID and campaign set ID. 
+   </td>
+  </tr>
+</table>
 
-See the [Unity Services API doc](https://services.docs.unity.com/advertise/v1/index.html#section/Introduction).
+### Managing creative packs
+
+Manage creative packs with [the following API endpoints](https://services.docs.unity.com/advertise/v1/index.html#tag/Creative-Packs).
+
+<table>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-listCreativePacks">List creative packs</a>
+   </td>
+   <td>API endpoint returns creative packs under the given app. 
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-createCreativePack">Create creative pack</a>
+   </td>
+   <td>API endpoint to create a video, playable, or video and playable creative pack.
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-getCreativePack">Get creative pack</a>
+   </td>
+   <td>API endpoint returns a creative pack by the creative pack ID and campaign set ID.
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-deleteCreativePack">Delete creative pack</a>
+   </td>
+   <td>API endpoint removes a creative pack by the creative pack ID and campaign set ID. 
+   </td>
+  </tr>
+</table>
