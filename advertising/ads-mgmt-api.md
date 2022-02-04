@@ -15,7 +15,7 @@ The **Unity Advertising Management API** allows advertisers to programmatically 
 
 ## API Documentation
 
-Our Advertising Management [API documentation](https://services.docs.unity.com/advertise/v1/index.html) includes all available API endpoints. In addition, this API documentation also includes:
+While this article is an overview, our Advertising Management [API documentation](https://services.docs.unity.com/advertise/v1/index.html) includes all available API endpoints. In addition, this API documentation also includes:
 
 * How to [get started](https://services.docs.unity.com/advertise/v1/index.html#section/Introduction/Getting-Started) with Advertising Management API.
 * An [overview of the different resources in the API ](https://services.docs.unity.com/advertise/v1/index.html#section/General-Information/Entity-Relationships)and how they relate to each other.
@@ -26,6 +26,8 @@ Our Advertising Management [API documentation](https://services.docs.unity.com/a
 * Guidance about [how to use the APIs](https://services.docs.unity.com/advertise/v1/index.html#section/Guides).
 * A [glossary](https://services.docs.unity.com/advertise/v1/index.html#section/General-Information/Glossary).
 * A [change log](https://services.docs.unity.com/advertise/v1/index.html#section/Versions-and-API-Lifecycle). 
+
+Continue reading this article for an overview of Advertising Management API or go to our [API documentation site](https://services.docs.unity.com/advertise/v1/index.html) for more detailed instructions on how to use the API. 
 
 ## Configuring API Management
 
@@ -79,7 +81,7 @@ Advertisers may programmatically add an app or  create and configure campaigns v
 
 ### Managing apps 
 
-[Manage apps](https://services.docs.unity.com/advertise/v1/index.html#tag/Apps) with the following API endpoints: 
+Manage apps with [the following API endpoints](https://services.docs.unity.com/advertise/v1/index.html#tag/Apps): 
 
 <table>
   <tr>
@@ -104,7 +106,7 @@ Advertisers may programmatically add an app or  create and configure campaigns v
 
 ### Managing campaigns 
 
-[Manage campaigns](https://services.docs.unity.com/advertise/v1/index.html#tag/Campaigns) with the following API endpoints: 
+Manage campaigns with [the following API endpoints](https://services.docs.unity.com/advertise/v1/index.html#tag/Campaigns): 
 
 <table>
   <tr>
@@ -147,7 +149,7 @@ Advertisers may programmatically add an app or  create and configure campaigns v
 
 #### App Targeting 
 
-Advertisers may target (allowlist) or block (blocklist) a specific list of apps or devices on a campaign. Manage app targeting with the [following API endpoints](https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-updateTargeting): 
+Advertisers may target (allowlist) or block (blocklist) a specific list of apps or devices on a campaign. Manage app targeting with [the following API endpoints](https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-updateTargeting): 
 
 <table>
   <tr>
@@ -160,7 +162,7 @@ Advertisers may target (allowlist) or block (blocklist) a specific list of apps 
 
 #### Device Targeting 
 
-Advertisers may refine targeted devices on a campaign. Manage device targeting with the following API endpoints: 
+Advertisers may refine targeted devices on a campaign. Manage device targeting with [the following API endpoints](https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-updateTargeting): 
 
 <table>
   <tr>
