@@ -221,54 +221,44 @@ Manage CPI and source bids for install campaigns with [the following API endpoin
 
 Manage bids on Return on Ad Spend (ROAS) and Retention campaign types with [the following API endpoints](https://services.docs.unity.com/advertise/v1/index.html#tag/Bids):
 
+<table>
   <tr>
    <td>[List ROAS campaign eligibility](https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-listRoasInfo)
-
    </td>
    <td>API endpoint returns information about which countries are currently eligible to be used in the Return on Ad Spend (ROAS) campaigns and additional ROAS-related information. 
-
    </td>
   </tr>
   <tr>
    <td>[List ROAS campaign bids](https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-listRoasBids)
-
    </td>
    <td>API endpoint returns ROAS campaign bids. 
-
    </td>
   </tr>
   <tr>
    <td>[Update ROAS campaign bids](https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-replaceRoasBids)
-
    </td>
    <td>API endpoint used to replace ROAS campaign bids with a new set of ROAS bids. Note that ROAS bids can be set only for eligible countries. 
-
    </td>
   </tr>
   <tr>
    <td>[List Retention campaign eligibility](https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-listRetentionInfo)
-
    </td>
    <td>API endpoint returns information about which countries are currently available to be used in Retention campaigns. 
-
    </td>
   </tr>
   <tr>
    <td>[List Retention campaign bids](https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-listRetentionBids)
-
    </td>
    <td>API endpoint returns Retention campaign bids. 
-
    </td>
   </tr>
   <tr>
    <td>[Update Retention campaign bids](https://services.docs.unity.com/advertise/v1/index.html#operation/advertise-replaceRetentionBids)
-
    </td>
    <td>API endpoint used to replace Retention campaign bids with a new set of bids. 
-
    </td>
   </tr>
+</table>
 
 ## Managing budgets 
 
