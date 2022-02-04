@@ -319,8 +319,7 @@ Programmatically manage campaign budgets with [the following API endpoints](http
   </tr>
 </table>
 
-### Notes about budgets
-
+#### Notes about budgets
 * The Campaign budget dictates how much marketing spend your campaigns could consume.
 * A budget has an overall limit for the marketing spend of a campaign. This can also have a daily cap.
 * A budget is first created and then assigned to the desired campaigns. If a budget is assigned to multiple campaigns then all of those campaigns consume that same budget.
