@@ -47,6 +47,17 @@ If a bid request includes a `BidRequest.imp.ext.skadn`, a DSP can send a `BidRes
 | `timestamp` | string | Unix time in milliseconds at the time the signature was generated. | `"timestamp": "1225091839"`|
 | `fidelities` | object array | Supports multiple fidelity types introduced in SKAdNetwork v2.2. | `"fidelities": [ { "fidelity": 0, "signature": "MEQCIEQlmZRNfYzK…", "nonce": "473b1a16…", "timestamp": "1603246928149" } ].`|
 
+### bid.ext.skadn.fidelities
+
+If a bid request includes a `BidRequest.imp.ext.skadn`, a DSP can send a `BidResponse.seatbid.bid.ext.skadn` object in response. If present, Unity will use the signature of this object for attribution. For more information, please refer to [Apple’s API documentation.](https://developer.apple.com/documentation/storekit/skadnetwork) 
+
+| **Field** | **Type** | **Description** | **Example**|
+| :-------- | :------- | :-------------- | :--------- |
+| `fidelity` | int | The fidelity-type of the attribution to track. | `"fidelity": 0.` |
+| `nonce` | string | An id that is unique to each ad response. | `"nonce":"385c9n44-a9ik-28fd-8247-gjk2efoa56a9` |
+| `timestamp` | string | Unix time in milliseconds at the time the signature was generated.| `"timestamp": "1225091839".` |
+| `signature` | string | Description: SKAdNetwork signature specified by Apple. | "signature": "MEQCIEQlmZRNfYzK…".|
+
 ## Device IDs
 **Note**: Unity will pass IDFA where present. Where IDFA is not present, IDFV will be passed.
 
