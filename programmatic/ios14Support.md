@@ -45,6 +45,7 @@ If a bid request includes a `BidRequest.imp.ext.skadn`, a DSP can send a `BidRes
 | `nonce` | string | An id that is unique to each ad response. | `"nonce":"385c9n44-a9ik-28fd-8247-gjk2efoa56a9"` | 
 | `sourceapp` | string | ID of publisher app in Apple’s App Store. Should match `imp.ext.skadn.sourceapp` in the bid request. | `"sourceapp":"123456789"` |
 | `timestamp` | string | Unix time in milliseconds at the time the signature was generated. | `"timestamp": "1225091839"`|
+| `fidelities` | object array | Supports multiple fidelity types introduced in SKAdNetwork v2.2. | `"fidelities": [ { "fidelity": 0, "signature": "MEQCIEQlmZRNfYzK…", "nonce": "473b1a16…", "timestamp": "1603246928149" } ].`|
 
 ## Device IDs
 **Note**: Unity will pass IDFA where present. Where IDFA is not present, IDFV will be passed.
