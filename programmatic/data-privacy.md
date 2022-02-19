@@ -18,7 +18,7 @@ An object class containing the requesting app’s COPPA, GDPR, and CCPA complian
 | **Attribute** | **Type** | **Example** | **Description** |
 |:---|:---|:---|:---| 
 | `regs.coppa` | int | <pre>"regs": {<br>&nbsp;&nbsp;"coppa": 1<br>}</pre> | Flag indicating if the bid request is subject to the COPPA regulations established by the USA FTC. <br><br><ul><li>`0` indicates no.</li><li>`1` indicates yes. This attribute is always passed when set to `1`. |
-| `regs.ext.gdpr` | int | <pre>"regs": {<br>&nbsp;&nbsp;"ext": {<br>&nbsp;&nbsp;&nbsp;&nbsp;"gdpr": 1<br>&nbsp;&nbsp;}<br>}</pre> | Upon confirming opt-out from a GDPR-affected user, the request structure for that user’s device sends a flag in the `regs.ext` object with the integer value `1`.<br><br>Unity also strips all personally identifiable information (IDFA, AAID,  IP address, etc.) from the request.<br><br>This attribute is always passed when applicabl;e to affected regions. For more information on the spec, please reach out to your Unity account manager. |
+| `regs.ext.gdpr` | int | <pre>"regs": {<br>&nbsp;&nbsp;"ext": {<br>&nbsp;&nbsp;&nbsp;&nbsp;"gdpr": 1<br>&nbsp;&nbsp;}<br>}</pre> |Flag indicating if the request is subject to GDPR. This flag is always passed when applicable to affected regions.|
 | `regs.ext.us_privacy` | string | <pre>"regs": {<br>&nbsp;&nbsp;"ext": {<br>&nbsp;&nbsp;&nbsp;&nbsp;"us_privacy":"1YN-"<br>&nbsp;&nbsp;}<br>}</pre> | Flag indicating consent for requests subject to [CCPA regulations](https://oag.ca.gov/privacy/ccpa). The string format must adhere to the IAB's [U.S. privacy string spec](https://iabtechlab.com/wp-content/uploads/2019/11/U.S.-Privacy-String-v1.0-IAB-Tech-Lab.pdf).<br><br>This attribute is always passed when applicable to affected regions. |
 
 ### user object extension 
@@ -26,7 +26,7 @@ An object class containing the requesting app’s user consent flag for data col
 
 | **Attribute** | **Type** | **Example** | **Description** |
 |:---|:---|:---|:---| 
-| `user.ext.consent` | string | <pre>"user": {<br>&nbsp;&nbsp;"ext": {<br>&nbsp;&nbsp;&nbsp;&nbsp;"consent": "1"<br>&nbsp;&nbsp;}<br>}</pre> | Flag indicating if the end user has consented to data collection.<br><br><ul><li>`"0"` indicates no.</li><li>`"1"` indicates yes.</li></ul> |
+| `user.ext.consent` | string | <pre>"user": {<br>&nbsp;&nbsp;"ext": {<br>&nbsp;&nbsp;&nbsp;&nbsp;"consent": "1"<br>&nbsp;&nbsp;}<br>}</pre> | Flag indicating if the end user has consented to data collection.<br><br><ul><li>`"0"` indicates no. The device id will be changed to all zeroes. The IP will be masked. </li><li>`"1"` indicates yes.</li></ul> |
 
 ## Endpoint deletion for user opt-out 
 In order to continue receiving requests for users subject to GDPR, Unity requires readiness compliance from partners to handle opt-out/deletion requests via an endpoint. Unity also must confirm receipt through a 200 OK message (see section on **Protocol**, below).  
