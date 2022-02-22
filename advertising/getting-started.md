@@ -67,7 +67,7 @@ Once you’ve created and verified your account, you can start adding apps to th
 3. The **Add adverstiser domain** pop up appears. 
 **Note **: Note: Entering this domain is recommended for Reach Extension, which ensures maximum campaign reach. The URL can be your company or app's homepage. It should be in a top-level format, such as example.com. It might be prepopulated, or you might need to enter an app. Please see [Working with advertiser domains](#working-with-advertiser-domains) for more information. 
 
-4. Click** Save** or **Skip for now**. 
+4. Click **Save** or **Skip for now**. 
 
 Use the Apps page to add new apps, edit existing apps, or view an overview of your existing apps. Selecting an app on this page opens subsequent tabs for configuring campaigns and creatives (ad content) for the selected app. 
 
