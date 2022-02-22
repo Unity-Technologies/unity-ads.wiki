@@ -65,7 +65,8 @@ Once you’ve created and verified your account, you can start adding apps to th
 2. Click **Add by store URL**. Then, copy the app's store URL in the **Add app by store URLs** pop up and click **Advertise this app** to continue.
 
 3. The **Add adverstiser domain** pop up appears. 
-**Note **: Note: Entering this domain is recommended for Reach Extension, which ensures maximum campaign reach. The URL can be your company or app's homepage. It should be in a top-level format, such as example.com. It might be prepopulated, or you might need to enter an app. Please see [Working with advertiser domains](#working-with-advertiser-domains) for more information. 
+
+**Note **: Including an advertiser domain is required if you want your app to benefit from maximum campaign reach. It might be prepopulated, or you might need to enter a URL. Please see [Working with advertiser domains](#working-with-advertiser-domains) for important guidelines about the URL and its format, and for more information. 
 
 4. Click **Save** or **Skip for now**. 
 
