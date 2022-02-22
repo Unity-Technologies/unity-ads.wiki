@@ -31,7 +31,7 @@ To get started with Acquire, create a Unity Developer ID. If you already have on
 
 ## Working with advertiser domains
 
-To maximize the scale of your campaign,  and your chances of acquiring high-quality users from potential supplies provided by [Reach extension](#reach-extension), you must associate an adverstiser domain with each app. An advertiser domain is a requirement to be able to bid in certain exchanges outside of Unity. This section explains the guidelines for an advertiser domain. [Adding apps to the Campaigns dashboard](#adding-apps-to-the-campaigns-dashboard) explains how to associate the domain with your app. 
+To maximize the scale of your campaign,  and your chances of acquiring high-quality users from potential supplies provided by [Reach extension](#reach-extension), you must associate an adverstiser domain with each app. Certain exchanges outside of Unity require an advertiser domain. This section explains the guidelines. [Adding apps to the Campaigns dashboard](#adding-apps-to-the-campaigns-dashboard) explains how to associate the domain with your app. 
 
 ### General guidelines: 
 
