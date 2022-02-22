@@ -40,14 +40,13 @@ To maximize the scale of your campaign,  and your chances of acquiring high-qual
 * Apps can have the same advertiser domain in case you don’t have app-specific domains but use your company URL as the advertiser domain.
 * This feature is available to all advertisers.
 * This field is optional. 
-* The advertiser domain has to be related to the app or to its publisher, not an advertising agency. 
-* Advertiser domain is not required to acquire users with Unity. 
-* You need to ensure that the URL exists and is crawlable. Otherwise, you might not be able to bid in third-party exchanges and you might lose potential scale. For instance, Unity’s validation will allow a domain to pass in case it looks correct, but if that URL is a random input from the advertiser that doesn’t actually work, it won’t add any value.
-* Valid and crawlable domain: needs to be an actual website.
-* If there’s no domain you can use, you can leave the advertiser domain blank. Or, consider creating a new website and using that domain as your advertiser domain. 
-* Must be linked to the advertiser/app. Don’t add domains that don’t relate to your publishing company or the app.
+* The advertiser domain has to be related to the app or to its publisher, and cannot be the URL of an advertising agency. 
+* An advertiser domain is not required to acquire users with Unity, it is required only to acquire reach extension supply.  
+* The domain must be an actual website.
+* If there’s no domain you can use, you can leave the advertiser domain blank. 
+* The domain must be linked to the publishing company or the app.
 
-In case you’re already running campaigns with DSPs, you should consider using the same advertiser domain across all programmatic partners
+In case you’re already running campaigns with DSPs, you should consider using the same advertiser domain across all programmatic partners.
 
 ### URL Validation rules:
 
@@ -55,12 +54,12 @@ In case you’re already running campaigns with DSPs, you should consider using 
 * It **cannot** be in this type of format `https://www.yourgame.com/app`.
 * It **can** be in this type of format: `studio.yourgame.com`.
 * It must follows general domain standards: no protocol (e.g. `HTTPS`), no `www`, no path.
+* You need to ensure that the URL exists and is crawlable. Otherwise, you might not be able to bid in third-party exchanges and you might lose potential scale. For instance, Unity’s validation will allow a domain to pass in case it looks correct, but if that URL is a random input from the advertiser that doesn’t actually work, it won’t add any value.
 
 ## Adding apps to the Campaigns dashboard
 Once you’ve created and verified your account, you can start adding apps to the [User Acquisition dashboard](https://acquire.dashboard.unity3d.com): 
 
 1. From the Apps page, click the blue **Add App** button. 
-
 
 2. Click **Add by store URL**. Then, copy the app's store URL in the **Add app by store URLs** pop up and click **Advertise this app** to continue.
 
@@ -124,7 +123,7 @@ Finally, we recommend [reading up on best practices](https://unityads.unity3d.co
 
 ## Reach extension
 
-Reach extension gives you access to more supply, reaching valuable users from other exchanges while leveraging Unity’s optimization tools and mobile advertising expertise. Reach extension is automatically enabled for all Unity's ad campaigns where applicable. In order to access this supply, you must associate an [advertiser domain](#working-with-advertiser-domains) with the app. 
+**Reach extension** gives you access to more supply, reaching valuable users from other exchanges while leveraging Unity’s optimization tools and mobile advertising expertise. Reach extension is automatically enabled for all Unity's ad campaigns where applicable. In order to access this supply, you must associate an [advertiser domain](#working-with-advertiser-domains) with the app. 
 
 For more information, see the [reach extension FAQs](https://unityads.unity3d.com/help/advertising/advertising#reach-extension-faqs).
 
