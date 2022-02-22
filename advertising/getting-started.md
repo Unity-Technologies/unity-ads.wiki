@@ -53,7 +53,7 @@ In case you’re already running campaigns with DSPs, you should consider using 
 * Needs to be in the domain name format: for instance `yourgame.com`
 * It **cannot** be in this type of format `https://www.yourgame.com/app`.
 * It **can** be in this type of format: `studio.yourgame.com`.
-* It must follows general domain standards: no protocol (e.g. `HTTPS`), no `www`, no path.
+* Do not include a protocol (e.g. `HTTPS`), do not include `www`, do not include a path. 
 * You need to ensure that the URL exists and is crawlable. Otherwise, you might not be able to bid in third-party exchanges and you might lose potential scale. For instance, Unity’s validation will allow a domain to pass in case it looks correct, but if that URL is a random input from the advertiser that doesn’t actually work, it won’t add any value.
 
 ## Adding apps to the Campaigns dashboard
