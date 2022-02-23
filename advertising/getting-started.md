@@ -29,6 +29,32 @@ To get started with Acquire, create a Unity Developer ID. If you already have on
 
 4. Navigate to the [User Acquisition](https://acquire.dashboard.unity3d.com) section of the Unity Dashboard (under the Growth tab) to start adding apps and campaigns.
 
+
+
+## Adding apps to the Campaigns dashboard
+Once you’ve created and verified your account, you can start adding apps to the [User Acquisition dashboard](https://acquire.dashboard.unity3d.com): 
+
+1. From the Apps page, click the blue **Add App** button. 
+
+2. Click **Add by store URL**. Then, copy the app's store URL in the **Add app by store URLs** pop up and click **Advertise this app** to continue.
+
+3. The **Add adverstiser domain** pop up appears. 
+
+**Note **: Including an advertiser domain is required if you want your app to benefit from maximum campaign reach. It might be prepopulated, or you might need to enter a URL. Please see [Working with advertiser domains](#working-with-advertiser-domains) for important guidelines about the URL and its format, and for more information. 
+
+4. Click **Save** or **Skip for now**. 
+
+Use the Apps page to add new apps, edit existing apps, or view an overview of your existing apps. Selecting an app on this page opens subsequent tabs for configuring campaigns and creatives (ad content) for the selected app. 
+
+From the Apps page, you can:
+
+* Add apps via app store URL (iOS and Android)
+* View basic statistics per app and adjust a statistics timeframe or sort order per column
+* Add an advertiser domain value for Reach Extension. 
+* Use the search bar to search by app name, platform (Apple and Google) or game ID.
+* Tag favorite apps (per user): select the star-icon on the left of the apps list. 
+* Enable budget alerts, add an advertiser domain,  or delete an app by selecting the three dots beside a specified app. 
+
 ## Working with advertiser domains
 
 Because certain exchanges outside of Unity require an **advertiser domain** in order to bid, you must associate this domain with each app. This will  maximize the scale of your campaign,  and your chances of acquiring high-quality users from potential supplies provided by [Reach extension](#reach-extension). This section explains the guidelines for the domain.  [Adding apps to the Campaigns dashboard](#adding-apps-to-the-campaigns-dashboard) explains how to associate the domain with your app. 
@@ -55,30 +81,6 @@ In case you’re already running campaigns with DSPs, you should consider using 
 * It **can** be in this type of format: `studio.yourgame.com`.
 * Do not include a protocol (e.g. `HTTPS`), do not include `www`, do not include a path. 
 * You need to ensure that the URL exists and is crawlable. Otherwise, you might not be able to bid in third-party exchanges and you might lose potential scale. For instance, Unity’s validation will allow a domain to pass in case it looks correct, but if that URL is a random input from the advertiser that doesn’t actually work, it won’t add any value.
-
-## Adding apps to the Campaigns dashboard
-Once you’ve created and verified your account, you can start adding apps to the [User Acquisition dashboard](https://acquire.dashboard.unity3d.com): 
-
-1. From the Apps page, click the blue **Add App** button. 
-
-2. Click **Add by store URL**. Then, copy the app's store URL in the **Add app by store URLs** pop up and click **Advertise this app** to continue.
-
-3. The **Add adverstiser domain** pop up appears. 
-
-**Note **: Including an advertiser domain is required if you want your app to benefit from maximum campaign reach. It might be prepopulated, or you might need to enter a URL. Please see [Working with advertiser domains](#working-with-advertiser-domains) for important guidelines about the URL and its format, and for more information. 
-
-4. Click **Save** or **Skip for now**. 
-
-Use the Apps page to add new apps, edit existing apps, or view an overview of your existing apps. Selecting an app on this page opens subsequent tabs for configuring campaigns and creatives (ad content) for the selected app. 
-
-From the Apps page, you can:
-
-* Add apps via app store URL (iOS and Android)
-* View basic statistics per app and adjust a statistics timeframe or sort order per column
-* Add an advertiser domain value for Reach Extension. 
-* Use the search bar to search by app name, platform (Apple and Google) or game ID.
-* Tag favorite apps (per user): select the star-icon on the left of the apps list. 
-* Enable budget alerts, add an advertiser domain,  or delete an app by selecting the three dots beside a specified app. 
 
 ## Creating campaigns
 To create a new campaign for your app: 
