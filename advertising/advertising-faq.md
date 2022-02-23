@@ -164,10 +164,10 @@ Reach extension inventory is not available for [Audience Pinpointer](https://uni
 
 ### How do I set up apps so that they can benefit from reach extension? 
 
-You need to add an advertiser domain to the app settings on the campaigns dashboard.
+You need to add an advertiser domain to the app settings on the campaigns dashboard. 
 
-* [Adding apps to the Campaigns dashboard](#adding-apps-to-the-campaigns-dashboard)
-* [Working with advertiser domains](#working-with-advertiser-domains)
+* [How to add an advertiser domain](#adding-apps-to-the-campaigns-dashboard)
+* [Guidelines for advertiser domains](#working-with-advertiser-domains)
 
 ### Which ad formats are supported by reach extension?
 Video with end cards, and playable ads are all supported by reach extension.
