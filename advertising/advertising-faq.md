@@ -28,11 +28,12 @@ Sort: 13
 * [Can I use Unity SDK with an adaptor from my mediation partner?](#can-i-use-unity-sdk-with-an-adaptor-from-my-mediation-partner-)
 * [Will the SDK still work if I do not initialize at app start?](#will-the-sdk-still-work-if-i-do-not-initialize-at-app-start-)
 
-### Reach Extension FAQs
+### Reach extension FAQs
 * [What is reach extension?](#what-is-reach-extension-)
 * [Can I convert an existing campaign into a reach extension campaign?](#can-i-convert-an-existing-campaign-into-a-reach-extension-campaign-)
 * [What geos are supported?](#what-geos-are-supported-)
 * [What targeting is available?](#what-targeting-is-available-)
+* [How do I set up apps so that they can benefit from reach extension?](how-do-I-set-up-apps-so-that-they-can-benefit-from-reach-extension-)
 * [How do we evaluate reach extension performance?](#how-do-we-evaluate-reach-extension-performance-)
 * [How can I track the quality of reach extension supply?](#how-can-i-track-the-quality-of-reach-extension-supply-)
 * [Which ad formats are supported by reach extension?](#which-ad-formats-are-supported-by-reach-extension-)
@@ -160,6 +161,13 @@ Reach extension inventory is available for all geographical areas.
 You can access the same targeting levers, including [allowlisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#allowlisting), [blocklisting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#blocklisting) and [source bidding ](https://unityads.unity3d.com/help/advertising/configuring-campaigns#source-bidding).
 
 Reach extension inventory is not available for [Audience Pinpointer](https://unityads.unity3d.com/help/advertising/audience-pinpointer) campaigns or [LAT targeting](https://unityads.unity3d.com/help/advertising/configuring-campaigns#limited-ad-tracking).
+
+### How do I set up apps so that they can benefit from reach extension? 
+
+You need to add an advertiser domain to the app settings on the campaigns dashboard.
+
+* [Adding apps to the Campaigns dashboard](#adding-apps-to-the-campaigns-dashboard)
+* [Working with advertiser domains](#working-with-advertiser-domains)
 
 ### Which ad formats are supported by reach extension?
 Video with end cards, and playable ads are all supported by reach extension.
