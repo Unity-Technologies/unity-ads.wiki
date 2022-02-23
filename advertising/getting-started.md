@@ -11,8 +11,8 @@ Use the dashboard to quickly and easily create high-performing advertising campa
 ### Quick links
 
 * [Creating a Unity Developer ID](#creating-a-unity-developer-id)
-* [Working with advertiser domains](#working-with-advertiser-domains)
 * [Adding apps to the Campaigns dashboard](#adding-apps-to-the-campaigns-dashboard)
+* [Working with advertiser domains](#working-with-advertiser-domains)
 * [Creating campaigns](#creating-campaigns)
 * [Configuring campaigns](#configuring-campaigns)
 * [Optimizing campaigns](#optimizing-campaigns)
