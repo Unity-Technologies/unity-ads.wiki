@@ -42,7 +42,7 @@ If a bid request includes a `BidRequest.imp.ext.skadn`, a DSP can send a `BidRes
 | `version` | string | Version of desired SKAdNetwork. | `"version":"2.0"` |
 | `campaign` | string | Campaign ID compatible with Apple’s spec. As of version 2.0, should be an integer between `1` and `100`, expressed as a string.  | `"campaign":"83"` |
 | `itunesitem` | string | Advertiser app ID in Apple’s App Store. Should match bid.bundle in the bid response. | `"itunesitem":"987654321"` | 
-| `nonce` | string | An id that is unique to each ad response. | `"nonce":"385c9n44-a9ik-28fd-8247-gjk2efoa56a9"` | 
+| `nonce` | string | An id  unique to each ad response. Refer to Apple's documentation for the proper [UUID format](https://developer.apple.com/documentation/storekit/skstoreproductparameteradnetworknonce) requirements. | `"nonce":"385c9n44-a9ik-28fd-8247-gjk2efoa56a9"` | 
 | `sourceapp` | string | ID of publisher app in Apple’s App Store. Should match `imp.ext.skadn.sourceapp` in the bid request. | `"sourceapp":"123456789"` |
 | `timestamp` | string | Unix time in milliseconds at the time the signature was generated. | `"timestamp": "1225091839"`|
 | `fidelities` | object array | Supports multiple fidelity types introduced in SKAdNetwork v2.2. | `"fidelities": [ { "fidelity": 0, "signature": "MEQCIEQlmZRNfYzK…", "nonce": "473b1a16…", "timestamp": "1603246928149" } ].`|
@@ -54,7 +54,7 @@ If a bid request includes a `BidRequest.imp.ext.skadn`, a DSP can send a `BidRes
 | **Field** | **Type** | **Description** | **Example**|
 | :-------- | :------- | :-------------- | :--------- |
 | `fidelity` | int | The fidelity-type of the attribution to track. | `"fidelity": 0.` |
-| `nonce` | string | An id that is unique to each ad response. | `"nonce":"385c9n44-a9ik-28fd-8247-gjk2efoa56a9` |
+| `nonce` | string | An id  unique to each ad response. Refer to Apple's documentation for the proper [UUID format](https://developer.apple.com/documentation/storekit/skstoreproductparameteradnetworknonce) requirements. | `"nonce":"385c9n44-a9ik-28fd-8247-gjk2efoa56a9` |
 | `timestamp` | string | Unix time in milliseconds at the time the signature was generated.| `"timestamp": "1225091839".` |
 | `signature` | string | Description: SKAdNetwork signature specified by Apple. | "signature": "MEQCIEQlmZRNfYzK…".|
 
