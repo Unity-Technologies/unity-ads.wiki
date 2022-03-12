@@ -2,7 +2,7 @@
 Title: Bid responses
 Description: Specifications for Unified Auction exchange integration
 Sort: 4
-*/
+*/ 
 
 ## Overview
 Unity supports JavaScript Object Notation (JSON) formats for bid response data. The mime type for the standard JSON representation is "application/json" and specified in an ```HTTP``` header field as: 
