@@ -139,7 +139,8 @@ Split `target` data results in three fields:
 
 ### Example response
 ```
-$ curl -L "https://stats.unityads.unity3d.com/organizations/:organizationId/reports/acquisitions?splitBy=campaignSet,country&fields=timestamp,campaignSet,country,clicks,installs,spend&apikey=<token>"
+$ curl -L 
+"https://stats.unityads.unity3d.com/organizations/:organizationId/reports/acquisitions?splitBy=campaignSet,country&fields=timestamp,campaignSet,country,clicks,installs,spend&apikey=<token>"
 timestamp,campaign set id,campaign set name,country,clicks,installs,spend 
 2013-03-01T00:00:00.000Z,50ed569d57fe1f324a15fbf7,"Campaign set #5",AU,71,30,45
 2013-03-01T00:00:00.000Z,50ed569d57fe1f324a15fbf7,"Campaign set #5",CA,129,88,132
@@ -149,4 +150,16 @@ timestamp,campaign set id,campaign set name,country,clicks,installs,spend
 2013-03-01T00:00:00.000Z,50eeb7339e10c9d21c0225cb,"Campaign set #6",BE,209,120,180
 
 ```
-
+### Example response containing SKAD network fields
+```
+$ curl -L 
+"https://stats.unityads.unity3d.com/organizations/:organizationId/reports/acquisitions?
+splitBy=campaignSet,country&&skadConversionValues=2,3,4&fields=timestamp,campaignSet,country,clicks,installs,spend,skadInstalls,skadCpi,skadConversion&apikey=<token>"
+timestamp,campaign set id,campaign set name,country,clicks,installs,spend,skad installs,skad cpi,skad conversion
+2013-03-01T00:00:00.000Z,50ed569d57fe1f324a15fbf7,"Campaign set #5",AU,71,30,45,123,0.320683,0.017262
+2013-03-01T00:00:00.000Z,50ed569d57fe1f324a15fbf7,"Campaign set #5",CA,129,88,132,1,2.537502,0.015625
+2013-03-01T00:00:00.000Z,50ed569d57fe1f324a15fbf7,"Campaign set#5",US,1745,855,1282.5,242,1.492224,0.021007
+2013-03-01T00:00:00.000Z,50eeb7339e10c9d21c0225cb,"Campaign set#6",AT,39,19,28.5,874,0.411434,0.017425
+2013-03-01T00:00:00.000Z,50eeb7339e10c9d21c0225cb,"Campaign set #6",AU,16,10,15,2305,1.244165,0.038166
+2013-03-01T00:00:00.000Z,50eeb7339e10c9d21c0225cb,"Campaign set #6",BE,209,120,180,234,0.469112,0.013641 
+```
