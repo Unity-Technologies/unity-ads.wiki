@@ -10,7 +10,7 @@ This article provides a comprehensive look at each setting for your campaigns.
 * [Working with Data Cubes](#working-with-data-cubes)
 * [Working with dimensions](#dimensions)
 * [Working with Measure metrics](#measure-metrics-)
-* [Examples and Tips](#examples-and-tips)
+* [Examples and tips](#examples-and-tips)
 
 Report Builder is an easy-to-use drag and drop reporting tool available from the  [Acquire dashboard](https://acquire.dashboard.unity3d.com/). Use the Report Builder’s data visualizations to:
 
