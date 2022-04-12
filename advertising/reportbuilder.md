@@ -411,7 +411,7 @@ You can apply the following metrics to your measure panel.
   </tr>
   <tr>
     <td>CPI ($)</td>
-    <td>Cost per Install </td>
+    <td>Cost per Install.</td>
   </tr>
   <tr>
     <td>CTR (Clicks Starts)</td>
