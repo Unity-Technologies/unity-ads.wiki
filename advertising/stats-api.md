@@ -14,8 +14,6 @@ The Stats API now allows advertisers to start to receive SKadNetwork conversion 
 * as a `splitBy` dimension as `skadConversionValue`
 * as a filter via the `skadConversionValues` parameter. 
 
-This functionality is in addition to the recently launched SKAdNetwork install reporting. It's provided to assist advertisers who wish to test the new SKAdNetwork conversion values throughout March 2021, to prepare for Apple's anticipated roll-out of the Apple ATT for iOS14. 
-
 ## Authentication
 Using the Unity Ads Statistics API requires an API key token. You can generate an API key
 token from the [Unity Dashboard](https://acquire.dashboard.unity3d.com/) by selecting **API Management** from the left navigation bar.
