@@ -439,10 +439,8 @@ Use `app_source_bids_spreadsheet.xlsx` to bulk manage source bids for several di
 ### How to use this feature
 
 1. Navigate to the Campaigns page of the app that you want to modify. 
-
-
 2. Above the list of campaign names, select** Export** to download the appropriate spreadsheet depending on whether you want to modify **Campaign Setups**, **Bids**, or **Source Bids**.  
-
+![Export-menu](https://github.com/Applifier/unity-ads/wiki/advertising/bulk-export-menu-2.png)
 3. Open the spreadsheet in an application such as Microsoft Excel or Google Sheets that can read `.xlsx` files. 
 
 Each column contains a tooltip that appears as you hover over the column title. Use the tooltip guidance to complete the spreadsheet. 
