@@ -406,7 +406,7 @@ To learn about MMP troubleshooting, see this [guide](https://unityads.unity3d.co
 
 ## Bulk Campaign Management
 
-The **Bulk Campaign Management with Spreadsheets** feature is a new beta feature designed to save you time when working with large campaigns.
+**Bulk Campaign Management with Spreadsheets** is a new beta feature designed to save you time when working with large campaigns.
 
 If you have multiple campaigns and bids (country bids or source bids), use this feature to manage each app campaign in its own set of spreadsheets. This is faster and more efficient than separately managing them with the user acquisition platform. 
 
