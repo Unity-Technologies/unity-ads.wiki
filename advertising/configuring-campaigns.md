@@ -469,9 +469,7 @@ Once you are finished uploading your values, save the changes and return to the 
 
 ### Importing your completed spreadsheet
 
-After you import the changes, you have the opportunity to preview then confirm them.
-
-![Preview mode](https://github.com/Applifier/unity-ads/wiki/resources/bulk-preview-mode-4.png)
+After you import the changes, you have the opportunity to preview, then confirm.
 
 #### What if you see an Invalid data error message? 
 
