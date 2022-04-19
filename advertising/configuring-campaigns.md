@@ -23,7 +23,7 @@ Creative packs are the content of your ad campaign. For a comprehensive guide ab
 
 ## New Feature for managing multiple campaigns 
 
-If you have multiple campaigns and bids to manage, explore this new beta feature to manage them in bulk:
+If you have multiple campaigns and bids to manage, explore this new beta feature to streamline your work:
 [Bulk Campaign Management with Spreadsheets (Beta)](#bulk-campaign-management).
 
 ## Bids
@@ -413,10 +413,11 @@ If you have multiple campaigns and bids (country bids or source bids), use this 
 **Note:** This feature is an alternative to Unity's [Management API](https://unityads.unity3d.com/help/advertising/ads-mgmt-api) product. Unlike the Management API product, you don't need coding skills to use it. 
 
 ### What is it?
-**Bulk Campaign Management with Spreadsheets** is a set of three custom spreadsheets that you can download, modify, and upload settings per app/campaign setup. You can manage the following in bulk:  
+**Bulk Campaign Management with Spreadsheets** is a set of three custom spreadsheets that gives you the power to manage the following in bulk:  
 * Campaign setups
 * Country bids 
 * Source bids 
+
 Use this management option on an app/campaign-set level.
 
 #### Campaign setups
@@ -438,19 +439,19 @@ Use `app_source_bids_spreadsheet.xlsx` to bulk manage source bids for several di
 
 ### How to use this feature
 
-1. Navigate to the Campaigns page of the app that you want to modify. 
+1. Navigate to the Campaigns page of your app and locate the** Import** and **Export** buttons.
 
 ![Menu callouts](https://github.com/Applifier/unity-ads/wiki/resources/bulk-first-callouts-fixed-clearer.png)
 
-2. Select **Export** to select the spreadsheet you wish to download. 
+2. Click **Export** to select the spreadsheet you wish to download. 
 
 3. Open the spreadsheet in an application such as Microsoft Excel or Google Sheets that can read `.xlsx` files. 
 
-Each column contains a tooltip that appears as you hover over the column title. Use the tooltip guidance to complete the spreadsheet. 
+Each column contains a tooltip that appears as you hover over the column title. Use the tooltip guidance to complete the spreadsheet.
 
 ![ToolTips](https://github.com/Applifier/unity-ads/wiki/resources/bulk-tooltips-3.png)
 
-Once you are finished uploading your values, save the changes and return to the Campaigns page. Select **Import** to bring your changes back to **Acquire**. 
+Once you are finished modifying the spreadsheet, save the changes and return to the Campaigns page. Click **Import** to upload your changes back to **Acquire**. 
 
 #### Creating new campaigns
 1. Export the Campaign Setups spreadsheet. 
@@ -458,9 +459,12 @@ Once you are finished uploading your values, save the changes and return to the 
 3. You can configure other columns, such as campaign name, attribution links, and targeting by directly entering values in the appropriate cells of the spreadsheet.
 
 #### Editing country bids of several campaigns
-1. Download the Bids spreadsheet to modify the country bids of several different campaigns at once. 
-2. Adding a new source bid to all campaigns
-3. Download the Source Bids spreadsheet to add new source bids to several different campaigns at once.
+
+Download the Bids spreadsheet to modify the country bids of several different campaigns at once. 
+
+#### Adding a new source bid to all campaigns
+
+Download the Source Bids spreadsheet to add new source bids to several different campaigns at once.
 
 #### Bid validation guidelines for Country Bids or Source Bids 
 
@@ -477,7 +481,7 @@ When you import the spreadsheet, the message `Uploaded document contains invalid
  
 ![Invalid Data Error](https://github.com/Applifier/unity-ads/wiki/resources/bulk-invalid-data-5.png)
 
-As prompted, download the spreadsheet again to fix the errors. The newly downloaded file contains an additional column containing error messages to guide your corrections. 
+As prompted, download the spreadsheet again. Find the column containing error messages to guide your corrections. 
 
 Once you have fixed the errors, select **Reupload file** to try again. 
 
