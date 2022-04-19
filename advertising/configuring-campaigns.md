@@ -419,19 +419,21 @@ If you have multiple campaigns and bids (country bids or source bids), use this 
 * Source bids 
 Use this management option on an app/campaign-set level.
 
-### Campaign setups
+#### Campaign setups
 Use `app_campaign_setups.xlsx` to do the following in bulk, from a simple spreadsheet interface:
 * Add new campaigns
 * Edit targeting settings 
 * Schedule 
 * Add attribution links of several different campaigns
 * Assign or unassign new creative packs to campaigns in bulk
-### Bids
+
+#### Bids
 Use `app_bids_spreadsheet.xlsx` to:
 * Add new countries in bulk as part of campaign targeting
 * Manage country bids of several different campaigns
 * Remove countries in bulk
-### Source Bids 
+
+#### Source Bids 
 Use `app_source_bids_spreadsheet.xlsx` to bulk manage source bids for several different campaigns.
 
 ### How to use this feature
