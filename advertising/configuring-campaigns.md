@@ -439,15 +439,17 @@ Use `app_source_bids_spreadsheet.xlsx` to bulk manage source bids for several di
 ### How to use this feature
 
 1. Navigate to the Campaigns page of the app that you want to modify. 
-![Import-Export-menu](https://github.com/Applifier/unity-ads/wiki/resources/bulk-first-callouts-fixed-clearer.png)
-2. Above the list of campaign names, select** Export** to download the relevant spreadsheet.  
+
+![Menu callouts.](https://github.com/Applifier/unity-ads/wiki/resources/bulk-first-callouts-fixed-clearer.png)
+2. Above the list of campaign names, select **Export** to download the relevant spreadsheet. 
+
 ![Export-menu](https://github.com/Applifier/unity-ads/wiki/resources/bulk-export-menu-2.png)
 3. Open the spreadsheet in an application such as Microsoft Excel or Google Sheets that can read `.xlsx` files. 
 
 Each column contains a tooltip that appears as you hover over the column title. Use the tooltip guidance to complete the spreadsheet. 
 ![ToolTips](https://github.com/Applifier/unity-ads/wiki/resources/bulk-tooltips-3.png
 
-Once you are finished uploading your values, save the changes and return to the Campaigns page. Select **Impor**t to bring your changes back to **Acquire**. 
+Once you are finished uploading your values, save the changes and return to the Campaigns page. Select **Import** to bring your changes back to **Acquire**. 
 
 #### Creating new campaigns
 1. Export the Campaign Setups spreadsheet. 
@@ -467,15 +469,15 @@ Once you are finished uploading your values, save the changes and return to the 
 ### Importing your completed spreadsheet
 
 After you import the changes, you have the opportunity to preview then confirm them.
-![Preview](https://github.com/Applifier/unity-ads/wiki/resources/bulk-preview-mode-4.png
+![Preview mode](https://github.com/Applifier/unity-ads/wiki/resources/bulk-preview-mode-4.png
 
 #### What if you see an Invalid data error message? 
 
 When you import the spreadsheet, the message `Uploaded document contains invalid data` appears if the spreadsheet doesn't pass validation. 
 ![Invalid Data Error](https://github.com/Applifier/unity-ads/wiki/resources/bulk-invalid-data-5.png)
-As prompted, download the spreadsheet again to fix the errors. The newly downloaded file contains error messaging on the right side of the sheet to help you modify the values to what is expected. 
 
-When you open the spreadsheet you will see error messages in a column that corresponds to what needs to be corrected or added.
+As prompted, download the spreadsheet again to fix the errors. The newly downloaded file contains a column of error messages to guide your corrections. 
+
 [Errors-in-sheet](https://github.com/Applifier/unity-ads/wiki/resources/bulk-errors-in-sheet-6.png)
 
 Once you have fixed the errors, select **Reupload file** to try again. 
