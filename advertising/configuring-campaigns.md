@@ -21,9 +21,9 @@ Creative packs are the content of your ad campaign. For a comprehensive guide ab
 
 **Note**: All new creative packs undergo a human moderation process when their associated campaigns go live for the first time. A campaign must have at least one assigned and approved creative pack to go live. For more information, see  [moderation](https://unityads.unity3d.com/help/advertising/campaign-design-guide#moderation).
 
-## New Feature for Managing Multiple campaigns 
+## New Feature for managing multiple campaigns 
 
-If you have multiple campaigns and bids to manage, there is a new beta feature that allows you to manage them in bulk. See
+If you have multiple campaigns and bids to manage, explore this new beta feature to manage them in bulk:
 [Bulk Campaign Management with Spreadsheets (Beta)](#bulk-campaign-management).
 
 ## Bids
