@@ -21,6 +21,11 @@ Creative packs are the content of your ad campaign. For a comprehensive guide ab
 
 **Note**: All new creative packs undergo a human moderation process when their associated campaigns go live for the first time. A campaign must have at least one assigned and approved creative pack to go live. For more information, see  [moderation](https://unityads.unity3d.com/help/advertising/campaign-design-guide#moderation).
 
+## New Feature for Managing Multiple campaigns 
+
+If you have multiple campaigns and bids to manage, there is a new beta feature that allows you to manage them in bulk. See
+[Bulk Campaign Management with Spreadsheets (Beta)](#bulk-campaign-management).
+
 ## Bids
 Unity Ads is a bidding platform. The exposure of your ad campaign depends on its eCPM (effective cost per thousand impressions), which is determined by the CVR (video conversion rate from impression to install) and CPI (cost per install) of your campaign. The higher your campaign’s eCPM, the more exposure it receives. 
 
@@ -53,6 +58,8 @@ Make bulk edits by selecting the countries or regions to adjust, then selecting 
 * **Change To Value**: sets all selected bids to the specified dollar value (for example, if the value is 1, a $4.00 bid becomes a $1.00 bid).
 
 Enter the new value and select **APPLY** to process the operation to all selected bids.
+
+**Tip:**  To manage bids in bulk, explore the [Bulk Campaign Management with Spreadsheets (Beta)](#bulk-campaign-management) beta feature would streamline your work.
 
 ![Bulk-editing bids by percentage.](https://github.com/Applifier/unity-ads/wiki/advertising/BulkBidEdit.png)
 ![
@@ -400,9 +407,39 @@ To learn more about attribution links, see [Server to server install tracking](h
 To learn about MMP troubleshooting, see this [guide](https://unityads.unity3d.com/help/advertising/s2s-install-tracking#mmp-troubleshooting-and-faq).
 
 ## Bulk Campaign Management
-Unity is releasing a new beta feature to save you time when working with large campaigns. 
 
-If you have multiple campaigns and bids (country bids or source bids), this feature allows you to manage each app campaign in its own set of spreadsheets. This is faster and more efficient than separately managing them with the user acquisition platform. 
+The **Bulk Campaign Management with Spreadsheets** feature is a new beta feature designed to save you time when working with large campaigns.
+
+If you have multiple campaigns and bids (country bids or source bids), use this feature to manage each app campaign in its own set of spreadsheets. This is faster and more efficient than separately managing them with the user acquisition platform. 
+
+**Note:** This feature is an alternative to Unity's [Management API](https://unityads.unity3d.com/help/advertising/ads-mgmt-api) product. Unlike the Management API product, you don't need technical skills to use it. 
+
+### What is it?
+The Bulk Campaign Management with Spreadsheets feature is a set of three custom spreadsheets that you can download, modify, and upload settings per app/campaign setup. You can manage the following in bulk:  
+* Campaign setups
+* Country bids 
+* Source bids 
+Use this management option on an app/campaign-set level.
+
+### Campaign setups
+Use `app_campaign_setups.xlsx` to do the following in bulk, from a simple spreadsheet interface:
+* Add new campaigns
+* Edit targeting settings 
+* Schedule 
+* Add attribution links of several different campaigns
+* Assign or unassign new creative packs to campaigns in bulk
+### Bids
+Use the `app_bids_spreadsheet.xlsx` to:
+* Add new countries in bulk as part of campaign targeting
+* Manage country bids of several different campaigns
+* Remove countries in bulk
+### Source Bids 
+Use `app_source_bids_spreadsheet.xlsx` to bulk manage source bids for several different campaigns.
+
+
+
+
+
 
 ## SKAdNetwork reporting
 When looking at a campaign, you might notice a menu choice that allows you to switch between metrics for Mobile Measurement Partners (MMP) and the [SKAdnetwork](https://developer.apple.com/documentation/storekit/skadnetwork). 
