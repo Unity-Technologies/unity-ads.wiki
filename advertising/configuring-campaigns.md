@@ -13,7 +13,7 @@ This article provides a comprehensive look at each setting for your campaigns. A
 * [App targeting](#app-targeting)
 * [Device targeting](#device-targeting)
 * [Attribution links](#attribution-links)
-* [Bulk Campaign Management with Spreadsheets (Beta)](#bulk-campaign-management-with-spreadsheets)
+* [Bulk Campaign Management with Spreadsheets (Beta)](#bulk-campaign-management)
 * [SKAdNetwork reporting](#skadnetwork-reporting)
 
 ## Creative packs
@@ -399,7 +399,7 @@ To learn more about attribution links, see [Server to server install tracking](h
 
 To learn about MMP troubleshooting, see this [guide](https://unityads.unity3d.com/help/advertising/s2s-install-tracking#mmp-troubleshooting-and-faq).
 
-## Bulk Campaign Management with Spreadsheets
+## Bulk Campaign Management
 Unity is releasing a new beta feature to save you time when working with large campaigns. 
 
 If you have multiple campaigns and bids (country bids or source bids), this feature allows you to manage each app campaign in its own set of spreadsheets. This is faster and more efficient than separately managing them with the user acquisition platform. 
