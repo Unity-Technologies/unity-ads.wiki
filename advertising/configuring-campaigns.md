@@ -442,9 +442,7 @@ Use `app_source_bids_spreadsheet.xlsx` to bulk manage source bids for several di
 
 ![Menu callouts](https://github.com/Applifier/unity-ads/wiki/resources/bulk-first-callouts-fixed-clearer.png)
 
-2. Above the list of campaign names, select **Export** to download the relevant spreadsheet. 
-
-![Export-menu](https://github.com/Applifier/unity-ads/wiki/resources/bulk-export-menu-2.png)
+2. Select **Export** to select the spreadsheet you wish to download. 
 
 3. Open the spreadsheet in an application such as Microsoft Excel or Google Sheets that can read `.xlsx` files. 
 
@@ -472,16 +470,16 @@ Once you are finished uploading your values, save the changes and return to the 
 ### Importing your completed spreadsheet
 
 After you import the changes, you have the opportunity to preview then confirm them.
+
 ![Preview mode](https://github.com/Applifier/unity-ads/wiki/resources/bulk-preview-mode-4.png)
 
 #### What if you see an Invalid data error message? 
 
-When you import the spreadsheet, the message `Uploaded document contains invalid data` appears if the spreadsheet doesn't pass validation. 
+When you import the spreadsheet, the message `Uploaded document contains invalid data` appears if the spreadsheet doesn't pass validation.
+ 
 ![Invalid Data Error](https://github.com/Applifier/unity-ads/wiki/resources/bulk-invalid-data-5.png)
 
-As prompted, download the spreadsheet again to fix the errors. The newly downloaded file contains a column of error messages to guide your corrections. 
-
-[Errors-in-sheet](https://github.com/Applifier/unity-ads/wiki/resources/bulk-errors-in-sheet-6.png)
+As prompted, download the spreadsheet again to fix the errors. The newly downloaded file contains an additional column containing error messages to guide your corrections. 
 
 Once you have fixed the errors, select **Reupload file** to try again. 
 
