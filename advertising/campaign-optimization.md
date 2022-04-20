@@ -108,6 +108,7 @@ Use the following selectors to filter the data in the graph:
 * Time frame: Choose how far back in time to display data. The available time frames range from a 7-day window, extending as far back as six months. The Dashboard displays data for the last 30 days by default.
 * Change Types: Select the types of campaign changes to display in the graph and history log.
 * Countries: Display data for only the countries you select here.
+
 To access the Campaign History & Performance tool:
 1. Go to the [Unity Dashboard](https://dashboard.unity3d.com/).
 1. Select **Growth**.
