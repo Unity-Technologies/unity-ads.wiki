@@ -14,7 +14,7 @@ results. We also discuss the Campaign History and Performance tool, a feature on
 
 What's in this article?
 1. [Best practises for campaign optimization](https://unityads.unity3d.com/help/advertising/campaign-optimization#best-practises-for-campaign-optimization)
-2. [Using the Campaign History & Performance tool](https://unityads.unity3d.com/help/advertising/campaign-optimization#using-the-campaign-history-and-performance-tool)
+2. [Using the Campaign History & Performance tool](https://unityads.unity3d.com/help/advertising/campaign-optimization#using-the-campaign-history-&-performance-tool)
 
 ## Best practises for campaign optimization
 
