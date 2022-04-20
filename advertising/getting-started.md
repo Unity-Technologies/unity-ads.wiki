@@ -21,28 +21,28 @@ Use the dashboard to quickly and easily create high-performing advertising campa
 ## Creating a Unity Developer ID
 To get started with Acquire, create a Unity Developer ID. If you already have one, skip this step.
 
-1. Click [here](http://id.unity.com) to access the Unity ID login page, then choose to create an account.
+1. Select [here](http://id.unity.com) to access the Unity ID login page, then choose to create an account.
 
 2. Follow the instructions to create a user ID and password.
 
 3. Verify your account via email.
 
-4. Navigate to the [User Acquisition](https://acquire.dashboard.unity3d.com) section of the Unity Dashboard (under the Growth tab) to start adding apps and campaigns.
+4. Navigate to the User Acquisition section of the Unity Dashboard (under the Growth tab) to start adding apps and campaigns.
 
 
 
 ## Adding apps to the Campaigns dashboard
 Once you’ve created and verified your account, you can start adding apps to the [User Acquisition dashboard](https://acquire.dashboard.unity3d.com): 
 
-1. From the Apps page, click the blue **Add App** button. 
+1. From the Apps page, select the blue **Add App** button. 
 
-2. Click **Add by store URL**. Then, copy the app's store URL in the **Add app by store URLs** pop up and click **Advertise this app** to continue.
+2. Select **Add by store URL**. Then, copy the app's store URL in the **Add app by store URLs** pop up and select **Advertise this app** to continue.
 
 3. The **Add adverstiser domain** pop up appears. 
 
 **Note **: Including an advertiser domain is required if you want your app to benefit from maximum campaign reach. It might be prepopulated, or you might need to enter a URL. Please see [Working with advertiser domains](#working-with-advertiser-domains) for important guidelines about the URL and its format, and for more information. 
 
-4. Click **Save** or **Skip for now**. 
+4. Select **Save** or **Skip for now**. 
 
 Use the Apps page to add new apps, edit existing apps, or view an overview of your existing apps. Selecting an app on this page opens subsequent tabs for configuring campaigns and creatives (ad content) for the selected app. 
 
@@ -85,15 +85,15 @@ In case you’re already running campaigns with DSPs, you should consider using 
 ## Creating campaigns
 To create a new campaign for your app: 
 
-1. From the [User Acquisition dashboard](https://acquire.dashboard.unity3d.com), select **Apps** from the left menu. Then, click an app. 
+1. From the [User Acquisition dashboard](https://acquire.dashboard.unity3d.com), select **Apps** from the left menu. Then, select an app. 
 
 2. The app's campaign page will appear. Select the campaign type. The default campaign type includes **Installs**. For information on **Return on ad spend** or **Retention** campaign types, see documentation on [Audience Pinpointer campaigns](https://unityads.unity3d.com/help/advertising/audience-pinpointer)). 
 
-4. Click **Next** to begin creating the campaign.
+4. Select **Next** to begin creating the campaign.
 
 5. Name your campaign. Unity recommends using a format that includes the app name, platform, and targeted region for clarity (for example, "_TrashDash_iOS_Tier1_"). 
 
-6. Click **Create** to save. 
+6. Select **Create** to save. 
 
 ## Campaign status
 Once you create a new campaign, its status appears in the **Campaigns** page for the associated app. Each campaign requires three minimum components to activate: 
