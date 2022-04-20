@@ -105,7 +105,7 @@ The Dashboard displays Starts by default. Installs and Spend are optional data y
 ![HistoryandPerformanceOverview](https://github.com/Applifier/unity-ads/wiki/advertising/HistoryandPerformanceoverview.png)
 
 Use the following selectors to filter the data in the graph:
-* Time frame: Choose how far back in time to display data. The available time frames range from a 7-day window, extending as far back as six months. The Dashboard displays data for the last 30 days by default.
+* Time frame: Choose how far back in time to display data. The available time frames range from a seven day window, extending as far back as six months. The Dashboard displays data for the last 30 days by default.
 * Change Types: Select the types of campaign changes to display in the graph and history log.
 * Countries: Display data for only the countries you select here.
 
