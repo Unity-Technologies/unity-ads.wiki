@@ -113,8 +113,9 @@ To access the Campaign History & Performance tool:
 1. Select **Growth**.
 1. Select **User Acquisition** > **Apps**.
 1. Choose the app whose campaign you want to view.
-1. Select **History & Performance**. After selecting this button, the Dashboard displays the History and Performance page.
+1. Select **History & Performance**. After selecting this button, the Dashboard displays the History & Performance page.
 1. Select the campaign whose details you want to view from the dropdown.
+
 **Note**: You can also access the History & Performance tool from the Campaign Details page of any campaign. When you access the History & Performance tool from a Campaign in this way, the tool displays the data of that Campaign by default without having to explicitly select it from the dropdown.
 
 ### Understanding Campaign History & Performance 
