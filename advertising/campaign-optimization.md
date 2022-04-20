@@ -96,25 +96,25 @@ The same cold start challenges that existed for former cost per install (CPI) ca
 ## Using the Campaign History & Performance tool
 
 The Campaign History & Performance tool shows the overall campaign performance with respect to the following metrics:
-*Starts: How many times your ad started playing for a player.
-*Installs: How many people installed your app after they saw your ad.
-*Spend: How much money you spent.
+* Starts: How many times your ad started playing for a player.
+* Installs: How many people installed your app after they saw your ad.
+* Spend: How much money you spent.
 
 The Dashboard displays Starts by default. Installs and Spend are optional data you can toggle by clicking the respective words below the graph. Use this feature to verify campaign changes, and understand how these changes might impact overall performance, allowing you to better optimize your campaigns.
 
 ![HistoryandPerformanceOverview](https://github.com/Applifier/unity-ads/wiki/advertising/HistoryandPerformanceoverview.png)
 
 Use the following selectors to filter the data in the graph:
-*Time frame: Choose how far back in time to display data. The available time frames range from a 7-day window, extending as far back as six months. The Dashboard displays data for the last 30 days by default.
-*Change Types: Select the types of campaign changes to display in the graph and history log.
-*Countries: Display data for only the countries you select here.
+* Time frame: Choose how far back in time to display data. The available time frames range from a 7-day window, extending as far back as six months. The Dashboard displays data for the last 30 days by default.
+* Change Types: Select the types of campaign changes to display in the graph and history log.
+* Countries: Display data for only the countries you select here.
 To access the Campaign History & Performance tool:
-1.Go to the [Unity Dashboard](https://dashboard.unity3d.com/).
-1.Select **Growth**.
-1.Select **User Acquisition** > **Apps**.
-1.Choose the app whose campaign you want to view.
-1.Select **History & Performance**. After selecting this button, the Dashboard displays the History and Performance page.
-1.Select the campaign whose details you want to view from the dropdown.
+1. Go to the [Unity Dashboard](https://dashboard.unity3d.com/).
+1. Select **Growth**.
+1. Select **User Acquisition** > **Apps**.
+1. Choose the app whose campaign you want to view.
+1. Select **History & Performance**. After selecting this button, the Dashboard displays the History and Performance page.
+1. Select the campaign whose details you want to view from the dropdown.
 **Note**: You can also access the History & Performance tool from the Campaign Details page of any campaign. When you access the History & Performance tool from a Campaign in this way, the tool displays the data of that Campaign by default without having to explicitly select it from the dropdown.
 
 ### Understanding Campaign History & Performance 
@@ -126,6 +126,6 @@ The History & Performance tool automatically updates with data for the selected 
 Typically, if changes to the selected ad campaign cause visible impacts, those details only appear on the History & Performance tool within one to three days of the change. If several changes occur to an ad campaign in one day, it might be difficult to discern the granular impacts of each change. For this reason, we recommend limiting significant campaign edits to one change per day so that it is easier to discern the impact on performance these changes might have with the History & Performance tool.
 
 Notes:
-*Due to technical limitations, campaign changes related to running out of a budget or maxing out of a daily cap do not appear on the History & Performance tool.
-*Some edits to your campaign, such as changing the name of the campaign, might not have significant (or any) impact on performance. The Dashboard marks campaign edits that result in a negligible impact with a gray color, but they still appear in the change details.
-*Some campaign performance changes might not be due to direct edits to your ad campaign. For example, if there’s an external change to competition for the audiences you are targeting, this might have a significant impact on the performance of your campaign, even if you have not made any direct changes to your campaign. If you see a noticeable change in your campaign performance, even if you have not made any changes in the last three days, it is likely due to external factors rather than direct ad campaign changes.
+* Due to technical limitations, campaign changes related to running out of a budget or maxing out of a daily cap do not appear on the History & Performance tool.
+* Some edits to your campaign, such as changing the name of the campaign, might not have significant (or any) impact on performance. The Dashboard marks campaign edits that result in a negligible impact with a gray color, but they still appear in the change details.
+* Some campaign performance changes might not be due to direct edits to your ad campaign. For example, if there’s an external change to competition for the audiences you are targeting, this might have a significant impact on the performance of your campaign, even if you have not made any direct changes to your campaign. If you see a noticeable change in your campaign performance, even if you have not made any changes in the last three days, it is likely due to external factors rather than direct ad campaign changes.
