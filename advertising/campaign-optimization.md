@@ -93,7 +93,7 @@ The same cold start challenges that existed for former cost per install (CPI) ca
 
 
 
-## Using the Campaign History & Performance tool
+## Using the Campaign History and Performance tool
 
 The Campaign History & Performance tool shows the overall campaign performance with respect to the following metrics:
 * Starts: How many times your ad started playing for a player.
@@ -119,7 +119,7 @@ To access the Campaign History & Performance tool:
 
 **Note**: You can also access the History & Performance tool from the Campaign Details page of any campaign. When you access the History & Performance tool from a Campaign in this way, the tool displays the data of that Campaign by default without having to explicitly select it from the dropdown.
 
-### Understanding Campaign History and Performance 
+### Understanding Campaign History & Performance 
 
 The History & Performance tool automatically updates with data for the selected campaign. The Dashboard marks any changes to the campaign with colors below a performance graph. Selecting a color dot reveals the details of those changes, displaying the correlation between the changes made to the campaign and the campaign performance. Beside the graph is a log form of campaign history. View change details by selecting any day in the log.
 
