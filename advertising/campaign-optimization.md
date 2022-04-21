@@ -14,7 +14,7 @@ results. We also discuss the Campaign History and Performance tool, a feature on
 
 What's in this article?
 1. [Best practises for campaign optimization](https://unityads.unity3d.com/help/advertising/campaign-optimization#best-practises-for-campaign-optimization)
-2. [Using the Campaign History & Performance tool](https://unityads.unity3d.com/help/advertising/campaign-optimization#using-the-campaign-history--performance-tool)
+2. [Using the Campaign History & Performance tool](https://unityads.unity3d.com/help/advertising/campaign-optimization#using-the-campaign-history-and-performance-tool)
 
 ## Best practises for campaign optimization
 
@@ -119,7 +119,7 @@ To access the Campaign History & Performance tool:
 
 **Note**: You can also access the History & Performance tool from the Campaign Details page of any campaign. When you access the History & Performance tool from a Campaign in this way, the tool displays the data of that Campaign by default without having to explicitly select it from the dropdown.
 
-### Understanding Campaign History & Performance 
+### Understanding Campaign History and Performance 
 
 The History & Performance tool automatically updates with data for the selected campaign. The Dashboard marks any changes to the campaign with colors below a performance graph. Selecting a color dot reveals the details of those changes, displaying the correlation between the changes made to the campaign and the campaign performance. Beside the graph is a log form of campaign history. View change details by selecting any day in the log.
 
