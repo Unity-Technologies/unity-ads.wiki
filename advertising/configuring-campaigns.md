@@ -13,12 +13,18 @@ This article provides a comprehensive look at each setting for your campaigns. A
 * [App targeting](#app-targeting)
 * [Device targeting](#device-targeting)
 * [Attribution links](#attribution-links)
+* [Bulk Campaign Management with Spreadsheets (Beta)](#bulk-campaign-management)
 * [SKAdNetwork reporting](#skadnetwork-reporting)
 
 ## Creative packs
 Creative packs are the content of your ad campaign. For a comprehensive guide about managing your creatives, including creating, assigning, and removing them, see [creative packs](https://unityads.unity3d.com/help/advertising/campaign-design-guide#managing-creative-packs). 
 
 **Note**: All new creative packs undergo a human moderation process when their associated campaigns go live for the first time. A campaign must have at least one assigned and approved creative pack to go live. For more information, see  [moderation](https://unityads.unity3d.com/help/advertising/campaign-design-guide#moderation).
+
+## New Feature for managing multiple campaigns 
+
+If you have multiple campaigns and bids to manage, explore this new beta feature to streamline your work:
+[Bulk Campaign Management with Spreadsheets (Beta)](#bulk-campaign-management).
 
 ## Bids
 Unity Ads is a bidding platform. The exposure of your ad campaign depends on its eCPM (effective cost per thousand impressions), which is determined by the CVR (video conversion rate from impression to install) and CPI (cost per install) of your campaign. The higher your campaign’s eCPM, the more exposure it receives. 
@@ -52,6 +58,8 @@ Make bulk edits by selecting the countries or regions to adjust, then selecting 
 * **Change To Value**: sets all selected bids to the specified dollar value (for example, if the value is 1, a $4.00 bid becomes a $1.00 bid).
 
 Enter the new value and select **APPLY** to process the operation to all selected bids.
+
+**Tip:**  To manage bids in bulk, explore the [Bulk Campaign Management with Spreadsheets (Beta)](#bulk-campaign-management) beta feature to streamline your work.
 
 ![Bulk-editing bids by percentage.](https://github.com/Applifier/unity-ads/wiki/advertising/BulkBidEdit.png)
 ![
@@ -273,8 +281,6 @@ Both LAT-enabled and LAT-disabled segments are included in campaigns by default,
 4. Uncheck the segment you want this campaign to ignore. For example: 
 <br><ul><li> To target devices with LAT enabled (cannot receive interest-based ads), only check Devices with LAT switched on. <br>![Limited ad tracking set to on.](https://github.com/Applifier/unity-ads/wiki/advertising/LATon.png)</li><li>To target devices with LAT disabled (can receive interest-based ads), only check Devices with LAT switched off.</li></ul>
 
-
-
 #### Troubleshooting 
 If you see a message when you scroll to the Limited ad tracking setting, refer to this chart: 
 
@@ -397,6 +403,91 @@ Try the following:
 To learn more about attribution links, see [Server to server install tracking](https://unityads.unity3d.com/help/advertising/s2s-install-tracking).
 
 To learn about MMP troubleshooting, see this [guide](https://unityads.unity3d.com/help/advertising/s2s-install-tracking#mmp-troubleshooting-and-faq).
+
+## Bulk Campaign Management
+
+**Bulk Campaign Management with Spreadsheets** is a new beta feature designed to save you time when working with large campaigns.
+
+If you have multiple campaigns and bids (country bids or source bids), use this feature to manage each app campaign in its own set of spreadsheets. This is faster and more efficient than separately managing them with the user acquisition platform. 
+
+**Note:** This feature is an alternative to Unity's [Management API](https://unityads.unity3d.com/help/advertising/ads-mgmt-api) product. Unlike the Management API product, you don't need coding skills to use it. 
+
+### What is it?
+Bulk Campaign Management with Spreadsheets is a set of three custom spreadsheets that gives you the power to manage the following in bulk:  
+* Campaign setups
+* Country bids 
+* Source bids 
+
+Use this management option on an app/campaign-set level.
+
+#### Campaign setups
+Use `app_campaign_setups.xlsx` to do the following in bulk, from a simple spreadsheet interface:
+* Add new campaigns
+* Edit targeting settings 
+* Schedule 
+* Add attribution links of several different campaigns
+* Assign or unassign new creative packs to campaigns in bulk
+
+#### Bids
+Use `app_bids_spreadsheet.xlsx` to:
+* Add new countries in bulk as part of campaign targeting
+* Manage country bids of several different campaigns
+* Remove countries in bulk
+
+#### Source Bids 
+Use `app_source_bids_spreadsheet.xlsx` to bulk manage source bids for several different campaigns.
+
+### How to use this feature
+
+1. Navigate to the Campaigns page of your app and locate the **Import** and **Export** buttons.
+
+![Menu callouts](https://github.com/Applifier/unity-ads/wiki/resources/bulk-first-callouts-fixed-clearer.png)
+
+2. Select **Export** to choose the spreadsheet you wish to download. 
+
+3. Open the spreadsheet in an application such as Microsoft Excel or Google Sheets that can read `.xlsx` files. 
+
+Each column contains a tooltip that appears as you hover over the column title. Use the tooltip guidance to complete the spreadsheet.
+
+![ToolTips](https://github.com/Applifier/unity-ads/wiki/resources/bulk-tooltips-3.png)
+
+Once you finish modifying the spreadsheet, save the changes and return to the Campaigns page. Select **Import** to upload your changes back to **Acquire**. 
+
+#### Creating new campaigns
+1. Export the Campaign Setups spreadsheet. 
+2. To add new campaigns, leave the Campaign ID column empty (it is auto-generated by Unity when you import the file). 
+3. Configure other columns, such as campaign name, attribution links, and targeting, by directly entering values in the appropriate cells of the spreadsheet.
+
+#### Editing country bids of several campaigns
+
+Download the Bids spreadsheet to modify the country bids of several different campaigns at once. 
+
+#### Adding a new source bid to all campaigns
+
+Download the Source Bids spreadsheet to add new source bids to several different campaigns at once.
+
+#### Bid validation guidelines for Country Bids or Source Bids 
+
+* Unity supports bids with up to two decimal points.
+* During the import validation process, Unity considers the formatted value. For instance, if you import a spreadsheet with a **formatted** bid value of `.01` and a **raw value** of `.009`, Unity uses and applies the formatted bid value.
+
+### Importing your completed spreadsheet
+
+After you import the changes, you have the opportunity to preview, then confirm.
+
+#### What if you see an Invalid data error message? 
+
+When you import the spreadsheet, the message `Uploaded document contains invalid data` appears if the spreadsheet doesn't pass validation.
+ 
+![Invalid Data Error](https://github.com/Applifier/unity-ads/wiki/resources/bulk-invalid-data-5.png)
+
+As prompted, download the spreadsheet again. Find the column containing error messages to guide your corrections. 
+
+Once you have fixed the errors, select **Reupload file** to try again. 
+
+### Limitations
+
+Campaign budgets and daily caps are not bulk-editable by using these spreadsheets, but this functionality may eventually be added.
 
 ## SKAdNetwork reporting
 When looking at a campaign, you might notice a menu choice that allows you to switch between metrics for Mobile Measurement Partners (MMP) and the [SKAdnetwork](https://developer.apple.com/documentation/storekit/skadnetwork). 

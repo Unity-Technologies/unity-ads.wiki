@@ -21,28 +21,28 @@ Use the dashboard to quickly and easily create high-performing advertising campa
 ## Creating a Unity Developer ID
 To get started with Acquire, create a Unity Developer ID. If you already have one, skip this step.
 
-1. Click [here](http://id.unity.com) to access the Unity ID login page, then choose to create an account.
+1. Select [here](http://id.unity.com) to access the Unity ID login page, then choose to create an account.
 
 2. Follow the instructions to create a user ID and password.
 
 3. Verify your account via email.
 
-4. Navigate to the [User Acquisition](https://acquire.dashboard.unity3d.com) section of the Unity Dashboard (under the Growth tab) to start adding apps and campaigns.
+4. Navigate to the User Acquisition section of the Unity Dashboard (under the Growth tab) to start adding apps and campaigns.
 
 
 
 ## Adding apps to the Campaigns dashboard
 Once you’ve created and verified your account, you can start adding apps to the [User Acquisition dashboard](https://acquire.dashboard.unity3d.com): 
 
-1. From the Apps page, click the blue **Add App** button. 
+1. From the Apps page, select the blue **Add App** button. 
 
-2. Click **Add by store URL**. Then, copy the app's store URL in the **Add app by store URLs** pop up and click **Advertise this app** to continue.
+2. Select **Add by store URL**. Then, copy the app's store URL in the **Add app by store URLs** pop up and select **Advertise this app** to continue.
 
 3. The **Add adverstiser domain** pop up appears. 
 
 **Note **: Including an advertiser domain is required if you want your app to benefit from maximum campaign reach. It might be prepopulated, or you might need to enter a URL. Please see [Working with advertiser domains](#working-with-advertiser-domains) for important guidelines about the URL and its format, and for more information. 
 
-4. Click **Save** or **Skip for now**. 
+4. Select **Save** or **Skip for now**. 
 
 Use the Apps page to add new apps, edit existing apps, or view an overview of your existing apps. Selecting an app on this page opens subsequent tabs for configuring campaigns and creatives (ad content) for the selected app. 
 
@@ -57,43 +57,42 @@ From the Apps page, you can:
 
 ## Working with advertiser domains
 
-Because certain exchanges outside of Unity require an **advertiser domain** in order to bid, you must associate this domain with each app. This will  maximize the scale of your campaign,  and your chances of acquiring high-quality users from potential supplies provided by [Reach extension](#reach-extension). This section explains the guidelines for the domain.  [Adding apps to the Campaigns dashboard](#adding-apps-to-the-campaigns-dashboard) explains how to associate the domain with your app. 
+Certain exchanges outside of Unity require an **advertiser domain** in order to bid. Due to this requirement, you must associate this domain with each app. Doing so maximizes the scale of your campaign,  and your chances of acquiring high-quality users from potential supplies provided by [Reach extension](#reach-extension). This section explains the guidelines for the domain.  [Adding apps to the Campaigns dashboard](#adding-apps-to-the-campaigns-dashboard) explains how to associate the domain with your app. 
 
 ### General guidelines: 
 
-* Where possible, Unity will automatically pre-populate the advertiser domain for you.
+* Where possible, Unity automatically pre-populates the advertiser domain for you.
 * Each app can have its own advertiser domain.
-* Apps can have the same advertiser domain in case you don’t have app-specific domains but use your company URL as the advertiser domain.
-* This feature is available to all advertisers.
-* This field is optional. 
+* Apps can have the same advertiser domain in case you don’t have app-specific domains, but in that case, use your company URL as the advertiser domain.
+* This feature is optional and available to all advertisers.
 * The advertiser domain has to be related to the app or to its publisher, and cannot be the URL of an advertising agency. 
 * An advertiser domain is not required to acquire users with Unity, it is required only to acquire reach extension supply.  
 * The domain must be an actual website.
-* If there’s no domain you can use, you can leave the advertiser domain blank. 
+* If there is no domain you can use, you can leave the advertiser domain blank. 
 * The domain must be linked to the publishing company or the app.
 
 In case you’re already running campaigns with DSPs, you should consider using the same advertiser domain across all programmatic partners.
 
 ### URL Validation rules:
 
-* Needs to be in the domain name format: for instance `yourgame.com`
-* It **cannot** be in this type of format `https://www.yourgame.com/app`.
-* It **can** be in this type of format: `studio.yourgame.com`.
-* Do not include a protocol (e.g. `HTTPS`), do not include `www`, do not include a path. 
+* The URL needs to be in the domain name format: `yourgame.com`
+* The URL **cannot** be in this type of format `https://www.yourgame.com/app`.
+* The URL **can** be in this type of format: `studio.yourgame.com`.
+* Do not include a protocol (for example, `HTTPS`), do not include `www`, do not include a path. 
 * You need to ensure that the URL exists and is crawlable. Otherwise, you might not be able to bid in third-party exchanges and you might lose potential scale. For instance, Unity’s validation will allow a domain to pass in case it looks correct, but if that URL is a random input from the advertiser that doesn’t actually work, it won’t add any value.
 
 ## Creating campaigns
 To create a new campaign for your app: 
 
-1. From the [User Acquisition dashboard](https://acquire.dashboard.unity3d.com), select **Apps** from the left menu. Then, click an app. 
+1. From the [User Acquisition dashboard](https://acquire.dashboard.unity3d.com), select **Apps** from the left menu. Then, select an app. 
 
 2. The app's campaign page will appear. Select the campaign type. The default campaign type includes **Installs**. For information on **Return on ad spend** or **Retention** campaign types, see documentation on [Audience Pinpointer campaigns](https://unityads.unity3d.com/help/advertising/audience-pinpointer)). 
 
-4. Click **Next** to begin creating the campaign.
+4. Select **Next** to begin creating the campaign.
 
 5. Name your campaign. Unity recommends using a format that includes the app name, platform, and targeted region for clarity (for example, "_TrashDash_iOS_Tier1_"). 
 
-6. Click **Create** to save. 
+6. Select **Create** to save. 
 
 ## Campaign status
 Once you create a new campaign, its status appears in the **Campaigns** page for the associated app. Each campaign requires three minimum components to activate: 

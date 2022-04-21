@@ -3,44 +3,32 @@ Title: Using the Report Builder
 Sort: 9  
 */
 
-NOTE: This document is in the process of being updated to reflect the new centralized Unified Dashboard design. Refer to the [Unified Dashboard Guide](https://unityads.unity3d.com/help/resources/dashboard-guide) to learn about the highlights and how to navigate the unified dashboard.  
-
 ## Overview
-
 This article provides a comprehensive look at each setting for your campaigns.
 
 * [Working with Dashboards](#working-with-dashboards) 
 * [Working with Data Cubes](#working-with-data-cubes)
 * [Working with dimensions](#dimensions)
-* [Working with metrics](#measure-metrics-)
-* [Examples and Tips](#examples-and-tips)
+* [Working with Measure metrics](#measure-metrics-)
+* [Examples and tips](#examples-and-tips)
 
 Report Builder is an easy-to-use drag and drop reporting tool available from the  [Acquire dashboard](https://acquire.dashboard.unity3d.com/). Use the Report Builder’s data visualizations to:
 
 * Analyze performance metrics and gain deeper insights into your campaign data.
-
 * Visualize data through your preferred chart options.
-
 * Troubleshoot campaign performance.
-
 * Filter data in ways that provide actionable insights.  
-
 * Compare based on single or multiple dimensions.
 
 Use Report Builder as a standalone tool, or to supplement your own business intelligence tools, including data you collect using Unity’s [Advertiser Statistics API](https://unityads.unity3d.com/help/advertising/stats-api).  
 
-1. Click **Reporting** from the Acquire dashboard left menu. [Acquire dashboard](https://acquire.dashboard.unity3d.com/). 
-
-![menu](https://github.com/Applifier/unity-ads/wiki/advertising/acquire-reporting.png)
-
-2. You'll see the Report Builder launch page. Play the video for a brief introduction, then click **Go to Report Builder**. 
-
+1. Click **Reporting** from the Acquire dashboard left menu. [Acquire dashboard](https://acquire.dashboard.unity3d.com/).
+2. In the **Report Builder** section, play the video for a brief introduction, then click **Go to Report Builder**. 
 ![reporting page](https://github.com/Applifier/unity-ads/wiki/advertising/report-builder-splash.png)
 
-The landing page displays two sections: [DATA CUBES](#working-with-data-cubes) and [DASHBOARDS](#working-with-dashboards).
+The Report Builder landing page displays two sections: [Data Cubes](#working-with-data-cubes) and [Dashboards](#working-with-dashboards).
 
 * Data Cubes provide granular report filtering, so that you can drill down and easily modify what is displayed.
-
 * Dashboards provide holistic overviews of campaign performance.
 
 ![Initial Dashboard](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_0.png)
@@ -48,27 +36,20 @@ The landing page displays two sections: [DATA CUBES](#working-with-data-cubes) a
 Dashboards provide a comprehensive view of your campaigns, while data cubes let you drill down or filter over [35 dimensions](#dimensions) and over a dozen [metrics](#metrics).
 
 ## Working with Dashboards
-
-To start with a big picture view, click **Performance Visualizations** under **DASHBOARDS**. 
+To start with a big picture view, click **Performance Visualizations** under **Dashboards**. 
 
 ![Performance visualizations](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_1.png)
 
-The first dashboard you will see is the Overview.  Under each value, you’ll see a positive or negative  value reflecting the difference between this and the last similar period. To help you spot trends, positive values appear green, with an up-arrow, while negative values appear red, with a down-arrow. 
+The first dashboard you will see is the **Overview**.  Under each value, a positive or negative value reflects the difference between this and the last similar period. To help you spot trends, positive values appear green with an up-arrow, while negative values appear red with a down-arrow. 
 
 ### Metrics
-
 The top section provides an overview of your cumulative campaign performance over the specified time period (the default is **Latest 7 days**). The overview tracks the following metrics:
 
 * **Starts:** The number of times a user viewed your ad. Starts are commonly called **impressions**.
-
 * **Installs:** The number of times an install was attributed to your ads.
-
 * **Spend:** The total budget spent in this period, based on number of installs and cost per install.
-
 * **eCPM:** Effective cost per mille is the estimated cost per 1,000 impressions shown.
-
-* **CPI:** Cost per install
-
+* **CPI:** Cost per install.
 * **CVR (Installs/Starts):** Conversion rate is the total number of installs divided by the number of starts or impressions.  
 
 ### Changing the dashboard filters
@@ -77,21 +58,9 @@ You can change the dashboard, time period, and other filters.
 
 ![Dashboard filters](https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_2.png)
 
-**1** - Use the left menu to choose a dashboard:
-
-* Overview (the default)
-
-* Creative Analysis
-
-* Source Analysis
-
-* Audience Pinpointer - ROAS
-
-* Audience Pinpointer - Retention
-
-**2** - Click **Latest 7 days ** to select from a list of choices for filtering the time period shown.
-
-Click the **+** icon to select from a list of [dimensions](#dimensions) to filter by.  
+1. Use the left menu to choose a performance visualization.
+2. Click **Latest 7 days** to select from a list of choices for filtering the time period shown.
+3. Click the **+** icon to select from a list of [dimensions](#dimensions) to filter by.  
 
 ### Setting time zone, caching, and update frequency
 
@@ -99,13 +68,10 @@ Click the settings icon in the upper-right corner to configure time zone, update
 
 <img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_3.png" width="300" height="500" style="border: 1px solid black;">
 
-**1 - ** Set the timezone for the period of the data displayed.
-
-**2 -** Set how often the data refreshes. You can click the refresh icon at any time to manually update the data.
-
-**3 -** Set whether to enable caching.
-
-**4 -** Click **View Essence** to see the programmatic expression of your data filters.
+1. Set the timezone for the period of the data displayed.
+2. Set how often the data refreshes. You can click the refresh icon at any time to manually update the data.
+3. Set whether to enable caching.
+4. Click **View Essence** to see the programmatic expression of your data filters.
 
 ### Switching to Data Cube
 
@@ -137,19 +103,19 @@ When you open a Data Cube, a list of [dimensions ](#dimensions) appears in the l
 
 <img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_7.png">
 
-Add dimensions as building blocks for your reports. Use the **FILTER **field to restrict the range of data that appears in the report, and the **SHOW **field to specify what data fields appears in the report. 
+Add dimensions as building blocks for your reports. Use the **FILTER** field to restrict the range of data that appears in the report, and the **SHOW** field to specify what data fields appears in the report. 
 
 **Note**: A dimension can appear in both the FILTER and SHOW bar.
 
-**Example: ** Suppose you want to study a portion of the countries your campaign runs in. Drag the country dimension to the FILTER bar, then select the countries you want to include. Then, to see the countries listed as a column header, and to be able to sort by them, drag "country" to the SHOW bar.
+**Example:** Suppose you want to study a portion of the countries your campaign runs in. Drag the country dimension to the FILTER bar, then select the countries you want to include. Then, to see the countries listed as a column header, and to be able to sort by them, drag "country" to the SHOW bar.
  
 To apply dimensions to your report either:
 
-* drag the dimension from the left panel to the **+ **symbol in the FILTER or SHOW bar. 
+* drag the dimension from the left panel to the **+** symbol in the FILTER or SHOW bar. 
 
 <img src="https://github.com/Applifier/unity-ads/wiki/advertising/r-builder_8.png">
 
-* highlight a dimension in the left panel, then use the context menu to select **Filter** or **Show**. The **Add **button also allows you to sort how the data appears, and limit what appears. 
+* highlight a dimension in the left panel, then use the context menu to select **Filter** or **Show**. The **Add** button also allows you to sort how the data appears, and limit what appears. 
 
 #### Working with the FILTER bar
 
@@ -244,6 +210,10 @@ For more about refining filter results, see [Using filters](#using-filters).
     <td>The specific device type where the ad serves (iPhone 7, iPhone 9; limited to Apple only).</td>
   </tr>
   <tr>
+    <td>Device Manufacturer</td>
+    <td>The manufacturer of the device.</td>
+  </tr>
+  <tr>
     <td>Limited Ad Tracking (iOS)</td>
     <td>The LAT setting of the device (enabled or disabled).</td>
   </tr>
@@ -255,10 +225,6 @@ For more about refining filter results, see [Using filters](#using-filters).
     <td>Screen Size (Android)</td>
     <td>Amount of physical space available for displaying an interface. See [Android screen size documentation](https://developer.android.com/training/multiscreen/screensizes) .</td>
   </tr>
-<tr>
-    <td>SKad Conversion Value</td>
-    <td>A single number between 0 and 63. This is sent by an app after it is installed, included in the SKAdNetwork postback sent to the advertising network responsible for the app install or app reinstall. </td>
-  </tr>
   <tr>
     <td>OS Version</td>
     <td>The device’s operating system version.</td>
@@ -266,12 +232,16 @@ For more about refining filter results, see [Using filters](#using-filters).
   <tr>
     <td>Connection Type</td>
     <td>The connection to the internet (WIFI or Cellular).</td>
+  </tr>  
+  <tr>
+    <td>SKAD Conversion Value</td>
+    <td>A single number between 0 and 63. This is sent by an app after it is installed, included in the SKAdNetwork postback sent to the advertising network responsible for the app install or app reinstall. </td>
   </tr>
-<tr>
-    <td>SKAd Enabled</td>
+  <tr>
+    <td>SKAD Enabled</td>
     <td>True for devices that support Apple's SKAdNetwork. This field will give you better visibility into traffic that is coming from SKAd. </td>
   </tr>
-<tr>
+  <tr>
     <td>Source App ID</td>
     <td>The alpha-numeric identifier of the app that displayed your ad.</td>
   </tr>
@@ -381,6 +351,8 @@ Report Builder filters support regular expressions, or sequences of characters t
 
 Regex arguments are case- and space-sensitive. For more information about how to use them, read the following example and [regular expressions](https://en.wikipedia.org/wiki/Regular_expression).
 
+**Note**: If you see `null`, `00000000`, or similar values in the reporting output, this indicates that Unity cannot show the correct value. 
+
 ##### **Regex Example**
 
 Suppose you have a default report view that displays all data from all campaigns within the last 7 days, and you would like to see specific campaigns.
@@ -406,8 +378,8 @@ You can apply the following metrics to your measure panel.
 
 <table>
   <tr>
-    <td>Metric</td>
-    <td>Description</td>
+    <td>**Metric**</td>
+    <td>**Description**</td>
   </tr>
   <tr>
     <td>Starts</td>
@@ -426,6 +398,10 @@ You can apply the following metrics to your measure panel.
     <td>The number of times people actually installed an app. </td>
   </tr>
   <tr>
+    <td>Install Rate (Installs/Clicks)</td>
+    <td>The number of installs divided by the number of clicks.</td>
+  </tr>
+  <tr>
     <td>Spend</td>
     <td>Budget spent based on number of installs and cost per install </td>
   </tr>
@@ -435,7 +411,7 @@ You can apply the following metrics to your measure panel.
   </tr>
   <tr>
     <td>CPI ($)</td>
-    <td>Cost per Install </td>
+    <td>Cost per Install.</td>
   </tr>
   <tr>
     <td>CTR (Clicks Starts)</td>
@@ -448,6 +424,22 @@ You can apply the following metrics to your measure panel.
   <tr>
     <td>View Completion Rate</td>
     <td>The number of views divided by the number of starts. </td>
+  </tr>
+  <tr>
+    <td>SKAdNetwork CPI</td>
+    <td>Cost per install in Apple's SKAdNetwork.</td>
+  </tr>
+  <tr>
+    <td>SKAdNetwork Installs</td>
+    <td>The number of times people clicked on the button to install a game in Apple's SKAdNetwork.</td>
+  </tr>
+  <tr>
+    <td>SKAdNetwork CVR</td>
+    <td>Conversion rate, or the number of installs divided by the number of impressions in Apple's SKAdNetwork.</td>
+  </tr>
+  <tr>
+    <td>SKAdNetwork Install Rate (SKAd Installs/Clicks)</td>
+    <td>The number of installs divided by the number of clicks in Apple's SKAdNetwork.</td>
   </tr>
 </table>
 
