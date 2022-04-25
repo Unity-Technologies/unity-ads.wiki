@@ -198,7 +198,7 @@ There are three types of budgets:
 
 Read this section to learn how budget settings dictate how much marketing spend your user acquisition campaigns could consume.
 
-**Note: **Campaign budget limits are estimates; Unity does not guarantee that you will be invoiced according to the budget limit amount.
+**Note:** Campaign budget limits are estimates; Unity does not guarantee that you will be invoiced according to the budget limit amount.
 
 ### Working with an Organization budget
 
@@ -256,8 +256,8 @@ Both of these values are **optional**. When left empty, the campaign will have *
 #### Setting budgets that enable your preferred strategy:
 
 * **Unlimited campaign spend:** Leave daily budget and campaign budget both empty.
-* ** Limit overall campaign budget but allow unlimited daily spend for the campaign: **Specify the desired campaign budget and leave daily budget empty.
-* ** Limit daily spend for the campaign but allow unlimited overall campaign budget:** Specify the desired daily budget and add a very high value as the campaign budget to allow unlimited campaign budget. Campaign budget is a required field when daily budget is active for a campaign.
+* **Limit overall campaign budget but allow unlimited daily spend for the campaign: **Specify the desired campaign budget and leave daily budget empty.
+* **Limit daily spend for the campaign but allow unlimited overall campaign budget:** Specify the desired daily budget and add a very high value as the campaign budget to allow unlimited campaign budget. Campaign budget is a required field when daily budget is active for a campaign.
 * **Limit overall campaign budget and daily budget:** Specify both daily budget as well as campaign budget
 
 **Note**: When the daily budget is active for a campaign, a campaign budget is required. 
