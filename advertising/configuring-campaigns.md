@@ -250,13 +250,20 @@ Both of these values are **optional**. When left empty, the campaign will have *
 
 ![Budget Dashboard](https://github.com/Applifier/unity-ads/wiki/advertising/Budget-Card.png)
 
-Enter amounts according to your preferred campaign strategy:
+#### Setting budgets that enable your preferred strategy:
 
+* **Unlimited campaign spend:** Leave daily budget and campaign budget both empty.
+* ** Limit overall campaign budget but allow unlimited daily spend for the campaign: **Specify the desired campaign budget and leave daily budget empty.
+* ** Limit daily spend for the campaign but allow unlimited overall campaign budget:** Specify the desired daily budget and add a very high value as the campaign budget to allow unlimited campaign budget. Campaign budget is a required field when daily budget is active for a campaign.
+* **Limit overall campaign budget and daily budget:** Specify both daily budget as well as campaign budget
+
+
+
+##### **Recommendations **
 * Unity recommends a daily budget of 0 per country per creative pack. 
 * The campaign budget should be at least five times the daily budget to ensure that there is enough scale for optimum campaign performance.
 * If you have a low daily cap, this might result in overspend during the first few days, as the system might not be able to accurately predict the performance of your campaign. 
 
-Note: When the daily budget is active for a campaign, the campaign budget is required.
 
 ### Editing campaign budgets
 Campaign budgets can be edited for both live and paused ad campaigns. To edit the campaign budgets, you will need to navigate to the configuration details of your campaign and select the edit icon in the Budget section. Enter the desired value for your daily budget and/or campaign budget. You can choose to increase or decrease your campaign budget amount. Select Save to apply your changes.
