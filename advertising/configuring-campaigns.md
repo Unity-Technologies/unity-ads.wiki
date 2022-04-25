@@ -191,25 +191,103 @@ For additional validation, an alert will appear if a bid changed by a substantia
 Edit the campaign **Name** and **Bid type**. Currently the only supported bid type is **CPI** (cost per install). 
 
 ## Budgets
-Your campaign budget dictates how much marketing spend the campaign could consume. The default value is **unlimited**. To specify a budget limit, select the edit icon, then check **Limit campaign budget**. You can either select an existing budget or create a new one.
+These budgets dictate how much marketing spend your user acquisition campaigns could consume:
+* organization budget
+* campaign budget
+* daily budget
+Note: Campaign budget limits are estimates; Unity does not guarantee that you will be invoiced according to the budget limit amount.
 
-**Note**: The budget limit serves as a rough estimate. Unity does not guarantee to invoice you according to the budget limit amount.
+### Working with an Organization budget
 
-### Creating a new budget
-Select the **Choose budget** dropdown, then select **ADD BUDGET**.
+The overall marketing budget your organization has available to spend with Unity’s ad platform is called an Organization budget. If the organization budget reaches zero, all activity with the organization’s ad campaigns will pause until there is an available organization budget to spend from. 
 
-![Creating a new budget.](https://github.com/Applifier/unity-ads/wiki/advertising/NewBudget.png)
+#### Adding budget
 
-Next, enter the **Budget name** and total **Budget Limit**. If you want to limit the amount per day, check **Limit daily budget** and enter the desired amount. 
+To add budget to your advertising account, select **Add** from the bottom left corner of the Growth dashboard. 
 
-### Editing Budgets
-Select the edit icon, then select the budget to edit from the **Choose budget** dropdown. Select **EDIT BUDGET** to display the budget editing interface.
+![Add Button](https://github.com/Applifier/unity-ads/wiki/advertising/Budget-Add.png)
 
-![Editing an existing budget.](https://github.com/Applifier/unity-ads/wiki/advertising/EditBudgetDetails.png)
+**Note: ** For invoicing options, please contact your account manager at Unity to arrange details. 
 
-Choose whether to **Increase budget by** or **Decrease budget by** the dollar value entered. The resulting remaining budget appears when you enter a value. Select **SAVE BUDGET** to apply your changes.
+#### Viewing the remaining organizational budget
 
-**Note:** Since multiple campaigns can draw from the same budget, remember that your changes may impact other campaigns.
+Locate the remaining organization budget in the lower left corner of the Growth dashboard, next to **Add**.
+ 
+![Remaining](https://github.com/Applifier/unity-ads/wiki/advertising/Budget-Remaining.png)
+
+#### Viewing historical spend
+
+Use Report Builder or Statistics API for historical spend reporting to understand how your organization has consumed its budget. 
+
+### Setting email alerts
+
+Use the settings page to enable a personal organization budget email alert if you want to be alerted when your organization budget is running low.
+
+To change a setting:
+
+1. Select **Settings** from the left navigation menu of the Growth dashboard. 
+2. Navigate to the Budget alert setting. 
+3. Select **Enable**.
+
+![Alert](https://github.com/Applifier/unity-ads/wiki/advertising/Budget-Alert.png)
+
+### Creating a campaign budget and daily budget
+
+Your organization budget gets consumed by your active ad campaigns. You can specify budget limits in order to control campaign spend for each ad campaign. 
+
+The available budget limits are:
+
+* total campaign budget (the maximum amount a specific campaign can spend) 
+* daily budget (the maximum daily amount a specific campaign can spend)
+
+To specify budget limits for a campaign:
+
+1. Navigate to the configuration details of your campaign
+2. Find the Budget section and select edit.. 
+3. Input your desired daily budget and/or campaign budget. 
+
+Both of these values are **optional**. When left empty, the campaign will have **unlimited** budget to spend. 
+
+![Budget Dashboard](https://github.com/Applifier/unity-ads/wiki/advertising/Budget-Card.png)
+
+Enter amounts according to your preferred campaign strategy:
+
+* Unity recommends a daily budget of 0 per country per creative pack. 
+* The campaign budget should be at least five times the daily budget to ensure that there is enough scale for optimum campaign performance.
+* If you have a low daily cap, this might result in overspend during the first few days, as the system might not be able to accurately predict the performance of your campaign. 
+
+Note: When the daily budget is active for a campaign, the campaign budget is required.
+
+### Editing campaign budgets
+Campaign budgets can be edited for both live and paused ad campaigns. To edit the campaign budgets, you will need to navigate to the configuration details of your campaign and select the edit icon in the Budget section. Enter the desired value for your daily budget and/or campaign budget. You can choose to increase or decrease your campaign budget amount. Select Save to apply your changes.
+
+#### Editing live campaigns
+
+Budget changes to live campaigns will be taken into account immediately. However, there can be a delay of a couple of minutes before the impressions of your campaign will reflect the applied budgets changes. 
+
+* If campaign budget is increased significantly it may begin scaling. 
+* If you decrease the budget significantly the campaign may be serving less ads or stop serving completely if the budget has run out.
+
+### Upate: Shared campaigns will be discontinued in Fall 2022
+
+**Important: **Unity’s support for shared campaign budgets will be **removed during Fall 2022.** If you are sharing budgets between any campaigns, please consider moving to single budgets (per campaign) early, before support for share budgets is removed.
+
+* Campaigns that are currently sharing budgets will continue to have the possibility to do so via Unity’s old campaign budget management interface until support is removed entirely.
+* Note that some features may not be available for campaigns using shared budgets.
+* All new campaigns and existing campaigns that have not been sharing budgets will be automatically shown the new campaign budget management interface, which does not have an option that allows different campaigns to share budgets.
+
+#### Moving to a single budget per campaign from shared budgets
+In order to move from a shared campaign budget to a single budget per campaign, you will need to create a new budget for the campaign that is not shared with any other campaign.
+
+To do so, select the Choose budget dropdown, then select **ADD BUDGET**.
+
+![New Budget Add](https://github.com/Applifier/unity-ads/wiki/advertising/NewBudget.png)
+
+Next, enter a **Budget name **and total ** Budget Limit**. If you want to limit the budget amount per day, check **Limit daily budget** and enter the desired amount.
+
+Once your changes are saved and your campaign is no longer sharing a budget with other campaigns,you will see the new campaign budget management dashboard, which does not allow sharing of budgets.
+
+**Note: **Since multiple campaigns draw from the same shared budget, remember that your changes may impact the available budget of other campaigns (that originally shared the budget) until you have converted all of them to single budgets. 
 
 ## Scheduling
 Specify the start and end date parameters for your campaign to run. All dates begin at midnight UTC.
