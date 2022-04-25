@@ -296,7 +296,7 @@ Next, enter a **Budget name **and total ** Budget Limit**. If you want to limit 
 
 Once your changes are saved and your campaign is no longer sharing a budget with other campaigns,you will see the new campaign budget management dashboard, which does not allow sharing of budgets.
 
-**Note: ** Since multiple campaigns are sometimes set up to draw from the same shared budget, remember that your changes may impact the available budget of other campaigns (that originally shared a budget) until you have converted all of them to single budgets. Also keep in mind that the option to share budgets is being discontinued in Fall 2022. 
+**Note:** Since multiple campaigns are sometimes set up to draw from the same shared budget, remember that your changes may impact the available budget of other campaigns (that originally shared a budget) until you have converted all of them to single budgets. Also keep in mind that the option to share budgets is being discontinued in Fall 2022. 
 
 ## Scheduling
 Specify the start and end date parameters for your campaign to run. All dates begin at midnight UTC.
