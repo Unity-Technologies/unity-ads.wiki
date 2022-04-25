@@ -277,7 +277,7 @@ Budget changes to live campaigns will be taken into account immediately. However
 * If campaign budget is increased significantly it may begin scaling. 
 * If you decrease the budget significantly the campaign may be serving less ads or stop serving completely if the budget has run out.
 
-### Upate: Shared campaigns will be discontinued in Fall 2022
+### Update: Shared campaigns will be discontinued in Fall 2022
 
 **Important: **Unity’s support for shared campaign budgets will be **removed during Fall 2022.** If you are sharing budgets between any campaigns, please consider moving to single budgets (per campaign) early, before support for share budgets is removed.
 
