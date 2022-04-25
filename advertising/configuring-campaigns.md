@@ -192,9 +192,10 @@ Edit the campaign **Name** and **Bid type**. Currently the only supported bid ty
 
 ## Budgets
 There are three types of budgets: 
-* organization budget
-* campaign budget
-* daily budget
+* Organization budget
+* Campaign budget
+* Daily budget
+
 Read this section to learn how budget settings dictate how much marketing spend your user acquisition campaigns could consume.
 
 **Note: **Campaign budget limits are estimates; Unity does not guarantee that you will be invoiced according to the budget limit amount.
