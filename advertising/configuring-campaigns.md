@@ -191,11 +191,13 @@ For additional validation, an alert will appear if a bid changed by a substantia
 Edit the campaign **Name** and **Bid type**. Currently the only supported bid type is **CPI** (cost per install). 
 
 ## Budgets
-These budgets dictate how much marketing spend your user acquisition campaigns could consume:
+There are three types of budgets: 
 * organization budget
 * campaign budget
 * daily budget
-Note: Campaign budget limits are estimates; Unity does not guarantee that you will be invoiced according to the budget limit amount.
+Read this section to learn how budget settings dictate how much marketing spend your user acquisition campaigns could consume.
+
+**Note: **Campaign budget limits are estimates; Unity does not guarantee that you will be invoiced according to the budget limit amount.
 
 ### Working with an Organization budget
 
@@ -257,16 +259,15 @@ Both of these values are **optional**. When left empty, the campaign will have *
 * ** Limit daily spend for the campaign but allow unlimited overall campaign budget:** Specify the desired daily budget and add a very high value as the campaign budget to allow unlimited campaign budget. Campaign budget is a required field when daily budget is active for a campaign.
 * **Limit overall campaign budget and daily budget:** Specify both daily budget as well as campaign budget
 
-
+**Note**: When the daily budget is active for a campaign, a campaign budget is required. 
 
 ##### **Recommendations **
-* Unity recommends a daily budget of 0 per country per creative pack. 
+* Unity recommends a daily budget of `$50` per country per creative pack. 
 * The campaign budget should be at least five times the daily budget to ensure that there is enough scale for optimum campaign performance.
 * If you have a low daily cap, this might result in overspend during the first few days, as the system might not be able to accurately predict the performance of your campaign. 
 
-
 ### Editing campaign budgets
-Campaign budgets can be edited for both live and paused ad campaigns. To edit the campaign budgets, you will need to navigate to the configuration details of your campaign and select the edit icon in the Budget section. Enter the desired value for your daily budget and/or campaign budget. You can choose to increase or decrease your campaign budget amount. Select Save to apply your changes.
+Campaign budgets can be edited for both live and paused ad campaigns. To edit the campaign budgets,  navigate to the configuration details of your campaign and select the edit icon in the Budget section. Enter the desired value for your daily budget and/or campaign budget. You can choose to increase or decrease your campaign budget amount. Select **Save** to apply your changes.
 
 #### Editing live campaigns
 
@@ -294,7 +295,7 @@ Next, enter a **Budget name **and total ** Budget Limit**. If you want to limit 
 
 Once your changes are saved and your campaign is no longer sharing a budget with other campaigns,you will see the new campaign budget management dashboard, which does not allow sharing of budgets.
 
-**Note: **Since multiple campaigns draw from the same shared budget, remember that your changes may impact the available budget of other campaigns (that originally shared the budget) until you have converted all of them to single budgets. 
+**Note: ** Since multiple campaigns are sometimes set up to draw from the same shared budget, remember that your changes may impact the available budget of other campaigns (that originally shared a budget) until you have converted all of them to single budgets. Also keep in mind that the option to share budgets is being discontinued in Fall 2022. 
 
 ## Scheduling
 Specify the start and end date parameters for your campaign to run. All dates begin at midnight UTC.
