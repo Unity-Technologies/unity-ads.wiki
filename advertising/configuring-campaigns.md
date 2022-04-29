@@ -528,7 +528,7 @@ Use `app_source_bids_spreadsheet.xlsx` to bulk manage source bids for several di
 
 1. Navigate to the Campaigns page of your app and locate the **Import** and **Export** buttons.
 
-![Menu callouts](https://github.com/Applifier/unity-ads/wiki/resources/bulk-first-callouts-fixed-clearer.png)
+![Menu callouts](https://github.com/resources/unity-ads/wiki/resources/bulk-first-callouts-fixed-clearer.png)
 
 2. Select **Export** to choose the spreadsheet you wish to download. 
 
