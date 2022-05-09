@@ -336,6 +336,28 @@ Select the edit icon, then select a **Minimum OS version** and a **Maximum OS ve
 ### Device (Apple only)
 Select the edit icon, then check all desired iOS devices. Select **SAVE** to apply your preferences.
 
+### Device and manufacturer (Android only)
+
+To target and block Android devices and manufacturers: 
+
+1. Select the edit icon.
+2. Select whether you wish to target or block ads for specific device models or manufacturers. 
+3. To target ads for a model or manufacturer, choose **Allowlist devices...**
+4. To block ads for a model or manufacturer, choose **Blocklist devices...**
+5. In **Device models**, add Android device models, separating each entry by a comma. 
+6. In **Manufacturers**, add Android device manufacturers, separating each entry by a comma. 
+
+For a list of available device model names and manufacturers, select **click here**. 
+
+**Tips**:
+
+* Use Report Builder to observe high or low-performing device models or manufacturers, and alter targeting based on performance. The available dimensions in Report Builder are **Device Model** and **Device Manufacturer**.
+* Use manufacturer and device model targeting together. For instance, by selecting Samsung as the allowlisted manufacturer and adding a few specific Huawei device models, you target all of Samsung and your desired Huawei devices. 
+
+As you type the Android device models you wish to target, basic input device validation and  auto-suggestions will help prevent errors. If you see an error, review the model numbers to ensure your campaign is targeting the desired devices before going live with the campaign.
+
+**Note:** You can allow or block any manufacturer, even if it is not auto-suggested.
+
 ### Limited ad tracking 
 Players with iOS or Android devices can enable the Limited Ad Tracking (LAT) setting on their devices to opt out of interest-based advertising. Use the LAT targeting setting in the dashboard to fine-tune your campaign bidding based on a device’s LAT setting. This allows you to create separate campaigns and bids targeting users with LAT on or off if you value those users differently.
 
