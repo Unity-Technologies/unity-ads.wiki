@@ -506,63 +506,6 @@ Try the following:
 * Ensure that the attribution links follow the URL formatting rules listed above. 
 * Be certain you have the appropriate attribution link in the appropriate field. (For example, do not put a **Completed view** link in the **Click** field.)
 
-### Testing your attribution links
-Before you go live with a new campaign, use the Attribution Links Tester to ensure that your links are properly configured. The Attribution Links Tester is a feature of Unity’s **Ad Testing** app, which you can download from the Apple App Store for your iOS device, or from the Google Play Store for your Android device. 
-
-The Attribution Links Tester:
-
-* Simulates a user installing the advertised game, and checks that the install is attributed properly.
-* Reduces your risk of failed attribution, incorrect reporting, misleading campaign performance data, and related issues.
-
-#### Installing Unity’s Ad Testing app
-To download and install the Ad Testing app, go to its [Apple App Store](https://apps.apple.com/us/app/ad-testing/id1463016906) or [Google Play](https://play.google.com/store/apps/details?id=com.unity3d.auicreativetestapp&hl=en&gl=US) page. You can also search “Ad Testing” in the app store. 
-
-**Important**: Make sure to install version 2.4.1 or higher for iOS, and version 2.4.0 or higher for Android.
-
-#### Prerequisites
-Before running your test: 
-
-* Make sure you have at least one approved creative pack in the campaign you’re testing. If you don’t, the Attribution Link Tester will not work.
-* Make sure you have a budget assigned to the campaign you’re testing. If you don’t, the Attribution Link Tester will not work.
-* Make sure the campaign you’re testing has been set live. If it never has, the Attribution Link Tester will not work. If it is a new campaign, turn it on (that is, go live) briefly, then turn it back off to provide Acquire with the required campaign data.
-* Make sure the game you’re using to test the install isn’t already installed on your device. This would prevent installing the game as part of the test flow, and validating the attribution links.
-* Make sure your device allows apps to request permission to track your data across apps, and that you allow the Ad Testing app specifically to track your data across apps.<br><br>
-    For iOS devices, go to **Settings** > **Privacy** > **Allow Apps to Request to Track** and **enable** the setting.<br>
-
-    **Note**: If this setting was already enabled, you must reset your device’s Identifier for Advertisers (IDFA). To do this:<br> 
-
-    <ol>
-    <li>Toggle the <b>Allow Apps to Request to Track</b> setting <b>off</b>.</li> 
-    <li>When prompted, select <b>Ask Apps to Stop Tracking</b>.</li>
-    <li>Toggle the <b>Allow Apps to Request to Track</b> setting <b>on</b> again.</li>
-    </ol>  
-
-    For Android devices:<br> 
-    <ol>
-    <li>Select <b>Settings</b> > <b>Google services</b> > <b>Ads</b>, and <b>disable</b> the <b>Opt out of Ads Personalization</b> setting to ensure that Google can track your device across apps.</li>
-    <li>From the ads settings screen, select <b>Reset advertising ID</b> and confirm that you want to reset your Android Advertising ID.</li>
-    </ol> 
-
-    When you open the Ad Testing app, it will prompt you to allow tracking.
-
-#### Using the Attribution Links Tester
-To test your attribution tracking links:
-
-1. From the [Growth dashboard](dashboard.unity3d.com/acquire), select the campaign you want to test and scroll to the **Attribution links** section.
-2. Click **Test attribution link: Show QR code**. Note that this only appears after you’ve entered and saved your attribution tracking links, and the campaign has at least one approved creative pack.
-3. In the Ad Testing app, click **Scan QR**, and allow the app to access your device’s camera.
-4. Scan the QR code from the dashboard.  
-5. Following the on-screen prompts, initialize the ad.
-6. Play the ad and select **CTA** to install the app on your device. 
-7. Open the advertised app to give it time to send postbacks to the MMP. The MMP will then forward install postbacks to Unity. 
-8. Return to the test app and select **Check Install Postback Status**.
-
-**Note**: It may take a few minutes before Unity receives install postbacks from MMPs. Unity supports a validation period of up to 12 minutes. Tapping **Check Install Postback Status** on the Attribution Link Tester initiates the first validation attempt. If the first attempt does not yield a positive result, wait a few minutes and try again. If additional attempts continue to fail, the attribution links are either not correct, or the MMP requires more than 12 minutes to return the install attribution data.
-
-**Important**: As of April 12, 2022, Unity does not support testing for Android standalone campaign attribution links or cross-promotion campaign attribution links.
-
-
-
 #### Where to learn more
 To learn more about attribution links, see [Server to server install tracking](https://unityads.unity3d.com/help/advertising/s2s-install-tracking).
 
