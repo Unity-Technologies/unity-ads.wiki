@@ -206,8 +206,8 @@ For more about refining filter results, see [Using filters](#using-filters).
     <td>The screen orientation of the device (portrait or landscape).</td>
   </tr>
   <tr>
-    <td>Device Type (iOS)</td>
-    <td>The specific device type where the ad serves (iPhone 7, iPhone 9; limited to Apple only).</td>
+    <td>Device Type</td>
+    <td>The specific device type where the ad serves (both Android and iOS). Please note that data for Android devices is available from March 7th, 2022 onwards.</td>
   </tr>
   <tr>
     <td>Device Manufacturer</td>
