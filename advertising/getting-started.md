@@ -4,7 +4,7 @@ Sort: 1
 */
 
 ## Overview
-Welcome! The following documentation helps advertisers acquire users through Unity’s self-serve [User Acquisition dashboard](https://acquire.dashboard.unity3d.com). 
+Welcome! The following documentation helps advertisers acquire users through Unity’s self-serve [User Acquisition dashboard](https://dashboard.unity3d.com/acquire). 
 
 Use the dashboard to quickly and easily create high-performing advertising campaigns for your apps. 
 
