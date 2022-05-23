@@ -21,10 +21,8 @@ Creative packs are the content of your ad campaign. For a comprehensive guide ab
 
 **Note**: All new creative packs undergo a human moderation process when their associated campaigns go live for the first time. A campaign must have at least one assigned and approved creative pack to go live. For more information, see  [moderation](https://unityads.unity3d.com/help/advertising/campaign-design-guide#moderation).
 
-## New Feature for managing multiple campaigns 
-
-If you have multiple campaigns and bids to manage, explore this new beta feature to streamline your work:
-[Bulk Campaign Management with Spreadsheets (Beta)](#bulk-campaign-management).
+## Managing multiple campaigns 
+If you have multiple campaigns and bids to manage, read about the [bulk campaign management](#bulk-campaign-management) beta feature to streamline your work.
 
 ## Bids
 Unity Ads is a bidding platform. The exposure of your ad campaign depends on its eCPM (effective cost per thousand impressions), which is determined by the CVR (video conversion rate from impression to install) and CPI (cost per install) of your campaign. The higher your campaign’s eCPM, the more exposure it receives. 
@@ -206,6 +204,8 @@ Source bidding gives you the self-service tools to granularly bid against source
 #### How it works 
 Each source app has an associated source app ID. Source bidding lets you place bids against the source app IDs you want to target, per country, by modifying and uploading a spreadsheet in the [Acquire dashboard](https://acquire.dashboard.unity3d.com/).
 
+**Note**: You can add source bids to campaigns that use [automated bidding](#automated-bidding). The automated bidding algorithm treats each source bid as a maximum bid, which means that the actual discounted bid can fluctuate between zero and the source bid amount.
+
 #### Source bid strategy 
 To determine which sources to isolate and target, Unity suggests starting with static CPI campaigns. Use the data from these initial campaigns to analyze the various sources driving traffic, and determine more granular bids based on your own individual return on ad spend (ROAS) and lifetime value (LTV) goals.
 
@@ -328,7 +328,6 @@ To change a setting:
 ![Alert](https://github.com/Applifier/unity-ads/wiki/advertising/Budget-Alert.png)
 
 ### Creating a campaign budget and daily budget
-
 Your organization budget gets consumed by your active ad campaigns. You can specify budget limits to control campaign spend for each ad campaign. 
 
 The available budget limits are:
@@ -347,7 +346,6 @@ Both of these values are **optional**. When left empty, the campaign will have *
 ![Budget Dashboard](https://github.com/Applifier/unity-ads/wiki/advertising/Budget-Card.png)
 
 #### Setting budgets that enable your preferred strategy:
-
 * **Unlimited campaign spend:** Leave daily budget and campaign budget both empty.
 * **Limit overall campaign budget but allow unlimited daily spend for the campaign:** Specify the desired campaign budget and leave daily budget empty.
 * **Limit daily spend for the campaign but allow unlimited overall campaign budget:** Specify the desired daily budget and add a very high value as the campaign budget to allow unlimited campaign budget. Campaign budget is a required field when daily budget is active for a campaign.
@@ -355,7 +353,7 @@ Both of these values are **optional**. When left empty, the campaign will have *
 
 **Note**: When the daily budget is active for a campaign, a campaign budget is required. 
 
-##### **Recommendations **
+#### Recommendations
 * Unity recommends a daily budget of `$50` per country per creative pack. 
 * The campaign budget should be at least five times the daily budget to ensure that there is enough scale for optimum campaign performance.
 * If you have a low daily cap, this might result in overspend during the first few days, as the system might not be able to accurately predict the performance of your campaign. 
@@ -364,7 +362,6 @@ Both of these values are **optional**. When left empty, the campaign will have *
 Campaign budgets can be edited for both live and paused ad campaigns. To edit the campaign budgets, go to the configuration details of your campaign and select the edit icon in the Budget section. Enter the desired value for your daily budget and/or campaign budget. You can choose to increase or decrease your campaign budget amount. Select **Save** to apply your changes.
 
 #### Editing live campaigns
-
 Budget changes to live campaigns will be taken into account immediately. However, there can be a delay of a couple of minutes before the impressions of your campaign will reflect the applied budgets changes. 
 
 * If the campaign budget is increased significantly, it may begin scaling. 
@@ -661,11 +658,13 @@ To learn about MMP troubleshooting, see this [guide](https://unityads.unity3d.co
 
 ## Bulk Campaign Management
 
-**Bulk Campaign Management with Spreadsheets** is a new beta feature designed to save you time when working with large campaigns.
+Bulk Campaign Management with Spreadsheets is a beta feature designed to save you time when working with large campaigns.
 
 If you have multiple campaigns and bids (country bids or source bids), use this feature to manage each app campaign in its own set of spreadsheets. This is faster and more efficient than separately managing them with the user acquisition platform. 
 
-**Note:** This feature is an alternative to Unity's [Management API](https://unityads.unity3d.com/help/advertising/ads-mgmt-api) product. Unlike the Management API product, you don't need coding skills to use it. 
+This feature is an alternative to Unity's [Management API](https://unityads.unity3d.com/help/advertising/ads-mgmt-api) product. Unlike the Management API product, you don't need coding skills to use it. 
+
+**Note**: You cannot use spreadsheets to create a new campaign that uses [automated bidding](#automated-bidding), but you can export, import, and modify existing automated bidding campaigns by using bulk campaign management with spreadsheets. Automated bidding campaigns support the Bids and Source Bids spreadsheet exports.
 
 ### What is it?
 Bulk Campaign Management with Spreadsheets is a set of three custom spreadsheets that gives you the power to manage the following in bulk:  
