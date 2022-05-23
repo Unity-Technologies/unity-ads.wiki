@@ -29,6 +29,100 @@ If you have multiple campaigns and bids to manage, explore this new beta feature
 ## Bids
 Unity Ads is a bidding platform. The exposure of your ad campaign depends on its eCPM (effective cost per thousand impressions), which is determined by the CVR (video conversion rate from impression to install) and CPI (cost per install) of your campaign. The higher your campaign’s eCPM, the more exposure it receives. 
 
+Acquire provides a variety of bidding strategies to match your campaign goals:
+
+* Cost per install (CPI) and cost per impression (CPM) bidding optimizes for users who are likely to install your game. 
+* Retention bidding optimizes for users who are likely to stay in your game for seven or more days.
+* ROAS bidding optimizes for users who are likely to spend money in your game.
+
+### Optimizing for installs
+
+Install campaigns optimize bids for players who install your app. Choose one of two bidding strategies for iOS install campaigns: 
+
+* **Manual** - manually set your CPI bid per country. 
+* **Automated** - set the maximum CPI bid per country, where the actual bid can be anywhere between zero and the maximum.
+
+**Note:** Unity does not recommend that you run simultaneous campaigns with different bidding strategies in the same country.
+
+For more information on install campaigns, see the documentation on [CPI bids](https://unityads.unity3d.com/help/advertising/configuring-campaigns#adding-new-bids).
+
+#### Manual bidding
+Select a manual bidding strategy to set the CPI bid that you want to pay per install. The system tries to optimize the bids to achieve an average CPI. This means that sometimes the CPI can be higher or lower than the bid amount.
+
+#### Automated
+Automated CPI bidding automatically manages and spends your campaign budget. This strategy maximizes installs for budget-constrained campaigns and optimizes budget usage throughout the day.
+
+Instead of always using the maximum specified CPI bid, automated bidding controls spending and optimizes budget usage by focusing on opportunities with a high predicted value. Automated campaigns bid dynamically by discounting the maximum bid according to a machine learning algorithm. If the maximum CPI bid is restrictive enough that the campaign cannot spend its daily budget, thereby limiting campaign delivery, then Unity does not discount the bid and the automated campaign effectively behaves like a normal static CPI campaign.
+
+For example, assume the following: 
+
+* Your campaign wins an impression if it bids $0.01 or more. 
+* Your campaign has a daily budget of $1. 
+* Your campaign has a CPI bid of $1.
+* Your campaign observes 300 opportunities throughout the day.
+* The first 100 opportunities have a predicted conversion rate of 1%. 
+* The next 200 opportunities have a predicted conversion rate of 2%. 
+
+With a CPI bid of $1, the example campaign would be expected to run out of money after the first 100 impressions, because a 1% conversion rate would yield one install. If you instead lower the bid by a fixed 50% and bid $0.50, the example campaign would lose the first 100 opportunities but win the latter 200 opportunities and yield 2 installs for the same cost.
+
+To use the automated bidding strategy, add the maximum bids for each country you target with the campaign and the system will automatically optimize delivery against your max bids. Use this strategy to control the maximum that you are willing to pay per install, knowing that the actual price will be somewhere between zero and the max bid. Unity recommends using relatively high maximum bids even with small budgets, because the actual discounted bid is only slightly more than the next-highest competitive bid.
+
+**Note:** Unity recommends creating a separate campaign for each [tier of countries](https://unityads.unity3d.com/help/advertising/configuring-campaigns#maximum-bids).
+
+
+Automated bidding requires a daily cap. Unity recommends that you uses the following parameters:
+
+<table>
+  <tr>
+   <td><b>Parameter</b>
+   </td>
+   <td><b>Value</b>
+   </td>
+  </tr>
+  <tr>
+   <td>Daily cap
+   </td>
+   <td>$50
+   </td>
+  </tr>
+  <tr>
+   <td>Campaign budget
+   </td>
+   <td>$500
+   </td>
+  </tr>
+  <tr>
+   <td>Campaign duration
+   </td>
+   <td>One week minimum
+   </td>
+  </tr>
+</table>
+
+Please note the following feature compatibility notes:
+
+* You can add [source bids](#source-bidding) to campaigns that use automated bidding. The automated bidding algorithm treats each source bid as a maximum bid, which means that the actual discounted bid can fluctuate between zero and the source bid amount.
+* Campaigns that use an automated bidding strategy do not use [Reach Extension](https://unityads.unity3d.com/help/advertising/getting-started#reach-extension).
+* You cannot use spreadsheets to create a new campaign that uses automated bidding, but you can export, import, and modify existing automated bidding campaigns by using [bulk campaign management with spreadsheets](https://unityads.unity3d.com/help/advertising/configuring-campaigns#bulk-campaign-management). Automated bidding campaigns support the `Bids` and `Source Bids` XLXS exports. Note that when you use this process, you cannot edit some fields for these campaigns, or they might behave differently:
+  * You cannot remove Reach Extension from the **Blocklisted exchanges** column.
+  * You cannot change the campaign goal.
+  * Admin users cannot change the billing type.
+  * When duplicating a row for a campaign with automated bidding, the new campaign will have manual bidding instead.
+
+#### Optimizing for retention
+A retention campaign goal targets users who are likely to remain in your app for at least seven days after installation. With this type of campaign strategy, the Audience Pinpointer feature uses dynamic pricing based on your base bid price and a user’s expected retention rate so you pay the best price across an entire user base.
+
+For more information on retention campaigns, see the documentation on [Audience Pinpointer](https://unityads.unity3d.com/help/advertising/audience-pinpointer).
+
+#### Optimizing for revenue
+A return on ad spend (ROAS) campaign goal targets users who are predicted to generate revenue through in-app purchases or by watching ads. This type of campaign strategy uses dynamic bids to acquire users at the best price. A ROAS campaign goal includes two optimization types: in-app purchases (IAP) and ad revenue.
+
+Whether you specify an ad revenue or in-app purchase optimization type, revenue-based campaigns can help you to achieve your return on ad spend (ROAS) campaign goals. 
+
+Another way to describe this campaign strategy is the revenue a player generates in their first seven days playing your game, divided by the cost to acquire that player.
+
+For more information on ROAS campaigns, see the documentation on [Audience Pinpointer](https://unityads.unity3d.com/help/advertising/audience-pinpointer).
+
 ### Adding new bids
 To add a bid, scroll to the **Bids** section and select **ADD**.
 
@@ -100,9 +194,8 @@ Here are the maximum bids according to country for Android campaigns:
 | AE, AF, AL, AM, AR, AZ, BA, BD, BG, BH, BJ, BR, BY, CI, CL, CO, CR, CY, DO, DZ, EC, EE, EG, ES, GE, GT, GY, HU, ID, IN, IQ, JE, JO, KH, KW, KZ, LA, LB, LK, LV, MA, ML, MM, MN, MR, MX, OM, PA, PE, PH, PK, PR, PS, PT, RO, RS, RU, SA, SL, SN, SO, TH, TJ, TR, UA, UY, UZ, VE, VN, ZW| **$10**
 | Other |**$10** |
 
-
 ### Source Bidding 
-Use Source bidding to granulary target and price apps (sources) within your ad campaign, so that you can bid higher or lower on individual sources per geo.
+Use Source bidding to granularly target and price apps (sources) within your ad campaign, so that you can bid higher or lower on individual sources per geo.
 
 Source bidding gives you the self-service tools to granularly bid against source app IDs on a per-country basis. Each source app is valued differently based on its geos and quality of users. The ability to bid on sources accordingly, instead of placing a single bid across all sources within a given geo, creates greater efficiency within your ad spend.
 
