@@ -68,7 +68,7 @@ To use the automated bidding strategy, add the maximum bids for each country you
 **Note:** Unity recommends creating a separate campaign for each [tier of countries](https://unityads.unity3d.com/help/advertising/configuring-campaigns#maximum-bids).
 
 
-Automated bidding requires a daily cap. Unity recommends that you uses the following parameters:
+Automated bidding requires a daily cap. Unity recommends that you use the following **minimum** parameters:
 
 <table>
   <tr>
@@ -92,7 +92,7 @@ Automated bidding requires a daily cap. Unity recommends that you uses the follo
   <tr>
    <td>Campaign duration
    </td>
-   <td>One week minimum
+   <td>One week
    </td>
   </tr>
 </table>
