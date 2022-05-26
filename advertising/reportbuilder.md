@@ -146,24 +146,12 @@ For more about refining filter results, see [Using filters](#using-filters).
     <td>The time period for which to display data.</td>
   </tr>
   <tr>
-    <td>Country</td>
-    <td>The user’s country.</td>
+    <td>Campaign Billing Type</td>
+    <td>Can be either CPI (cost per install) with Android campaigns or CPM (cost per impression) with iOS campaigns.</td>
   </tr>
   <tr>
-    <td>Platform</td>
-    <td>The user’s platform (Android or iOS).</td>
-  </tr>
-<tr>
-    <td>Reach Extension</td>
-    <td>The source of the user. Either Unity or Exchanges.</td>
-  </tr>
-  <tr>
-    <td>Campaign Set ID</td>
-    <td>The unique numerical identifier of the app plus platform combination.</td>
-  </tr>
-  <tr>
-    <td>Campaign Set Name</td>
-    <td>The name of the app plus platform combination.</td>
+    <td>Campaign Goal</td>
+    <td>The bid type of the campaign (e.g. standard CPI, ROAS, or Retention). This is the same as the Campaign Type.</td>
   </tr>
   <tr>
     <td>Campaign ID</td>
@@ -174,12 +162,24 @@ For more about refining filter results, see [Using filters](#using-filters).
     <td>The names of included campaigns.</td>
   </tr>
   <tr>
-    <td>Campaign Billing Type</td>
-    <td>Can be either CPI (cost per install) with Android campaigns or CPM (cost per impression) with iOS campaigns.</td>
+    <td>Campaign Set ID</td>
+    <td>The unique numerical identifier of the app plus platform combination.</td>
   </tr>
- <tr>
-    <td>Campaign Goal</td>
-    <td>The bid type of the campaign (e.g. standard CPI, ROAS, or Retention). This is the same as the Campaign Type.</td>
+  <tr>
+    <td>Campaign Set Name</td>
+    <td>The name of the app plus platform combination.</td>
+  </tr>
+  <tr>
+    <td>Connection Type</td>
+    <td>The connection to the internet (WIFI or Cellular).</td>
+  </tr>
+  <tr>
+    <td>COPPA</td>
+    <td>Indicates whether the source app’s target audience is under 13 years old in the United States in accordance with COPPA compliance.</td>
+  </tr>
+  <tr>
+    <td>Country</td>
+    <td>The user’s country.</td>
   </tr>
   <tr>
     <td>Creative Pack ID</td>
@@ -194,12 +194,12 @@ For more about refining filter results, see [Using filters](#using-filters).
     <td>The type of creative (video, playable, or video & playable end card).</td>
   </tr>
   <tr>
-    <td>Video Orientation </td>
-    <td>The screen orientation of the creative (portrait or landscape).</td>
-  </tr>
-  <tr>
     <td>Device Language</td>
     <td>The language settings of the device.</td>
+  </tr>
+  <tr>
+    <td>Device Manufacturer</td>
+    <td>The manufacturer of the device.</td>
   </tr>
   <tr>
     <td>Device Orientation </td>
@@ -210,29 +210,36 @@ For more about refining filter results, see [Using filters](#using-filters).
     <td>The specific device type where the ad serves (both Android and iOS). Please note that data for Android devices is available from March 7th, 2022 onwards.</td>
   </tr>
   <tr>
-    <td>Device Manufacturer</td>
-    <td>The manufacturer of the device.</td>
-  </tr>
-  <tr>
     <td>Limited Ad Tracking (iOS)</td>
     <td>The LAT setting of the device (enabled or disabled).</td>
   </tr>
   <tr>
-    <td>Screen density (Android) </td>
-    <td>How many pixels appear within a constant area of the display. See [Android pixel size documentation](https://developer.android.com/training/multiscreen/screendensities) .</td>
-  </tr>
-  <tr>
-    <td>Screen Size (Android)</td>
-    <td>Amount of physical space available for displaying an interface. See [Android screen size documentation](https://developer.android.com/training/multiscreen/screensizes) .</td>
+    <td>Organization ID</td>
+    <td>Unique identifier of the account Organization.</td>
   </tr>
   <tr>
     <td>OS Version</td>
     <td>The device’s operating system version.</td>
   </tr>
   <tr>
-    <td>Connection Type</td>
-    <td>The connection to the internet (WIFI or Cellular).</td>
-  </tr>  
+    <td>Platform</td>
+    <td>The user’s platform (Android or iOS).</td>
+  </tr>
+  <tr>
+    <td>Reach Extension</td>
+    <td>The source of the user. Either Unity or Exchanges.</td>
+  </tr>
+  <tr>
+    <td>ROAS type</td>
+    <td>The type of ROAS campaign. This can be either ad revenue, in-app purchases, or both.<br><br><b>Note</b>: Use this dimension in tandem with the <code>Campaign goal - ROAS</code> dimension to filter out possible null values.</td>
+  <tr>
+    <td>Screen density (Android)</td>
+    <td>How many pixels appear within a constant area of the display. See [Android pixel size documentation](https://developer.android.com/training/multiscreen/screendensities) .</td>
+  </tr>
+  <tr>
+    <td>Screen Size (Android)</td>
+    <td>Amount of physical space available for displaying an interface. See [Android screen size documentation](https://developer.android.com/training/multiscreen/screensizes) .</td>
+  </tr>
   <tr>
     <td>SKAD Conversion Value</td>
     <td>A single number between 0 and 63. This is sent by an app after it is installed, included in the SKAdNetwork postback sent to the advertising network responsible for the app install or app reinstall. </td>
@@ -246,12 +253,12 @@ For more about refining filter results, see [Using filters](#using-filters).
     <td>The alpha-numeric identifier of the app that displayed your ad.</td>
   </tr>
   <tr>
-    <td>Source Category</td>
-    <td>The app store category of the app that displayed your ad.</td>
+    <td>Source Bids Enabled</td>
+    <td>Indicates whether the source bidding feature is enabled.</td>
   </tr>
   <tr>
-    <td>COPPA</td>
-    <td>Indicates whether the source app’s target audience is under 13 years old in the United States in accordance with COPPA compliance.</td>
+    <td>Source Category</td>
+    <td>The app store category of the app that displayed your ad.</td>
   </tr>
   <tr>
     <td>Target Store ID</td>
@@ -270,24 +277,8 @@ For more about refining filter results, see [Using filters](#using-filters).
     <td>The app store category of the game or app being advertised.</td>
   </tr>
   <tr>
-    <td>Source Bids Enabled </td>
-    <td>Indicates whether the source bidding feature is enabled.</td>
-  </tr>
-  <tr>
-    <td>Start Attribution Enabled </td>
-    <td>Start (Impression) is fired when the ad starts.</td>
-  </tr>
-  <tr>
-    <td>View Attribution Enabled </td>
-    <td>Completed view is fired when the ad ends.</td>
-  </tr>
-  <tr>
-    <td>Click Attribution Enabled </td>
-    <td>Click event is fired when the user clicks the download button.</td>
-  </tr>
-  <tr>
-    <td>Organization ID</td>
-    <td>Unique identifier of the account Organization.</td>
+    <td>Video Orientation </td>
+    <td>The screen orientation of the creative (portrait or landscape).</td>
   </tr>
 </table>
 
