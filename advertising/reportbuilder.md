@@ -261,8 +261,8 @@ For more about refining filter results, see [Using filters](#using-filters).
     <td>The app store category of the app that displayed your ad.</td>
   </tr>
   <tr>
-    <td>Target Store ID</td>
-    <td>The identifier of the app listing on the Google Play or Apple App store.</td>
+    <td>Target CPI</td>
+    <td>The targeted cost per install (tCPI).</td>
   </tr>
   <tr>
     <td>Target Game ID</td>
@@ -275,6 +275,10 @@ For more about refining filter results, see [Using filters](#using-filters).
   <tr>
     <td>Target Game Category </td>
     <td>The app store category of the game or app being advertised.</td>
+  </tr>
+  <tr>
+    <td>Target Store ID</td>
+    <td>The identifier of the app listing on the Google Play or Apple App store.</td>
   </tr>
   <tr>
     <td>Video Orientation </td>
