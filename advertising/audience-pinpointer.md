@@ -112,8 +112,6 @@ Supported Unity SDKs for passing post-install events:
 
 For more information about the latest Unity Ads SDK, read our documentation [here](https://unityads.unity3d.com/help/monetization/getting-started). For information about updating the Ads SDK, read our [iOS integration guide](https://unityads.unity3d.com/help/ios/integration-guide-ios). 
 
-**Note:** If you are also using Unity Mediation, the Ads SDK needs to be initialized independently from the mediation process. This helps ensure effective performance for both user acquisition and monetization purposes. 
-
 To enable an Audience Pinpointer campaign integration with a Unity SDK:
 * For the Ads SDK, ensure your iOS game is integrated with Ads SDK 3.7.1 or above and that you have enabled **Acquire optimization** from the **Unity Dashboard > Monetization > Project Overview > Settings** page.
 * For the deltaDNA SDK, ensure that `unitySignalSession` event is integrated for retention campaigns and `unitySignalPurchase` event is integrated for in-app purchase revenue campaigns. 
