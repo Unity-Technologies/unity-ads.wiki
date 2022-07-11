@@ -63,12 +63,12 @@ For example, assume the following:
 
 With a CPI bid of $1, the example campaign would be expected to run out of money after the first 100 impressions, because a 1% conversion rate would yield one install. If you instead lower the bid by a fixed 50% and bid $0.50, the example campaign would lose the first 100 opportunities but win the latter 200 opportunities and yield 2 installs for the same cost.
 
-To use the automated bidding strategy, add the maximum bids for each country you target with the campaign and the system will automatically optimize delivery against your max bids. Use this strategy to control the maximum that you are willing to pay per install, knowing that the actual price will be somewhere between zero and the max bid. Unity recommends using relatively high maximum bids even with small budgets, because the actual discounted bid is only slightly more than the next-highest competitive bid.
+To use the automated bidding strategy, add the maximum bids for each country you target with the campaign, and the system automatically optimizes delivery against your max bids. Use this strategy to control the maximum that you are willing to pay per install, and the campaign bids at most the maximum bid on an install or lower values whenever it is possible to spend the daily cap with a bid that is lower than the maximum bid. We recommend using relatively high maximum bids even with small budgets, because the actual discounted bid is only slightly more than the next highest competitive bid.
 
-**Note:** Unity recommends creating a separate campaign for each [tier of countries](https://unityads.unity3d.com/help/advertising/configuring-campaigns#maximum-bids).
+**Note:** We recommend creating a separate campaign for each [tier of countries](https://unityads.unity3d.com/help/advertising/configuring-campaigns#maximum-bids).
 
 
-Automated bidding requires a daily cap. Unity recommends that you use the following **minimum** parameters:
+Automated bidding requires a daily cap. We recommend that you use the following **minimum** parameters:
 
 <table>
   <tr>
@@ -92,7 +92,7 @@ Automated bidding requires a daily cap. Unity recommends that you use the follow
   <tr>
    <td>Campaign duration
    </td>
-   <td>One week
+   <td>One week minimum
    </td>
   </tr>
 </table>
