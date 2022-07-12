@@ -92,7 +92,7 @@ Automated bidding requires a daily cap. We recommend that you use the following 
   <tr>
    <td>Campaign duration
    </td>
-   <td>One week minimum
+   <td>One week
    </td>
   </tr>
 </table>
