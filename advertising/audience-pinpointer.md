@@ -67,37 +67,354 @@ Implement Audience Pinpointer campaigns in three basic steps:
 3. **[Create an Audience Pinpointer campaign](https://unityads.unity3d.com/help/advertising/audience-pinpointer#creating-audience-pinpointer-campaigns)** with retention or return on ad spend campaign goals.
 
 ***
- 
-## Passing post-install events
-Audience Pinpointer campaigns requires you to [pass post-install events to Unity](https://unityads.unity3d.com/help/advertising/post-install-events) in order to power retention or ROAS campaign goals. Collecting these event types allows Unity to dynamically find the right users for your app.
+
+# Post-install events for Audience Pinpointer campaigns
+Audience Pinpointer campaigns require you to pass post-install events to Unity in order to power retention or ROAS campaign goals. Collecting these event types allows Unity to dynamically find the right users for your app.
 
 Post-install events include:
-* **Session events** for retention campaigns
-* **IAP (in-app purchase) events** for return on ad spend (IAP ROAS) campaigns
-* **Ad revenue events** for return on ad spend (Ad Revenue ROAS) campaigns
 
-Send post-install events through your **attribution partner** (otherwise known as an MMP, or mobile-measurement partner) for Unity-attributed users, or by **integrating a Unity SDK**. 
+* Session events for retention campaigns
+* IAP (in-app purchase) events for return on ad spend (IAP ROAS) campaigns
+* Ad revenue events for return on ad spend (ad revenue ROAS) campaigns
 
-**Note:** Sending post-install events with a Unity SDK is currently only valid for iOS and retention or in-app purchase revenue campaign goals. Ad revenue events are only supported with some limited attribution partners or a custom server-to-server integration. 
+Send post-install events through on of the following: 
+
+* Your [attribution partner](#post-install-events-using-an-mmp) (also known as an MMP, or mobile measurement partner)
+* An integrated [Unity SDK](#post-install-events-using-a-unity-sdk)
+* A custom [server-to-server integration](#post-install-events-using-a-server-to-server-integration)
+
+**Note**: Using a Unity SDK to send post-install events is currently only valid for iOS and retention or in-app purchase revenue campaign goals. Ad revenue events are only supported with select attribution partners or a custom server-to-server integration.
+
+### Post-install events using an MMP
+Most MMPs support post-install event forwarding, and provide detailed instructions on how to pass this data to ad networks. For more information on configuring this integration with Unity-preferred attribution partners, see the documentation on [passing post-install events using an MMP](#passing-post-install-events-using-an-mmp).
+
+### Post-install events using a Unity SDK
+For iOS applications, you can also pass post-install session and in-app purchase events through a supported Unity SDK. 
+
+**Note**: Unity SDKs do not currently support passing post-install ad revenue events.
+
+Unity recommends this method instead of using an attribution partner for iOS retention or IAP ROAS campaigns. This is because consumer privacy changes released in iOS 14 make it complex to scale User Acquisition (UA) campaigns on iOS with a third-party attribution partner. Integrating a Unity SDK can help you continue to optimize your campaigns, despite the privacy changes in iOS 14 onwards.
+
+**Note**: When using this method, Unity still encourages passing post-install events for Unity-attributed users through your MMP to enable campaign-outcomes reporting, and to enable Audience Pinpointer campaigns for Android.
+
+#### Supported SDKs
+If you use Unity Ads to advertise or monetize, Unity recommends passing post-install events through the latest [Unity Ads SDK](#setting-up-the-ads-sdk-for-audience-pinpointer-campaigns). 
+
+If you do not use Unity Ads to monetize, Unity recommends passing post-install events through the latest [deltaDNA SDK](#setting-up-the-deltadna-sdk-for-audience-pinpointer-campaigns).
+
+#### Using mediation
+If you use a third-party mediation service, Unity supports post-install events passed from your mediation partner’s Unity Ads adaptor.
+
+**Important**: The data events passed by a Unity SDK will also include the user’s device type and may include device-specific identifiers (such as an Identifier for Advertisers, known as an IDFA) if the appropriate consent is obtained from the user. Otherwise, an anonymous identifier stored on the device may be used to link events from the same user.
+
+For more information on data collection, see Unity’s Advertiser Terms of Service. In addition, our SDKs pass metadata about in-app purchase events, such as the App Store receipt for the purpose of transaction validation.
+
+### Post-install events using a server-to-server integration
+If an MMP does not support forwarding a particular event type (such as ad revenue), it is possible to pass those events with a custom [server-to-server post-install events integration](https://unityads.unity3d.com/help/advertising/post-install-events). However, since this involves a custom integration, Unity may not be able to advise or troubleshoot potential issues encountered with this approach.
+
+---
+
+# Passing post-install events using an MMP
+An MMP, or attribution partner, is an independent third-party platform that tracks, organizes, and visualizes mobile app data to give marketers a unified view of campaign performance across channels and partners. This section provides precise information about how to configure post-install events for the following attribution partners:
+
+* [Appsflyer](#passing-post-install-events-using-appsflyer)
+* [Adjust](#passing-post-install-events-using-adjust)
+* [Singular](#passing-post-install-events-using-singular)
+
+Unity also uses post-install events sent by MMPs for reporting on post-install campaign performance. Currently, campaign reporting on post-install outcomes only includes user-level and post-install events.
+
+The following tables identify which event types are supported by popular MMPs for Android and iOS.
+
+## Supported iOS events
+<table>
+  <tr>
+   <td><b>MMP</b>
+   </td>
+   <td><b>Session (Retention)</b>
+   </td>
+   <td><b>Purchase (IAP ROAS)</b>
+   </td>
+   <td><b>Ad revenue (Ad ROAS)</b>
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://support.appsflyer.com/hc/en-us/articles/208005086-How-to-Configure-a-Campaign-with-Unity-Ads">AppsFlyer</a>
+   </td>
+   <td>Yes
+   </td>
+   <td>Yes
+   </td>
+   <td>Yes*
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://help.adjust.com/en/integrated-partners/unity-ads">Adjust</a>
+   </td>
+   <td>Yes
+   </td>
+   <td>Yes
+   </td>
+   <td>Yes
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://support.singular.net/hc/en-us/articles/115000475943-How-to-Get-Started-with-Singular-Attribution">Singular</a>
+   </td>
+   <td>Yes
+   </td>
+   <td>Yes
+   </td>
+   <td>No
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://help.branch.io/using-branch/docs/universal-ad-partner-integration-guide">branch</a>
+   </td>
+   <td>Yes
+   </td>
+   <td>Yes
+   </td>
+   <td>No
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://support.kochava.com/campaign-management/create-an-install-campaign/">Kochava</a>
+   </td>
+   <td>Yes
+   </td>
+   <td>Yes
+   </td>
+   <td>No
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://docs.tenjin.com/en/send-events/">Tenjin</a>
+   </td>
+   <td>Yes
+   </td>
+   <td>Yes
+   </td>
+   <td>No
+   </td>
+  </tr>
+</table>
+
+\* Appsflyer only supports passing ad revenue data through Data Locker. For more information, see the [Appsflyer documentation](https://support.appsflyer.com/hc/en-us/articles/4402898251409--Beta-Ad-revenue-signals-for-UA-ad-networks). 
+
+## Supported Android events
+<table>
+  <tr>
+   <td><b>MMP</b>
+   </td>
+   <td><b>Session (Retention)</b>
+   </td>
+   <td><b>Purchase (IAP ROAS)</b>
+   </td>
+   <td><b>Ad revenue (Ad ROAS)</b>
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://support.appsflyer.com/hc/en-us/articles/208005086-How-to-Configure-a-Campaign-with-Unity-Ads">AppsFlyer</a>
+   </td>
+   <td>Yes
+   </td>
+   <td>Yes
+   </td>
+   <td>Yes*
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://help.adjust.com/en/integrated-partners/unity-ads">Adjust</a>
+   </td>
+   <td>Yes
+   </td>
+   <td>Yes
+   </td>
+   <td>Yes
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://support.singular.net/hc/en-us/articles/115000475943-How-to-Get-Started-with-Singular-Attribution">Singular</a>
+   </td>
+   <td>Yes
+   </td>
+   <td>Yes
+   </td>
+   <td>No
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://help.branch.io/using-branch/docs/universal-ad-partner-integration-guide">branch</a>
+   </td>
+   <td>Yes
+   </td>
+   <td>Yes
+   </td>
+   <td>No
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://support.kochava.com/campaign-management/create-an-install-campaign/">Kochava</a>
+   </td>
+   <td>Yes
+   </td>
+   <td>Yes
+   </td>
+   <td>No
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://docs.tenjin.com/en/send-events/">Tenjin</a>
+   </td>
+   <td>Yes
+   </td>
+   <td>Yes
+   </td>
+   <td>No
+   </td>
+  </tr>
+</table>
+
+\* Appsflyer only supports passing ad revenue data through Data Locker. For more information, see the [Appsflyer documentation](https://support.appsflyer.com/hc/en-us/articles/4402898251409--Beta-Ad-revenue-signals-for-UA-ad-networks). 
+
+**Important**: Make sure to follow your attribution partner’s setup instructions carefully. Incorrect integrations will result in loss of event data, as events cannot be fired after the configuration is fixed.
+
+## Passing post-install events using Appsflyer
+To set up Appsflyer to pass post-install data to Unity, follow their [documentation](https://support.appsflyer.com/hc/en-us/articles/208005086-How-to-Configure-a-Campaign-with-Unity-Ads) using the following parameters for the Appsflyer dashboard **Integration** tab:
+
+1. In the **General settings** section, in the **Unity Ads Game ID** field, enter your [Game ID](https://docs.unity.com/monetization-dashboard/ProjectSettings.html#GameIDs) from the Unity Dashboard.
+2. In the **In-app event settings** section: 
+    a. In the **game_id** field, enter your Game ID again.
+    b. Toggle the **In-App Events Postback** field to on.
+    c. For optimization purposes, Unity recommends setting the **Sending Option** field for all SDK-defined events to **Events attributed to any partner or organic**. This will send events from your entire user base, versus only sending events from users attributed to Unity.
+    d. Click **Add Event** to add an SDK event to the list for each of the following Unity Ads events:
+
+<table>
+  <tr>
+   <td><b>SDK event name example*</b>
+   </td>
+   <td><b>Partner event identifier**</b>
+   </td>
+   <td><b>Send revenue</b>
+   </td>
+  </tr>
+  <tr>
+   <td><code>af_app_opened</code>
+   </td>
+   <td>session
+   </td>
+   <td>Values & revenue
+   </td>
+  </tr>
+  <tr>
+   <td><code>af_purchase</code>
+   </td>
+   <td>purchase
+   </td>
+   <td>Values & revenue
+   </td>
+  </tr>
+  <tr>
+   <td><code>af_ad_revenue</code>
+   </td>
+   <td>ad_revenue
+   </td>
+   <td>Values & revenue
+   </td>
+  </tr>
+</table>
+
+\* The **SDK event name** values in this table are examples. The real values for this field must match the event identifiers implemented in your game. For more information about these parameters, see the Appsflyer documentation on [in-app event settings](https://support.appsflyer.com/hc/en-us/articles/208005086-How-to-Configure-a-Campaign-with-Unity-Ads#inapp-events-settings).
+
+** There are more identifiers in the drop-down list. However, do not select any options besides the three listed above.
+
+![Appsflyer dashboard](https://github.com/Applifier/unity-ads/wiki/advertising/AppsflyerDashboard.png)
+
+**Important**: Double-check and verify the following:
+
+* You do not pass the same event to multiple partner event identifiers. 
+* You’ve assigned the correct partner event identifier to each specific event.
+* You do not pass duplicate events.
+* The actual correct value is passed.
+* The Game ID you entered is correct.
+
+Incorrect values will result in loss of event data, as events cannot be fired after the configuration is fixed.
+
+### Passing ad revenue data
+Appsflyer only supports passing ad revenue data through [Data Locker](https://support.appsflyer.com/hc/en-us/articles/360000877538-Data-Locker-for-advertisers). Data Locker allows clients to send data collected in their app to cloud storage, where it can be forwarded to multiple destinations. You can use this feature to forward ad revenue data to Unity and enable ad revenue ROAS campaigns on both Android and iOS.
+
+To do so, you must [grant permission for Unity through Data Locker](https://support.appsflyer.com/hc/en-us/articles/4402898251409--Beta-Ad-revenue-signals-for-UA-ad-networks#permission-to-get-ad-revenue-data).
+
+## Passing post-install events using Adjust
+To set up Adjust to pass post-install data to Unity, follow their [documentation](https://help.adjust.com/en/integrated-partners/unity-ads#basic-setup) for basic setup, using the following settings in their dashboard:
+
+1. In the **Game ID** field, enter your [Game ID](https://docs.unity.com/monetization-dashboard/ProjectSettings.html#GameIDs) from the Unity Dashboard.
+2. For optimization purposes, Unity recommends toggling **Attributed Only** to **OFF**. This will send events from your entire user base, versus only sending events from users attributed to Unity. For more information, see Adjust’s [documentation](https://help.adjust.com/en/integrated-partners/unity-ads#only-forward-data-attributed) on forwarding data.
+3. To pass in-app purchase events, toggle **In-App Revenue Forwarding** to **ON**.
+4. To pass ad revenue events, toggle **Ad Revenue Forwarding** to **ON**.
+5. To pass session events, toggle **Session Forwarding** to **ON**.
+
+For more information, see the complete [list of parameters forwarded to Unity](https://help.adjust.com/en/integrated-partners/unity-ads#list-of-all-parameters-forwarded).
+
+![Adjust dashboard](https://github.com/Applifier/unity-ads/wiki/advertising/AdjustDashboard.png)
+
+## Passing post-install events using Singular
+To set up Singular to pass post-install data to Unity, follow their [documentation](https://support.singular.net/hc/en-us/articles/360028964651-Unity-Ads-Attribution-Integration) using the following settings in their dashboard:
+
+1. In the **App-specific configuration** section:
+    a. In the **Unity Ads Game ID** field, enter your [Game ID](https://docs.unity.com/monetization-dashboard/ProjectSettings.html#GameIDs) from the Unity Dashboard.
+    b. Set the **[Click-through attribution lookback window](https://support.singular.net/hc/en-us/articles/115000526963-Understanding-Singular-Mobile-App-Attribution#The_Attribution_Lookback_Window)**.
+2. In the **Event postbacks** section:
+    a. For optimization purposes, Unity recommends setting the **Send in-app events to Unity Ads** field to **Send this partner postbacks about all in-app events**. This will send events from your entire user base, versus only sending events from users attributed to Unity. For more information, see Singular’s [documentation](https://support.singular.net/hc/en-us/articles/115000483946-Partner-Configuration#in_app_event_postbacks) on event postbacks.
+    b. Click the plus (**+**) icon to add an SDK event to the list for each of the following Unity Ads events:
+
+<table>
+  <tr>
+   <td><b>In-app (SDK) event name example*</b>
+   </td>
+   <td><b>Event name**</b>
+   </td>
+   <td><b>Send revenue</b>
+   </td>
+  </tr>
+  <tr>
+   <td><code>app_opened</code>
+   </td>
+   <td>session
+   </td>
+   <td>Enabled
+   </td>
+  </tr>
+  <tr>
+   <td><code>purchase</code>
+   </td>
+   <td>purchase
+   </td>
+   <td>Enabled
+   </td>
+  </tr>
+</table>
+
+\* The **SDK event name** values in this table are examples. The real values for this field must match the event identifiers implemented in your game. For more information, see Singular’s [documentation](https://support.singular.net/hc/en-us/articles/115000483946-Partner-Configuration#in_app_event_postbacks) on event postbacks.
+
+** There are more identifiers in the drop-down list. However, do not select any options besides the three listed above.
+
+![Singular dashboard](https://github.com/Applifier/unity-ads/wiki/advertising/SingularDashboard.png)
+
+**Important**: Double-check and verify the following:
+
+* You do not pass the same event to multiple partner event identifiers. 
+* You’ve assigned the correct partner event identifier to each specific event.
+* You do not pass duplicate events.
+* The actual correct value is passed.
+* The Game ID you entered is correct.
+
+Incorrect values will result in loss of event data, as events cannot be fired after the configuration is fixed.
+
+Currently you can pass only session events for Retention campaigns and purchase data for IAP ROAS campaigns. It is not possible to run Ad Revenue ROAS campaigns using Singular.
 
 
-### Passing post-install events via your attribution partner
-Most attribution partners (MMPs) support post-install event forwarding for attributed users and provide detailed instructions on how to set up the forwarding to ad networks within their dashboards. Please contact your MMP to set up sending post-install events from their dashboard to Unity. For more information, view our detailed [instructions for attribution partners](https://unityads.unity3d.com/help/advertising/post-install-events) on how to configure postbacks sent to Unity. 
-
-Post-install events sent through an MMP integration for Unity-attributed users are also used by Unity for reporting on post-install campaign performance. Currently, Unity reporting on campaign post-install outcomes includes only user-level and post-install events.
-
-**Note:** If an MMP does not support forwarding a particular event type (such as ad revenue), it is possible to pass the events with a [custom server-to-server post-install events integration](https://unityads.unity3d.com/help/advertising/post-install-events). However, since this involves a custom integration, Unity may not be able to advise or troubleshoot potential issues encountered with this approach.
-
-Below is a table indicating what event types are generally supported by MMPs for Android and iOS:
-
-| **Event type** | **Android support** | **iOS support** |
-| --------- | --------------- | ----------- |
-| Retention (session) | All integrated MMPs | All integrated MMPs |
-| IAP (purchase) | All integrated MMPs | All integrated MMPs |
-| Ad Revenue (ad_revenue) | Adjust (limited support - contact your Unity account manager and MMP to enable); AppsFlyer (available to all advertisers). | Adjust (limited support - contact your Unity account manager and MMP to enable); AppsFlyer support for Ad Revenue is a currently a Beta Service as that term is defined in the [Unity Gaming Services Terms of Service](https://unity3d.com/legal/one-operate-services-terms-of-service), and that by using AppsFlyer support you acknowledge that you have read and agreed to such terms. |
-
-
-### Passing post-install events via a Unity SDK
+## Passing post-install events via a Unity SDK
 You may also pass post-install events for iOS via a Unity SDK - specifically, you can pass session and in-app purchase events with a Unity SDK. Ad revenue events are not currently supported via a Unity SDK. 
 
 We recommend using a Unity SDK instead of an attribution partner for iOS and retention or in-app purchase ROAS campaigns. This is because consumer privacy changes released in iOS 14 make it complex to scale User Acquisition (UA) campaigns on iOS with a third-party attribution partner. Integrating a Unity SDK can help you continue to optimize your campaigns, despite the privacy changes in iOS 14 onwards. 
@@ -125,7 +442,6 @@ The data events passed by a Unity SDK will also include the user’s device type
 
 For more information on data collection, see Unity’s Advertiser Terms of Service. In addition, our SDKs pass metadata about in-app purchase events, such as the App Store receipt for the purpose of transaction validation.
 
-
 ### Setting up the Ads SDK for Audience Pinpointer campaigns
 If advertising and monetizing with Unity, set up the Ads SDK to power iOS Audience Pinpointer campaigns. Please note that only session and in-app purchase events data are supported with the Ads SDK. Ad revenue events data are not currently supported. 
 
@@ -145,7 +461,6 @@ Unity recommends including an app-specific shared secret key for apps on the App
 6. Copy the key and paste this key into your Acquire Optimization setting in the Monetization dashboard, in the App-Specific Shared Secret field for the Apple App Store.
 
 **Note:** Acquire optimization is automatically disabled if your app-level age designation is set to **This app targets users under 13 years of age**, or if you enable one or more selections from the [App Store Compliance](https://docs.unity.com/monetization-dashboard/ProjectSettings.htm#AppStoreCompliance) section of the **Monetization > Project Settings** page. 
-
 
 ### Setting up the deltaDNA SDK for Audience Pinpointer campaigns
 This guide assumes you have already installed and set up the deltaDNA SDK for either Unity or iOS in your app. For more information on how to set up the deltaDNA SDK, see our [iOS advanced integration](https://docs.deltadna.com/advanced-integration/ios-sdk/) documentation.
