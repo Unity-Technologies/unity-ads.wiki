@@ -303,21 +303,13 @@ To set up Appsflyer to pass post-install data to Unity, follow their [documentat
    </td>
    <td>session
    </td>
-   <td>Values & revenue
+   <td>No values & no revenue
    </td>
   </tr>
   <tr>
    <td><code>af_purchase</code>
    </td>
    <td>purchase
-   </td>
-   <td>Values & revenue
-   </td>
-  </tr>
-  <tr>
-   <td><code>af_ad_revenue</code>
-   </td>
-   <td>ad_revenue
    </td>
    <td>Values & revenue
    </td>
